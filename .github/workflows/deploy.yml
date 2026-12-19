@@ -1,0 +1,12 @@
+name: Deploy Clinical Study Platform
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ready
