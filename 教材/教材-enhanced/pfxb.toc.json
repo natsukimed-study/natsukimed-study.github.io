@@ -1,0 +1,1502 @@
+{
+ "textbookId": "pfxb",
+ "course": "皮肤性病学",
+ "title": "皮肤性病学（第10版）",
+ "file": "皮肤性病学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章皮肤性病学导论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  皮肤性病学的定义和范畴",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  国外皮肤性病学的发展简史",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  中国皮肤性病学的发展简史和现状",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03-01",
+     "title": "2.  皮肤免疫学研究",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  皮肤性病学的学科特点和学习路径",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章皮肤的结构",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  表皮",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-00-01",
+     "title": "（一）  角质形成细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-00-02",
+     "title": "（二）  黑素细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-00-03",
+     "title": "（三）  朗格汉斯细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-00-04",
+     "title": "（四）  梅克尔细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  真皮",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-00-01",
+     "title": "（一）  胶原纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-00-02",
+     "title": "（二）  网状纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-00-03",
+     "title": "（三）  弹力纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-00-04",
+     "title": "（四）  基质",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-00-05",
+     "title": "（五）  细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  皮下组织",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第四节  皮肤附属器",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-00-01",
+     "title": "（一）  毛发",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-00-02",
+     "title": "（二）  皮脂腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-00-03",
+     "title": "（三）  汗腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-00-04",
+     "title": "（四）  甲",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05",
+     "title": "第五节  皮肤的神经、脉管和肌肉",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-05-00-01",
+     "title": "（一）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-01",
+     "title": "2.  运动神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-01-01",
+     "title": "（二）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-01-02",
+     "title": "（三）  淋巴管",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-01-03",
+     "title": "（四）  肌肉",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章皮肤的功能",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  皮肤的屏障功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  皮肤的吸收功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  皮肤的感觉功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  皮肤的分泌和排泄功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04-00-01",
+     "title": "（一）  外泌汗腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-00-02",
+     "title": "（二）  顶泌汗腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-00-03",
+     "title": "（三）  皮脂腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-05",
+     "title": "第五节  皮肤的体温调节功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-06",
+     "title": "第六节  皮肤的代谢功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-06-01",
+     "title": "4.  水和电解质代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-07",
+     "title": "第七节  皮肤的免疫功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-07-00-01",
+     "title": "（一）  皮肤免疫系统的细胞成分",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-07-00-02",
+     "title": "（二）  皮肤免疫系统的体液成分",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章皮肤病和性病的临床表现",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  皮肤病和性病的症状",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  皮肤病和性病的体征",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-00-01",
+     "title": "（一）  原发性皮损",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-00-02",
+     "title": "（二）  继发性皮损",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章皮肤病和性病的辅助检查方法",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  皮肤组织病理学",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-00-01",
+     "title": "（一）  皮肤组织病理学检查目的及基本要求",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "1.  检查目的",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "3.  取材方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "5.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03-01",
+     "title": "（二）  皮肤组织病理学常用术语和基本损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-04",
+     "title": "1.  表皮病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-05",
+     "title": "2.  真皮及皮下组织病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第三节  实验室诊断方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-00-01",
+     "title": "（一）  免疫组化技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "4.  结果分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-01-01",
+     "title": "（二）  真菌检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "2.  检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02-01",
+     "title": "（三）  性病检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "1.  淋球菌检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-04",
+     "title": "2.  衣原体检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05",
+     "title": "4.  梅毒螺旋体检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05-01",
+     "title": "（四）  蠕形螨、疥螨和阴虱检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-06",
+     "title": "1.  蠕形螨检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-06-01",
+     "title": "（五）  分子生物学技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第四节  变应原检测",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章皮肤病和性病的诊断",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  皮肤病和性病的病史采集",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "7.  家族史",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  皮肤病和性病的体格检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-00-01",
+     "title": "（一）  全身检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-02",
+     "title": "（二）  皮肤黏膜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "2.  触诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-01-01",
+     "title": "（一）  住院病历",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-01-02",
+     "title": "（二）  门诊病历书写",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第四节  皮肤病和性病的诊断思维",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-00-01",
+     "title": "（一）  诊断要求",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-00-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-00-03",
+     "title": "（三）  诊断程序",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章皮肤病和性病的治疗",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  局部治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "0.25%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "0.05%中效",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-03",
+     "title": "0.5%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-04",
+     "title": "0.05%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-05",
+     "title": "0.01%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-06",
+     "title": "0.25%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-07",
+     "title": "0.1%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-08",
+     "title": "0.025%强效",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-09",
+     "title": "0.05%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-10",
+     "title": "0.1%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-11",
+     "title": "0.05%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-12",
+     "title": "0.025%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-13",
+     "title": "0.025%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-14",
+     "title": "0.1%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-15",
+     "title": "0.1%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-16",
+     "title": "0.05%",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-16-01",
+     "title": "（二）  外用药物的剂型",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-16-02",
+     "title": "（三）  外用药物的治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  系统治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-00-01",
+     "title": "（三）  抗生素",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-00-02",
+     "title": "（四）  抗病毒药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-00-03",
+     "title": "（五）  抗真菌药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "1.  第一代",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-01-01",
+     "title": "（七）  免疫抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-02",
+     "title": "（八）  免疫调节剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-03",
+     "title": "（九）  维生素类药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-04",
+     "title": "（十）  生物制剂和小分子靶向药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-05",
+     "title": "（十一）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  物理治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-00-01",
+     "title": "（一）  电疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-00-02",
+     "title": "（二）  光疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-00-03",
+     "title": "（三）  微波疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-00-04",
+     "title": "（四）  冷冻疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-00-05",
+     "title": "（六）  水疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-00-06",
+     "title": "（七）  放射疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第四节  皮肤外科",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章皮肤美容",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  皮肤美容技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  无创性皮肤检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、  光电技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02-01",
+     "title": "（一）  激光",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "1.  概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "3.  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04-01",
+     "title": "（二）  强脉冲光",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04-02",
+     "title": "（三）  射频",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-05",
+     "title": "三、  化学换肤术",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-06",
+     "title": "四、 注射美容",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-07",
+     "title": "五、  化妆品",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  皮肤美容应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  健康皮肤特点及影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、  皮肤的分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "三、 皮肤的保健与美容",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章皮肤病和性病的预防和康复",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  皮肤病和性病的预防",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  皮肤病和性病的康复",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章病毒性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  单纯疱疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "1.  系统治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  水痘和带状疱疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "2.  带状疱疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "1.  系统治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第四节  传染性软疣",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第五节  手足口病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "1.  临床诊断病例",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章细菌性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  脓疱疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第三节  丹毒和蜂窝织炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第四节  皮肤结核病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-01",
+     "title": "2.  主要临床类型及其表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04",
+     "title": "第五节  麻风",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-04-01",
+     "title": "3.  易感人群",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-01-01",
+     "title": "（一）  分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-01-02",
+     "title": "（二）  临床表现",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章真菌性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  头癣",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  体癣和股癣",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  手癣和足癣",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第四节  甲真菌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-01",
+     "title": "6.  其他类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05",
+     "title": "第五节  花斑糠疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-06",
+     "title": "第六节  马拉色菌毛囊炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-07",
+     "title": "第七节  念珠菌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-07-01",
+     "title": "1.  皮肤念珠菌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-07-02",
+     "title": "2.  黏膜念珠菌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08",
+     "title": "第八节  着色芽生菌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-08-01",
+     "title": "1.  系统治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章动物性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  疥疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  毛虫皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  隐翅虫皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  虱病",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-05",
+     "title": "第五节  虫咬皮炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章皮炎和湿疹",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  接触性皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "3.  特殊类型接触性皮炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  特应性皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "3. 有全身皮肤干燥史",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  淤积性皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  湿疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-01",
+     "title": "4.  几种特殊类型的湿疹",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章荨麻疹类皮肤病",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  荨麻疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "3.  诱导性荨麻疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "1.  系统治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  血管性水肿",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章药疹",
+   "sections": [
+    {
+     "anchor": "ch16-00-01",
+     "title": "1.  普通药疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-00-02",
+     "title": "2.  重症药疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-00-03",
+     "title": "1.  体内试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-00-04",
+     "title": "2.  重症药疹",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章物理性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  日光性皮肤病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  夏季皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  痱子",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  冻疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  鸡眼与胼胝",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-06",
+     "title": "第六节  放射性皮炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十八章瘙痒性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  瘙痒症",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  慢性单纯性苔藓",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-03",
+     "title": "第三节  痒疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-03-01",
+     "title": "1.  急性痒疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03-02",
+     "title": "2.  慢性痒疹",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十九章红斑丘疹鳞屑性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  银屑病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "1.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  玫瑰糠疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  多形红斑",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十章结缔组织病",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  红斑狼疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "1.  CCLE",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "1. 蝶形红斑",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "2. 盘状红斑",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "3. 光敏感",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05",
+     "title": "4. 口腔溃疡",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-06",
+     "title": "5. 非侵袭性关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  皮肌炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  硬皮病",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十一章大疱性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  天疱疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "5.  特殊类型天疱疮",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  大疱性类天疱疮",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十二章血管炎与脂膜炎",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第二节  皮肤小血管炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第三节  青斑性血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-03",
+     "title": "第四节  结节性红斑",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十三章嗜中性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  白塞病",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-01-01",
+     "title": "4.  眼损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  急性发热性嗜中性皮病",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  坏疽性脓皮病",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "3.  脓疱型",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十四章皮肤附属器疾病",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  痤疮",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  脂溢性皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第四节  斑秃",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二十五章色素性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  白癜风",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  黄褐斑",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-03",
+     "title": "第三节  雀斑",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-04",
+     "title": "第四节  太田痣",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第二十六章遗传性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  鱼鳞病",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-01-01",
+     "title": "1.  寻常型鱼鳞病",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  毛周角化病",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第四节  遗传性大疱性表皮松解症",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-01",
+     "title": "2.  JEB",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04",
+     "title": "第五节  家族性良性慢性天疱疮",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第二十七章营养与代谢障碍性皮肤病",
+   "sections": [
+    {
+     "anchor": "ch27-01",
+     "title": "第一节  肠病性肢端皮炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-01-01",
+     "title": "3.  毛发和甲损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02",
+     "title": "第二节  原发性皮肤淀粉样变",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-03",
+     "title": "第三节  黄瘤病",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第二十八章皮肤肿瘤",
+   "sections": [
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  痣细胞痣",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第二节  皮脂腺痣",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-03",
+     "title": "第三节  血管瘤与脉管畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-03-01",
+     "title": "一、 血管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-03-02",
+     "title": "二、 脉管畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-04",
+     "title": "第四节  瘢痕疙瘩",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-05",
+     "title": "第五节  脂溢性角化病",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-06",
+     "title": "第六节  汗管瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-07",
+     "title": "第七节  粟丘疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-08",
+     "title": "第八节  皮角",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-09",
+     "title": "第十节  光线性角化病",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-10",
+     "title": "第十三节  基底细胞癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-10-01",
+     "title": "4.  色素型",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-11",
+     "title": "第十四节  鳞状细胞癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-12",
+     "title": "第十五节  蕈样肉芽肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-13",
+     "title": "第十六节  黑素瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第二十九章性传播疾病",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  概论",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-01-00-01",
+     "title": "（一）  获得性梅毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-00-02",
+     "title": "（二）  先天性梅毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-00-03",
+     "title": "（三）  潜伏梅毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-01",
+     "title": "2.  治疗方案的选择",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第三节  淋病",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02-01",
+     "title": "1.  无并发症淋病",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-02",
+     "title": "2.  淋病并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-03",
+     "title": "1.  淋菌性尿道炎、宫颈炎、直肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03",
+     "title": "第四节  生殖道衣原体感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-04",
+     "title": "第五节  尖锐湿疣",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-05",
+     "title": "第六节  生殖器疱疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-05-01",
+     "title": "1.  初发性生殖器疱疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-06",
+     "title": "第七节  艾滋病",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-06-01",
+     "title": "3.  皮肤肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-06-02",
+     "title": "3.  CD4",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

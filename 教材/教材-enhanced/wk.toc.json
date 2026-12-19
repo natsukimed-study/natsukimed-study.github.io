@@ -1,0 +1,5641 @@
+{
+ "textbookId": "wk",
+ "course": "外科学",
+ "title": "外科学（第10版）",
+ "file": "外科学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  中医外科学发展简史",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  工业革命与现代外科学发展",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  外科疾病分类与外科专业分科",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  怎样学习外科学",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-05",
+     "title": "第五节  外科规范",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章外科无菌原则",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  手术器械、物品的灭菌、消毒法",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "102.9器械",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "102.9预真空式器械、敷料132～134",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "205.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  手术人员和病人手术区域的准备",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  手术进行中的无菌原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第四节  手术室的管理",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章水、电解质代谢紊乱和酸碱平衡失调",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  水、钠代谢紊乱",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  脱水",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  水中毒和水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  钾代谢紊乱",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  低钾血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "二、  高钾血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "1.  促使K",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  镁、钙、磷代谢紊乱",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04-01",
+     "title": "一、  镁代谢紊乱",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-02",
+     "title": "二、  钙、磷代谢紊乱",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-05",
+     "title": "第五节  酸碱平衡失调",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-05-01",
+     "title": "一、  代谢性酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-05-02",
+     "title": "二、  代谢性碱中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-05-03",
+     "title": "三、  呼吸性酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-05-04",
+     "title": "四、  呼吸性碱中毒",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章输血",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  输血的适应证和注意事项",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-00-01",
+     "title": "（一） 适应证",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  输血的不良反应及其防治",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第三节  自体输血和大量输血",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第四节  血液成分制品",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-05",
+     "title": "第五节  血液代用品和造血生物工程制品",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章休克",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "2.  代谢改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "4.  内脏器官的继发性损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "1.  一般监测",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  低血容量性休克",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  失血性休克",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "二、  创伤性休克",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  感染性休克",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "2. 应用抗生素前行血培养",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "3. 应用广谱抗生素治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章外科病人的代谢及营养治疗",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  外科病人的代谢变化",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  营养评价、营养风险筛查及营养不良诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "3.  生化检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  肠外营养",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  肠内营养",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "1.  一次性投给",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章肥胖与代谢性疾病",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "1.  BMI",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  肥胖与代谢病的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "2.  对于BMI＞50kg/m",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "3.  术前评估",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章外科感染",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  浅部组织细菌性感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  疖与痈",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、  急性蜂窝织炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "三、  丹毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "四、  急性淋巴管炎和淋巴结炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  手、足部急性化脓性细菌感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-00-01",
+     "title": "（一） 甲沟炎和脓性指（趾）头炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-00-02",
+     "title": "（二） 急性化脓性腱鞘炎和化脓性滑囊炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-00-03",
+     "title": "（三） 掌深间隙急性细菌性感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  切口感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节  脓毒症",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06",
+     "title": "第六节  有芽胞厌氧菌感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06-01",
+     "title": "一、  破伤风",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-02",
+     "title": "二、  气性坏疽",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07",
+     "title": "第七节  外科应用抗菌药物的原则",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章创伤",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "3.  按伤后皮肤或黏膜完整性分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  创伤病理生理",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第三节  创伤的初步评估与管理",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-00-01",
+     "title": "（一） 初次评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-00-02",
+     "title": "（二） 二次评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第四节  治疗原则",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章烧伤、冻伤与咬蜇伤",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  热力烧伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  伤情判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-01-01",
+     "title": "（一） 决定烧伤伤情的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "3.  合并伤与复合伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-03",
+     "title": "二、  烧伤病理生理和临床分期",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04",
+     "title": "三、  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05",
+     "title": "四、  现场急救、转运与初期处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05-01",
+     "title": "（一） 现场急救",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-06",
+     "title": "3.  伤员初步评估及院前处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-06-01",
+     "title": "（三） 入院早期治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-07",
+     "title": "1.  轻度烧伤的入院早期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-08",
+     "title": "2.  中、重度烧伤的入院早期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-09",
+     "title": "五、  烧伤休克",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-10",
+     "title": "六、  烧伤全身性感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-10-01",
+     "title": "（一） 有效预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-11",
+     "title": "2.  预防性使用抗生素",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-12",
+     "title": "七、  常见内脏并发症的防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-13",
+     "title": "八、  创面处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-13-01",
+     "title": "（四） 创面感染的预防和处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-14",
+     "title": "九、  烧伤的预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  电烧伤和化学烧伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  电烧伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  化学烧伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02-01",
+     "title": "（一） 一般处理原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-02",
+     "title": "（二） 常见化学烧伤的处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  冻伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  非冻结性冻伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  冻结性冻伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  蛇咬伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-05",
+     "title": "第五节  犬咬伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-06",
+     "title": "第六节  虫蜇伤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章肿瘤",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  肿瘤的诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "1.  局部表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "2.  基因检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04",
+     "title": "二、  实体肿瘤的常用治疗方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-05",
+     "title": "2.  靶向治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-06",
+     "title": "3.  放疗的临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-07",
+     "title": "4.  放疗的适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-08",
+     "title": "三、  肿瘤的预防及随访",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  常见体表肿瘤与囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  皮肤乳头状瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  皮肤癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "三、  痣与黑色素瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "四、  脂肪瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-05",
+     "title": "五、  纤维瘤及纤维瘤样病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-06",
+     "title": "六、  神经纤维瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-07",
+     "title": "七、  血管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-08",
+     "title": "八、  囊性肿瘤及囊肿",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章器官、组织和细胞移植",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  移植的概念与分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  临床移植简史",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  移植免疫",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  移植抗原",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  移植抗原的识别与免疫应答",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  临床排斥反应的机制和分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03-01",
+     "title": "（一） 宿主抗移植物反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "四、  排斥反应的防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04-01",
+     "title": "（一） 组织配型",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-05",
+     "title": "2.  免疫维持药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-06",
+     "title": "五、  移植免疫耐受",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  移植器官的获取",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  供体的选择",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "二、  器官的切取与保存",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第四节  器官移植",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-01",
+     "title": "一、  肾移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-02",
+     "title": "二、  肝移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-03",
+     "title": "三、  胰腺移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-04",
+     "title": "四、  小肠移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-05",
+     "title": "五、  肺移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-06",
+     "title": "六、  心脏移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05",
+     "title": "第五节  组织及细胞移植",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-05-01",
+     "title": "一、  组织移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05-02",
+     "title": "二、  细胞移植",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章显微外科技术",
+   "sections": [
+    {
+     "anchor": "ch13-00-01",
+     "title": "一、  显微外科的设备和器材",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-02",
+     "title": "二、  显微外科基本手术技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-03",
+     "title": "4.  缝合血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-04",
+     "title": "三、  显微外科的应用范围",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-05",
+     "title": "四、  显微外科技术新进展",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章外科微创技术",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-00-01",
+     "title": "（二） 微创的基本要素",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  内镜技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  内镜技术的发展史",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "二、  内镜的基本原理和种类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03",
+     "title": "三、  内镜下常用的诊断技术及治疗器械",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03-01",
+     "title": "（一） 内镜下常用的诊断技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-04",
+     "title": "3.  内镜下造影技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-04-01",
+     "title": "（二） 内镜下治疗常用的能量设备",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-05",
+     "title": "四、  内镜技术在外科中的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-05-01",
+     "title": "（一） 内镜技术在消化外科中的应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-06",
+     "title": "4.  十二指肠镜",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-07",
+     "title": "五、  经自然腔道内镜手术简介",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  腔镜外科技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  腹腔镜外科手术设备、器械与基本技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02-01",
+     "title": "（四） 基本技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "三、  腹腔镜外科手术适应证及常用的手术",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-04",
+     "title": "四、  腹腔镜手术的并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-04-01",
+     "title": "（二） 与腹腔镜手术相关的并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-05",
+     "title": "五、  机器人辅助外科技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-05-01",
+     "title": "（一） 手术机器人系统的组成",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  介入放射学技术",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章麻醉",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  麻醉前评估和准备",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "一、  麻醉前评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "二、  麻醉前准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第三节  全身麻醉",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "一、  全身麻醉药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02",
+     "title": "1.9氧化亚氮",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-03",
+     "title": "1.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-04",
+     "title": "0.47",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-05",
+     "title": "0.004氟烷",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-06",
+     "title": "0.75恩氟烷",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-07",
+     "title": "1.7异氟烷",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-08",
+     "title": "1.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-09",
+     "title": "0.2",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-10",
+     "title": "1.15七氟烷",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-11",
+     "title": "53.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-12",
+     "title": "2.0地氟烷",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-13",
+     "title": "18.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-14",
+     "title": "0.42",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-15",
+     "title": "0.02",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-16",
+     "title": "6.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-16-01",
+     "title": "（四） 麻醉性镇痛药",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-17",
+     "title": "2.  常用的麻醉性镇痛药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-18",
+     "title": "二、  全身麻醉的实施",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-19",
+     "title": "三、  呼吸道的管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-20",
+     "title": "3.  气管内插管的并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-21",
+     "title": "四、  全身麻醉的并发症及其防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04",
+     "title": "第四节  局部麻醉",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-04-01",
+     "title": "一、  局部麻醉药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-02",
+     "title": "8.9",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-03",
+     "title": "8.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-04",
+     "title": "7.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-05",
+     "title": "8.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-06",
+     "title": "8.1脂溶性低高中等高高",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-06-01",
+     "title": "（三） 吸收、分布、生物转化和清除",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-06-02",
+     "title": "（四） 常用局麻药",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-07",
+     "title": "二、  局部麻醉的方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-08",
+     "title": "2.  臂丛阻滞",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-09",
+     "title": "三、  局部麻醉的并发症及其防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05",
+     "title": "第五节  椎管内麻醉",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-05-01",
+     "title": "一、  椎管内麻醉的解剖基础",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02",
+     "title": "二、  椎管内麻醉的机制及生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02-01",
+     "title": "（四） 椎管内麻醉对生理的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-03",
+     "title": "三、  椎管内麻醉的方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-04",
+     "title": "3.  腰麻常用药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-05",
+     "title": "2.  常用局麻药和注药方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-06",
+     "title": "3.  麻醉平面的调节",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-07",
+     "title": "2.  常用局麻药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-08",
+     "title": "四、  椎管内麻醉的并发症及其防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-08-01",
+     "title": "（一） 腰麻并发症及其防治",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-09",
+     "title": "1.  术中并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-10",
+     "title": "2.  术后并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-10-01",
+     "title": "（二） 硬膜外麻醉并发症及其防治",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-11",
+     "title": "1.  术中并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06",
+     "title": "第六节  麻醉期间和麻醉恢复期的监测和管理",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-06-01",
+     "title": "一、  麻醉期间的监测和管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-02",
+     "title": "二、  麻醉恢复期的监测和管理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章疼痛治疗",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  疼痛的病理生理学",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  急性疼痛的治疗和管理",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03-01",
+     "title": "一、  术后镇痛的原则和方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-02",
+     "title": "4.  局部浸润",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-03",
+     "title": "二、  术后镇痛并发症及预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  慢性疼痛的诊断和治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04-01",
+     "title": "一、  慢性疼痛的诊治范围",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-02",
+     "title": "二、  慢性疼痛治疗常用方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-03",
+     "title": "三、  癌性疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-04",
+     "title": "1.  肿瘤相关性疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-05",
+     "title": "四、  疼痛综合管理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章重症监测治疗及复苏",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  重症监测治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  重症监测治疗的主要内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02-01",
+     "title": "（一） 监测的目的",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-03",
+     "title": "1.  循环系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-04",
+     "title": "2.  呼吸系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-05",
+     "title": "三、  病情评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-06",
+     "title": "四、  重症监测治疗的人文关怀",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  心肺脑复苏",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  初步复苏",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "二、  加强复苏",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "2.  复苏药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-04",
+     "title": "三、  复苏后治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  急性肾损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "1.  少尿期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  急性呼吸窘迫综合征",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十八章围手术期处理",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  术前准备",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  术后处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-00-01",
+     "title": "（一） 常规处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-00-02",
+     "title": "（三） 术后各种不适的处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03",
+     "title": "第三节  术后并发症的防治",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-03-00-01",
+     "title": "（二） 术后发热与低体温",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-02",
+     "title": "（四） 术后感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-03",
+     "title": "（五） 切口并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-04",
+     "title": "（六） 泌尿系统并发症",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十九章颅内压增高和脑疝",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "1.  影响颅内压增高的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  颅内压增高",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "1.  根据颅内压增高范围可分为两类",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  脑疝",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-01",
+     "title": "1.  小脑幕切迹疝",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十章颅脑损伤",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  头皮损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02-01",
+     "title": "一、  头皮血肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-02",
+     "title": "二、  头皮裂伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-03",
+     "title": "三、  头皮撕脱伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  颅骨骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03-01",
+     "title": "一、  颅盖骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-02",
+     "title": "二、  颅底骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-03",
+     "title": "3.  颅后窝骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第四节  脑损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04-01",
+     "title": "一、  脑震荡",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-02",
+     "title": "二、  脑挫裂伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-03",
+     "title": "2.  一般处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-04",
+     "title": "三、  弥漫性轴索损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05",
+     "title": "第五节  颅内血肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-05-01",
+     "title": "一、  硬脑膜外血肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05-02",
+     "title": "二、  硬脑膜下血肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05-03",
+     "title": "三、  脑内血肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-06",
+     "title": "第六节  开放性颅脑损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-06-01",
+     "title": "一、  非火器性开放性颅脑损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-06-02",
+     "title": "二、  火器性颅脑损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07",
+     "title": "第七节  颅脑损伤并发症及其处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-07-01",
+     "title": "一、  外伤性脑脊液漏",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-02",
+     "title": "二、  脑外伤后脑积水",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-03",
+     "title": "三、  颅骨缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-04",
+     "title": "四、  外伤性癫痫",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-05",
+     "title": "五、  脑创伤后综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-06",
+     "title": "六、  外伤后下丘脑损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-07-07",
+     "title": "七、  颅脑损伤后精神障碍",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十一章颅内和椎管内肿瘤",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  颅内肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "3.  活检",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03",
+     "title": "二、  弥漫性胶质瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-04",
+     "title": "三、  脑膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05",
+     "title": "四、  垂体腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-06",
+     "title": "1.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-07",
+     "title": "五、  神经纤维瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-08",
+     "title": "六、  髓母细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-09",
+     "title": "七、  生殖细胞肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-10",
+     "title": "八、  颅内转移瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-11",
+     "title": "九、  其他颅内肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  椎管内肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "二、  神经鞘瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-03",
+     "title": "三、  脊膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-04",
+     "title": "四、  髓内肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-05",
+     "title": "五、  椎管转移瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-06",
+     "title": "六、  先天性脊髓肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十二章颅内和椎管内血管性疾病",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  自发性蛛网膜下腔出血",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第二节  颅内动脉瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "1.  手术时机",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03",
+     "title": "第三节  颅内和椎管内血管畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-03-01",
+     "title": "一、  动静脉畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-02",
+     "title": "二、  海绵状血管畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04",
+     "title": "第四节  脑底异常血管网症",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-05",
+     "title": "第五节  硬脑膜动静脉瘘",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-06",
+     "title": "第六节  脑血管疾病复合手术",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-07",
+     "title": "第七节  缺血性脑卒中外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-08",
+     "title": "第八节  脑出血外科治疗",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十三章颅脑和脊髓先天性畸形",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  先天性脑积水",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  颅裂和脊柱裂",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "一、  颅裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-02",
+     "title": "二、  脊柱裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-03",
+     "title": "1.  局部表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-04",
+     "title": "2.  脊髓、神经受损表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-05",
+     "title": "5. 脊髓及其扩张的中央管",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04",
+     "title": "第四节  狭颅症",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-05",
+     "title": "第五节  颅底陷入症",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-06",
+     "title": "第六节  脊髓拴系综合征",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十四章功能神经疾病",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  癫痫",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  帕金森病",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第三节  原发性震颤",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04",
+     "title": "第四节  神经血管压迫综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-05",
+     "title": "第五节  脑机接口与脑功能修复",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二十五章颈部疾病",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  甲状腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "一、  解剖生理概要",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-02",
+     "title": "二、  单纯性甲状腺肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03",
+     "title": "三、  甲状腺功能亢进的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-04",
+     "title": "2.  甲状腺摄",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-05",
+     "title": "4.  手术和术后注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-06",
+     "title": "5.  手术的主要并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-07",
+     "title": "四、  甲状腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-08",
+     "title": "五、  甲状腺腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-09",
+     "title": "六、  甲状腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-10",
+     "title": "4.  未分化癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-11",
+     "title": "七、  甲状腺结节的诊断和处理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  甲状旁腺功能亢进的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02-01",
+     "title": "一、  原发性甲状旁腺功能亢进",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-02",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-03",
+     "title": "2.  定位检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-04",
+     "title": "二、  继发性甲状旁腺功能亢进",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03",
+     "title": "第三节  颈淋巴结结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-04",
+     "title": "第四节  颈部肿块",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-04-01-01",
+     "title": "（一） 肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-04-02",
+     "title": "二、  常见的颈部肿块",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第二十六章乳房疾病",
+   "sections": [
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  乳房检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02-00-01",
+     "title": "（三） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第三节  乳腺良性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-01",
+     "title": "一、  乳腺囊性增生病",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-02",
+     "title": "二、  纤维腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-03",
+     "title": "三、  导管内乳头状瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-04",
+     "title": "四、  乳腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04",
+     "title": "第四节  乳腺癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-04-01",
+     "title": "1.  病理分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-02",
+     "title": "2.  分子分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-05",
+     "title": "第五节  乳腺非上皮源性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-05-01",
+     "title": "一、  乳腺叶状肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-05-02",
+     "title": "二、  乳腺肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-05-03",
+     "title": "三、  乳腺恶性淋巴瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第二十七章胸部损伤",
+   "sections": [
+    {
+     "anchor": "ch27-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02",
+     "title": "第二节  肋骨骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-03",
+     "title": "第三节  气胸",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-03-01",
+     "title": "一、  闭合性气胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-02",
+     "title": "二、  开放性气胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-03",
+     "title": "三、  张力性气胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04",
+     "title": "第四节  血胸",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-05",
+     "title": "第五节  创伤性窒息",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-06",
+     "title": "第六节  肺损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-07",
+     "title": "第七节  心脏损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-07-01",
+     "title": "一、  钝性心脏损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-07-02",
+     "title": "二、  穿透性心脏损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-08",
+     "title": "第八节  膈肌损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-08-01",
+     "title": "一、  穿透性膈肌损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-08-02",
+     "title": "二、  钝性膈肌损伤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第二十八章胸壁、胸膜疾病",
+   "sections": [
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  先天性胸壁畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-01-01",
+     "title": "一、  漏斗胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-02",
+     "title": "二、  鸡胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第二节  脓胸",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-02-01",
+     "title": "一、  急性脓胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-02-02",
+     "title": "二、  慢性脓胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-03",
+     "title": "第三节  胸壁结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-04",
+     "title": "第四节  胸壁、胸膜肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-04-01",
+     "title": "一、  胸壁肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-04-02",
+     "title": "二、  胸膜肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第二十九章肺疾病",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  肺大疱",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第二节  肺感染性疾病的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02-01",
+     "title": "一、  支气管扩张的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-02",
+     "title": "二、  肺结核的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-02-01",
+     "title": "（一） 肺切除术",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-02-03",
+     "title": "三、  肺棘球蚴病的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-04",
+     "title": "四、  侵袭性肺真菌感染的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03",
+     "title": "第三节  肺肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-03-01",
+     "title": "一、  肺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-02",
+     "title": "1.  影像学检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-03",
+     "title": "2.  有助于明确病理的检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-04",
+     "title": "1.  肺结核",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-05",
+     "title": "2.  肺部感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-06",
+     "title": "3.  肺其他肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-07",
+     "title": "二、  肺转移性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03-08",
+     "title": "三、  肺良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-04",
+     "title": "第四节  气管肿瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch30",
+   "title": "第三十章食管疾病",
+   "sections": [
+    {
+     "anchor": "ch30-01",
+     "title": "第一节  食管癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第二节  食管良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第三节  腐蚀性食管灼伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-04",
+     "title": "第四节  贲门失弛缓症",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-05",
+     "title": "第五节  食管憩室",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-05-01",
+     "title": "一、  咽食管憩室",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-05-02",
+     "title": "二、  食管中段憩室",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-05-03",
+     "title": "三、  膈上憩室",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第三十一章原发性纵隔疾病",
+   "sections": [
+    {
+     "anchor": "ch31-01",
+     "title": "第一节  原发性纵隔肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-02",
+     "title": "二、  胸腺肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-03",
+     "title": "三、  神经源性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-04",
+     "title": "四、  畸胎瘤与皮样囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-05",
+     "title": "五、  其他肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02",
+     "title": "第二节  纵隔感染",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第三十二章心脏疾病",
+   "sections": [
+    {
+     "anchor": "ch32-01",
+     "title": "第一节  心内直视手术基础措施",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-01-01",
+     "title": "一、  体外循环",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-01-01",
+     "title": "（二） 体外循环实施",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-01-02",
+     "title": "7.  体外循环撤除",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-03",
+     "title": "二、  心肌保护",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02",
+     "title": "第二节  先天性心脏病的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-02-01",
+     "title": "一、  动脉导管未闭",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-02",
+     "title": "3.  手术方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-03",
+     "title": "二、  肺动脉口狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-04",
+     "title": "三、  房间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-05",
+     "title": "四、  室间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-06",
+     "title": "五、  主动脉缩窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-07",
+     "title": "六、  主动脉窦瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-08",
+     "title": "七、  法洛四联症",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03",
+     "title": "第三节  后天性心脏病的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-03-01",
+     "title": "一、  冠状动脉粥样硬化性心脏病",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-02",
+     "title": "二、  二尖瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-03",
+     "title": "三、  二尖瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-04",
+     "title": "四、  主动脉瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-05",
+     "title": "五、  主动脉瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-06",
+     "title": "六、  心脏黏液瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-03-07",
+     "title": "七、  慢性缩窄性心包炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch33",
+   "title": "第三十三章主动脉疾病",
+   "sections": [
+    {
+     "anchor": "ch33-01",
+     "title": "第一节  主动脉瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-02",
+     "title": "第二节  主动脉夹层",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-03",
+     "title": "第三节  多发性大动脉炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第三十四章  周围血管与淋巴疾病",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-01-00-01",
+     "title": "（一） 感觉异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-00-02",
+     "title": "（二） 形态和色泽改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-01",
+     "title": "1.  形态改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02",
+     "title": "2.  色泽改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02-01",
+     "title": "（三） 结构变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-03",
+     "title": "1.  皮肤及其附件",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04",
+     "title": "2.  动脉和静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04-01",
+     "title": "（四） 组织丧失",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-05",
+     "title": "1.  溃疡",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02",
+     "title": "第二节  周围血管损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02-01",
+     "title": "1.  多普勒超声",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03",
+     "title": "第三节  动脉疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-03-01",
+     "title": "一、  动脉硬化性闭塞症",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-02",
+     "title": "2.  特殊检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-03",
+     "title": "二、  血栓闭塞性脉管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-04",
+     "title": "三、  动脉栓塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-05",
+     "title": "2.  皮肤色泽和温度改变由于动脉供血",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-06",
+     "title": "四、  雷诺综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-07",
+     "title": "五、  周围动脉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-08",
+     "title": "六、  内脏动脉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-04",
+     "title": "第四节  静脉疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-04-01",
+     "title": "一、  解剖结构与血流动力学",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-04-02",
+     "title": "3. 股浅静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-04-03",
+     "title": "10. 腓静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-04-04",
+     "title": "二、  下肢慢性静脉功能不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-04-05",
+     "title": "三、  深静脉血栓形成",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-05",
+     "title": "第五节  动静脉瘘",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-05-01",
+     "title": "一、  先天性动静脉瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-05-02",
+     "title": "二、  损伤性动静脉瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-06",
+     "title": "第六节  淋巴水肿",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第三十五章腹外疝",
+   "sections": [
+    {
+     "anchor": "ch35-01",
+     "title": "第二节  腹股沟疝",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-02",
+     "title": "第四节  其他腹外疝",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch36",
+   "title": "第三十六章腹部损伤",
+   "sections": [
+    {
+     "anchor": "ch36-01",
+     "title": "第二节  常见内脏损伤的特征和处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch36-01-01",
+     "title": "一、  脾损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-02",
+     "title": "二、  肝损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-03",
+     "title": "三、  胰腺损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-04",
+     "title": "四、  胃和十二指肠损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-05",
+     "title": "五、  小肠损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-06",
+     "title": "六、  结肠损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-07",
+     "title": "七、  直肠损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-08",
+     "title": "八、  腹膜后血肿",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch37",
+   "title": "第三十七章急性化脓性腹膜炎",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  急性弥漫性腹膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  腹腔脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02-01",
+     "title": "一、  膈下脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-02",
+     "title": "二、  盆腔脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-03",
+     "title": "三、  肠间脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-03",
+     "title": "第三节  腹腔间室综合征",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第三十八章胃十二指肠疾病",
+   "sections": [
+    {
+     "anchor": "ch38-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-01-01",
+     "title": "1.  胃的运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02",
+     "title": "第二节  胃癌及其他胃肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02-01",
+     "title": "一、  胃癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-02",
+     "title": "1.  大体类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-03",
+     "title": "3.  胃癌的扩散与转移",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-04",
+     "title": "二、  胃淋巴瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-05",
+     "title": "三、  胃肠道间质瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-06",
+     "title": "四、  胃的良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03",
+     "title": "第三节  胃十二指肠溃疡的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-02",
+     "title": "二、  胃十二指肠溃疡穿孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-03",
+     "title": "三、  胃十二指肠溃疡大出血",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-04",
+     "title": "四、  胃十二指肠溃疡瘢痕性幽门梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-05",
+     "title": "五、  胃大部切除术与注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-06",
+     "title": "六、  术后并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-06-01",
+     "title": "（一） 术后早期并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-07",
+     "title": "5.  术后梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-07-01",
+     "title": "（二） 术后远期并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-04",
+     "title": "第四节  胃食管反流病",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-05",
+     "title": "第五节  先天性肥厚性幽门狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-06",
+     "title": "第六节  十二指肠憩室",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-07",
+     "title": "第七节  十二指肠淤滞症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch39",
+   "title": "第三十九章小肠疾病",
+   "sections": [
+    {
+     "anchor": "ch39-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02",
+     "title": "第二节  肠感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02-01",
+     "title": "一、  肠结核",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-02-02",
+     "title": "二、  肠伤寒穿孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-03",
+     "title": "第三节  非感染性肠疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-03-01",
+     "title": "一、  急性出血性肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-03-02",
+     "title": "二、  克罗恩病",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04",
+     "title": "第四节  肠梗阻",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-04-01",
+     "title": "1.  按梗阻原因分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-02",
+     "title": "2.  按肠壁血运有无障碍分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-03",
+     "title": "2.  全身变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-04",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-05",
+     "title": "3.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-06",
+     "title": "1.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-07",
+     "title": "一、  粘连性肠梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-08",
+     "title": "二、  肠扭转",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04-09",
+     "title": "三、  肠套叠",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-05",
+     "title": "第五节  肠系膜血管缺血性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-06",
+     "title": "第六节  短肠综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-07",
+     "title": "第七节  小肠肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-08",
+     "title": "第八节  先天性肠疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-08-01",
+     "title": "一、  先天性肠闭锁和肠狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-08-02",
+     "title": "二、  先天性肠旋转不良",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第四十章阑尾疾病",
+   "sections": [
+    {
+     "anchor": "ch40-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-01-01",
+     "title": "5. 阑尾腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02",
+     "title": "第二节  急性阑尾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-02",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-03",
+     "title": "1.  急性阑尾炎的并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-04",
+     "title": "2.  阑尾切除术后并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03",
+     "title": "第三节  特殊类型阑尾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-04",
+     "title": "第四节  慢性阑尾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-05",
+     "title": "第五节  阑尾肿瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch41",
+   "title": "第四十一章结、直肠与肛管疾病",
+   "sections": [
+    {
+     "anchor": "ch41-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-01-01",
+     "title": "7.  直肠肛管的血管、淋巴和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-02",
+     "title": "第二节  结、直肠及肛管检查方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-03",
+     "title": "第三节  乙状结肠扭转",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-04",
+     "title": "第四节  溃疡性结肠炎的外科治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-05",
+     "title": "第五节  肠息肉及肠息肉病",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-05-01",
+     "title": "一、  肠息肉",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-05-02",
+     "title": "二、  肠息肉病",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-06",
+     "title": "第六节  结肠癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-07",
+     "title": "第七节  直肠癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-07-01",
+     "title": "3.  组织学分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-07-02",
+     "title": "5.  扩散与转移",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-07-03",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08",
+     "title": "第八节  肛门直肠先天性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-08-01",
+     "title": "一、  先天性肛门直肠畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-01-01",
+     "title": "（一）  高位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-01-02",
+     "title": "（一）  高位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-02",
+     "title": "1.  肛门直肠发育不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-03",
+     "title": "1.  肛门直肠发育不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-04",
+     "title": "2.  直肠闭锁",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-05",
+     "title": "2.  直肠闭锁",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-05-01",
+     "title": "（二）  中间位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-05-02",
+     "title": "（二）  中间位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-06",
+     "title": "1.  直肠前庭瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-07",
+     "title": "1.  直肠尿道球部瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-08",
+     "title": "2.  直肠阴道瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-09",
+     "title": "2.  肛门直肠发育不全，无瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-10",
+     "title": "3.  肛门直肠发育不全，无瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-10-01",
+     "title": "（三）  低位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-10-02",
+     "title": "（三）  低位",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-11",
+     "title": "1.  肛门前庭瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-12",
+     "title": "1.  肛管皮肤瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-13",
+     "title": "2.  肛门皮肤瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-14",
+     "title": "2.  肛门狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-15",
+     "title": "3.  肛门狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-15-01",
+     "title": "（四）  泄殖腔畸形",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-15-02",
+     "title": "（四）  罕见畸形",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-15-03",
+     "title": "（五）  罕见畸形",
+     "level": 4
+    },
+    {
+     "anchor": "ch41-08-16",
+     "title": "二、  先天性巨结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-17",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-08-18",
+     "title": "2.  手术疗法",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-09",
+     "title": "第十节  肛周脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-09-01",
+     "title": "2.  按瘘管与括约肌的关系分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-09-02",
+     "title": "4.  多普勒超声引导下痔动脉结扎术",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-09-03",
+     "title": "5.  手术疗法",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-10",
+     "title": "第十三节  直肠脱垂",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-11",
+     "title": "第十四节  便秘的外科治疗",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch42",
+   "title": "第四十二章肝疾病",
+   "sections": [
+    {
+     "anchor": "ch42-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-01-01",
+     "title": "1.  分泌胆汁",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-02",
+     "title": "第二节  肝脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-02-01",
+     "title": "一、  细菌性肝脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-02-02",
+     "title": "二、  阿米巴肝脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-02-03",
+     "title": "1.5∶1＞10∶1病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-03",
+     "title": "第三节  肝棘球蚴病",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-04",
+     "title": "第四节  原发性肝恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-04-01",
+     "title": "一、  肝细胞癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-04-02",
+     "title": "3.  肝移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-04-03",
+     "title": "二、  肝内胆管癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-05",
+     "title": "第五节  转移性肝肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-06",
+     "title": "第六节  肝良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-07",
+     "title": "第七节  肝囊肿",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch43",
+   "title": "第四十三章门静脉高压症",
+   "sections": [
+    {
+     "anchor": "ch43-00-01",
+     "title": "1.  胃底、食管下段交通支",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-00-02",
+     "title": "2.  直肠下端、肛管交通支",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-00-03",
+     "title": "3.  前腹壁交通支",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-00-04",
+     "title": "4.  腹膜后交通支",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-00-05",
+     "title": "1.  食管胃底曲张静脉破裂出血",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch44",
+   "title": "第四十四章胆道疾病",
+   "sections": [
+    {
+     "anchor": "ch44-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-01-01",
+     "title": "一、  胆道系统的应用解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-02",
+     "title": "2.  胆总管",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-03",
+     "title": "二、  胆道系统的生理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-03-01",
+     "title": "（一） 胆汁的生成、分泌和代谢",
+     "level": 4
+    },
+    {
+     "anchor": "ch44-01-04",
+     "title": "3.  胆汁的代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-04-01",
+     "title": "（三） 胆囊的生理功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch44-02",
+     "title": "第二节  影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-02-01",
+     "title": "5.  核素扫描检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-03",
+     "title": "第三节  胆道畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-03-01",
+     "title": "一、  胆道闭锁",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-03-02",
+     "title": "二、  先天性胆管扩张症",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-04",
+     "title": "第四节  胆石症",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-04-02",
+     "title": "二、  胆囊结石",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-04-03",
+     "title": "三、  肝外胆管结石",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-04-04",
+     "title": "四、  肝内胆管结石",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-05",
+     "title": "第五节  胆道感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-05-01",
+     "title": "一、  急性胆囊炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-05-01-01",
+     "title": "（一） 急性结石性胆囊炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch44-05-01-02",
+     "title": "（二） 急性非结石性胆囊炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch44-05-02",
+     "title": "二、  慢性胆囊炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-05-03",
+     "title": "三、  急性梗阻性化脓性胆管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-06",
+     "title": "第六节  原发性硬化性胆管炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-07",
+     "title": "第七节  胆道蛔虫病",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-08",
+     "title": "第八节  胆道疾病常见并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-08-01",
+     "title": "一、  胆囊穿孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-08-02",
+     "title": "二、  胆道出血",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-08-03",
+     "title": "三、  胆管炎性狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-08-04",
+     "title": "四、  胆源性肝脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-08-05",
+     "title": "五、  胆源性急性胰腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-09",
+     "title": "第九节  胆管损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-10",
+     "title": "第十节  胆囊息肉和良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-10-01",
+     "title": "一、  胆囊息肉",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-10-02",
+     "title": "二、  胆囊腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-11",
+     "title": "第十一节  胆道恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-11-01",
+     "title": "一、  胆囊癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-11-02",
+     "title": "二、  胆管癌",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch45",
+   "title": "第四十五章胰腺疾病",
+   "sections": [
+    {
+     "anchor": "ch45-01",
+     "title": "第一节  解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-02",
+     "title": "第二节  胰腺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-02-01",
+     "title": "一、  急性胰腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-02",
+     "title": "7.  药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-03",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-04",
+     "title": "2.  影像学诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-05",
+     "title": "4.  病情严重程度分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-06",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-02-07",
+     "title": "二、  慢性胰腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-03",
+     "title": "第三节  胰腺囊性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-03-01",
+     "title": "一、  胰腺假性囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-03-02",
+     "title": "二、  胰腺囊性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-04",
+     "title": "第四节  胰腺癌和壶腹周围癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-04-01",
+     "title": "一、  胰腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-04-02",
+     "title": "2.  外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-04-03",
+     "title": "3.  综合治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-04-04",
+     "title": "二、  壶腹周围癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-05",
+     "title": "第五节  胰腺神经内分泌肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-05-01",
+     "title": "一、  胰岛素瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-05-02",
+     "title": "二、  胃泌素瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch46",
+   "title": "第四十六章脾疾病",
+   "sections": [
+    {
+     "anchor": "ch46-01",
+     "title": "第一节  常见脾疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-01-00-01",
+     "title": "（一） 脾原发性疾病及占位性病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-01-00-02",
+     "title": "（二） 造血系统疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-02",
+     "title": "第二节  常见脾疾病的治疗方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-02-01",
+     "title": "3.  血栓 - 栓塞性并发症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch47",
+   "title": "第四十七章  消化道大出血的诊断与外科处理原则",
+   "sections": [
+    {
+     "anchor": "ch47-01",
+     "title": "第一节  上消化道大出血的诊断和处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch47-01-01",
+     "title": "2.  病因处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-02",
+     "title": "第二节  下消化道大出血的诊断和处理",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch48",
+   "title": "第四十八章急腹症的诊断与鉴别诊断",
+   "sections": [
+    {
+     "anchor": "ch48-00-01",
+     "title": "1.  病史（1）  现病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-00-02",
+     "title": "2.  体格检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-00-03",
+     "title": "3.  辅助检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch49",
+   "title": "第四十九章泌尿、男生殖系统疾病总论",
+   "sections": [
+    {
+     "anchor": "ch49-01",
+     "title": "第一节  泌尿、男生殖系统外科解剖生理概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-02",
+     "title": "第二节  泌尿系统梗阻的病理生理学概要",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-03",
+     "title": "第三节  泌尿、男生殖系统外科疾病的症状学",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-03-01",
+     "title": "1.  刺激症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03-02",
+     "title": "2.  梗阻症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03-03",
+     "title": "1.  尿量",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03-04",
+     "title": "2.  尿液的外观",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-04",
+     "title": "第四节  泌尿、男生殖系统专科检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-04-01",
+     "title": "一、  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-04-02",
+     "title": "二、  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-04-03",
+     "title": "三、  专科器械检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch50",
+   "title": "第五十章泌尿、男生殖系统先天性畸形",
+   "sections": [
+    {
+     "anchor": "ch50-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-02",
+     "title": "第二节  肾和输尿管先天性畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-02-01",
+     "title": "一、  多囊肾",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-02",
+     "title": "二、  马蹄形肾",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-03",
+     "title": "三、  重复肾盂、输尿管",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-04",
+     "title": "四、  肾盂输尿管连接处梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-05",
+     "title": "五、  输尿管膀胱连接处梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-03",
+     "title": "第三节  膀胱和尿道先天性畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-03-01",
+     "title": "一、  膀胱外翻",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-03-02",
+     "title": "二、  尿道上裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-03-03",
+     "title": "三、  尿道下裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-04",
+     "title": "第四节  男性生殖器官先天性畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-04-01",
+     "title": "一、  隐睾症",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-04-02",
+     "title": "二、  隐匿性阴茎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch51",
+   "title": "第五十一章泌尿、男生殖系统损伤",
+   "sections": [
+    {
+     "anchor": "ch51-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-02",
+     "title": "第二节  肾损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-02-01",
+     "title": "2.  保守治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-03",
+     "title": "第三节  输尿管损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-03-01",
+     "title": "1.  早期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-03-02",
+     "title": "2.  晚期并发症治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-04",
+     "title": "第四节  膀胱损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-04-01",
+     "title": "2.  闭合性损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-04-02",
+     "title": "1.  挫伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-05",
+     "title": "第五节  尿道损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-05-01",
+     "title": "一、  前尿道损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-05-02",
+     "title": "5.  并发症处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-05-03",
+     "title": "二、  后尿道损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-05-04",
+     "title": "2.  早期处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-06",
+     "title": "第六节  阴茎损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-07",
+     "title": "第七节  睾丸损伤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch52",
+   "title": "第五十二章泌尿、男生殖系统感染",
+   "sections": [
+    {
+     "anchor": "ch52-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-01-01",
+     "title": "4.  其他因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-02",
+     "title": "第二节  上尿路感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-02-01",
+     "title": "一、  急性肾盂肾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-02-02",
+     "title": "二、  肾积脓",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-02-03",
+     "title": "三、  肾皮质脓肿及肾周围炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-03",
+     "title": "第三节  下尿路感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-03-01",
+     "title": "一、  急性细菌性膀胱炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-03-02",
+     "title": "二、  慢性细菌性膀胱炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-03-03",
+     "title": "三、  尿道炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-04",
+     "title": "第四节  男生殖系统感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-04-01",
+     "title": "一、  急性细菌性前列腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-04-02",
+     "title": "二、  慢性前列腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-04-03",
+     "title": "三、  急性附睾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-04-04",
+     "title": "四、  慢性附睾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-05",
+     "title": "第五节  泌尿、男生殖系统结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-05-01",
+     "title": "一、  泌尿系统结核",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-05-02",
+     "title": "二、  男生殖系统结核",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch53",
+   "title": "第五十三章良性前列腺增生",
+   "sections": [
+    {
+     "anchor": "ch53-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-02",
+     "title": "第二节  良性前列腺增生的诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-03",
+     "title": "第三节  良性前列腺增生的治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-04",
+     "title": "第四节  良性前列腺增生的随访",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch54",
+   "title": "第五十四章泌尿系统结石",
+   "sections": [
+    {
+     "anchor": "ch54-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch54-02",
+     "title": "第二节  上尿路结石",
+     "level": 2
+    },
+    {
+     "anchor": "ch54-02-01",
+     "title": "2.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch54-02-02",
+     "title": "3.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch54-03",
+     "title": "第三节  下尿路结石",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch55",
+   "title": "第五十五章泌尿、男生殖系统肿瘤",
+   "sections": [
+    {
+     "anchor": "ch55-01",
+     "title": "第一节  肾肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-01-01",
+     "title": "一、  肾细胞癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-02",
+     "title": "1.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-03",
+     "title": "二、  肾母细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-04",
+     "title": "三、  肾血管平滑肌脂肪瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02",
+     "title": "第二节  尿路上皮肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-02-01",
+     "title": "一、  膀胱肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-02",
+     "title": "1.  组织学分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-03",
+     "title": "二、  肾盂癌、输尿管癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-03",
+     "title": "第三节  前列腺癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-04",
+     "title": "第四节  阴茎癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-05",
+     "title": "第五节  睾丸肿瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch56",
+   "title": "第五十六章  肾上腺外科疾病",
+   "sections": [
+    {
+     "anchor": "ch56-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-02",
+     "title": "第二节  原发性醛固酮增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-02-01",
+     "title": "2.  分泌醛固酮的肾上腺皮质腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-02-02",
+     "title": "2.  特殊检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-02-03",
+     "title": "3.  定位检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-03",
+     "title": "第三节  皮质醇增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-03-01",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-03-02",
+     "title": "2.  试验检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-03-03",
+     "title": "3.  定位检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-03-04",
+     "title": "1.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-04",
+     "title": "第四节  儿茶酚胺增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-04-01",
+     "title": "一、  肾上腺嗜铬细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-04-02",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-04-03",
+     "title": "2.  定位检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-04-04",
+     "title": "二、  肾上腺髓质增生",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-05",
+     "title": "第五节  无功能肾上腺肿物",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-05-01",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-05-02",
+     "title": "2.  评估肿瘤内分泌功能推荐对所有偶",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-05-03",
+     "title": "3.  手术方式",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch57",
+   "title": "第五十七章男性性功能障碍与不育",
+   "sections": [
+    {
+     "anchor": "ch57-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-02",
+     "title": "第二节  男性性功能障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-02-01",
+     "title": "一、  勃起功能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch57-02-02",
+     "title": "二、  早泄",
+     "level": 3
+    },
+    {
+     "anchor": "ch57-03",
+     "title": "第三节  男性不育症",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-03-01",
+     "title": "3.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch57-03-02",
+     "title": "5.  人类辅助生殖技术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch58",
+   "title": "第五十八章  泌尿、男生殖系统的其他疾病",
+   "sections": [
+    {
+     "anchor": "ch58-01",
+     "title": "第一节  肾血管性高血压",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-01-01",
+     "title": "2.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-01-02",
+     "title": "3.  血液检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-01-03",
+     "title": "1.  介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-01-04",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-02",
+     "title": "第二节  神经源性膀胱",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-03",
+     "title": "第三节  尿道狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-04",
+     "title": "第四节  女性压力性尿失禁",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-05",
+     "title": "第五节  包茎和包皮过长",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-06",
+     "title": "第六节  阴囊内疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-06-01",
+     "title": "一、  精索静脉曲张",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-06-02",
+     "title": "二、  精索及睾丸鞘膜积液",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-06-03",
+     "title": "三、  睾丸扭转",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch59",
+   "title": "第五十九章运动系统畸形",
+   "sections": [
+    {
+     "anchor": "ch59-01",
+     "title": "第一节  先天性畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch59-01-01",
+     "title": "一、  先天性肌性斜颈",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-02",
+     "title": "二、  先天性手部畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-03",
+     "title": "三、  发育性髋关节脱位",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-04",
+     "title": "四、  先天性马蹄内翻足",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-05",
+     "title": "1.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02",
+     "title": "第二节  姿态性畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch59-02-01",
+     "title": "一、  平足症",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02-02",
+     "title": "三、  脊柱侧凸",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02-03",
+     "title": "2.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02-04",
+     "title": "1.  非手术治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch60",
+   "title": "第六十章骨折概述",
+   "sections": [
+    {
+     "anchor": "ch60-01",
+     "title": "第一节  骨折的定义、成因、分类及移位",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-01-01",
+     "title": "1.  根据骨折处皮肤、黏膜的完整性分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-02",
+     "title": "1. 耻骨骨折伴有后尿道破裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-03",
+     "title": "2. 尾骨骨折可引起直肠破裂",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-04",
+     "title": "3.  根据骨折端稳定程度分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-02",
+     "title": "第二节  骨折的临床表现及影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-02-01",
+     "title": "1.  全身表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-02-02",
+     "title": "2.  局部表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-03",
+     "title": "第三节  骨折的并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-03-00-01",
+     "title": "（一） 早期并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-03-01",
+     "title": "3.  重要内脏器官损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-03-02",
+     "title": "4.  重要周围组织损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-03-02-01",
+     "title": "（二） 晚期并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-04",
+     "title": "第四节  骨折愈合过程",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-05",
+     "title": "第五节  影响骨折愈合的因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-05-00-01",
+     "title": "（一） 全身因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-05-00-02",
+     "title": "（二） 局部因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-05-00-03",
+     "title": "（三） 不当的治疗方法影响骨折愈合",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-06",
+     "title": "第六节  骨折的急救",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-07",
+     "title": "第七节  骨折的治疗原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-07-01",
+     "title": "一、  骨折的复位",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-07-01-01",
+     "title": "（一） 复位标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-07-02",
+     "title": "二、  骨折的固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-07-03",
+     "title": "三、  康复治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-08",
+     "title": "第八节  开放性骨折的处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-08-00-01",
+     "title": "（二） 术前检查与准备",
+     "level": 4
+    },
+    {
+     "anchor": "ch60-08-01",
+     "title": "2.  骨折固定与组织修复",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-09",
+     "title": "第九节  开放性关节损伤处理原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-10",
+     "title": "第十节  骨折延迟愈合、不愈合和畸形愈合的处理",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch61",
+   "title": "第六十一章上肢骨、关节损伤",
+   "sections": [
+    {
+     "anchor": "ch61-01",
+     "title": "第一节  锁骨骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-02",
+     "title": "第二节  肩锁关节脱位",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-03",
+     "title": "第三节  肩关节脱位",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-03-01",
+     "title": "1.  手法复位",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-04",
+     "title": "第四节  肱骨近端骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-05",
+     "title": "第五节  肱骨干骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-05-01",
+     "title": "2.  切开复位内固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-06",
+     "title": "第六节  肱骨髁上骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-06-01",
+     "title": "一、  伸直型肱骨髁上骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-06-02",
+     "title": "二、  屈曲型肱骨髁上骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-07",
+     "title": "第七节  肘关节脱位",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-08",
+     "title": "第八节  桡骨头半脱位",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-09",
+     "title": "第九节  前臂双骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-09-01",
+     "title": "1.  手法复位外固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-09-02",
+     "title": "2.  切开复位内固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-09-03",
+     "title": "3.  康复治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-10",
+     "title": "第十节  桡骨远端骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-10-01",
+     "title": "一、  伸直型骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-10-02",
+     "title": "1.  手法复位外固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-10-03",
+     "title": "2.  切开复位内固定",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-10-04",
+     "title": "二、  屈曲型骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-10-05",
+     "title": "三、  桡骨远端关节面骨折伴腕关节脱位",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch62",
+   "title": "第六十二章手外伤及断肢（指）再植",
+   "sections": [
+    {
+     "anchor": "ch62-01",
+     "title": "第一节  手外伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch62-02",
+     "title": "第二节  断肢（指）再植",
+     "level": 2
+    },
+    {
+     "anchor": "ch62-02-01",
+     "title": "3.  断肢（指）离断平面与再植时限",
+     "level": 3
+    },
+    {
+     "anchor": "ch62-02-02",
+     "title": "5.  修复神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch62-02-03",
+     "title": "7.  包扎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch63",
+   "title": "第六十三章下肢骨、关节损伤",
+   "sections": [
+    {
+     "anchor": "ch63-01",
+     "title": "第一节  髋关节脱位",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-01-01",
+     "title": "一、  髋关节后脱位",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-01-02",
+     "title": "1. Ⅰ型损伤的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-01-03",
+     "title": "二、  髋关节前脱位",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-01-04",
+     "title": "三、  髋关节中心脱位",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-02",
+     "title": "第二节  股骨近端骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-02-01",
+     "title": "一、  股骨颈骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-02-02",
+     "title": "1.  手术方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-02-03",
+     "title": "二、  股骨转子间骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-03",
+     "title": "第三节  股骨干骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-04",
+     "title": "第四节  股骨远端骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-05",
+     "title": "第五节  髌骨骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-06",
+     "title": "第六节  膝关节韧带损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-07",
+     "title": "第七节  膝关节半月板损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-07-01",
+     "title": "5.  特殊试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-08",
+     "title": "第八节  胫骨平台骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-09",
+     "title": "第九节  胫腓骨骨干骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-10",
+     "title": "第十节  踝部骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-11",
+     "title": "第十一节  踝部扭伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-12",
+     "title": "第十二节  足部骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch63-12-01",
+     "title": "一、  跟骨骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-12-02",
+     "title": "二、  跖骨骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-12-03",
+     "title": "三、  趾骨骨折",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch64",
+   "title": "第六十四章脊柱、脊髓损伤",
+   "sections": [
+    {
+     "anchor": "ch64-01",
+     "title": "第一节  脊柱骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch64-01-01",
+     "title": "2.  胸腰椎骨折分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-01-02",
+     "title": "1.  病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-01-03",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-01-04",
+     "title": "1.  颈椎损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-02",
+     "title": "第二节  脊髓损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch64-02-01",
+     "title": "3.  完全性脊髓损伤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch65",
+   "title": "第六十五章骨盆、髋臼骨折",
+   "sections": [
+    {
+     "anchor": "ch65-01",
+     "title": "第一节  骨盆骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch65-01-01",
+     "title": "1.  按骨折部位分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch65-02",
+     "title": "第二节  髋臼骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch65-02-01",
+     "title": "2.  手术治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch66",
+   "title": "第六十六章周围神经损伤",
+   "sections": [
+    {
+     "anchor": "ch66-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch66-02",
+     "title": "第二节  上肢神经损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch66-03",
+     "title": "第三节  下肢神经损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch66-04",
+     "title": "第四节  周围神经卡压综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch66-04-01",
+     "title": "一、  腕管综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-04-02",
+     "title": "2.  管腔本身变小",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-04-03",
+     "title": "4.  电生理检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-04-04",
+     "title": "二、  肘管综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-04-05",
+     "title": "三、  旋后肌综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-04-06",
+     "title": "四、  梨状肌综合征",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch67",
+   "title": "第六十七章运动系统慢性损伤",
+   "sections": [
+    {
+     "anchor": "ch67-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch67-02",
+     "title": "第二节  慢性软组织损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch67-02-01",
+     "title": "一、  腰腿痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-02-02",
+     "title": "1.  疼痛性质",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-02-03",
+     "title": "二、  颈肩痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-02-04",
+     "title": "三、  棘上、棘间韧带损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-03",
+     "title": "第三节  骨的慢性损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch67-03-01",
+     "title": "一、  疲劳骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-03-02",
+     "title": "二、  月骨缺血性坏死",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-04",
+     "title": "第四节  软骨慢性损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch67-04-01",
+     "title": "一、  髌骨软骨软化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-04-02",
+     "title": "二、  胫骨结节骨软骨病",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-04-03",
+     "title": "三、  股骨头骨软骨病",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-05",
+     "title": "第五节  与慢性损伤相关的其他疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch67-05-01",
+     "title": "一、  滑囊炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-05-02",
+     "title": "二、  狭窄性腱鞘炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-05-03",
+     "title": "三、  腱鞘囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-05-04",
+     "title": "四、  肱骨外上髁炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch67-05-05",
+     "title": "五、  粘连性肩关节囊炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch68",
+   "title": "第六十八章股骨头坏死",
+   "sections": [
+    {
+     "anchor": "ch68-00-01",
+     "title": "2.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch68-00-02",
+     "title": "1.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch68-00-03",
+     "title": "2.  手术治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch69",
+   "title": "第六十九章颈、腰椎退行性疾病",
+   "sections": [
+    {
+     "anchor": "ch69-01",
+     "title": "第一节  颈椎退行性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-01-01",
+     "title": "一、  颈椎病",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-02",
+     "title": "2.  脊髓型颈椎病",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-03",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-04",
+     "title": "二、  颈椎间盘突出症",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-05",
+     "title": "三、  颈椎后纵韧带骨化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02",
+     "title": "第二节  腰椎退行性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-02-01",
+     "title": "一、  腰椎间盘突出症",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-02",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-03",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-04",
+     "title": "3.  影像学及其他检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-05",
+     "title": "1.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-06",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-07",
+     "title": "二、  腰椎管狭窄症",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02-08",
+     "title": "三、  腰椎滑脱症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch70",
+   "title": "第七十章骨与关节化脓性感染",
+   "sections": [
+    {
+     "anchor": "ch70-01",
+     "title": "第一节  化脓性骨髓炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-01-01",
+     "title": "一、  急性化脓性骨髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-02",
+     "title": "2.  主要鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-03",
+     "title": "二、  慢性化脓性骨髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-04",
+     "title": "2.  手术禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-05",
+     "title": "三、  局限性骨脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-06",
+     "title": "四、  硬化性骨髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-07",
+     "title": "五、  化脓性脊柱炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-02",
+     "title": "第二节  化脓性关节炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch71",
+   "title": "第七十一章骨与关节结核",
+   "sections": [
+    {
+     "anchor": "ch71-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-01-01",
+     "title": "2.  细菌学",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-01-02",
+     "title": "4.  超声",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-01-02-01",
+     "title": "（一） 全身治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch71-01-02-02",
+     "title": "（二） 局部治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch71-01-03",
+     "title": "3.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-02",
+     "title": "第二节  脊柱结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-02-01",
+     "title": "2.  化脓性脊柱炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-02-02",
+     "title": "1.  全身治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-02-03",
+     "title": "2.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-03",
+     "title": "第三节  髋关节结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-04",
+     "title": "第四节  膝关节结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-04-01",
+     "title": "2.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-04-02",
+     "title": "3.  手术治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch72",
+   "title": "第七十二章非化脓性关节炎",
+   "sections": [
+    {
+     "anchor": "ch72-01",
+     "title": "第一节  骨关节炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch72-01-01",
+     "title": "4.  滑膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch72-01-02",
+     "title": "1.  基础治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch72-01-03",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch72-02",
+     "title": "第二节  强直性脊柱炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch72-03",
+     "title": "第三节  类风湿关节炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch72-03-01",
+     "title": "2.  强直性脊柱炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch73",
+   "title": "第七十三章骨肿瘤",
+   "sections": [
+    {
+     "anchor": "ch73-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-01-01",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-02",
+     "title": "3.  生化测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-03",
+     "title": "1.  良性骨肿瘤的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-04",
+     "title": "1. 静止性",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-05",
+     "title": "2. 活动性",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-06",
+     "title": "3. 侵袭性恶性",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-01-07",
+     "title": "2.  恶性骨肿瘤的外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02",
+     "title": "第二节  良性骨肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-02-01",
+     "title": "一、  骨样骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02-02",
+     "title": "二、  骨软骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02-03",
+     "title": "三、  软骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-03",
+     "title": "第三节  骨巨细胞瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-04",
+     "title": "第四节  原发性恶性骨肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-04-01",
+     "title": "一、  骨肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-02",
+     "title": "二、  软骨肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-03",
+     "title": "三、  骨纤维肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-04",
+     "title": "四、  尤因肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-05",
+     "title": "五、  恶性淋巴瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-06",
+     "title": "六、  骨髓瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04-07",
+     "title": "七、  脊索瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-05",
+     "title": "第五节  转移性骨肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-06",
+     "title": "第六节  骨囊肿和其他良性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-06-01",
+     "title": "一、  骨囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-06-02",
+     "title": "二、  动脉瘤性骨囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-06-03",
+     "title": "三、  骨嗜酸性肉芽肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-06-04",
+     "title": "四、  骨纤维发育不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-06-05",
+     "title": "五、  滑膜性软骨化生",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-06-06",
+     "title": "六、  色素沉着绒毛结节性滑膜炎",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

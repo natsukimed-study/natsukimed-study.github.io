@@ -1,0 +1,3142 @@
+{
+ "textbookId": "sjb",
+ "course": "神经病学",
+ "title": "神经病学（第9版）",
+ "file": "神经病学-第9版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第二章  神经系统的解剖、生理及病损的定位诊断",
+   "sections": [
+    {
+     "anchor": "ch01-00-00-01",
+     "title": "（二）  顶叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-01",
+     "title": "2.  顶下小叶（缘上回和角回）病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-01-01",
+     "title": "（三）  颞叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-01-02",
+     "title": "（四）  枕叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-01-03",
+     "title": "（五）  岛叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-01-04",
+     "title": "（六）  边缘叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "二、  内囊",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "三、  基底神经节",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04",
+     "title": "四、  间脑",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04-01",
+     "title": "（一）  丘脑",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04-02",
+     "title": "（二）  下丘脑",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04-03",
+     "title": "（三）  上丘脑",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04-04",
+     "title": "（四）  底丘脑",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-05",
+     "title": "五、  脑干",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-06",
+     "title": "六、  小脑",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-07",
+     "title": "七、  脊髓",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-08",
+     "title": "1.  脊髓外部结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-09",
+     "title": "2.  脊髓内部结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-10",
+     "title": "1.  不完全性脊髓损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01",
+     "title": "第二节  脑与脊髓的血管",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  脑的血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "2.  大脑中动脉受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-03",
+     "title": "3.  大脑前动脉受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-04",
+     "title": "4.  大脑后动脉受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-05",
+     "title": "5.  基底动脉受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-06",
+     "title": "二、  脊髓的血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-07",
+     "title": "一、  嗅神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-08",
+     "title": "二、  视神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-09",
+     "title": "2.  视神经乳头异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-10",
+     "title": "三、  动眼、滑车和展神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-11",
+     "title": "1.  动眼神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-12",
+     "title": "3.  不同部位损害所致的瞳孔改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-13",
+     "title": "四、  三叉神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-14",
+     "title": "2.  三叉神经核性损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-15",
+     "title": "五、  面神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-16",
+     "title": "3.  副交感神经纤维",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-17",
+     "title": "六、  前庭蜗神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-18",
+     "title": "七、  舌咽、迷走神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-19",
+     "title": "1.  舌咽神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-20",
+     "title": "八、  副神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-21",
+     "title": "九、  舌下神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第四节  周围神经",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02-01",
+     "title": "一、  脊神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-02",
+     "title": "5.  脊神经病变导致的其他症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-03",
+     "title": "二、  自主神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-04",
+     "title": "2.  周围自主神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-05",
+     "title": "三、  周围神经损伤的病理类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第五节  肌肉",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第六节  运动系统",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-05",
+     "title": "第七节  感觉系统",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-05-01",
+     "title": "2.  末梢型感觉障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-05-02",
+     "title": "4.  髓内型感觉障碍",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第三章神经系统疾病的常见症状和体征",
+   "sections": [
+    {
+     "anchor": "ch02-00-01",
+     "title": "4.  病理反射",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  意识障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  以觉醒度改变为主的意识障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-01-01",
+     "title": "（一）  嗜睡",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-01-02",
+     "title": "（二）  昏睡",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-01-03",
+     "title": "（三）  昏迷",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  以意识内容改变为主的意识障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  意识模糊",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-02",
+     "title": "（二）  谵妄",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "三、  特殊类型的意识障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03-01",
+     "title": "（一）  去皮质综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-02",
+     "title": "（二）  去大脑强直",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-03",
+     "title": "（三）  无动性缄默症",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-04",
+     "title": "（四）  植物状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "四、  意识障碍的鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04-01",
+     "title": "（一）  闭锁综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-02",
+     "title": "（二）  意志缺失",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-03",
+     "title": "（三）  木僵",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05",
+     "title": "五、  伴发不同症状和体征的意识障碍病因诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-06",
+     "title": "一、  记忆障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-06-01",
+     "title": "（一）  遗忘",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06-02",
+     "title": "（二）  记忆减退",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06-03",
+     "title": "（三）  记忆错误",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06-04",
+     "title": "（四）  记忆增强",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-07",
+     "title": "二、  视空间障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-08",
+     "title": "三、  执行功能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-09",
+     "title": "四、  计算力障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-10",
+     "title": "五、  失语",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-10-01",
+     "title": "（一）  外侧裂周围失语综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10-02",
+     "title": "（二）  经皮质性失语综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10-03",
+     "title": "（三）  完全性失语",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10-04",
+     "title": "（四）  命名性失语",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10-05",
+     "title": "（五）  皮质下失语",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-11",
+     "title": "六、  失用",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-11-01",
+     "title": "（一）  观念性失用",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-11-02",
+     "title": "（二）  观念运动性失用",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-11-03",
+     "title": "（三）  肢体运动性失用",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-11-04",
+     "title": "（四）  结构性失用",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-11-05",
+     "title": "（五）  穿衣失用",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-12",
+     "title": "七、  失认",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-12-01",
+     "title": "（一）  视觉失认",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-12-02",
+     "title": "（二）  听觉失认",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-12-03",
+     "title": "（三）  触觉失认",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-12-04",
+     "title": "（四）  体象障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-13",
+     "title": "八、  轻度认知障碍和痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-13-01",
+     "title": "（一）  轻度认知障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-13-02",
+     "title": "（二）  痴呆",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第四节  癫痫发作和晕厥",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  癫痫发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  晕厥",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "三、  癫痫发作与晕厥的鉴别",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第五节  眩晕",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-00-01",
+     "title": "（一）  系统性眩晕",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-00-02",
+     "title": "（二）  非系统性眩晕",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-00-03",
+     "title": "（一）  视力障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "1.  单眼视力障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "2.  双眼视力障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02-01",
+     "title": "（二）  视野缺损",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第七节  听觉障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-00-01",
+     "title": "（一）  耳聋",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-00-02",
+     "title": "（二）  耳鸣",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-00-03",
+     "title": "（三）  听觉过敏",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05",
+     "title": "第八节  眼球震颤",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-05-00-01",
+     "title": "（一）  眼源性眼震",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-02",
+     "title": "（二）  前庭性眼震",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-03",
+     "title": "（一）  上运动神经元损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-04",
+     "title": "（二）  基底核病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-05",
+     "title": "（三）  小脑病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-06",
+     "title": "（四）  下运动神经元损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-00-07",
+     "title": "（五）  神经肌肉接头及肌肉病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06",
+     "title": "第十节  瘫痪",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-06-00-01",
+     "title": "（一）  上运动神经元性瘫痪",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-00-02",
+     "title": "（二）  下运动神经元性瘫痪",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-07",
+     "title": "第十一节  肌萎缩",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-07-00-01",
+     "title": "（一）  神经源性肌萎缩",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-07-00-02",
+     "title": "（二）  肌源性肌萎缩",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-07-00-03",
+     "title": "（一）  抑制性症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-07-00-04",
+     "title": "（二）  刺激性或激惹性症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-08",
+     "title": "第十三节  共济失调",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-08-00-01",
+     "title": "（一）  小脑性共济失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-08-00-02",
+     "title": "（二）  大脑性共济失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-08-00-03",
+     "title": "（三）  感觉性共济失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-08-00-04",
+     "title": "（四）  前庭性共济失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09",
+     "title": "第十四节  步态异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-09-00-01",
+     "title": "（一）  痉挛性偏瘫步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-02",
+     "title": "（二）  痉挛性截瘫步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-03",
+     "title": "（三）  慌张步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-04",
+     "title": "（四）  摇摆步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-05",
+     "title": "（五）  跨阈步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-06",
+     "title": "（六）  感觉性共济失调步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-09-00-07",
+     "title": "（七）  小脑性共济失调步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10",
+     "title": "第十五节  不自主运动",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-10-00-01",
+     "title": "（一）  震颤视频",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10-00-02",
+     "title": "（二）  舞蹈样运动",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10-00-03",
+     "title": "（三）  手足徐动症",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10-00-04",
+     "title": "（四）  扭转痉挛",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10-00-05",
+     "title": "（五）  偏侧投掷症",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-10-00-06",
+     "title": "（六）  抽动症",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11",
+     "title": "第十六节  尿便障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-11-01",
+     "title": "一、  排尿障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-11-01-01",
+     "title": "（一）  感觉障碍性膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-01-02",
+     "title": "（二）  运动障碍性膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-01-03",
+     "title": "（三）  自主性膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-01-04",
+     "title": "（四）  反射性膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-01-05",
+     "title": "（五）  无抑制性膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-02",
+     "title": "二、  排便障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-11-02-01",
+     "title": "（一）  便秘",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-02-02",
+     "title": "（二）  大便失禁",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-02-03",
+     "title": "（三）  自动性排便",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-11-02-04",
+     "title": "（四）  排便急迫",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-12",
+     "title": "第十七节  颅内压异常和脑疝",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-12-01",
+     "title": "一、  颅内压异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-12-01-01",
+     "title": "（一）  颅内压增高",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-12-02",
+     "title": "1.  颅内压增高的常见机制和病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-12-03",
+     "title": "2.  颅内压增高的类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-12-03-01",
+     "title": "（二）  颅内压降低",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-12-04",
+     "title": "二、  脑疝",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-12-04-01",
+     "title": "（一）  小脑幕裂孔疝",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-12-04-02",
+     "title": "（二）  枕骨大孔疝",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-12-04-03",
+     "title": "（三）  大脑镰下疝",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-13",
+     "title": "第十八节  睡眠障碍",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第四章神经系统疾病的病史采集和体格检查",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  病史采集",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  主诉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  现病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02-01",
+     "title": "（一）  病史采集过程中的重点",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-02-02",
+     "title": "（二）  神经系统疾病常见症状的问诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "三、  既往史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04",
+     "title": "四、  个人史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-05",
+     "title": "五、  家族史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-06",
+     "title": "六、  病史采集的注意事项和技巧",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  体格检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  一般检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "11.  头颈部",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "二、  意识状态的检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "三、  精神状态和高级皮质功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04-01",
+     "title": "（一）  记忆",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04-02",
+     "title": "（二）  计算力",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04-03",
+     "title": "（三）  定向力",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05",
+     "title": "2.  听理解障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-05-01",
+     "title": "（七）  视空间技能和执行功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06",
+     "title": "四、  脑神经检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-06-01",
+     "title": "（一）  嗅神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-02",
+     "title": "（二）  视神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-03",
+     "title": "（三）  动眼、滑车和展神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-04",
+     "title": "（四）  三叉神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-07",
+     "title": "1.  面部感觉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-08",
+     "title": "3.  反射",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-08-01",
+     "title": "（五）  面神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-09",
+     "title": "3.  反射",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-09-01",
+     "title": "（六）  前庭蜗神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-09-02",
+     "title": "（七）  舌咽神经、迷走神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-10",
+     "title": "4.  反射",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-10-01",
+     "title": "（八）  副神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-10-02",
+     "title": "（九）  舌下神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-11",
+     "title": "五、  运动系统检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-12",
+     "title": "2.  肌张力增高",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-13",
+     "title": "六、  感觉系统检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-14",
+     "title": "3.  温觉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-15",
+     "title": "七、  反射检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-15-01",
+     "title": "（一）  深反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-15-02",
+     "title": "（二）  浅反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-16",
+     "title": "八、  脑膜刺激征检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-17",
+     "title": "九、  自主神经检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-17-01",
+     "title": "（一）  一般检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-17-02",
+     "title": "（二）  内脏及括约肌功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-17-03",
+     "title": "（三）  自主神经反射检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第五章神经系统疾病的辅助检查",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  腰椎穿刺和脑脊液检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  腰椎穿刺",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "1.  适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "2.  相对禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-04",
+     "title": "3.  并发症及其防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-05",
+     "title": "4.  操作和测压",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-06",
+     "title": "二、  脑脊液检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-07",
+     "title": "1.  常规检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-08",
+     "title": "2.  生化检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-09",
+     "title": "3.  特殊检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-10",
+     "title": "二、  数字减影血管造影",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-11",
+     "title": "三、  电子计算机断层扫描",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-12",
+     "title": "四、  磁共振成像",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-13",
+     "title": "五、  经颅多普勒超声",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-13-01",
+     "title": "（一）  检测方法和观察指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-13-02",
+     "title": "（三）  TCCD",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-14",
+     "title": "六、  颈动脉彩色多普勒超声",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-14-01",
+     "title": "（一）  颈动脉彩色多普勒超声观察指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-15",
+     "title": "1.  二维图像的检测指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-16",
+     "title": "2.  彩色多普勒血流显像检测指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-16-01",
+     "title": "（二）  临床应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第三节  神经电生理检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  脑电图",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "1.  脑电图电极的安放",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "2.  脑电图的描记和诱发试验脑电图的描记要",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-04",
+     "title": "3.  正常EEG",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05",
+     "title": "4.  常见的异常EEG",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-06",
+     "title": "二、  脑磁图",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-07",
+     "title": "三、  诱发电位",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-08",
+     "title": "四、  肌电图和神经传导速度测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第四节  放射性核素检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-01",
+     "title": "一、  单光子发射计算机断层扫描",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-02",
+     "title": "二、  正电子发射断层扫描",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-03",
+     "title": "一、  脑活组织检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-04",
+     "title": "二、  神经活组织检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05",
+     "title": "三、  肌肉活组织检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-06",
+     "title": "四、  皮肤活组织检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第六节  基因诊断技术",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第六章神经心理学检查",
+   "sections": [
+    {
+     "anchor": "ch05-00-01",
+     "title": "一、  认知功能评定",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-01-01",
+     "title": "（一）  总体认知功能评定",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-01-02",
+     "title": "（二）  各认知域评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-02",
+     "title": "二、  精神行为量表",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-03",
+     "title": "三、  其他",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第七章神经系统疾病的诊断原则",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  诊断程序",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  定位诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-01-01",
+     "title": "（一）  大脑病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-02",
+     "title": "（二）  脑干病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-03",
+     "title": "（三）  小脑病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-04",
+     "title": "（四）  脊髓病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-05",
+     "title": "（五）  周围神经病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-06",
+     "title": "（六）  神经肌肉接头病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-07",
+     "title": "（七）  肌肉病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  定性诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02-01",
+     "title": "（一）  血管性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-02",
+     "title": "（二）  感染性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-03",
+     "title": "（三）  变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-04",
+     "title": "（四）  外伤性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-05",
+     "title": "（五）  肿瘤性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-06",
+     "title": "（六）  脱髓鞘性和免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-07",
+     "title": "（七）  代谢和营养障碍性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-08",
+     "title": "（八）  中毒性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-09",
+     "title": "（九）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  临床思维方法",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第八章头痛",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  偏头痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "2.  偏头痛的几种主要亚型",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "1.  无先兆偏头痛诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-03",
+     "title": "2.  有先兆偏头痛诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-04",
+     "title": "3.  慢性偏头痛诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  紧张型头痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "1.  偶发性紧张型头痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "2.  频发性发作性紧张型头痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-03",
+     "title": "3.  慢性紧张型头痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-04",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  丛集性头痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第五节  低颅压性头痛",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第九章脑血管疾病",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  脑血管疾病的分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "1.  缺血性脑血管病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "2.  出血性脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "4.  高血压脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "5.  原发性中枢神经系统血管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-05",
+     "title": "6.  其他脑血管疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-06",
+     "title": "7.  颅内静脉系统血栓形成",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-07",
+     "title": "8.  无急性局灶性神经功能缺损的脑血管病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-08",
+     "title": "9.  卒中后遗症",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-09",
+     "title": "10.  血管性认知障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-10",
+     "title": "11.  卒中后情感障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  脑血管疾病危险因素及其预防",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "1.  不可干预的危险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "2.  可干预的危险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  短暂性脑缺血发作",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "4.  颅内外血管病变检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-03",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  脑梗死",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04-01",
+     "title": "一、  大动脉粥样硬化性脑梗死",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-02",
+     "title": "2.  卒中常规检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-03",
+     "title": "3.  血管病变检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-04",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-05",
+     "title": "1.  一般治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-06",
+     "title": "2.  特异治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-07",
+     "title": "3.  急性期并发症处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-08",
+     "title": "二、  心源性脑栓塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-09",
+     "title": "三、  小动脉闭塞性脑梗死",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-10",
+     "title": "1.  急性腔隙性脑梗死",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-11",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-12",
+     "title": "1.  内科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第六节  蛛网膜下腔出血",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05-01",
+     "title": "1.  病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02",
+     "title": "2.  主要并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-03",
+     "title": "2.  无创血管成像检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-04",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-05",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06",
+     "title": "第七节  其他动脉性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06-01",
+     "title": "一、  烟雾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-02",
+     "title": "二、  脑动脉盗血综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-03",
+     "title": "三、  颅颈动脉夹层",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-04",
+     "title": "四、  脑淀粉样血管病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07",
+     "title": "第八节  脑静脉血栓形成",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-07-01",
+     "title": "1.  感染性病因可分为局限性和全身性",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-02",
+     "title": "2.  非感染性病因也可分为全身性和局限性",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-03",
+     "title": "6.  单纯大脑皮质静脉血栓形成",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-04",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-05",
+     "title": "3.  D- 二聚体",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-06",
+     "title": "2.  抗血栓治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-07",
+     "title": "3.  对症治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-08",
+     "title": "第九节  遗传性脑血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-08-01",
+     "title": "2.  临床表现",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第十章脑血管病的介入诊疗",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  脑血管病的介入诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  全脑血管造影术",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "2.  介入材料",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-04",
+     "title": "二、  主动脉弓及弓上分支动脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-05",
+     "title": "三、  前循环系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-06",
+     "title": "四、  后循环系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-07",
+     "title": "五、  侧支循环",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-08",
+     "title": "六、  颅内外静脉系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-09",
+     "title": "一、  术前评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-10",
+     "title": "二、  围手术期用药",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第三节  缺血性脑血管病的介入治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  急性脑梗死的介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "二、  颅外动脉狭窄的介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02-01",
+     "title": "（一）  颅外段颈动脉狭窄的介入治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-02",
+     "title": "（二）  颅外段椎动脉狭窄的介入治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-03",
+     "title": "（三）  锁骨下动脉狭窄的介入治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-03",
+     "title": "1.  锁骨下动脉支架置入术的适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04",
+     "title": "三、  颅内动脉狭窄的介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第四节  出血性脑血管病的介入治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "一、  颅内动脉瘤的介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "二、  脑血管畸形的介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第五节  静脉性脑血管病的介入治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-05",
+     "title": "第六节  脑血管病介入诊疗并发症及其处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-05-01",
+     "title": "一、  围手术期并发症及其防治措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-01-01",
+     "title": "（一）  对比剂相关并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-01-02",
+     "title": "（二）  与操作相关的并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-02",
+     "title": "二、  远期再狭窄及其防治策略",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十一章认知障碍性疾病",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  阿尔茨海默病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "1.  痴呆前阶段",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "3.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  路易体痴呆",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "3.  多导睡眠监测证实快速眼动期肌肉失弛缓支持性生物标志物",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第四节  血管性认知障碍",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十二章运动神经元病",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  肌萎缩侧索硬化",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "1.  早期症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  其他运动神经元病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  进行性肌萎缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  进行性延髓麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "三、  原发性侧索硬化",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "四、  特殊类型的运动神经元病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十三章中枢神经系统感染性疾病",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  病毒感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  单纯疱疹病毒性脑炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "2.  脑电图检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "4.  脑脊液常规检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-04",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-05",
+     "title": "二、  病毒性脑膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-06",
+     "title": "三、  其他病毒感染性脑炎或脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-06-01",
+     "title": "（一）  带状疱疹病毒脑炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-06-02",
+     "title": "（二）  进行性多灶性白质脑病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-06-03",
+     "title": "（三）  亚急性硬化性全脑炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  细菌感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  化脓性脑膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  结核性脑膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "三、  神经型布鲁菌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-05",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-06",
+     "title": "1.  抗真菌治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第四节  朊蛋白病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  克 - 雅病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "1.  脑脊液、皮肤活检",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-03",
+     "title": "二、  吉斯特曼 - 施特劳斯综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-04",
+     "title": "三、  致死性家族型失眠症",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第五节  螺旋体感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-01",
+     "title": "一、  神经梅毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-02",
+     "title": "2.  间质型神经梅毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-03",
+     "title": "3.  主质型神经梅毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-04",
+     "title": "3.  特殊病原检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-05",
+     "title": "二、  其他螺旋体感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-05-01",
+     "title": "（一）  神经系统莱姆病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-05-02",
+     "title": "（二）  神经系统钩端螺旋体病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-06",
+     "title": "一、  脑囊虫病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-07",
+     "title": "二、  其他脑寄生虫感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-07-01",
+     "title": "（一）  脑型血吸虫病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-07-02",
+     "title": "（二）  脑型肺吸虫病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-07-03",
+     "title": "（三）  脑型疟疾",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-05",
+     "title": "第七节  艾滋病所致神经系统障碍",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十四章自身免疫性脑炎",
+   "sections": [
+    {
+     "anchor": "ch13-00-01",
+     "title": "2.  桥本脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-02",
+     "title": "3.  脑电图",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-03",
+     "title": "5.  肿瘤筛查",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01",
+     "title": "第三节  其他自身免疫性脑炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十五章中枢神经系统脱髓鞘疾病",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  多发性硬化",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "3.  临床特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "1.  急性期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-04",
+     "title": "2.  脑脊液检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-05",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-06",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第四节  其他中枢神经系统脱髓鞘病",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  同心圆性硬化",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "二、  自身免疫性星形胶质细胞病",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第五节  脑白质营养不良",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  肾上腺脑白质营养不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  异染性脑白质营养不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第六节  脑桥中央髓鞘溶解症",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-01",
+     "title": "3.  脑电图检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-02",
+     "title": "4.  血离子化验",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-03",
+     "title": "1.  诊断",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十六章运动障碍性疾病",
+   "sections": [
+    {
+     "anchor": "ch15-00-01",
+     "title": "1.  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-02",
+     "title": "4.  非运动症状的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01",
+     "title": "第二节  帕金森叠加综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  多系统萎缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "1.  核心临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "二、  进行性核上性麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第三节  肝豆状核变性",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "1.  基本原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第四节  小舞蹈症",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "2.  病因治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04",
+     "title": "第五节  亨廷顿病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-04-01",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05",
+     "title": "第七节  其他运动障碍性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-05-01",
+     "title": "一、  原发性震颤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02",
+     "title": "二、  抽动秽语综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-03",
+     "title": "三、  迟发性运动障碍",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十七章癫痫",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  癫痫的分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  癫痫发作和癫痫综合征的临床表现",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "1.  与部位有关的癫痫和癫痫综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "2.  全面性癫痫和癫痫综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  癫痫的诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  癫痫的治疗及预后",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04-01",
+     "title": "7.  常用的ASMs",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-02",
+     "title": "2.  手术方式",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05",
+     "title": "第五节  癫痫持续状态",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十八章脊髓疾病",
+   "sections": [
+    {
+     "anchor": "ch17-00-01",
+     "title": "1.  从病变所在脊髓横断面上的位置来判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02",
+     "title": "2.  从病变所在的解剖层次上来判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  脊髓炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "1.  按炎症涉及部位分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-03",
+     "title": "2.  按病因分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-04",
+     "title": "3.  按起病形式分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-05",
+     "title": "二、  急性脊髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-06",
+     "title": "3.  电生理检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-07",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-08",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  脊髓压迫症",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "1.  病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "2.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  脊髓亚急性联合变性",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-02",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  脊髓蛛网膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-04-01",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  脊髓空洞症",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05-01",
+     "title": "2.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-02",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06",
+     "title": "第六节  脊髓血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-06-01",
+     "title": "1.  缺血性脊髓血管病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-02",
+     "title": "3.  脊髓血管畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-03",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十九章周围神经疾病",
+   "sections": [
+    {
+     "anchor": "ch18-00-01",
+     "title": "一、  三叉神经痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-02",
+     "title": "二、  特发性面神经麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-03",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-04",
+     "title": "三、  面肌痉挛",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-05",
+     "title": "1.  神经电生理检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-06",
+     "title": "四、  多发性脑神经损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-07",
+     "title": "一、  单神经病及神经痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-07-01",
+     "title": "（一）  正中神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-07-02",
+     "title": "（二）  尺神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08",
+     "title": "2.  感觉障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-08-01",
+     "title": "（三）  桡神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-02",
+     "title": "（四）  腓总神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-03",
+     "title": "（五）  胫神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-04",
+     "title": "（六）  股外侧皮神经病",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-05",
+     "title": "（七）  枕神经痛",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-06",
+     "title": "（八）  臂丛神经痛",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-07",
+     "title": "（九）  肋间神经痛",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-08-08",
+     "title": "（十）  坐骨神经痛",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-00-09",
+     "title": "二、  多发性神经病",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-10",
+     "title": "1.  急性脊髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-11",
+     "title": "三、  吉兰 - 巴雷综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-12",
+     "title": "1.  免疫治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-00-13",
+     "title": "四、  慢性炎性脱髓鞘性多发性神经根神经病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第二十章自主神经系统疾病",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  雷诺病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "1.  激发试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "2.  血管痉挛期治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  红斑性肢痛症",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  面部偏侧萎缩症",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  其他自主神经系统疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  多汗症",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02",
+     "title": "2.  继发性多汗症",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-03",
+     "title": "二、  血管神经性水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-04",
+     "title": "三、  进行性脂肪营养不良",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十一章神经肌肉接头疾病和肌肉疾病",
+   "sections": [
+    {
+     "anchor": "ch20-00-01",
+     "title": "1.  神经肌肉接头疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-02",
+     "title": "2.  肌肉疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-02-01",
+     "title": "（一）  临床特征动画",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-00-02-02",
+     "title": "（二）  临床分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-00-03",
+     "title": "3.  神经肌肉电生理检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-04",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-05",
+     "title": "2.  胸腺治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-06",
+     "title": "4.  危象处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-07",
+     "title": "一、  低钾型周期性瘫痪",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-08",
+     "title": "二、  高钾型周期性瘫痪",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-09",
+     "title": "三、  正常钾型周期性瘫痪",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01",
+     "title": "第三节  特发性炎性肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "1.  PM、DM",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第四节  进行性肌营养不良",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02-01",
+     "title": "一、  发病机制、临床特点和辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-01-01",
+     "title": "（一）  假肥大性肌营养不良",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-01-02",
+     "title": "（四）  眼咽型肌营养不良",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-02",
+     "title": "二、  诊断和鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-03",
+     "title": "三、  治疗和预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第五节  强直性肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03-01",
+     "title": "一、  强直性肌营养不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-02",
+     "title": "二、  先天性肌强直",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十二章神经系统遗传病",
+   "sections": [
+    {
+     "anchor": "ch21-00-01",
+     "title": "一、  脊髓小脑性共济失调",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-00-02",
+     "title": "1.  整体表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01",
+     "title": "第二节  遗传性痉挛性截瘫",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第三节  腓骨肌萎缩症",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "1.  分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03",
+     "title": "第四节  神经皮肤综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-03-01",
+     "title": "一、  神经纤维瘤病",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-02",
+     "title": "二、  结节性硬化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-03",
+     "title": "1.  神经系统损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-04",
+     "title": "2.  皮肤损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-05",
+     "title": "三、  脑面血管瘤病",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-06",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04",
+     "title": "第五节  线粒体病",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-04-01",
+     "title": "2.  线粒体脑肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-02",
+     "title": "1.  血生化检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-03",
+     "title": "2.  线粒体脑肌病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十三章神经系统发育异常性疾病",
+   "sections": [
+    {
+     "anchor": "ch22-00-01",
+     "title": "1.  妊娠期常见的致畸因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-00-02",
+     "title": "2.  本组疾病的主要分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-00-03",
+     "title": "一、  颅底凹陷症",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-00-04",
+     "title": "二、  小脑扁桃体下疝畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01",
+     "title": "第二节  脑性瘫痪",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第三节  先天性脑积水",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "2.  颅内压增高",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十四章睡眠障碍",
+   "sections": [
+    {
+     "anchor": "ch23-00-01",
+     "title": "2.  躯体疾病、精神症状和药物因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  失眠障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  发作性睡病",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  快速眼动睡眠行为障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04",
+     "title": "第四节  不宁腿综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-04-01",
+     "title": "2.  药物治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十五章内科系统疾病的神经系统并发症",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  神经系统副肿瘤综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "一、  中枢神经系统副肿瘤综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-02",
+     "title": "二、  周围神经系统副肿瘤综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03",
+     "title": "三、  神经肌肉接头副肿瘤综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  糖尿病神经系统并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "一、  糖尿病合并急性神经系统并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "二、  糖尿病合并慢性神经系统并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02-01",
+     "title": "（一）  糖尿病性多发性周围神经病",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02-02",
+     "title": "（二）  糖尿病性单神经病",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02-03",
+     "title": "（三）  糖尿病性自主神经病",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02-04",
+     "title": "（四）  糖尿病性脊髓病",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第三节  系统性红斑狼疮的神经系统表现",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04",
+     "title": "第四节  甲状腺疾病神经系统并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04-01",
+     "title": "一、  甲状腺功能亢进的神经系统病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-02",
+     "title": "二、  甲状腺功能减退性神经系统病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-03",
+     "title": "三、  桥本脑病",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

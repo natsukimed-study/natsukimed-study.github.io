@@ -1,0 +1,16 @@
+{
+  "name": "临床医学学习平台",
+  "short_name": "医学学习",
+  "description": "临床医学生个人学习平台：疾病全链条、教材检索、知识导图、记忆口诀、病例推演",
+  "start_url": "./临床医学学习平台.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F6FA",
+  "theme_color": "#165DFF",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

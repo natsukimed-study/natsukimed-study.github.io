@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生物化学 · 代谢通路总图解析</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23165DFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z'/%3E%3Cpath d='M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'/%3E%3Ccircle cx='12' cy='12' r='1.6'/%3E%3Cpath d='M12 9v3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#F5F6FA; --bg2:#EBEDF2; --panel:#FFFFFF; --panel2:#F7F8FB;
+  --line:#E5E6EB; --line2:#D2D5DC;
+  --text:#1F2329; --text2:#4E5969; --text3:#86909C;
+  --primary:#165DFF; --primary2:#4080FF; --primaryBg:rgba(22,93,255,.08);
+  --green:#00B42A; --greenBg:rgba(0,180,42,.10);
+  --orange:#D25F00; --orangeBg:rgba(255,125,0,.12);
+  --red:#E53935; --redBg:rgba(245,63,63,.10);
+  --purple:#722ED1; --purpleBg:rgba(114,46,209,.10);
+  --cyan:#0FA8A8; --cyanBg:rgba(20,201,201,.12);
+  --yellow:#B8860B; --yellowBg:rgba(247,186,30,.16);
+  --radius:10px; --radius-s:7px;
+  --shadow:0 6px 18px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.8;min-height:100vh}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--primary);color:#fff}
+.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(245,246,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top .back{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--text2);padding:6px 12px;border:1px solid var(--line);border-radius:var(--radius-s);background:var(--panel)}
+.top .back:hover{border-color:var(--primary);color:var(--primary)}
+.top h1{font-size:17px;font-weight:700}
+.top .src{margin-left:auto;font-size:12.5px;color:var(--text3)}
+.wrap{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
+.lead{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:14px;color:var(--text2);margin-bottom:16px;border-left:3px solid var(--primary)}
+.figure{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin-bottom:22px}
+.figure .cap{font-size:13px;color:var(--text3);margin-top:10px;text-align:center}
+.figure img{display:block;width:100%;height:auto;border-radius:6px;cursor:zoom-in}
+.figure .zoom{font-size:12.5px;color:var(--text3);text-align:center;margin-top:6px}
+.zone{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:22px}
+@media (min-width:720px){.zone{grid-template-columns:1fr 1fr}}
+.zone .z{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.zone .z h3{font-size:15px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.zone .z p{font-size:13.5px;color:var(--text2)}
+.zc{background:var(--cyanBg);color:var(--cyan)}
+.zw{background:var(--orangeBg);color:var(--orange)}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:16px;scroll-margin-top:70px}
+.sec>h2{font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.sec>h2 .n{width:24px;height:24px;border-radius:7px;background:var(--primaryBg);color:var(--primary);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0}
+.sec .pos{font-size:12.5px;color:var(--text3);margin-left:auto;font-weight:400}
+.flow{background:var(--panel2);border:1px dashed var(--line2);border-radius:var(--radius-s);padding:10px 12px;font-size:13.5px;color:var(--text2);margin:10px 0;line-height:2}
+.flow b{color:var(--primary);font-weight:600}
+.kv{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0}
+@media (min-width:640px){.kv{grid-template-columns:1fr 1fr}}
+.kv .k{background:var(--panel2);border-radius:var(--radius-s);padding:8px 10px;font-size:13px}
+.kv .k b{color:var(--primary);font-weight:600}
+.kv .k .em{color:var(--red);font-weight:600}
+table.tbl{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0;table-layout:fixed}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;word-break:break-word}
+.tbl th{background:var(--panel2);font-weight:600;color:var(--text2)}
+.tbl td b{color:var(--primary)}
+.tbl .h{color:var(--orange);font-weight:600}
+.foot{font-size:12.5px;color:var(--text3);text-align:center;margin-top:26px;line-height:2}
+@media (max-width:600px){.top h1{font-size:15px}.wrap{padding:14px 10px 50px}}
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="back" href="../临床医学学习平台.html">‹ 返回学习平台</a>
+  <h1>生物化学 · 代谢通路总图解析</h1>
+  <span class="src">依据人卫《生物化学》内容解析</span>
+</div>
+<div class="wrap">
+
+  <div class="lead">这份代谢图把<b>糖、脂、氨基酸、核苷酸</b>四大代谢串成一张网络。解析按图的两大分区组织：<b style="color:var(--cyan)">细胞质区</b>（合成与分解的第一步）和<b style="color:var(--orange)">线粒体区</b>（彻底氧化产能与尿素清除），再补上两区之间的桥梁。每个通路给出：定位 → 反应流程 → 关键酶 → 能量/辅酶 → 临床考点。</div>
+
+  <div class="figure">
+    <img src="生化代谢图.jpg" alt="生化代谢通路总图" onclick="window.open('生化代谢图.jpg')">
+    <div class="zoom">点击图片可放大查看原图</div>
+    <div class="cap">来源：生化代谢图（生物化学第四版框架 · 吴在望框架 · 关关生物考研笔记），解析内容以人卫《生物化学》教材为准</div>
+  </div>
+
+  <div class="zone">
+    <div class="z"><h3><span class="zc">细胞质区</span> 主要任务</h3>
+      <p>① 糖酵解把葡萄糖拆成丙酮酸；② 糖异生反向合成葡萄糖；③ 磷酸戊糖途径产生 NADPH 和磷酸核糖，接嘌呤/嘧啶合成；④ 脂肪酸从头合成与甘油磷脂装配；⑤ 氨基酸转氨。产物（丙酮酸、脂酰CoA、氨）再送进线粒体。</p>
+    </div>
+    <div class="z"><h3><span class="zw">线粒体区</span> 主要任务</h3>
+      <p>① 丙酮酸氧化脱羧进入三羧酸循环（TCA）彻底氧化；② 电子传递链把 NADH/FADH₂ 的氢交给氧，驱动氧化磷酸化合成 ATP；③ 脂肪酸β-氧化切下乙酰CoA；④ 尿素循环清除氨。两区靠「穿梭」与转运体连接。</p>
+    </div>
+  </div>
+
+  <!-- ===== 细胞质区 ===== -->
+  <div class="sec">
+    <h2><span class="n">1</span>糖酵解 EMP（细胞质）<span class="pos">葡萄糖 → 丙酮酸</span></h2>
+    <div class="flow"><b>葡萄糖</b> →(己糖激酶，ATP)→ <b>6-磷酸葡萄糖</b> →(磷酸己糖异构酶)→ <b>6-磷酸果糖</b> →(磷酸果糖激酶-1，ATP)→ <b>1,6-二磷酸果糖</b> →(醛缩酶)→ 磷酸丙糖 → <b>3-磷酸甘油醛</b> →(3-磷酸甘油醛脱氢酶，NAD⁺)→ 1,3-二磷酸甘油酸 →(磷酸甘油酸激酶，ADP)→ 3-磷酸甘油酸 →(变位酶)→ 2-磷酸甘油酸 →(烯醇化酶)→ <b>磷酸烯醇式丙酮酸</b> →(丙酮酸激酶，ADP)→ <b>丙酮酸</b>；无氧时经乳酸脱氢酶还原为<b>乳酸</b>（NADH→NAD⁺）</div>
+    <div class="kv">
+      <div class="k"><b>关键酶</b>（三步不可逆）：己糖激酶、磷酸果糖激酶-1（<b>限速酶</b>）、丙酮酸激酶</div>
+      <div class="k"><b>净产能</b>：1 分子葡萄糖 → 2 ATP ＋ 2 NADH ＋ 2 丙酮酸</div>
+      <div class="k"><b>调节</b>：ATP/柠檬酸抑制 PFK-1；AMP、2,6-二磷酸果糖激活（<span class="em">能量充足时被刹车</span>）</div>
+      <div class="k"><b>临床</b>：缺氧/剧烈运动时乳酸堆积→乳酸酸中毒；肿瘤细胞有氧糖酵解（Warburg 效应）；己糖激酶Ⅳ（葡萄糖激酶）仅见于肝</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">2</span>糖异生（细胞质＋线粒体）<span class="pos">非糖 → 葡萄糖</span></h2>
+    <div class="flow"><b>丙酮酸</b> →(线粒体丙酮酸羧化酶，ATP)→ <b>草酰乙酸</b> →(细胞质磷酸烯醇式丙酮酸羧激酶，GTP)→ <b>PEP</b> →…→ 1,6-二磷酸果糖 →(果糖-1,6-二磷酸酶，H₂O)→ <b>6-磷酸果糖</b> → 6-磷酸葡萄糖 →(葡萄糖-6-磷酸酶，H₂O)→ <b>葡萄糖</b></div>
+    <div class="kv">
+      <div class="k"><b>四个旁路酶</b>：丙酮酸羧化酶＋PEP羧激酶（绕过丙酮酸激酶）、果糖-1,6-二磷酸酶、葡萄糖-6-磷酸酶（仅肝肾皮质有，肌无力生糖）</div>
+      <div class="k"><b>原料</b>：乳酸、甘油、生糖氨基酸；<b>乙酰CoA 不可生糖</b>（丙酮酸脱氢酶不可逆）</div>
+      <div class="k"><b>能量</b>：乳酸生糖耗 6 ATP（2 丙酮酸→葡萄糖）</div>
+      <div class="k"><b>临床</b>：饥饿/糖尿病时糖异生增强；葡萄糖-6-磷酸酶缺乏→糖原累积病Ⅰ型（低血糖、乳酸↑）</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">3</span>磷酸戊糖途径 HMP ＋ 核苷酸合成（细胞质）<span class="pos">产 NADPH 与磷酸核糖</span></h2>
+    <div class="flow"><b>6-磷酸葡萄糖</b> →(6-磷酸葡萄糖脱氢酶 G6PD，NADP⁺)→ 6-磷酸葡萄糖酸 →(6-磷酸葡萄糖酸脱氢酶，NADP⁺)→ <b>5-磷酸核酮糖</b> →(异构酶)→ <b>5-磷酸核糖</b> →(磷酸核糖焦磷酸激酶，ATP)→ <b>PRPP</b> → 嘌呤/嘧啶合成；5-磷酸核酮糖也可经转酮酶(TPP)/转醛酶回流为 6-磷酸果糖、3-磷酸甘油醛（非氧化阶段，可回糖酵解）</div>
+    <div class="kv">
+      <div class="k"><b>两个 NADPH</b>：G6PD、6-磷酸葡萄糖酸脱氢酶各产 1 NADPH（<b>图中所画是全程两次脱氢</b>）</div>
+      <div class="k"><b>NADPH 用途</b>：还原型谷胱甘肽（抗氧化）、脂肪酸/胆固醇合成、细胞色素P450 羟化</div>
+      <div class="k"><b>嘌呤合成</b>：5-磷酸核糖→PRPP→IMP（次黄嘌呤核苷酸）→AMP/GMP→ADP/GDP→ATP/GTP</div>
+      <div class="k"><span class="em">临床：G6PD 缺乏→蚕豆病溶血（NADPH不足→GSH下降）</span>；别嘌醇抑制黄嘌呤氧化酶治痛风</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">4</span>脂肪酸从头合成（细胞质）<span class="pos">乙酰CoA → 软脂酸</span></h2>
+    <div class="flow"><b>乙酰CoA</b> →(乙酰CoA羧化酶，ATP)→ <b>丙二酸单酰CoA</b> →(ACP转酰酶装载)→ 丙二酸单酰-ACP ＋ 乙酰-ACP →(β-酮酰-ACP合酶缩合)→ 乙酰乙酰-ACP →(β-酮酰-ACP还原酶，NADPH)→ →(β-羟酰-ACP脱水酶)→ →(烯酰-ACP还原酶，NADPH)→ 丁酰-ACP…每轮加 2C、耗 2 NADPH，重复至 <b>软脂酸（16C）</b> →(软脂酰-ACP硫酯酶释放)→ 脂肪酸 →(硫激酶，2ATP)→ <b>脂酰CoA</b> → 三酰甘油（经 3-磷酸甘油/磷酸二羟丙酮）</div>
+    <div class="kv">
+      <div class="k"><b>限速酶</b>：乙酰CoA羧化酶（被柠檬酸激活、被脂酰CoA/胰高血糖素抑制；依赖生物素）</div>
+      <div class="k"><b>能量/辅酶</b>：全程在细胞质，需 <b>NADPH</b>（来自 HMP）；原料乙酰CoA 由柠檬酸穿梭出线粒体（柠檬酸-丙酮酸循环）</div>
+      <div class="k"><b>与β-氧化对比</b>：合成用 NADPH、在胞质、加 2C；分解产 NADH/FADH₂、在线粒体、切 2C（<span class="em">正逆两条路，酶各不相同</span>）</div>
+      <div class="k"><b>临床</b>：高糖饮食→胰岛素↑→激活脂肪合成；脂肪酸合成与三酰甘油贮存（脂肪肝与脂质合成相关）</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">5</span>甘油磷脂代谢（细胞质）<span class="pos">装配膜磷脂</span></h2>
+    <div class="flow"><b>磷脂酸</b>（3-磷酸甘油＋脂酰CoA 生成）→ 两条去向：① ＋CTP→CDP-二酰甘油 → 磷脂酰肌醇/磷脂酰丝氨酸/磷脂酰甘油→<b>心磷脂</b>；② 磷脂酸磷酸水解酶→<b>二酰甘油</b> → 经 CDP-乙醇胺/CDP-胆碱 → <b>磷脂酰乙醇胺（脑磷脂）/磷脂酰胆碱（卵磷脂）</b>；也可 ＋脂酰CoA → <b>三酰甘油</b></div>
+    <div class="kv">
+      <div class="k"><b>原料</b>：磷脂酸（由甘油＋2 脂酰CoA）、CDP-胆碱/乙醇胺（活性载体）、肌醇、丝氨酸</div>
+      <div class="k"><b>产物</b>：卵磷脂（磷脂酰胆碱）、脑磷脂（磷脂酰乙醇胺）、心磷脂（线粒体内膜标志）、磷脂酰肌醇（信号通路 PIP₂ 前体）</div>
+      <div class="k"><b>临床</b>：卵磷脂是胆汁与脂蛋白组分；磷脂酰肌醇参与 IP₃/DAG 第二信使通路</div>
+    </div>
+  </div>
+
+  <!-- ===== 线粒体区 ===== -->
+  <div class="sec">
+    <h2><span class="n">6</span>三羧酸循环 TCA（线粒体基质）<span class="pos">糖脂氨共同氧化通路</span></h2>
+    <div class="flow"><b>乙酰CoA ＋ 草酰乙酸</b> →(柠檬酸合酶)→ 柠檬酸 →(顺乌头酸酶)→ 异柠檬酸 →(异柠檬酸脱氢酶，NAD⁺)→ <b>α-酮戊二酸</b> →(α-酮戊二酸脱氢酶系，NAD⁺)→ 琥珀酰CoA →(琥珀酰CoA合成酶，GDP)→ <b>琥珀酸</b> →(琥珀酸脱氢酶，FAD)→ 延胡索酸 →(延胡索酸酶，H₂O)→ <b>L-苹果酸</b> →(苹果酸脱氢酶，NAD⁺)→ 草酰乙酸（循环再生）</div>
+    <div class="kv">
+      <div class="k"><b>1 轮净产</b>：3 NADH ＋ 1 FADH₂ ＋ 1 GTP（底物水平磷酸化）＋ 2 CO₂</div>
+      <div class="k"><b>三个不可逆点</b>：柠檬酸合酶、异柠檬酸脱氢酶、α-酮戊二酸脱氢酶系（<b>限速：异柠檬酸脱氢酶</b>，被 ATP/NADH 抑制、ADP/Ca²⁺激活）</div>
+      <div class="k"><b>回补反应</b>：丙酮酸羧化酶把丙酮酸→草酰乙酸，防止循环空转</div>
+      <div class="k"><span class="em">临床：α-酮戊二酸与转氨基相连；琥珀酸脱氢酶＝复合体Ⅱ（同时是电子传递链成员）</span>；砷中毒抑制硫辛酸→α-酮戊二酸脱氢酶系</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">7</span>电子传递链与氧化磷酸化（线粒体内膜）<span class="pos">NADH/FADH₂ → ATP</span></h2>
+    <div class="flow"><b>NADH+H⁺</b> →复合体Ⅰ（FMN→Fe-S，泵4H⁺）；<b>琥珀酸→延胡索酸</b> →复合体Ⅱ（FAD→Fe-S，不泵氢）→ <b>辅酶Q</b> →复合体Ⅲ（Cytb→Fe-S→Cytc₁，泵4H⁺）→ <b>Cytc</b> →复合体Ⅳ（CuA→Cyta→Cyta₃-CuB，泵2H⁺）→ <b>½O₂＋2H⁺→H₂O</b>；泵出的 H⁺ 经 <b>ATP合酶（F₀F₁）</b> 回流驱动 ATP 合成（化学渗透）</div>
+    <div class="kv">
+      <div class="k"><b>产能折算</b>：NADH → 约 2.5 ATP；FADH₂ → 约 1.5 ATP（旧教材 3 和 2）</div>
+      <div class="k"><b>复合体定位</b>：Ⅰ/Ⅲ/Ⅳ 泵 H⁺；Ⅱ 不泵（也是 TCA 的琥珀酸脱氢酶）；<span class="em">鱼藤酮抑Ⅰ、抗霉素A抑Ⅲ、CO/CN⁻抑Ⅳ</span></div>
+      <div class="k"><b>解偶联</b>：棕色脂肪 UCP（产热）；2,4-二硝基苯酚使 H⁺ 漏回，产热不产 ATP</div>
+      <div class="k"><span class="em">临床：CO 中毒→复合体Ⅳ被阻断→有氧氧化停摆→组织缺氧</span>；线粒体肌病与氧化磷酸化缺陷相关</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">8</span>脂肪酸β-氧化（线粒体）<span class="pos">脂酰CoA → 乙酰CoA</span></h2>
+    <div class="flow">脂酰CoA →(细胞质肉碱脂酰转移酶Ⅰ，<b>限速</b>)→ 穿过线粒体内膜 → 线粒体内脂酰CoA →(脂酰CoA脱氢酶，FAD)→ 反式-Δ²-烯酰CoA →(烯酰CoA水合酶，H₂O)→ L-3-羟脂酰CoA →(L-3-羟脂酰CoA脱氢酶，NAD⁺)→ β-酮脂酰CoA →(硫解酶)→ <b>乙酰CoA ＋ 脂酰CoA（少2C）</b>；乙酰CoA → TCA</div>
+    <div class="kv">
+      <div class="k"><b>四步循环</b>：脱氢(FAD)→加水→再脱氢(NAD⁺)→硫解；<b>肉碱脂酰转移酶Ⅰ是限速酶</b>（被丙二酸单酰CoA抑制，与脂肪合成互斥）</div>
+      <div class="k"><b>能量核算</b>：软脂酸(16C) 7 轮 → 8 乙酰CoA → 总 <b>约 106 ATP</b>（扣除活化耗 2ATP）；每轮产 1 FADH₂＋1 NADH</div>
+      <div class="k"><b>酮体</b>：肝内脂肪酸氧化过剩时，乙酰CoA 缩合为乙酰乙酸/β-羟丁酸/丙酮，供肝外组织（脑、心肌）用</div>
+      <div class="k"><span class="em">临床：肉碱缺乏→肌无力、低血糖；酮症酸中毒（糖尿病/长期饥饿）</span>；中链脂肪酸不经肉碱转运</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">9</span>尿素循环与氨基酸代谢（肝线粒体＋胞质）<span class="pos">清除氨</span></h2>
+    <div class="flow"><b>NH₃＋HCO₃⁻</b> →(线粒体氨甲酰磷酸合成酶Ⅰ，2ATP)→ 氨甲酰磷酸 →(鸟氨酸氨甲酰基转移酶＋鸟氨酸)→ <b>瓜氨酸</b> →(胞质精氨琥珀酸合成酶＋天冬氨酸，ATP)→ 精氨琥珀酸 →(精氨琥珀酸酶)→ <b>精氨酸</b> →(精氨酸酶，H₂O)→ <b>尿素＋鸟氨酸</b>（鸟氨酸再循环回线粒体）；延胡索酸 → TCA（连接尿素循环与TCA）</div>
+    <div class="kv">
+      <div class="k"><b>氨基来源</b>：转氨酶（α-氨基酸＋α-酮戊二酸→α-酮酸＋谷氨酸）；谷氨酸脱氢酶脱氨产 NH₃（NAD⁺）</div>
+      <div class="k"><b>两个氨入点</b>：① 氨甲酰磷酸合成酶Ⅰ（线粒体，NH₃ 直接）；② 精氨琥珀酸合成酶（天冬氨酸提供第二个氨）</div>
+      <div class="k"><b>关键酶</b>：CPSⅠ（限速，N-乙酰谷氨酸激活）；尿素 2 个 N：一个来自 NH₃、一个来自天冬氨酸</div>
+      <div class="k"><span class="em">临床：肝功能衰竭→尿素合成↓→血氨↑→肝性脑病；CPSⅠ缺乏→高血氨</span>；谷氨酸脱氢酶是氨生成与氨基酸分解的枢纽</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">10</span>两室桥梁：丙酮酸→乙酰CoA 与穿梭<span class="pos">细胞质 ↔ 线粒体</span></h2>
+    <div class="flow"><b>丙酮酸</b> →(线粒体丙酮酸脱氢酶复合体 PDH，TPP＋硫辛酸＋FAD＋NAD⁺＋CoA)→ <b>乙酰CoA</b>（进入TCA）；胞质 NADH 不能直接进线粒体，经<b>苹果酸-天冬氨酸穿梭</b>或<b>3-磷酸甘油穿梭</b>递氢；图中「柠檬酸-丙氨酸循环」同时把线粒体柠檬酸运出供脂肪合成、并把草酰乙酸转天冬氨酸运回</div>
+    <div class="kv">
+      <div class="k"><b>PDH 复合体</b>：3 酶 5 辅酶（TPP、硫辛酸、FAD、NAD⁺、CoA），被 ATP/乙酰CoA/NADH 抑制，被 Ca²⁺/ADP 激活</div>
+      <div class="k"><b>意义</b>：乙酰CoA 是糖脂代谢汇合点（糖→脂肪）；不可逆（故乙酰CoA不能回糖）</div>
+      <div class="k"><b>穿梭去向</b>：苹果酸-天冬氨酸穿梭（肝心肾）→NADH 进线粒体；3-磷酸甘油穿梭（骨骼肌脑）→FADH₂ 进线粒体（产能少，约1.5ATP）</div>
+      <div class="k"><span class="em">临床：砷/汞中毒抑 PDH（硫辛酸）；脚气病（维生素B₁/TPP 缺乏）→乳酸堆积、神经症状</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">11</span>常考速记汇总</h2>
+    <table class="tbl">
+      <colgroup><col style="width:26%"><col style="width:37%"><col style="width:37%"></colgroup>
+      <thead><tr><th>通路</th><th>关键限速酶</th><th>能量/辅酶</th></tr></thead>
+      <tbody>
+        <tr><td>糖酵解</td><td>磷酸果糖激酶-1</td><td>2ATP＋2NADH</td></tr>
+        <tr><td>糖异生</td><td>丙酮酸羧化酶、果糖-1,6-二磷酸酶</td><td>耗 6ATP（乳酸→葡萄糖）</td></tr>
+        <tr><td>磷酸戊糖途径</td><td>6-磷酸葡萄糖脱氢酶</td><td>2 NADPH（＋1 磷酸核糖）</td></tr>
+        <tr><td>脂肪酸合成</td><td>乙酰CoA羧化酶（生物素）</td><td>耗 NADPH</td></tr>
+        <tr><td>脂肪酸β-氧化</td><td>肉碱脂酰转移酶Ⅰ</td><td>每轮 1FADH₂＋1NADH；软脂酸≈106ATP</td></tr>
+        <tr><td>TCA 循环</td><td>异柠檬酸脱氢酶</td><td>每轮 3NADH＋1FADH₂＋1GTP</td></tr>
+        <tr><td>尿素循环</td><td>氨甲酰磷酸合成酶Ⅰ</td><td>耗 3ATP（4 高能键）</td></tr>
+        <tr><td>氧化磷酸化</td><td>—（ATP合酶）</td><td>NADH≈2.5ATP；FADH₂≈1.5ATP</td></tr>
+      </tbody>
+    </table>
+    <div class="kv">
+      <div class="k"><b>细胞质只做</b>：糖酵解、糖异生（部分）、HMP、脂肪酸合成、嘌呤嘧啶合成、甘油磷脂合成</div>
+      <div class="k"><b>线粒体只做</b>：TCA、β-氧化、电子传递/氧化磷酸化、尿素循环第一步（CPSⅠ）、丙酮酸脱氢酶</div>
+      <div class="k"><span class="em">记忆主线：葡萄糖→丙酮酸（胞质）→乙酰CoA（线粒体）→TCA→NADH/FADH₂→电子传递链→ATP</span></div>
+      <div class="k">脂代谢分叉：合成在胞质用 NADPH；分解在线粒体产 NADH/FADH₂（<b>合成与分解的酶各走各路</b>）</div>
+    </div>
+  </div>
+
+  <div class="foot">内容依据人卫《生物化学》（第9版）教材整理；代谢图为「生化代谢图」（生物化学第四版框架 · 吴在望框架 · 关关生物考研笔记）。<br>后续可继续把《生物化学》教材全文、各章知识导图与难点解析加入本平台。</div>
+</div>
+</body>
+</html>

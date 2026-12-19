@@ -1,0 +1,5883 @@
+{
+ "textbookId": "yf",
+ "course": "预防医学",
+ "title": "预防医学（第8版）",
+ "file": "预防医学-第8版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章  绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  预防医学概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  预防医学的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "二、  预防医学的特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02-01",
+     "title": "（一）  思维的整体性",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-02-02",
+     "title": "（二）  服务的针对性",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-02-03",
+     "title": "（三）  实践的主动性",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-03",
+     "title": "三、  预防医学与公共卫生的关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  健康生态学模型与预防的策略",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02-01",
+     "title": "一、  健康生态学模型",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-01-01",
+     "title": "（一）  健康的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-02-01-02",
+     "title": "（二）  健康的组成",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-02-01-03",
+     "title": "（三）  健康的决定因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-02-01-04",
+     "title": "（四）  健康生态学模型的结构与特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-02-02",
+     "title": "1.  多重性",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-03",
+     "title": "二、  三级预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-04",
+     "title": "三、  预防的高危策略与全人群策略",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  预防医学的发展与挑战",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03-01",
+     "title": "一、  预防医学的发展简史",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-02",
+     "title": "二、  预防医学是现代医学发展的方向",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-03",
+     "title": "三、  预防医学面临的挑战",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-03-01",
+     "title": "（二）  慢性非传染性疾病对人民健康危害加剧",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03-02",
+     "title": "（三）  妇女儿童健康备受关注",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03-03",
+     "title": "（四）  环境 - 健康关系日渐密切",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03-04",
+     "title": "（五）  职业性损害因素对健康的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03-05",
+     "title": "（六）  食品安全及膳食模式问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03-06",
+     "title": "（七）  新时期医防融合的需求",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  医学生学习预防医学的意义",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章流行病学概论",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  流行病学的定义",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  流行病学研究中常用的基本概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  暴露与结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "3.  常用的结局指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03-01",
+     "title": "（二）  疾病的流行强度",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-02",
+     "title": "（三）  效应与关联",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "3.  关联常用的指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  流行病学原理与方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  流行病学基本原理",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-01-01",
+     "title": "（一）  疾病分布论",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-02",
+     "title": "（二）  病因论",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-03",
+     "title": "（三）  健康 - 疾病连续带的理论",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-04",
+     "title": "（四）  疾病预防控制论",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-05",
+     "title": "（五）  疾病流行数理模型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  流行病学研究的基本原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02-01",
+     "title": "（一）  群体原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-02",
+     "title": "（二）  现场原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-03",
+     "title": "（三）  对比原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-04",
+     "title": "（四）  代表性原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "三、  流行病学研究方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-03-01",
+     "title": "（一）  流行病学方法分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-04",
+     "title": "2.  实验法",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-04-01",
+     "title": "（二）  常用的流行病学方法简介",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  偏倚及其控制",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "一、  选择偏倚",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "二、  信息偏倚",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-03",
+     "title": "三、  混杂偏倚",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第四节  流行病学应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-01",
+     "title": "一、  开展疾病防控和健康促进",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-02",
+     "title": "三、  探索疾病病因和危险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-03",
+     "title": "五、  评价疾病防治效果",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-04",
+     "title": "六、  为医学研究提供科学方法",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章医学统计学概论",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  医学统计学中的基本概念",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  变量与资料类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  同质与变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "三、  总体与样本",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04",
+     "title": "四、  误差",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-05",
+     "title": "五、  随机事件、概率与小概率事件",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  医学统计学基本内容",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  统计设计",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  数据来源、质量评估与控制、数据整理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "3.  数据整理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "三、  统计描述与统计推断",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  医学统计学常用分析方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  数值变量资料的统计描述",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-01-01",
+     "title": "（一）  数值变量资料的频数分布",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "1.24",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "0.88",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "1.86",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-05",
+     "title": "1.87",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-06",
+     "title": "1.72",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-07",
+     "title": "1.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-08",
+     "title": "1.42",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-09",
+     "title": "1.87",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-10",
+     "title": "0.85",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-11",
+     "title": "1.36",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-12",
+     "title": "0.89",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-13",
+     "title": "1.64",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-14",
+     "title": "1.84",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-15",
+     "title": "1.55",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-16",
+     "title": "1.49",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-17",
+     "title": "2.10",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-18",
+     "title": "1.56",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-19",
+     "title": "1.43",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-20",
+     "title": "1.62",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-21",
+     "title": "1.29",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-22",
+     "title": "1.34",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-23",
+     "title": "1.13",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-24",
+     "title": "1.64",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-25",
+     "title": "1.06",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-26",
+     "title": "1.38",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-27",
+     "title": "1.39",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-28",
+     "title": "1.91",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-29",
+     "title": "2.35",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-30",
+     "title": "1.18",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-31",
+     "title": "1.57",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-32",
+     "title": "1.18",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-33",
+     "title": "1.52",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-34",
+     "title": "1.36",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-35",
+     "title": "1.41",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-36",
+     "title": "1.37",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-37",
+     "title": "1.62",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-38",
+     "title": "1.06",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-39",
+     "title": "1.52",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-40",
+     "title": "1.67",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-41",
+     "title": "1.76",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-42",
+     "title": "1.48",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-43",
+     "title": "1.60",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-44",
+     "title": "1.19",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-45",
+     "title": "0.92",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-46",
+     "title": "1.82",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-47",
+     "title": "1.21",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-48",
+     "title": "1.47",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-49",
+     "title": "1.65",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-50",
+     "title": "1.24",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-51",
+     "title": "2.22",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-52",
+     "title": "1.20",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-53",
+     "title": "0.77",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-54",
+     "title": "1.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-55",
+     "title": "1.46",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-56",
+     "title": "1.85",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-57",
+     "title": "1.65",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-58",
+     "title": "1.38",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-59",
+     "title": "1.61",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-60",
+     "title": "1.77",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-61",
+     "title": "1.47",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-62",
+     "title": "0.93",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-63",
+     "title": "1.52",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-64",
+     "title": "1.22",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-65",
+     "title": "1.56",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-66",
+     "title": "1.58",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-67",
+     "title": "1.96",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-68",
+     "title": "1.90",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-69",
+     "title": "1.65",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-70",
+     "title": "1.35",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-71",
+     "title": "1.51",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-72",
+     "title": "1.46",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-73",
+     "title": "1.75",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-74",
+     "title": "0.89",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-75",
+     "title": "1.49",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-76",
+     "title": "0.79",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-77",
+     "title": "1.39",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-78",
+     "title": "1.77",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-79",
+     "title": "1.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-80",
+     "title": "2.03",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-81",
+     "title": "2.19",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-82",
+     "title": "1.04",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-83",
+     "title": "1.58",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-84",
+     "title": "1.53",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-85",
+     "title": "1.24",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-86",
+     "title": "2.06",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-87",
+     "title": "1.66",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-88",
+     "title": "1.37",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-89",
+     "title": "1.64",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-90",
+     "title": "1.89",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-91",
+     "title": "1.57",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-92",
+     "title": "1.24",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-93",
+     "title": "1.15",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-94",
+     "title": "1.68",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-95",
+     "title": "1.23",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-96",
+     "title": "1.26",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-97",
+     "title": "1.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-98",
+     "title": "2.04",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-99",
+     "title": "1.34",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-100",
+     "title": "1.71",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-101",
+     "title": "1.80编制步骤如下：",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-102",
+     "title": "0.70",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-103",
+     "title": "2.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-104",
+     "title": "2.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-105",
+     "title": "0.90",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-106",
+     "title": "6.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-107",
+     "title": "8.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-108",
+     "title": "1.10",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-109",
+     "title": "10.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-110",
+     "title": "18.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-111",
+     "title": "1.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-112",
+     "title": "21.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-113",
+     "title": "39.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-114",
+     "title": "1.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-115",
+     "title": "24.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-116",
+     "title": "63.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-117",
+     "title": "1.70",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-118",
+     "title": "19.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-119",
+     "title": "82.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-120",
+     "title": "1.90",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-121",
+     "title": "11.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-122",
+     "title": "93.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-123",
+     "title": "2.10",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-124",
+     "title": "5.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-125",
+     "title": "98.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-126",
+     "title": "2.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-127",
+     "title": "2.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-128",
+     "title": "100.00合计——",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-129",
+     "title": "100.00—",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-129-01",
+     "title": "（二）  数值变量资料的描述指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-129-02",
+     "title": "（三）  正态分布和医学参考值范围",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-129-03",
+     "title": "（四）  数值变量资料常用统计表和统计图",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-130",
+     "title": "二、  分类变量资料的统计描述",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-130-01",
+     "title": "（一）  分类变量资料的描述指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-131",
+     "title": "33.33B",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-132",
+     "title": "20.00C",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-133",
+     "title": "33.33D",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-134",
+     "title": "13.33",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-135",
+     "title": "三、  数值变量资料的参数估计",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-135-01",
+     "title": "（二）  分类变量资料的统计图",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-135-02",
+     "title": "（一）  抽样误差",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-135-03",
+     "title": "（三）  总体均数的区间估计",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-136",
+     "title": "四、  数值变量资料的假设检验",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-136-01",
+     "title": "（一）  假设检验",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-137",
+     "title": "2.  假设检验的基本步骤",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-137-01",
+     "title": "（四）  完全随机设计的方差分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-138",
+     "title": "2.15",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-139",
+     "title": "1.48",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-140",
+     "title": "1.04",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-141",
+     "title": "2.22",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-142",
+     "title": "1.47",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-143",
+     "title": "1.06",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-144",
+     "title": "2.04",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-145",
+     "title": "1.76",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-146",
+     "title": "1.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-147",
+     "title": "2.03",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-148",
+     "title": "1.63",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-149",
+     "title": "0.89",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-150",
+     "title": "1.96",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-151",
+     "title": "1.52",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-152",
+     "title": "0.85",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-153",
+     "title": "2.31",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-154",
+     "title": "1.42",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-155",
+     "title": "0.79",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-156",
+     "title": "2.18",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-157",
+     "title": "1.61",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-158",
+     "title": "0.72",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-159",
+     "title": "1.97",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-160",
+     "title": "1.4123（n）",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-161",
+     "title": "16.86",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-162",
+     "title": "12.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-163",
+     "title": "6.35",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-164",
+     "title": "35.51（）",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-165",
+     "title": "35.64",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-166",
+     "title": "19.01",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-167",
+     "title": "5.86",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-168",
+     "title": "60.52（）",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-169",
+     "title": "2.11",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-170",
+     "title": "1.54",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-171",
+     "title": "0.91",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-172",
+     "title": "1.54（）",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-173",
+     "title": "0.13",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-174",
+     "title": "0.12",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-175",
+     "title": "0.13",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-176",
+     "title": "五、  分类变量资料的假设检验",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-177",
+     "title": "47.28肥胖组",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-178",
+     "title": "80.36合计",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-179",
+     "title": "52.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-179-01",
+     "title": "（一）  四格表资料χ",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-179-02",
+     "title": "（二）  四格表资料χ",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-179-03",
+     "title": "（三）  配对四格表资料的χ2 检验",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-180",
+     "title": "六、  线性相关与回归分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-180-01",
+     "title": "（一）  线性相关分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-181",
+     "title": "66.57 9804 422.2514 400",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-182",
+     "title": "67.58 6404 556.2516 384",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-183",
+     "title": "74.08 8805 476.0014 400",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-184",
+     "title": "76.511 3225 852.2521 904",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-185",
+     "title": "77.58 2156 006.2511 236",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-186",
+     "title": "82.59 9006 806.2514 400",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-187",
+     "title": "78.010 6086 084.0018 496",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-188",
+     "title": "84.010 4167 056.0015 376",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-189",
+     "title": "85.512 8257 310.2522 500",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-190",
+     "title": "88.010 5607 744.0014 400",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-191",
+     "title": "91.512 8108 372.2519 600",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-192",
+     "title": "95.011 9709 025.0015 876",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-193",
+     "title": "97.513 6509 506.2519 600",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-194",
+     "title": "100.016 500",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-195",
+     "title": "107.017 120",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-195-01",
+     "title": "（二）  线性回归分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-196",
+     "title": "3.  线性回归的假设检验",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-196-01",
+     "title": "（三）  线性相关与回归分析的注意事项",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-196-02",
+     "title": "（一）  多重线性回归分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-197",
+     "title": "1.  多重线性回归的概念及应用条件",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-198",
+     "title": "4.  自变量的筛选",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-198-01",
+     "title": "（三）  注意事项",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  医学统计学展望",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章环境卫生",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  人类和环境",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  环境及其基本构成",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-01-01",
+     "title": "（一）  自然环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-02",
+     "title": "（二）  生态环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-03",
+     "title": "（三）  生活和生产环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-04",
+     "title": "（四）  社会环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  人类与环境的关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02-01",
+     "title": "（一）  人与环境的统一性",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-02",
+     "title": "（二）  人体对环境的适应性",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-03",
+     "title": "（三）  人与环境的相互作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "三、  人类环境影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03-01",
+     "title": "（一）  物理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-02",
+     "title": "（二）  化学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-03",
+     "title": "（三）  生物因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-04",
+     "title": "（四）  社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  环境污染和环境污染物",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  环境污染的来源",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-01-01",
+     "title": "（一）  生产性污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-01-02",
+     "title": "（二）  生活性污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-01-03",
+     "title": "（三）  交通污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-01-04",
+     "title": "（四）  其他污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  影响环境污染物的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02-01",
+     "title": "（一）  污染源的排放情况",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-02",
+     "title": "（二）  污染物的理化性质",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-03",
+     "title": "（三）  气象因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-04",
+     "title": "（四）  地形",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "三、  环境污染物的迁移、转化和自净",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03-01",
+     "title": "（一）  环境污染物的迁移",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-02",
+     "title": "（二）  环境污染物的转化",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-03",
+     "title": "（三）  环境污染物的自净",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-04",
+     "title": "（一）  环境污染物的吸收",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-05",
+     "title": "（二）  环境污染物在体内的分布和蓄积",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-06",
+     "title": "（三）  环境污染物在体内的代谢和排泄",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第三节  环境污染与健康",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-01",
+     "title": "一、  环境污染",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-01-01",
+     "title": "（一）  大气污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-02",
+     "title": "（二）  室内空气污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-03",
+     "title": "（三）  水体污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-04",
+     "title": "（四）  土壤污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02",
+     "title": "二、  环境污染的人群健康效应",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-02-01",
+     "title": "（一）  人群健康效应谱",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02-02",
+     "title": "（二）  生物标志物",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03",
+     "title": "三、  环境污染影响健康的因素及主要表现形式",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-03-01",
+     "title": "（一）  环境污染影响健康的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03-02",
+     "title": "（二）  环境污染影响健康的主要表现形式",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-04",
+     "title": "2.  慢性危害",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05",
+     "title": "4.  致癌作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-06",
+     "title": "5.  生殖和发育毒性",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第四节  生物地球化学性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-04-01",
+     "title": "一、  生物地球化学性疾病概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-01-01",
+     "title": "（二）  生物地球化学性疾病防治的技术措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-02",
+     "title": "二、  碘缺乏病",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-02-01",
+     "title": "（一）  碘的自然界分布、代谢及生理功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-02-02",
+     "title": "（二）  碘缺乏病的流行病学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03",
+     "title": "1.  流行特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-04",
+     "title": "2.  影响碘缺乏病流行的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-04-01",
+     "title": "（三）  地方性甲状腺肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-05",
+     "title": "2.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-05-01",
+     "title": "（四）  地方性克汀病",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-06",
+     "title": "2.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-06-01",
+     "title": "（五）  碘缺乏病防治措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-07",
+     "title": "1.  预防措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-08",
+     "title": "2.  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-09",
+     "title": "三、  地方性氟中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-09-01",
+     "title": "（一）  氟的自然界分布、代谢及生理功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-09-02",
+     "title": "（二）  地方性氟中毒发病原因及机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-09-03",
+     "title": "（三）  地方性氟中毒的流行病学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-09-04",
+     "title": "（四）  地方性氟中毒临床表现及诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-10",
+     "title": "1.  氟斑牙",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-11",
+     "title": "2.  氟骨症",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-11-01",
+     "title": "（五）  地方性氟中毒的防治措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-12",
+     "title": "四、  地方性砷中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-12-01",
+     "title": "（一）  砷的自然界分布、代谢及生理功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-12-02",
+     "title": "（二）  流行病学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-12-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-13",
+     "title": "1.  地方性砷中毒的特异表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-14",
+     "title": "2.  其他脏器损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-14-01",
+     "title": "（四）  防治措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-15",
+     "title": "1.  预防措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-16",
+     "title": "2.  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05",
+     "title": "第五节  环境污染的预防与控制",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-05-01",
+     "title": "一、  环境污染的危险度评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-01-01",
+     "title": "（一）  危险度评估的目的和意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-01-02",
+     "title": "（二）  危险度评估的内容和方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-01-03",
+     "title": "（三）  危险度评估的管理和应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02",
+     "title": "二、  环境质量标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-02-01",
+     "title": "（一）  我国环境质量标准体系",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02-02",
+     "title": "（二）  大气污染监测及质量标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02-03",
+     "title": "（三）  水污染监测及质量标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02-04",
+     "title": "（四）  土壤污染监测及质量标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-03",
+     "title": "三、  环境污染的防治",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章职业卫生与职业医学",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  职业性有害因素及职业性损害",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "一、  职业性有害因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-01-01",
+     "title": "（一）  生产工艺过程中产生的有害因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "1.  化学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02-01",
+     "title": "（二）  劳动过程中存在的有害因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-02-02",
+     "title": "（三）  生产环境中的有害因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "二、  职业性损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03-01",
+     "title": "（一）  职业病",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-02",
+     "title": "（二）  工作有关疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-03",
+     "title": "（三）  职业性外伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-04",
+     "title": "（四）  早期健康损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  法定职业病",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  职业病的发病条件及特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-01-01",
+     "title": "（一）  职业病的发病条件",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "2.  有害因素的浓度和强度",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02-01",
+     "title": "（二）  职业病的特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "二、  法定职业病范围及种类",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-04",
+     "title": "一、 职业性尘肺病及其他呼吸系统疾病尘肺病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05",
+     "title": "二、 职业性皮肤病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-06",
+     "title": "三、 职业性眼病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-07",
+     "title": "四、 职业性耳鼻喉口腔疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-08",
+     "title": "五、 职业性化学中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-09",
+     "title": "六、 物理因素所致职业病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-10",
+     "title": "七、 职业性放射性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-11",
+     "title": "八、 职业性传染病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-12",
+     "title": "5. 莱姆病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-13",
+     "title": "九、 职业性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-14",
+     "title": "十、 其他职业病",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-15",
+     "title": "三、  职业病的诊断与报告",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-15-01",
+     "title": "（一）  诊断所需资料",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-15-02",
+     "title": "（二）  职业病的鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-15-03",
+     "title": "（三）  职业病诊断与鉴定的监督",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-15-04",
+     "title": "（四）  法定职业病的报告",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-16",
+     "title": "四、  职业病患者的保障",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  职业性有害因素的预防控制",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "一、  三级预防原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-01-01",
+     "title": "（一）  第一级预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-01-02",
+     "title": "（二）  第二级预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-01-03",
+     "title": "（三）  第三级预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "二、  控制措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02-01",
+     "title": "（一）  消除和替代",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-02",
+     "title": "（二）  工程措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-03",
+     "title": "（三）  管理措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-04",
+     "title": "（四）  个体防护",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第四节  职业卫生服务",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04-01",
+     "title": "一、  职业卫生服务概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-01-01",
+     "title": "（一）  职业卫生服务的概念与意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-01-02",
+     "title": "（二）  职业卫生服务的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-01-03",
+     "title": "（三）  职业卫生服务组织机构及服务模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02",
+     "title": "二、  职业健康监护",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-02-01",
+     "title": "（一）  医学监护",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-02",
+     "title": "（二）  离岗后健康检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-03",
+     "title": "（三）  应急健康检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-04",
+     "title": "（四）  职业健康监护档案的应用与管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-03",
+     "title": "三、  工伤及职业病致残程度鉴定",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-03-01",
+     "title": "（一）  鉴定规范",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-03-02",
+     "title": "（二）  工伤与职业病致残的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-03-03",
+     "title": "（三）  致残程度划分原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04",
+     "title": "四、  工作场所健康促进",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-04-01",
+     "title": "（一）  建立安全、健康、舒适的工作环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04-02",
+     "title": "（二）  建立和谐的社会心理环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04-03",
+     "title": "（三）  建设健康企业",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04-04",
+     "title": "（四）  充分利用个人健康资源",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04-05",
+     "title": "（五）  积极参与社区活动",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章食物与健康",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  合理营养",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  基本概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-01-01",
+     "title": "（一）  营养与营养素",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-02",
+     "title": "（二）  膳食营养素参考摄入量",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  人体必需的营养素及能量",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02-01",
+     "title": "（一）  蛋白质",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-02",
+     "title": "（二）  脂类",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "1.  生理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04",
+     "title": "2.  食物来源及参考摄入量",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04-01",
+     "title": "（三）  碳水化合物",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-02",
+     "title": "（四）  能量",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-03",
+     "title": "（五）  矿物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-04",
+     "title": "（六）  维生素",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05",
+     "title": "1.  维生素A",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-06",
+     "title": "2.  维生素D",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-07",
+     "title": "3.  维生素B1",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-08",
+     "title": "4.  维生素B2",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-09",
+     "title": "5.  叶酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-10",
+     "title": "6.  维生素C",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-11",
+     "title": "三、  合理膳食指导",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-11-01",
+     "title": "（一）  合理营养的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-11-02",
+     "title": "（二）  营养失衡造成的危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-11-03",
+     "title": "（三）  合理膳食",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-12",
+     "title": "2.  平衡膳食的基本要求",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-12-01",
+     "title": "（四）  膳食指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  特殊人群营养指导",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、  孕妇和乳母的膳食指导",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-01-01",
+     "title": "（一）  孕妇",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-01-02",
+     "title": "（二）  乳母",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "2.  哺乳期妇女膳食指南",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-03",
+     "title": "二、  婴幼儿喂养指南",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-04",
+     "title": "三、  儿童膳食指导",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-04-01",
+     "title": "（一）  学龄前儿童膳食指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-04-02",
+     "title": "（二）  学龄儿童膳食指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-05",
+     "title": "四、  老年人膳食指导",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-05-01",
+     "title": "（一）  一般老年人膳食指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-05-02",
+     "title": "（二）  高龄老年人膳食指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  临床营养",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  患者的营养状况评价",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-01-01",
+     "title": "（一）  营养风险筛查与评估概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-02",
+     "title": "（二）  常用营养风险筛查与评估量表",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  治疗膳食",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02-01",
+     "title": "（一）  低蛋白膳食",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02-02",
+     "title": "（二）  低盐膳食",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03",
+     "title": "3.  膳食原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-03-01",
+     "title": "（三）  低嘌呤饮食",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-04",
+     "title": "3.  膳食原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-05",
+     "title": "三、  肠内营养",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-05-01",
+     "title": "（一）  肠内营养适应证和禁忌证",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-05-02",
+     "title": "（二）  常用肠内营养制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-05-03",
+     "title": "（三）  肠内营养投给途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-06",
+     "title": "四、  肠外营养",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-06-01",
+     "title": "（一）  肠外营养适应证和禁忌证",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-06-02",
+     "title": "（二）  肠外营养制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-06-03",
+     "title": "（三）  肠外营养液的置管方式",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-07",
+     "title": "五、  常见慢性病的膳食指导原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-07-01",
+     "title": "（一）  成人高脂血症食养指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-07-02",
+     "title": "（二）  成人高血压食养指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-07-03",
+     "title": "（三）  成人糖尿病食养指南",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-07-04",
+     "title": "（四）  恶性肿瘤患者膳食指导",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  食源性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "一、  食源性疾病概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-01-01",
+     "title": "（一）  食源性疾病的定义和特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-01-02",
+     "title": "（二）  食源性疾病监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-02",
+     "title": "二、  食物中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-02-01",
+     "title": "（一）  食物中毒的定义、特点和分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-03",
+     "title": "3.  食物中毒的特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-04",
+     "title": "4.  食物中毒的流行病学特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-04-01",
+     "title": "（二）  常见的食物中毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-04-02",
+     "title": "（三）  食物中毒调查与处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-05",
+     "title": "2.  食物中毒技术处理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章健康行为干预",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  健康行为及其影响因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "一、  行为与健康行为的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "二、  影响健康行为的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  健康教育与健康促进",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、  健康教育的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-01-01",
+     "title": "（一）  健康教育的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-02",
+     "title": "（二）  健康教育的五个主要环节",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-03",
+     "title": "（三）  健康教育与增权",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-04",
+     "title": "（四）  健康教育与健康素养",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "二、  健康促进的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02-01",
+     "title": "（一）  健康促进的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-02",
+     "title": "（二）  健康促进的行动策略",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-03",
+     "title": "（三）  健康促进的三项基本策略",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-04",
+     "title": "（四）  健康共治",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-05",
+     "title": "（五）  健康教育与健康促进的关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  常用的健康行为相关理论",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  健康信念模式",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "二、  行为改变的阶段变化理论",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-03",
+     "title": "三、  社会认知理论",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第四节  行为干预的健康咨询方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-04-01",
+     "title": "二、  动机式访谈",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-01-01",
+     "title": "（一）  动机式访谈的基本精神",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-01-02",
+     "title": "（二）  动机式访谈的过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-01-03",
+     "title": "（三）  动机式访谈的核心技术",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章全生命周期保健",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  婴幼儿及学龄前儿童保健",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  婴幼儿及学龄前儿童特点与保健重点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-01-01",
+     "title": "（一）  婴幼儿特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-02",
+     "title": "（二）  学龄前儿童特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-03",
+     "title": "（三）  保健重点",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、  新生儿疾病筛查与管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "三、  生长发育监测与心理行为发育评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03-01",
+     "title": "（一）  体格生长发育监测评价",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03-02",
+     "title": "（二）  心理行为发育评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "四、  免疫规划与常见病防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04-01",
+     "title": "（一）  预防接种和免疫规划",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04-02",
+     "title": "（二）  常见病防治",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  学龄儿童及青少年保健",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  学龄儿童青少年特点与保健重点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、  健康运动与体质改善",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02-01",
+     "title": "（一）  健康运动管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-02-02",
+     "title": "（二）  健康作息管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-02-03",
+     "title": "（三）  健康体质改善管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "三、  心理健康教育与性教育",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "四、  常见疾病与意外伤害预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04-01",
+     "title": "（一）  常见疾病的防治",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04-02",
+     "title": "（二）  意外伤害的预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  妇女保健",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "一、  妇女生理特点与保健重点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "二、  婚前保健",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02-01",
+     "title": "（一）  婚前医学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-02-02",
+     "title": "（二）  婚前卫生指导",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-02-03",
+     "title": "（三）  婚前卫生咨询",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03",
+     "title": "三、  孕产期保健",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-03-01",
+     "title": "（一）  孕前保健",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03-02",
+     "title": "（二）  孕期保健",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03-03",
+     "title": "（三）  分娩期保健",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03-04",
+     "title": "（四）  产褥期保健",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-04",
+     "title": "四、  围绝经期保健",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-05",
+     "title": "五、  生育调节保健",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-06",
+     "title": "六、  妇科常见疾病防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-06-01",
+     "title": "（一）  妇科常见疾病的筛查",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-06-02",
+     "title": "（二）  妇科常见疾病的干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  劳动力人口保健",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04-01",
+     "title": "一、  劳动力人口特点与保健重点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-02",
+     "title": "二、  健康监测和健康评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-03",
+     "title": "三、  健康干预和健康促进",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-04",
+     "title": "四、  健康工作保障与健康技术支持",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节  老年人保健",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05-01",
+     "title": "一、  老年人口特点与保健重点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02",
+     "title": "二、  健康体检与评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02-01",
+     "title": "（一）  健康体检",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-02-02",
+     "title": "（二）  健康状态评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-03",
+     "title": "三、  健康教育与健康指导",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-03-01",
+     "title": "（一）  身体活动健康教育与指导",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-03-02",
+     "title": "（二）  心理健康教育与指导",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-04",
+     "title": "四、  慢性病与意外伤害预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-04-01",
+     "title": "（一）  慢性病预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-04-02",
+     "title": "（二）  骨质疏松症预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-04-03",
+     "title": "（三）  跌倒预防",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章慢性非传染性疾病的预防及控制",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  慢性病流行状况及影响因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  慢性病流行现状及趋势",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-01-01",
+     "title": "（一）  慢性病在世界上流行概况及趋势",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-01-02",
+     "title": "（二）  中国慢性病的流行特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "4.  慢性病疾病负担加重",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "二、  慢性病发生与发展的影响因素及其机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03-01",
+     "title": "（一）  慢性病发生发展的生命全程观",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03-02",
+     "title": "（二）  慢性病发生与发展的生命全程模型",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  慢性病预防的策略和措施",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  慢性病全周期的预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "二、  重大慢性病的预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02-01",
+     "title": "（一）  癌症",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-02",
+     "title": "（二）  心脑血管疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-03",
+     "title": "（三）  呼吸系统疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-04",
+     "title": "（四）  代谢性疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第三节  慢性病的健康管理",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "一、  慢性病健康管理的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "二、  慢性病健康管理的内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-03",
+     "title": "三、  慢性病的自我管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-03-01",
+     "title": "（一）  慢性病自我管理的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-03-02",
+     "title": "（二）  慢性病自我管理的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-04",
+     "title": "1.  患者自我管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第四节  国际与中国慢性病防制策略",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-04-00-01",
+     "title": "（一）  防制原则和方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-00-02",
+     "title": "（二）  防制工作策略",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-01",
+     "title": "二、  中国慢性病防制策略",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-01-01",
+     "title": "（一）  防制原则和方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-01-02",
+     "title": "（二）  防制策略与措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-01-03",
+     "title": "（三）  防制目标和主要指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-02",
+     "title": "14.18≥22%≥30%",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-03",
+     "title": "10.5≤5%",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-04",
+     "title": "33.9≥37≥40",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-05",
+     "title": "27.7＜24.5＜20",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-06",
+     "title": "238.4≤209.7≤190.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-07",
+     "title": "40.5≥43.3≥46.6",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-08",
+     "title": "10.2≤9.0≤8.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-09",
+     "title": "18.5≤15.9≤13.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-10",
+     "title": "19.4≥27≥35",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-11",
+     "title": "36.1≥50≥60",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-12",
+     "title": "66.4≥70≥80",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-13",
+     "title": "2.6≥15≥30",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-14",
+     "title": "76.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-15",
+     "title": "77.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-16",
+     "title": "79.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-17",
+     "title": "三、  中国慢性病综合防控示范区",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-17-01",
+     "title": "（一）  示范区建设原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-17-02",
+     "title": "（二）  示范区建设目标",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章传染病的预防及控制",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  传染病流行概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  传染病流行简史",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  当前传染病流行的主要特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02-01",
+     "title": "（二）  新发传染病不断出现",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-02",
+     "title": "（三）  部分常见肿瘤与病原体感染有关",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-03",
+     "title": "（五）  传染病大流行并非小概率事件",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  传染病流行过程",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  传染源",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-01-01",
+     "title": "（一）  被感染的人",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-01-02",
+     "title": "（二）  被感染的动物",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  传播途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02-01",
+     "title": "（一）  经空气传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-02",
+     "title": "（二）  经水传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-03",
+     "title": "（三）  经食物传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-04",
+     "title": "（四）  经接触传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-05",
+     "title": "（五）  经节肢动物传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-06",
+     "title": "（六）  经土壤传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-07",
+     "title": "（七）  医源性传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-08",
+     "title": "（八）  垂直传播",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "三、  易感人群",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "四、  影响传染病流行过程的两类因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04-01",
+     "title": "（一）  自然因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-04-02",
+     "title": "（二）  社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  传染病流行过程的相关概念",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  疫源地",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  传染过程及感染谱",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02-01",
+     "title": "（一）  传染过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-02-02",
+     "title": "（二）  传染力",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-02-03",
+     "title": "（三）  感染谱",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-02-04",
+     "title": "（四）  致病力",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "三、  传染病发生与传播的衡量指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03-01",
+     "title": "（一）  基本再生数",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-03-02",
+     "title": "（二）  有效再生数",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-03-03",
+     "title": "（三）  实时再生数",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-03-04",
+     "title": "（四）  续发率",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  传染病预防和控制的策略与措施",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  传染病预防和控制策略",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-01-01",
+     "title": "（一）  预防为主",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-01-02",
+     "title": "（二）  加强监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-01-03",
+     "title": "（三）  群防群控",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-01-04",
+     "title": "（四）  联防联控",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-01-05",
+     "title": "（五）  全球化控制与同一健康",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "二、  传染病预防和控制措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02-01",
+     "title": "（一）  经常性的传染病防制措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-02",
+     "title": "（二）  针对传染源的措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-03",
+     "title": "（三）  针对传播途径的措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-04",
+     "title": "（四）  针对易感人群的措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-05",
+     "title": "（五）  传染病暴发流行时的紧急措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "三、  临床医务人员的注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03-01",
+     "title": "（一）  传染病暴发流行的识别和报告",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-02",
+     "title": "（三）  传染病相关的健康教育和干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05",
+     "title": "第五节  预防接种",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-05-01",
+     "title": "一、  预防接种概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-02",
+     "title": "二、  特殊人群接种",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-03",
+     "title": "三、  疫苗的有效性评价",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-03-01",
+     "title": "（一）  免疫原性评价",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-03-02",
+     "title": "（二）  保护性评价",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-04",
+     "title": "四、  安全性监测与因果关联评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-04-01",
+     "title": "（一）  安全性监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-04-02",
+     "title": "（二）  不良事件因果判断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06",
+     "title": "第六节  传染病暴发调查",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-06-01",
+     "title": "一、  传染病暴发调查概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-02",
+     "title": "二、  传染病暴发调查的步骤和内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-02-01",
+     "title": "（一）  准备工作",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-02",
+     "title": "（二）  确定暴发存在",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-03",
+     "title": "（三）  核实诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-04",
+     "title": "（四）  制定病例定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-05",
+     "title": "（五）  搜索病例和个案调查",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-06",
+     "title": "（六）  描述流行病学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-07",
+     "title": "（七）  形成假设",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-08",
+     "title": "（八）  分析流行病学",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-09",
+     "title": "（九）  现场卫生学调查",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-10",
+     "title": "（十）  采取控制措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-02-11",
+     "title": "（十一）  调查结果反馈和交流",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-03",
+     "title": "三、  传染病暴发调查的注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-03-01",
+     "title": "（一）  平衡调查和控制的关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-03-02",
+     "title": "（二）  调查步骤的顺序问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-03-03",
+     "title": "（三）  法律问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-03-04",
+     "title": "（四）  伦理和道德问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-06-03-05",
+     "title": "（五）  舆情问题",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章筛检",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  筛检概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  筛检的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "二、  筛检的目的和应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "三、  筛检的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03-01",
+     "title": "（一）  整群筛检与选择性筛检",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-03-02",
+     "title": "（二）  主动筛检与机会性筛检",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  筛检的方法与原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  筛检的实施原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-01-01",
+     "title": "（一）  筛检疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-01-02",
+     "title": "（二）  筛检试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-01-03",
+     "title": "（三）  疾病治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-01-04",
+     "title": "（四）  筛检计划",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  筛检计划的制订",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02-01",
+     "title": "（一）  筛检对象和疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-02",
+     "title": "（二）  筛检的起始年龄和时间间隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-03",
+     "title": "（三）  筛检试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-04",
+     "title": "（四）  筛检项目实施计划和评价",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-05",
+     "title": "（五）  筛检的伦理学问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  常用的疾病筛检方法及注意事项",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-01",
+     "title": "一、  心脑血管疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-01-01",
+     "title": "（一）  脑卒中",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-02",
+     "title": "1.  筛查对象和方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-02-01",
+     "title": "（二）  冠心病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-03",
+     "title": "1.  筛检对象和方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-04",
+     "title": "二、  糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-05",
+     "title": "1.  筛检对象和方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-06",
+     "title": "三、  慢性阻塞性肺疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-07",
+     "title": "1.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-08",
+     "title": "四、  恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-08-01",
+     "title": "（一）  肺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-09",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-09-01",
+     "title": "（二）  乳腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-10",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-10-01",
+     "title": "（三）  食管癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-10-02",
+     "title": "（四）  胃癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-11",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-11-01",
+     "title": "（五）  结直肠癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-12",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-12-01",
+     "title": "（六）  肝癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-13",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-13-01",
+     "title": "（七）  宫颈癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-14",
+     "title": "2.  筛检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04",
+     "title": "第四节  疾病筛检结果的判读及处理原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-04-01",
+     "title": "一、  判读疾病筛检的结果",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-01-01",
+     "title": "（一）  血糖检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-01-02",
+     "title": "（二）  血脂检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-01-03",
+     "title": "（三）  肿瘤标志物检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02",
+     "title": "二、  异常筛检结果的处理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-02-01",
+     "title": "（一）  发现异常筛检结果",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02-02",
+     "title": "（二）  可能需要的进一步检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02-03",
+     "title": "（三）  可能需要的治疗方案",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02-04",
+     "title": "（四）  转诊、专家咨询和会诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02-05",
+     "title": "（五）  随访和复查",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-02-06",
+     "title": "（六）  健康教育",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章疾病转归与预后",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  转归及预后概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-01-01",
+     "title": "（一）  基本概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-01-02",
+     "title": "（二）  预后研究的意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  疾病自然史与临床病程",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02-01",
+     "title": "（一）  疾病自然史",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-02",
+     "title": "（二）  临床病程",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "三、  影响疾病预后的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03-01",
+     "title": "（一）  预后因素的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-02",
+     "title": "（二）  预后因素种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-03",
+     "title": "（三）  预后因素与危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  评估疾病预后常用的设计类型与指标",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  预后研究常用的设计类型及注意问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-01-01",
+     "title": "（一）  预后研究常用的设计类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-02",
+     "title": "（二）  疾病预后研究设计应该注意的问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  评估疾病预后常用的指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02-01",
+     "title": "（一）  结局事件发生率",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-02",
+     "title": "（二）  生存率及其相关指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  应用预后指标时应注意的问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  疾病预后研究的分析方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  生存分析的概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-01-01",
+     "title": "（一）  生存分析的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-01-02",
+     "title": "（二）  生存分析的基本概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "二、  常用的生存率计算方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02-01",
+     "title": "（一）  直接法",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-02-02",
+     "title": "（二）  寿命表法",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-03",
+     "title": "82.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-04",
+     "title": "0.036 4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-05",
+     "title": "0.963 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-06",
+     "title": "0.963 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-07",
+     "title": "79.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-08",
+     "title": "0.000 5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-09",
+     "title": "0.000 5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-10",
+     "title": "0.020 61～＜2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-11",
+     "title": "0.051 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-12",
+     "title": "0.948 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-13",
+     "title": "0.914 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-14",
+     "title": "74.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-15",
+     "title": "0.000 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-16",
+     "title": "0.001 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-17",
+     "title": "0.031 02～＜3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-18",
+     "title": "0.097 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-19",
+     "title": "0.902 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-20",
+     "title": "0.825 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-21",
+     "title": "65.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-22",
+     "title": "0.001 5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-23",
+     "title": "0.002 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-24",
+     "title": "0.042 53～＜4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-25",
+     "title": "62.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-26",
+     "title": "0.112 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-27",
+     "title": "0.888 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-28",
+     "title": "0.732 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-29",
+     "title": "55.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-30",
+     "title": "0.002 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-31",
+     "title": "0.004 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-32",
+     "title": "0.050 14～＜5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-33",
+     "title": "52.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-34",
+     "title": "0.171 4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-35",
+     "title": "0.828 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-36",
+     "title": "0.607 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-37",
+     "title": "43.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-38",
+     "title": "0.003 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-39",
+     "title": "0.008 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-40",
+     "title": "0.056 35～＜6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-41",
+     "title": "40.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-42",
+     "title": "0.148 1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-43",
+     "title": "0.851 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-44",
+     "title": "0.517 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-45",
+     "title": "34.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-46",
+     "title": "0.004 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-47",
+     "title": "0.012 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-48",
+     "title": "0.058 86～＜7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-49",
+     "title": "30.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-50",
+     "title": "0.131 1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-51",
+     "title": "0.868 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-52",
+     "title": "0.449 5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-53",
+     "title": "26.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-54",
+     "title": "0.004 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-55",
+     "title": "0.017 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-56",
+     "title": "0.060 07～＜8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-57",
+     "title": "0.181 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-58",
+     "title": "0.818 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-59",
+     "title": "0.367 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-60",
+     "title": "18.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-61",
+     "title": "0.010 1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-62",
+     "title": "0.027 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-63",
+     "title": "0.061 58～＜9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-64",
+     "title": "0.333 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-65",
+     "title": "0.666 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-66",
+     "title": "0.245 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-67",
+     "title": "10.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-68",
+     "title": "0.033 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-69",
+     "title": "0.061 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-70",
+     "title": "0.060 79～＜10",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-71",
+     "title": "8.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-72",
+     "title": "0.470 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-73",
+     "title": "0.529 4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-74",
+     "title": "0.129 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-75",
+     "title": "4.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-76",
+     "title": "0.104 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-77",
+     "title": "0.165 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-78",
+     "title": "0.052 9≥10",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-79",
+     "title": "2.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-80",
+     "title": "0.400 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-81",
+     "title": "0.600 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-82",
+     "title": "0.077 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-83",
+     "title": "1.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-84",
+     "title": "0.266 7",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-85",
+     "title": "0.432 5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-86",
+     "title": "0.051 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-87",
+     "title": "0.167",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-88",
+     "title": "0.833",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-89",
+     "title": "0.833",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-90",
+     "title": "0.088",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-91",
+     "title": "0.133",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-92",
+     "title": "0.867",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-93",
+     "title": "0.722",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-94",
+     "title": "0.106",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-95",
+     "title": "0.231",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-96",
+     "title": "0.769",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-97",
+     "title": "0.556",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-98",
+     "title": "0.117",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-99",
+     "title": "0.200",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-100",
+     "title": "0.800",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-101",
+     "title": "0.444",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-102",
+     "title": "0.117",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-103",
+     "title": "0.375",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-104",
+     "title": "0.625",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-105",
+     "title": "0.278",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-106",
+     "title": "0.106",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-107",
+     "title": "0.200",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-108",
+     "title": "0.800",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-109",
+     "title": "0.222",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-110",
+     "title": "0.098+",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-111",
+     "title": "0.000",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-112",
+     "title": "1.000",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-113",
+     "title": "0.222",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-114",
+     "title": "0.098",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-115",
+     "title": "0.500",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-116",
+     "title": "0.500",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-117",
+     "title": "0.056",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-118",
+     "title": "0.047",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-119",
+     "title": "三、  生存率的比较",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-120",
+     "title": "82.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-121",
+     "title": "1.858",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-122",
+     "title": "139.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-123",
+     "title": "2.545",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-124",
+     "title": "136.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-125",
+     "title": "4.455",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-126",
+     "title": "4.235",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-127",
+     "title": "62.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-128",
+     "title": "3.667",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-129",
+     "title": "7.333",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-130",
+     "title": "52.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-131",
+     "title": "4.286",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-132",
+     "title": "9.714",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-133",
+     "title": "40.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-134",
+     "title": "2.673",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-135",
+     "title": "7.327",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-136",
+     "title": "30.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-137",
+     "title": "2.041",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-138",
+     "title": "6.959",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-139",
+     "title": "1.678",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-140",
+     "title": "1.456",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-141",
+     "title": "8.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-142",
+     "title": "0.850",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-143",
+     "title": "81.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-144",
+     "title": "2.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-145",
+     "title": "0.122",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-146",
+     "title": "38.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-147",
+     "title": "1.878合计",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-148",
+     "title": "25.412",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-149",
+     "title": "72.588计算值：本例＞",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-150",
+     "title": "四、  预后因素的分析方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-150-01",
+     "title": "（一）  多元线性回归",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-151",
+     "title": "9.84",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-152",
+     "title": "3.10＜0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-153",
+     "title": "2.27＞0.05C3：经产次数",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-154",
+     "title": "0.71＞0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-155",
+     "title": "1.70",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-156",
+     "title": "1.83＞0.05C5：婴儿性别男=0，女=1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-157",
+     "title": "3.01＜0.05C6：孕周",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-158",
+     "title": "0.54",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-159",
+     "title": "0.45＞0.05C7：喂养类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-160",
+     "title": "5.32",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-161",
+     "title": "4.12＞0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-162",
+     "title": "1.80＞0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-163",
+     "title": "3.75＞0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-164",
+     "title": "9.12",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-165",
+     "title": "2.83＜0.05C2：婴儿性别男=0，女=1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-166",
+     "title": "2.94＜0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-167",
+     "title": "2.9年龄 / 岁",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-168",
+     "title": "3.2性别男=0，女=1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-169",
+     "title": "2.3肿瘤大小 /cm",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-170",
+     "title": "0.11",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-171",
+     "title": "3.4肿瘤分期",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-172",
+     "title": "0.21",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-173",
+     "title": "3.5肿瘤分化",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-174",
+     "title": "0.12",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-175",
+     "title": "4.1肿瘤部位",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-176",
+     "title": "0.10",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-177",
+     "title": "2.7吸烟不吸=0，吸=1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-178",
+     "title": "0.56",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-179",
+     "title": "3.8C0=15.2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-180",
+     "title": "0.030 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-181",
+     "title": "0.013 0",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-182",
+     "title": "1.03",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-183",
+     "title": "0.031 2",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-184",
+     "title": "0.025 1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-185",
+     "title": "1.03",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-186",
+     "title": "0.257 9",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-187",
+     "title": "0.054 4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-188",
+     "title": "1.29",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-189",
+     "title": "1.027 1",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-190",
+     "title": "0.154 3",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-191",
+     "title": "2.78",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-192",
+     "title": "0.189 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-193",
+     "title": "0.087 8",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-194",
+     "title": "1.21",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-195",
+     "title": "0.265 4",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-196",
+     "title": "0.046 6",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-197",
+     "title": "1.30",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章医院感染的监测与控制",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  医院感染概论",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "一、  医院感染的概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-01-01",
+     "title": "（一）  医院感染的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-01-02",
+     "title": "（二）  医院感染的判断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-01-03",
+     "title": "（三）  医院感染现状及危害性",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "二、  医院感染的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02-01",
+     "title": "（一）  按病原体的来源",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-02",
+     "title": "（二）  按病原体的种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-03",
+     "title": "（三）  按感染的部位",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-04",
+     "title": "（四）  按感染的途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-03",
+     "title": "三、  医院感染的流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03-01",
+     "title": "（一）  医院感染的人群特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-03-02",
+     "title": "（二）  医院感染的时间特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-03-03",
+     "title": "（三）  医院感染的地区特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-03-04",
+     "title": "（四）  医院感染的影响因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  医院感染的监测",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "一、  医院感染监测概论",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-01-01",
+     "title": "（一）  医院感染监测的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-01-02",
+     "title": "（二）  医院感染监测的目的与意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "二、  医院感染的监测方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02-01",
+     "title": "（一）  综合性监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-02-02",
+     "title": "（二）  目标性监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-03",
+     "title": "3.  手术部位感染监测",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-04",
+     "title": "三、  医院感染监测分析与反馈",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-04-01",
+     "title": "（一）  医院感染监测分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-04-02",
+     "title": "（二）  医院感染监测报告与反馈",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  医院感染的控制",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-03-01",
+     "title": "一、  医院感染的控制方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-01-01",
+     "title": "（一）  控制传染源",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-01-02",
+     "title": "（二）  切断传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-02",
+     "title": "3.  针对医源性传播",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-02-01",
+     "title": "（三）  保护易感人群",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-03",
+     "title": "二、  医院感染的控制措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-03-01",
+     "title": "（一）  手卫生与医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-03-02",
+     "title": "（二）  职业暴露与医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-03-03",
+     "title": "（三）  消毒灭菌与医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-04",
+     "title": "1.  医疗设备 / 危险物品与医院感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-05",
+     "title": "4.  选择合适的消毒方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-05-01",
+     "title": "（四）  系统疾病与医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-05-02",
+     "title": "（五）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-06",
+     "title": "三、  医院感染管理与培训",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-06-01",
+     "title": "（一）  医院感染的管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-06-02",
+     "title": "（二）  医院感染的培训",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  医院感染数据的采集及应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04-01",
+     "title": "一、  医院感染数据",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-01-01",
+     "title": "（一）  医院感染数据的采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-01-02",
+     "title": "（二）  医院感染数据的建立",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-02",
+     "title": "二、  医院感染数据的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-02-01",
+     "title": "（一）  工作流程管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-02-02",
+     "title": "（二）  流行病学监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-02-03",
+     "title": "（三）  医院感染预测",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-02-04",
+     "title": "（四）  风险评估控制",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章突发公共卫生事件",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  突发公共卫生事件概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "一、  突发公共卫生事件的概念与特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-01-01",
+     "title": "（一）  突发公共卫生事件的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-01-02",
+     "title": "（二）  突发公共卫生事件的特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-01-03",
+     "title": "（三）  突发公共卫生事件的主要危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "二、  突发公共卫生事件的分类与分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02-01",
+     "title": "（一）  突发公共卫生事件的分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-02-02",
+     "title": "（二）  突发公共卫生事件的分级",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  突发公共卫生事件的风险评估",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  突发公共卫生事件风险评估的概念与特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-01-01",
+     "title": "（一）  突发公共卫生事件风险评估的定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-01-02",
+     "title": "（二）  突发公共卫生事件风险评估的特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "1.  多源数据",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02-01",
+     "title": "（三）  突发公共卫生事件风险评估的作用与意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-03",
+     "title": "二、  突发公共卫生事件风险评估的方法与过程",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03-01",
+     "title": "（一）  突发公共卫生事件风险评估的方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-03-02",
+     "title": "（二）  突发公共卫生事件风险评估的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-03-03",
+     "title": "（三）  突发公共卫生事件风险评估的流程",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-04",
+     "title": "三、  突发公共卫生事件风险评估的实施",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-04-01",
+     "title": "（一）  突发公共卫生事件信息的发现和报告",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-05",
+     "title": "2.  信息来源",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-06",
+     "title": "4.  信息评估报告",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-06-01",
+     "title": "（二）  突发公共卫生事件的流行病学调查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-07",
+     "title": "1.  突发公共卫生事件流行病学调查的意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-08",
+     "title": "2.  突发公共卫生事件流行病学调查的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-08-01",
+     "title": "（三）  突发公共卫生事件阶段性趋势评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-09",
+     "title": "3.  收集证据",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-10",
+     "title": "4.  风险评估报告",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  突发公共卫生事件的医疗应急处置",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  应急处置原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  救援方案",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "三、  医疗处置",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03-01",
+     "title": "（一）  现场伤病员分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03-02",
+     "title": "（二）  现场伤病员转运",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03-03",
+     "title": "（三）  伤病员救治",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-04",
+     "title": "四、  善后处置",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  突发公共卫生事件的医疗应急保障",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-01",
+     "title": "一、  应急管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-02",
+     "title": "二、  医疗应急组织保障",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-02-01",
+     "title": "（一）  队员组成",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-02-02",
+     "title": "（二）  队伍装备",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-02-03",
+     "title": "（三）  队伍管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-02-04",
+     "title": "（四）  专家保障",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-03",
+     "title": "三、  医疗应急资源保障",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-03-01",
+     "title": "（一）  救援机构保障",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-03-02",
+     "title": "（二）  物资保障",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-04",
+     "title": "四、  医疗应急培训",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-04-01",
+     "title": "（一）  组织实施",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-04-02",
+     "title": "（二）  培训对象和主要内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-04-03",
+     "title": "（三）  应急演练",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-05",
+     "title": "五、  其他保障",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-05-01",
+     "title": "（一）  科普宣传",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-05-02",
+     "title": "（二）  交流与合作",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-05-03",
+     "title": "（三）  补助、表彰与追责",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章预防保健策略",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  卫生系统及中国卫生体制改革",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  卫生系统概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-01-01",
+     "title": "（一）  卫生系统",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "1.  卫生系统的定义",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "2.  卫生系统的目标",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "3.  卫生系统的功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04-01",
+     "title": "（二）  卫生组织机构",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-02",
+     "title": "（三）  中国卫生服务体系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05",
+     "title": "二、  中国卫生体制改革",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-05-01",
+     "title": "（一）  中国卫生体制改革历程",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05-02",
+     "title": "（二）  目前卫生体制改革工作的重点",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  医疗保险与医疗费用控制",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "一、  医疗保险概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-01-01",
+     "title": "（一）  医疗保险的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-01-02",
+     "title": "（二）  医疗保险的分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "1.  以保险覆盖范围分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03",
+     "title": "2.  以保险经营的性质分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-04",
+     "title": "3.  以保险内容的范围分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-05",
+     "title": "二、  医疗保险的主要模式",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-05-01",
+     "title": "（一）  国家医疗保险模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-02",
+     "title": "（二）  社会医疗保险模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-03",
+     "title": "（三）  商业医疗保险模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-04",
+     "title": "（四）  储蓄医疗保险模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-06",
+     "title": "三、  我国多层次医疗保障体系",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-06-01",
+     "title": "（一）  基本医疗保险体系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-06-02",
+     "title": "（二）  医疗救助制度",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-06-03",
+     "title": "（三）  补充医疗保险",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-06-04",
+     "title": "（四）  长期护理保险",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-07",
+     "title": "四、  医疗费用控制",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-07-01",
+     "title": "（一）  控制医疗服务供方的措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-07-02",
+     "title": "（二）  控制医疗服务需方的措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-07-03",
+     "title": "（三）  第三方（医疗保险管理方）的管理措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第三节  全球健康与健康中国",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "一、  全球健康概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-01-01",
+     "title": "（一）  全球健康定义",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-02",
+     "title": "（二）  全球健康特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02",
+     "title": "2.  全球健康特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02-01",
+     "title": "（三）  全球健康当前面临的挑战",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-03",
+     "title": "5.  全民健康覆盖任重道远",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-04",
+     "title": "二、  全球健康的内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-04-01",
+     "title": "（一）  全球健康发展",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-05",
+     "title": "1.  卫生发展",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-05-01",
+     "title": "（二）  全球健康安全",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-06",
+     "title": "1.  传染性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-07",
+     "title": "2.  人为因素导致健康安全问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-08",
+     "title": "3.  气候变化导致健康安全问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-08-01",
+     "title": "（三）  全球健康合作",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-09",
+     "title": "2.  安全领域合作",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-10",
+     "title": "三、  健康中国战略",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-10-01",
+     "title": "（一）  健康中国概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-10-02",
+     "title": "（二）  健康中国战略历史进程",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-11",
+     "title": "1.  总体战略",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-12",
+     "title": "2.  主要内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-13",
+     "title": "3.  保障与组织实施",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

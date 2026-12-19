@@ -1,0 +1,3453 @@
+{
+ "textbookId": "yk",
+ "course": "眼科学",
+ "title": "眼科学（第10版）",
+ "file": "眼科学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  眼科学范围及其重要性",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  眼科学发展简史",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  医学生学习眼科学的重要性",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  眼科学、视光学和视觉科学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章眼科学基础",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  眼的组织与解剖",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  眼球",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-01-01",
+     "title": "（一）  眼球壁",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-01-02",
+     "title": "（二）  眼球内容物",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  眼附属器",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  眼眶",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-02",
+     "title": "（二）  眼睑",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-03",
+     "title": "（三）  结膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-04",
+     "title": "（四）  泪器",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-05",
+     "title": "（五）  眼外肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "三、  视路",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03-01",
+     "title": "（一）  视神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-02",
+     "title": "（二）  视交叉",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-03",
+     "title": "（三）  视束",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-04",
+     "title": "（四）  外侧膝状体",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-05",
+     "title": "（五）  视放射",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-06",
+     "title": "（六）  视皮质",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "四、  眼部血管和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04-01",
+     "title": "（一）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-02",
+     "title": "（二）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05",
+     "title": "一、  泪膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-06",
+     "title": "二、  角膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-07",
+     "title": "三、  虹膜、睫状体",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-08",
+     "title": "四、  房水",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-09",
+     "title": "五、  脉络膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-10",
+     "title": "六、  晶状体",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-11",
+     "title": "七、  玻璃体",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-12",
+     "title": "八、  视网膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第三节  眼遗传学概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  临床遗传学",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  分子遗传学",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "三、  表观遗传学",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第四节  眼科用药概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "一、  眼局部的药动学",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "二、  常用眼药剂型及给药方式",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02-01",
+     "title": "（一）  滴眼液",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-02-02",
+     "title": "（二）  眼膏",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-02-03",
+     "title": "（三）  眼周注射",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-02-04",
+     "title": "（四）  眼内注射",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-02-05",
+     "title": "（五）  眼药新剂型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第五节  眼科流行病学",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-01",
+     "title": "一、  眼科流行病学概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-02",
+     "title": "二、  眼科流行病学常用研究方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-02-01",
+     "title": "（一）  描述性研究",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-02-02",
+     "title": "（二）  分析性研究",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-03",
+     "title": "三、  眼科流行病学研究的常用指标",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章眼科检查",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  病史采集及眼病主要症状",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  病史采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  眼病主要症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02-01",
+     "title": "（一）  视力障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-02-02",
+     "title": "（二）  感觉异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-02-03",
+     "title": "（三）  外观异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  眼科专科检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  视力",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-01-01",
+     "title": "（一）  视力表的设计及种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "2.  对数视力表",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02-01",
+     "title": "（二）  视力检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "2.  检查步骤",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03-01",
+     "title": "（三）  验光检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "二、  视野",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04-01",
+     "title": "（一）  正常视野范围",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04-02",
+     "title": "（二）  视野计的设计及检查方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05",
+     "title": "4.  常用的视野检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-06",
+     "title": "三、  色觉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-06-01",
+     "title": "（一）  假同色图（色盲本）检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-02",
+     "title": "（二）  色相排列检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-03",
+     "title": "（三）  色盲镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-07",
+     "title": "四、  暗适应与明适应",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-08",
+     "title": "五、  立体视觉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-09",
+     "title": "六、  对比敏感度",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-10",
+     "title": "七、  视觉电生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-10-01",
+     "title": "（一）  视网膜电图无长突细胞等",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-10-02",
+     "title": "（二）  视觉诱发电位",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-10-03",
+     "title": "（三）  眼电图",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-11",
+     "title": "八、  眼附属器检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-11-01",
+     "title": "（一）  眼睑",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-11-02",
+     "title": "（二）  结膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-11-03",
+     "title": "（三）  眼球位置及运动",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-11-04",
+     "title": "（四）  眼眶",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-12",
+     "title": "九、  瞳孔检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-13",
+     "title": "十、  斜视检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-13-01",
+     "title": "（一）  遮盖检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-13-02",
+     "title": "（二）  斜视角检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-13-03",
+     "title": "（三）  眼球运动功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-13-04",
+     "title": "（四）  与斜视检查相关的双眼视功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  眼科检查方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  裂隙灯显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "3.  裂隙灯显微镜检查眼前段组织（1）  角膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "二、  前房角镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03-01",
+     "title": "（一）  前房角及前房角镜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "1.  前房角",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-04-01",
+     "title": "（二）  前房角宽窄与开闭的临床描述",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05",
+     "title": "三、  眼压测量",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-05-01",
+     "title": "（一）  指测法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05-02",
+     "title": "（二）  眼压计测量法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-06",
+     "title": "四、  检眼镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-06-01",
+     "title": "（一）  直接检眼镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-07",
+     "title": "1.  彻照法",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-07-01",
+     "title": "（二）  双目间接检眼镜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-07-02",
+     "title": "（三）  前置镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08",
+     "title": "五、  眼科专科影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-08-01",
+     "title": "（一）  角膜地形图",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-02",
+     "title": "（二）  角膜内皮显微镜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-03",
+     "title": "（三）  角膜共聚焦显微镜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-04",
+     "title": "（四）  眼底彩照",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-05",
+     "title": "（五）  眼底血管造影",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-06",
+     "title": "（六）  眼底自发荧光成像",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-07",
+     "title": "（七）  光学相干断层扫描",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-08",
+     "title": "（八）  光学相干断层扫描血管造影",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-08-09",
+     "title": "（九）  眼超声检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-09",
+     "title": "六、  眼科相关其他影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-09-01",
+     "title": "（一）  计算机体层成像",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-09-02",
+     "title": "（二）  磁共振成像",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章眼睑疾病",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  眼睑炎症",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  睑腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  睑缘炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02-01",
+     "title": "（一）  非感染性睑缘炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-02",
+     "title": "（二）  感染性睑缘炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "三、  睑皮炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03-01",
+     "title": "（一）  病毒性睑皮炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-02",
+     "title": "（二）  接触性睑皮炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-04",
+     "title": "一、  睑内翻",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-05",
+     "title": "二、  睑外翻",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-06",
+     "title": "三、  眼睑闭合不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第三节  眼睑先天异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  上睑下垂",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  睑裂狭小综合征",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章泪器疾病",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  泪液分泌系统疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "一、  泪腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-01-01",
+     "title": "（一）  急性泪腺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-01-02",
+     "title": "（二）  慢性泪腺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "二、  泪腺脱垂",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "三、  泪液分泌异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03-01",
+     "title": "（一）  泪液分泌的测量方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-02",
+     "title": "（二）  泪液分泌过少",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-03",
+     "title": "（三）  泪液分泌过多",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  泪液排出系统疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  泪道阻塞、狭窄或功能异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "4.  泪小管狭窄或阻塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "二、  泪囊炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-03-01",
+     "title": "（一）  急性泪囊炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03-02",
+     "title": "（二）  慢性泪囊炎",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章结膜疾病",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  结膜炎的病因和分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  结膜炎的病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  结膜炎的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  细菌性结膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "1.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "2.  全身治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  病毒性结膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  腺病毒性角膜结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-01-01",
+     "title": "（一）  流行性角膜结膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-02",
+     "title": "（二）  咽结膜热",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  流行性出血性结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  衣原体性结膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "一、  沙眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-02",
+     "title": "二、  包涵体性结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05",
+     "title": "第五节  免疫性结膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-05-01",
+     "title": "一、  过敏性结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-02",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-03",
+     "title": "二、  泡性角膜结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-04",
+     "title": "三、  自身免疫性结膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-04-01",
+     "title": "（三）  瘢痕性类天疱疮",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-06",
+     "title": "第六节  其他结膜疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-06-01",
+     "title": "一、  结膜变性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-06-01-01",
+     "title": "（一）  睑裂斑",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-06-01-02",
+     "title": "（二）  翼状胬肉",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-06-01-03",
+     "title": "（三）  结膜结石",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-06-02",
+     "title": "二、  球结膜下出血",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章角膜疾病",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "一、  角膜的组织结构和生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "二、  角膜的病理生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-03",
+     "title": "三、  角膜炎的病理变化过程",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  角膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、  感染性角膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-01-01",
+     "title": "（一）  细菌性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-02",
+     "title": "（二）  真菌性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-03",
+     "title": "（三）  单纯疱疹病毒性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-04",
+     "title": "（四）  棘阿米巴角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "二、  非感染性角膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02-01",
+     "title": "（一）  角膜基质炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-02",
+     "title": "（二）  神经麻痹性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-03",
+     "title": "（三）  暴露性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-04",
+     "title": "（四）  丝状角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-05",
+     "title": "（五）  免疫性角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-06",
+     "title": "（六）  浅层点状角膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  角膜变性与角膜营养不良",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  角膜变性",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-01-01",
+     "title": "（一）  角膜老年环",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-02",
+     "title": "（二）  带状角膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-03",
+     "title": "（三）  边缘性角膜变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-04",
+     "title": "（四）  角膜脂质变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-05",
+     "title": "（五）  大泡性角膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "二、  角膜营养不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-02-01",
+     "title": "（一）  上皮基底膜营养不良",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-02-02",
+     "title": "（二）  颗粒状角膜基质营养不良",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第四节  角膜先天异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-04-01",
+     "title": "一、  圆锥角膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-02",
+     "title": "二、  大角膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-03",
+     "title": "三、  小角膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05",
+     "title": "第五节  干眼",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-05-01",
+     "title": "2.  泪液分泌量的检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-02",
+     "title": "4.  眼表上皮细胞染色",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-03",
+     "title": "5.  干眼影像学及其他辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-04",
+     "title": "2.  干眼的诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-05",
+     "title": "1.  眼表润滑和促进分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-06",
+     "title": "3.  物理治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06",
+     "title": "第六节  睑板腺功能障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-06-01",
+     "title": "2.  治疗方法",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章葡萄膜疾病",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  病因与分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、  葡萄膜炎的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  前葡萄膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  前葡萄膜炎的临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "二、  前葡萄膜炎的并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "三、  急性前葡萄膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-05",
+     "title": "1.  睫状肌麻痹剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-06",
+     "title": "四、  慢性前葡萄膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  中间葡萄膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  后葡萄膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节  几种常见的特殊葡萄膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05-01",
+     "title": "一、  强直性脊柱炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02",
+     "title": "二、  Vogt- 小柳原田病",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-03",
+     "title": "四、  交感性眼炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-04",
+     "title": "六、  急性视网膜坏死综合征",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章晶状体疾病",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  年龄相关性白内障",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "一、  先天性白内障",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "二、  代谢性白内障",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03-01",
+     "title": "（一）  糖尿病性白内障",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03-02",
+     "title": "（二）  半乳糖性白内障",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03-03",
+     "title": "（三）  手足搐搦性白内障",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04",
+     "title": "三、  并发性白内障",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-05",
+     "title": "四、  后发性白内障",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第三节  晶状体位置异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第四节  先天性晶状体异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "一、  晶状体形成异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "二、  晶状体形态异常",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章青光眼",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  青光眼的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  眼压与青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-03",
+     "title": "三、  青光眼视神经损害的机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04",
+     "title": "四、  青光眼的临床诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05",
+     "title": "五、  青光眼的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  原发性青光眼",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  原发性闭角型青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-01-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "3.  原发性闭角型青光眼的激发试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02-01",
+     "title": "（二）  急性闭角型青光眼",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02-02",
+     "title": "（三）  慢性闭角型青光眼",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "二、  原发性开角型青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "4.  眼底",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-05",
+     "title": "3.  视野缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-06",
+     "title": "三、  原发性青光眼的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-06-01",
+     "title": "（一）  常用降眼压药",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-06-02",
+     "title": "（二）  常用抗青光眼手术",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-07",
+     "title": "1.  解除瞳孔阻滞的手术",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-07-01",
+     "title": "（五）  视神经保护性治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  继发性青光眼",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  青光眼睫状体炎综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  糖皮质激素性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "三、  眼外伤所致的继发性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-04",
+     "title": "四、  晶状体源性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-05",
+     "title": "五、  虹膜睫状体炎继发性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-06",
+     "title": "六、  新生血管性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-07",
+     "title": "七、  睫状环阻塞性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-08",
+     "title": "八、  虹膜角膜内皮综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-09",
+     "title": "九、  色素性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  儿童青光眼",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  原发先天性青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "二、  青少年开角型青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "三、  伴其他先天异常的青光眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05",
+     "title": "第五节  高眼压症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章玻璃体疾病",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  玻璃体的组织结构与生理特点",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  年龄相关性玻璃体疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  玻璃体后脱离",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  飞蚊症",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "三、  玻璃体视网膜界面异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "四、  玻璃体变性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04-01",
+     "title": "（一）  星状玻璃体变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-04-02",
+     "title": "（二）  闪辉性玻璃体液化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-05",
+     "title": "一、  玻璃体积血",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-06",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-07",
+     "title": "二、  家族性渗出性玻璃体视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-08",
+     "title": "三、  玻璃体炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-09",
+     "title": "2.  感染性玻璃体炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-09-01",
+     "title": "（一）  非感染性玻璃体炎症",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-09-02",
+     "title": "（二）  感染性玻璃体炎症",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-10",
+     "title": "四、  玻璃体寄生虫",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-11",
+     "title": "2.  眼底检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章视网膜疾病",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  视网膜解剖结构特点和病变表现特征",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  视网膜解剖结构特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "4.  血 - 视网膜屏障",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "二、  视网膜病变表现特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03-01",
+     "title": "（一）  视网膜血管改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-02",
+     "title": "（二）  血 - 视网膜屏障破坏的表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-03",
+     "title": "（三）  视网膜色素改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-04",
+     "title": "（四）  视网膜增生性病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-05",
+     "title": "（五）  周边视网膜变性改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  视网膜血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  视网膜动脉阻塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-01-01",
+     "title": "（一）  视网膜中央动脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-02",
+     "title": "（二）  视网膜分支动脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-03",
+     "title": "（三）  睫状视网膜动脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-04",
+     "title": "（四）  视网膜毛细血管前微动脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-05",
+     "title": "（五）  视网膜中央动脉慢性供血不足（眼缺血综合征）",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  视网膜静脉阻塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02-01",
+     "title": "（一）  视网膜中央静脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-02",
+     "title": "（二）  视网膜分支静脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  视网膜静脉周围炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "五、  糖尿病视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-05",
+     "title": "六、  高血压性视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-06",
+     "title": "七、  早产儿视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  黄斑疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  中心性浆液性脉络膜视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "二、  脉络膜新生血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-03",
+     "title": "三、  年龄相关性黄斑变性",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-04",
+     "title": "四、  近视性黄斑变性",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-05",
+     "title": "五、  黄斑裂孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-06",
+     "title": "六、  黄斑视网膜前膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-07",
+     "title": "一、  孔源性视网膜脱离",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-08",
+     "title": "二、  牵拉性视网膜脱离",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-09",
+     "title": "三、  渗出性视网膜脱离",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第五节  遗传性视网膜病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-01",
+     "title": "一、  原发性视网膜色素变性",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章视路疾病",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  视神经疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "一、  视神经炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "3.  其他治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03",
+     "title": "二、  前部缺血性视神经病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-04",
+     "title": "1.  早期全身应用糖皮质激素，以缓解视",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-05",
+     "title": "2.  针对全身病治疗，尤其防控夜间低",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-06",
+     "title": "3.  改善微循环及营养神经药物，如樟柳",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-07",
+     "title": "三、  视盘水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-08",
+     "title": "四、  视神经萎缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-09",
+     "title": "五、  视盘发育异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  视交叉病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  视交叉以上的视路病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04-01",
+     "title": "一、  视束病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-02",
+     "title": "二、  外侧膝状体病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-03",
+     "title": "三、  视放射病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-04",
+     "title": "四、  枕叶病变",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章屈光不正与老视",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  眼球光学",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "一、  眼的屈光和屈光力",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "二、  模型眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03",
+     "title": "1.376房水",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-04",
+     "title": "1.336晶状体皮质",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-05",
+     "title": "1.386晶状体核",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-06",
+     "title": "1.406玻璃体",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-07",
+     "title": "1.336位置角膜前顶点角膜后顶点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-08",
+     "title": "0.5mm晶状体前顶点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-09",
+     "title": "3.6mm晶状体核前顶点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-10",
+     "title": "4.146mm晶状体核后顶点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-11",
+     "title": "6.565mm晶状体后顶点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-12",
+     "title": "7.2mm曲率半径角膜前表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-13",
+     "title": "7.7mm角膜后表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-14",
+     "title": "6.8mm晶状体前表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-15",
+     "title": "10.0mm晶状体核前表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-16",
+     "title": "7.911mm晶状体核后表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-17",
+     "title": "43.05D角膜前表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-18",
+     "title": "48.83D角膜后表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-19",
+     "title": "19.11D晶状体前表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-20",
+     "title": "5.00D晶状体核",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-21",
+     "title": "5.985D晶状体后表面",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-22",
+     "title": "8.33D眼球总屈光力",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-23",
+     "title": "58.64D焦距前焦距",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-24",
+     "title": "24.38mm眼轴",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-25",
+     "title": "24.40mm",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-26",
+     "title": "三、  眼的调节和聚散",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-26-01",
+     "title": "（一）  调节",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-26-02",
+     "title": "（二）  聚散",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-26-03",
+     "title": "（三）  调节、聚散与瞳孔反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  近视",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "2.  近视相关的环境因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-04",
+     "title": "2.  按屈光成分分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-05",
+     "title": "3.  按病程进展和病理特点分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-06",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-07",
+     "title": "四、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-08",
+     "title": "五、  近视防控国家战略",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-09",
+     "title": "六、  近视的管理与矫治",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-09-01",
+     "title": "（一）  近视的管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-09-02",
+     "title": "（二）  近视的矫治",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  远视",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02-01",
+     "title": "（一）  按成因分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-02-02",
+     "title": "（二）  按远视度数分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-02-03",
+     "title": "（三）  按调节状态分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "三、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03-01",
+     "title": "（一）  年龄与主诉",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03-02",
+     "title": "（二）  病史及家族史",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03-03",
+     "title": "（三）  检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-04",
+     "title": "四、  处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  散光",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-02",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-03",
+     "title": "三、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-04",
+     "title": "2.  检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-05",
+     "title": "四、  处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05",
+     "title": "第五节  屈光参差",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-05-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-02",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-03",
+     "title": "1.  单纯性屈光参差",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-04",
+     "title": "2.  复性屈光参差",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-05",
+     "title": "三、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-06",
+     "title": "四、  处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06",
+     "title": "第六节  老视",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-06-01",
+     "title": "一、  发生机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-03",
+     "title": "三、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-04",
+     "title": "1.  试验性近附加",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-05",
+     "title": "14.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-06",
+     "title": "3.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-07",
+     "title": "12.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-08",
+     "title": "2.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-09",
+     "title": "10.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-10",
+     "title": "1.75",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-11",
+     "title": "8.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-12",
+     "title": "1.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-13",
+     "title": "7.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-14",
+     "title": "0.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-15",
+     "title": "5.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-16",
+     "title": "0.25",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-17",
+     "title": "4.50",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-18",
+     "title": "0.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-19",
+     "title": "四、  老视的矫治",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-19-01",
+     "title": "（一）  框架眼镜矫正",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-06-19-02",
+     "title": "（二）  接触镜矫正",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-06-19-03",
+     "title": "（三）  手术矫治",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章斜视与弱视",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  基本概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "二、  眼外肌与眼球运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02-01",
+     "title": "（一）  拮抗肌、协同肌、配偶肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02-02",
+     "title": "（二）  眼球运动定律",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "三、  双眼视觉及斜视后的异常改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03-01",
+     "title": "（一）  双眼视觉",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "2.  产生双眼视觉的基本条件",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04-01",
+     "title": "（二）  斜视后的异常双眼视觉",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-02",
+     "title": "（三）  斜视后对异常双眼视觉的适应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-03",
+     "title": "（二）  调节性内斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05",
+     "title": "1.  屈光性调节性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-06",
+     "title": "2.  部分调节性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-06-01",
+     "title": "（三）  非调节性内斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-07",
+     "title": "1.  基本型内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-08",
+     "title": "2.  急性共同性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-09",
+     "title": "3.  周期性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-10",
+     "title": "4.  知觉性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-11",
+     "title": "5.  连续性内斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-11-01",
+     "title": "（四）  非共同性内斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第三节  外斜视",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-00-01",
+     "title": "（一）  间歇性外斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-00-02",
+     "title": "（二）  恒定性外斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "1.  先天性外斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "2.  知觉性外斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03",
+     "title": "3.  连续性外斜视",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-04",
+     "title": "4.  动眼神经麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第四节  垂直斜视",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-00-01",
+     "title": "（一）  上斜肌麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "1.  先天性上斜肌麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02",
+     "title": "2.  获得性上斜肌麻痹",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02-01",
+     "title": "（二）  双上转肌麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04",
+     "title": "第五节  特殊类型斜视",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-04-00-01",
+     "title": "（一）  垂直分离性斜视",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-00-02",
+     "title": "（二）  先天性脑神经异常支配疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-02",
+     "title": "二、  分类和原因",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-03",
+     "title": "三、  弱视的发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-04",
+     "title": "四、  弱视的诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-05",
+     "title": "五、  弱视的筛查与预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-06",
+     "title": "六、  弱视的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-07",
+     "title": "七、  弱视的随访",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05",
+     "title": "第七节  眼球震颤",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-05-01",
+     "title": "一、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02",
+     "title": "二、  先天性眼球震颤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-03",
+     "title": "三、  眼球震颤的治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章眼眶疾病",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  眼眶炎症",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  眼眶特异性炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "二、  眼眶特发性炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "三、  甲状腺眼病",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  眼眶血管畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03-01",
+     "title": "一、  眼眶静脉畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-02",
+     "title": "二、  眼眶海绵状静脉畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-03",
+     "title": "三、  眼眶动静脉畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  眼眶皮样囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-05",
+     "title": "第五节  眼眶结构异常",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-05-01",
+     "title": "一、  眼眶先天性异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05-01-01",
+     "title": "（一）  眶面裂",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-01-02",
+     "title": "（四）  脑膜脑膨出",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-02",
+     "title": "二、  眼眶发育性异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05-02-01",
+     "title": "（一）  先天性小眼球和无眼球",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-02-02",
+     "title": "（二）  眼眶骨纤维异常增殖症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-03",
+     "title": "三、  眼眶骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05-03-01",
+     "title": "（一）  眼眶爆裂性骨折",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-03-02",
+     "title": "（二）  复合性眼眶骨折",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章眼肿瘤",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  眼睑肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  眼睑良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-01-01",
+     "title": "（一）  眼睑鳞状细胞乳头状瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-01-02",
+     "title": "（二）  眼睑血管瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-01-03",
+     "title": "（三）  眼睑色素痣",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-01-04",
+     "title": "（四）  眼睑黄色瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  眼睑恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02-01",
+     "title": "（一）  眼睑基底细胞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-02",
+     "title": "（二）  眼睑皮脂腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-03",
+     "title": "（三）  眼睑鳞状细胞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  结膜肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  结膜良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-01-01",
+     "title": "（一）  结膜色素痣",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-01-02",
+     "title": "（二）  结膜乳头状瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-01-03",
+     "title": "（三）  结膜皮样瘤和皮样脂肪瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "二、  结膜恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-02-01",
+     "title": "（一）  结膜鳞状细胞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02-02",
+     "title": "（二）  结膜黑色素瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02-03",
+     "title": "（三）  结膜淋巴瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  泪器肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "一、  泪腺肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-01-01",
+     "title": "（一）  泪腺多形性腺瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-01-02",
+     "title": "（二）  泪腺腺样囊性癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-01-03",
+     "title": "（三）  泪腺多形性腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-01-04",
+     "title": "（四）  泪腺淋巴瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02",
+     "title": "二、  泪囊肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-02-01",
+     "title": "（一）  泪囊乳头状瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-02",
+     "title": "（二）  泪囊鳞状细胞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-03",
+     "title": "（三）  泪囊黑色素瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  眼内肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-04-01",
+     "title": "一、  视网膜母细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-02",
+     "title": "二、  葡萄膜黑色素瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-03",
+     "title": "5.  MRI",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-04",
+     "title": "三、  其他眼内肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-04-01",
+     "title": "（一）  睫状体上皮肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-04-02",
+     "title": "（二）  玻璃体视网膜淋巴瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-04-03",
+     "title": "（三）  视盘肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-04-04",
+     "title": "（四）  脉络膜血管瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-04-05",
+     "title": "（五）  脉络膜骨瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-04-06",
+     "title": "（六）  葡萄膜转移癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  眼眶肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05-01",
+     "title": "一、  眼眶血管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-02",
+     "title": "二、  眼眶神经鞘瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-03",
+     "title": "三、  眼眶脑膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-04",
+     "title": "四、  视神经胶质瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-05",
+     "title": "五、  眼眶横纹肌肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-06",
+     "title": "六、  眼眶淋巴瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十八章眼外伤",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  眼外伤的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "二、  眼外伤病史采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "三、  眼外伤的处理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04",
+     "title": "四、  眼外伤的预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-05",
+     "title": "一、  眼球钝挫伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-05-01",
+     "title": "（一）  角膜挫伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-02",
+     "title": "（二）  虹膜睫状体挫伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-03",
+     "title": "（三）  晶状体挫伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-04",
+     "title": "（四）  玻璃体积血",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-05",
+     "title": "（五）  脉络膜和视网膜挫伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-06",
+     "title": "（六）  眼球破裂",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-06",
+     "title": "二、  眼球穿通伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-07",
+     "title": "3.  巩膜穿通伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-08",
+     "title": "三、  眼异物伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-08-01",
+     "title": "（一）  眼球外异物",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-09",
+     "title": "3.  角膜异物",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-09-01",
+     "title": "（二）  眼内异物",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-10",
+     "title": "四、  眼附属器和视神经外伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-10-01",
+     "title": "（一）  眼睑外伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-10-02",
+     "title": "（二）  眼眶外伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-10-03",
+     "title": "（三）  视神经外伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-11",
+     "title": "一、  酸碱化学伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-12",
+     "title": "2.  后续治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-13",
+     "title": "二、  眼部热烧伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-14",
+     "title": "三、  辐射性眼损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-14-01",
+     "title": "（一）  可见光损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-14-02",
+     "title": "（二）  紫外线损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-14-03",
+     "title": "（三）  离子辐射性损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第四节  儿童眼外伤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十九章常见全身疾病的眼部表现",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  内科疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  动脉硬化与高血压",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-01-01",
+     "title": "（一）  动脉硬化性视网膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-01-02",
+     "title": "（二）  高血压性视网膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02-01",
+     "title": "（一）  糖尿病视网膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-02",
+     "title": "（二）  糖尿病性白内障",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-03",
+     "title": "（三）  屈光不正",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-04",
+     "title": "（四）  虹膜睫状体炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-05",
+     "title": "（六）  眼球运动神经麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-06",
+     "title": "（七）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "三、  肾脏疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04",
+     "title": "四、  血液病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04-01",
+     "title": "（一）  贫血",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-04-02",
+     "title": "（二）  白血病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-04-03",
+     "title": "（三）  真性红细胞增多症",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  外科疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  颅脑外伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-01-01",
+     "title": "（一）  硬脑膜外血肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-02",
+     "title": "（二）  硬脑膜下血肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-03",
+     "title": "（三）  颅底骨折",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-04",
+     "title": "（四）  颅骨骨折",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "二、  几种与外伤有关的视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-02-01",
+     "title": "（一）  远达性视网膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  儿科疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-01",
+     "title": "一、  流行性腮腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-02",
+     "title": "二、  急性细菌性痢疾",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-03",
+     "title": "三、  早产儿视网膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-03-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-03-02",
+     "title": "（二）  临床体征与分期",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-03-03",
+     "title": "（三）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-03-04",
+     "title": "（四）  筛查标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-03-05",
+     "title": "（五）  治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  神经科疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  脱髓鞘、锥体外系和脊髓退行性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-01-01",
+     "title": "（一）  多发性硬化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-02",
+     "title": "（二）  视神经脊髓炎谱系疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-03",
+     "title": "（三）  震颤麻痹",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02",
+     "title": "二、  脑血管疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02-01",
+     "title": "（一）  脑动脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-02",
+     "title": "（二）  颅内动脉瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-03",
+     "title": "（四）  静脉窦血栓",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-03",
+     "title": "三、  颅内炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-03-01",
+     "title": "（一）  脑炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-03-02",
+     "title": "（二）  脑膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-05",
+     "title": "第五节  妇产科疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-05-01",
+     "title": "一、  获得性免疫缺陷综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05-02",
+     "title": "二、  梅毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05-03",
+     "title": "三、  淋病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06",
+     "title": "第七节  全身免疫异常性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-06-01",
+     "title": "一、  系统性红斑狼疮",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06-02",
+     "title": "二、  重症肌无力",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06-03",
+     "title": "三、  肉芽肿性血管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06-04",
+     "title": "四、  结节病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07",
+     "title": "第八节  药源性眼病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-07-01",
+     "title": "一、  糖皮质激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-02",
+     "title": "二、  安定药",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-03",
+     "title": "三、  心血管系统药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-04",
+     "title": "四、  抗结核药",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-05",
+     "title": "五、  抗惊厥药",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-06",
+     "title": "六、  非类固醇抗雌激素药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-07",
+     "title": "七、  抗疟药",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-07-01",
+     "title": "（一）  氯喹",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-07-07-02",
+     "title": "（二）  奎宁",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十章防盲治盲",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  盲和视力损伤概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "一、  盲和视力损伤标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "0.31 级中度视力损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "0.3",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "0.12 级重度视力损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05",
+     "title": "0.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-06",
+     "title": "0.053 级盲",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-07",
+     "title": "0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-08",
+     "title": "0.024 级盲",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-09",
+     "title": "0.02光感5 级盲无光感",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-10",
+     "title": "二、  世界防盲治盲状况",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-11",
+     "title": "三、  我国防盲治盲工作的历史和现状",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-11-01",
+     "title": "（一）  历史",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-11-02",
+     "title": "（二）  现状",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12",
+     "title": "四、  几种主要致盲眼病的防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-12-01",
+     "title": "（一）  白内障",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-02",
+     "title": "（二）  青光眼",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-03",
+     "title": "（三）  角膜病",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-04",
+     "title": "（四）  年龄相关性黄斑变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-05",
+     "title": "（五）  儿童盲",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-06",
+     "title": "（六）  屈光不正和低视力",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-12-07",
+     "title": "（七）  糖尿病视网膜病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  盲和低视力的康复",
+     "level": 2
+    }
+   ]
+  }
+ ]
+}

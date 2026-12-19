@@ -1,0 +1,5138 @@
+{
+ "textbookId": "bl",
+ "course": "病理学",
+ "title": "病理学（第10版）",
+ "file": "病理学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "绪论",
+   "sections": [
+    {
+     "anchor": "ch01-00-01",
+     "title": "一、  病理学的内容和任务",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "二、  病理学在医学中的地位",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "三、  病理学的研究对象和方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03-01",
+     "title": "（一）  人体病理学的研究对象和方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-03-02",
+     "title": "（二）  实验病理学的研究对象和方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04",
+     "title": "四、  病理学的发展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-05",
+     "title": "五、  中国病理学史",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第一章细胞和组织的适应与损伤",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  适应",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  萎缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-01-01",
+     "title": "（一）  萎缩的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-01-02",
+     "title": "（二）  萎缩的病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  肥大",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  肥大的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "1.  生理性肥大",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "2.  病理性肥大",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04-01",
+     "title": "（二）  肥大的病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05",
+     "title": "三、  增生",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-05-01",
+     "title": "（一）  增生的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06",
+     "title": "1.  生理性增生",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-07",
+     "title": "2.  病理性增生",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-07-01",
+     "title": "（二）  增生的病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-07-02",
+     "title": "（三）  增生与肥大的关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-08",
+     "title": "四、  化生",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-08-01",
+     "title": "（一）  化生的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-09",
+     "title": "1.  上皮组织的化生",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-09-01",
+     "title": "（二）  化生的意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10",
+     "title": "五、  细胞老化",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-10-01",
+     "title": "（一）  细胞老化的特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-10-02",
+     "title": "（二）  细胞老化的形态学",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  细胞和组织损伤的原因和机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  细胞和组织损伤的原因",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-01-01",
+     "title": "（一）  缺氧",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-02",
+     "title": "（二）  生物性因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-03",
+     "title": "（三）  物理性因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-04",
+     "title": "（四）  化学性因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-05",
+     "title": "（五）  营养失衡",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-06",
+     "title": "（六）  神经内分泌因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-07",
+     "title": "（七）  免疫因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-08",
+     "title": "（八）  遗传性缺陷",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-09",
+     "title": "（九）  社会心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  细胞和组织损伤的机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02-01",
+     "title": "（一）  细胞膜的损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-02",
+     "title": "（二）  线粒体的损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-03",
+     "title": "（三）  活性氧类物质的损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-04",
+     "title": "（四）  胞质内游离钙的损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-05",
+     "title": "（五）  缺血缺氧的损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-06",
+     "title": "（六）  化学性损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-07",
+     "title": "（七）  遗传变异",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  细胞可逆性损伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "一、  细胞水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "二、  脂肪变",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-03",
+     "title": "三、  玻璃样变",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-04",
+     "title": "四、  淀粉样变",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-05",
+     "title": "五、  黏液样变",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-06",
+     "title": "六、  病理性色素沉着",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-07",
+     "title": "七、  病理性钙化",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-08",
+     "title": "一、  坏死",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-08-01",
+     "title": "（一）  坏死的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-08-02",
+     "title": "（二）  坏死的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-09",
+     "title": "3.  纤维蛋白样坏死",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-09-01",
+     "title": "（三）  坏死的结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-10",
+     "title": "3.  机化与包裹",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-10-01",
+     "title": "（四）  坏死的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-11",
+     "title": "二、  凋亡",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-12",
+     "title": "三、  坏死性凋亡",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-13",
+     "title": "四、  细胞焦亡",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-14",
+     "title": "五、  铁死亡",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-15",
+     "title": "六、  自噬",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第二章损伤的修复",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  再生",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  细胞周期和不同类型细胞的再生潜能",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  干细胞及其在再生中的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02-01",
+     "title": "（一）  胚胎干细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-02-02",
+     "title": "（二）  成体干细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-02-03",
+     "title": "（三）  干细胞在组织修复与细胞再生中的作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "2.  肝脏",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04",
+     "title": "三、  组织再生的机制和过程",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04-01",
+     "title": "（一）  上皮组织的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-02",
+     "title": "（二）  纤维组织的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-03",
+     "title": "（三）  软骨组织和骨组织的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-04",
+     "title": "（四）  血管的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-05",
+     "title": "（五）  肌组织的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-06",
+     "title": "（六）  神经组织的再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05",
+     "title": "四、  细胞再生的影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-05-01",
+     "title": "（一）  细胞外基质",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05-02",
+     "title": "（二）  生长因子",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-06",
+     "title": "3.  表皮生长因子",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-07",
+     "title": "4.  转化生长因子",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-07-01",
+     "title": "（三）  抑素与接触抑制",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  纤维性修复",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  肉芽组织的形态及作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-01-01",
+     "title": "（一）  肉芽组织的成分及形态",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-02",
+     "title": "（二）  肉芽组织的作用及结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  瘢痕组织的形态及作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "三、  肉芽组织和瘢痕组织的形成过程及机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03-01",
+     "title": "（一）  血管生成的过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-02",
+     "title": "（二）  纤维化",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-03",
+     "title": "（三）  组织重构",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  创伤愈合",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  皮肤创伤愈合",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-01-01",
+     "title": "（一）  皮肤创伤愈合的基本过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-01-02",
+     "title": "（二）  皮肤创伤愈合的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "二、  骨折愈合",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "三、  影响创伤愈合的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03-01",
+     "title": "（一）  影响再生修复的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "1.  全身因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-05",
+     "title": "2.  局部因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-05-01",
+     "title": "（二）  影响骨折愈合的因素",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第三章局部血液循环障碍",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  充血和淤血",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  充血",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-01-01",
+     "title": "（一）  常见类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-02",
+     "title": "（二）  病理变化和后果",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  淤血",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02-01",
+     "title": "（一）  原因",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-02",
+     "title": "（二）  病理变化和后果",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-03",
+     "title": "（三）  重要器官的淤血",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  出血",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  出血的病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-01-01",
+     "title": "（一）  破裂性出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-01-02",
+     "title": "（二）  漏出性出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "2.  血小板减少或功能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "3.  凝血因子缺乏",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-04",
+     "title": "二、  出血的病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05",
+     "title": "三、  出血的后果",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第三节  血栓形成",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-01",
+     "title": "一、  血栓形成的条件和机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-01-01",
+     "title": "（一）  心血管内皮细胞损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02",
+     "title": "1.  内皮细胞的抗凝作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-02-01",
+     "title": "（二）  血流状态异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02-02",
+     "title": "（三）  血液凝固性增加",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03",
+     "title": "二、  血栓形成的过程及血栓的形态",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-03-01",
+     "title": "（一）  形成过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03-02",
+     "title": "（二）  类型和形态",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-04",
+     "title": "3.  红色血栓",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05",
+     "title": "三、  血栓的结局",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05-01",
+     "title": "（一）  软化、溶解和吸收",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-05-02",
+     "title": "（二）  机化和再通",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-05-03",
+     "title": "（三）  钙化",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-06",
+     "title": "四、  血栓形成对机体的影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-06-01",
+     "title": "（一）  阻塞血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-06-02",
+     "title": "（二）  栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-06-03",
+     "title": "（三）  心瓣膜变形",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-06-04",
+     "title": "（四）  广泛性出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第四节  栓塞",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-04-01",
+     "title": "一、  栓子的运行途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-02",
+     "title": "4.  交叉性栓塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-03",
+     "title": "二、  栓塞的类型和对机体的影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-03-01",
+     "title": "（一）  血栓栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-04",
+     "title": "1.  肺动脉栓塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-04-01",
+     "title": "（二）  脂肪栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-04-02",
+     "title": "（三）  气体栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-04-03",
+     "title": "（四）  羊水栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-04-04",
+     "title": "（五）  其他栓塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05",
+     "title": "第五节  梗死",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-05-01",
+     "title": "一、  梗死形成的原因和影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-01-01",
+     "title": "（一）  梗死形成的原因",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-01-02",
+     "title": "（二）  梗死形成的影响因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02",
+     "title": "二、  梗死的形态特征及类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-02-01",
+     "title": "（一）  梗死的形态特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-03",
+     "title": "3.  梗死灶的颜色",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-03-01",
+     "title": "（二）  梗死的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04",
+     "title": "2.  出血性梗死",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-05",
+     "title": "三、  梗死对机体的影响和结局",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-05-01",
+     "title": "（一）  梗死对机体的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-05-02",
+     "title": "（二）  梗死的结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06",
+     "title": "第六节  水肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-06-01",
+     "title": "一、  水肿的发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-06-01-01",
+     "title": "（一）  静脉流体静压增高",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-01-02",
+     "title": "（二）  血浆胶体渗透压降低",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-01-03",
+     "title": "（三）  淋巴回流障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-02",
+     "title": "二、  水肿的病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-06-02-01",
+     "title": "（一）  皮下水肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-02-02",
+     "title": "（二）  肺水肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-02-03",
+     "title": "（三）  脑水肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06-03",
+     "title": "三、  水肿对机体的影响",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第四章炎症",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  炎症概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "一、  炎症的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "二、  炎症的原因",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "三、  炎症的基本病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-04",
+     "title": "四、  炎症的局部表现、全身反应及意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-04-01",
+     "title": "（一）  炎症的局部表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-04-02",
+     "title": "（二）  炎症的全身反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-04-03",
+     "title": "（三）  炎症的意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-05",
+     "title": "五、  炎症的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  急性炎症",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  急性炎症过程中的血管反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-01-01",
+     "title": "（一）  血流动力学改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-02",
+     "title": "（二）  血管通透性增加",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "二、  急性炎症过程中的白细胞反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02-01",
+     "title": "（一）  白细胞渗出",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "3.  白细胞游出",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-03-01",
+     "title": "（二）  白细胞激活",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03-02",
+     "title": "（三）  白细胞介导的组织损伤作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03-03",
+     "title": "（四）  白细胞功能缺陷",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-04",
+     "title": "三、  炎症介质在炎症过程中的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-04-01",
+     "title": "（一）  细胞释放的炎症介质",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-04-02",
+     "title": "（二）  血浆中的炎症介质",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05",
+     "title": "四、  急性炎症的病理学类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05-01",
+     "title": "（一）  浆液性炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-02",
+     "title": "（二）  纤维蛋白性炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-03",
+     "title": "（三）  化脓性炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-04",
+     "title": "（四）  出血性炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-06",
+     "title": "五、  急性炎症的结局",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-06-01",
+     "title": "（一）  痊愈",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-06-02",
+     "title": "（二）  迁延为慢性炎症",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-06-03",
+     "title": "（三）  蔓延扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  慢性炎症",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "一、  一般慢性炎症的病理变化特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-01-01",
+     "title": "（一）  一般慢性炎症的特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-01-02",
+     "title": "（二）  主要的慢性炎症细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "二、  肉芽肿性炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02-01",
+     "title": "（一）  肉芽肿性炎的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-02",
+     "title": "（二）  肉芽肿性炎的常见类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03",
+     "title": "1.  感染性肉芽肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-03-01",
+     "title": "（三）  肉芽肿的形成条件",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03-02",
+     "title": "（四）  肉芽肿的组成成分和形态特点",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第五章免疫性疾病",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  自身免疫病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  自身免疫病的发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-01-01",
+     "title": "（一）  免疫耐受的丧失",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-02",
+     "title": "（二）  自身抗原的改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-03",
+     "title": "（三）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-04",
+     "title": "（四）  性别和年龄因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  自身免疫病的类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02-01",
+     "title": "（一）  系统性红斑狼疮",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-02",
+     "title": "（二）  类风湿关节炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "2.  病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-03-01",
+     "title": "（三）  干燥综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-02",
+     "title": "（四）  特发性炎性肌病",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-03",
+     "title": "（五）  系统性硬化",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  免疫缺陷病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、  原发性免疫缺陷病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "二、  继发性免疫缺陷病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-02-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-02-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  器官和骨髓移植排斥反应",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  移植排斥反应机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-01-01",
+     "title": "（一）  单向移植排斥理论",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-02",
+     "title": "（二）  双向移植排斥理论",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  实体器官移植排斥反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02-01",
+     "title": "（一）  超急性排斥反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02-02",
+     "title": "（二）  急性排斥反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02-03",
+     "title": "（三）  慢性排斥反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03",
+     "title": "三、  骨髓移植排斥反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-03-01",
+     "title": "（一）  移植物抗宿主病",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03-02",
+     "title": "（二）  移植排斥反应",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第六章肿瘤",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  肿瘤的概念",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  肿瘤的形态和结构",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、  肿瘤的大体形态",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "3.  形状",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-03",
+     "title": "二、  肿瘤的组织学形态和结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  肿瘤的命名与分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  命名",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-01-01",
+     "title": "（一）  肿瘤命名的一般原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "2.  恶性肿瘤命名",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-02-01",
+     "title": "（二）  肿瘤命名的特殊情况",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-03",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第四节  肿瘤的生长和扩散",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-04-01",
+     "title": "一、  肿瘤的生长",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-01-01",
+     "title": "（一）  肿瘤的生长方式",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-02",
+     "title": "2.  外生性生长",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-02-01",
+     "title": "（二）  肿瘤的生长速度",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-02-02",
+     "title": "（三）  肿瘤的演进和异质性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-03",
+     "title": "二、  肿瘤的扩散",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-03-01",
+     "title": "（一）  局部侵袭和直接蔓延",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-03-02",
+     "title": "（二）  转移",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05",
+     "title": "第五节  肿瘤的分级和分期",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-06",
+     "title": "第六节  肿瘤对机体的影响",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-07",
+     "title": "第七节  良性肿瘤与恶性肿瘤的区别",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-08",
+     "title": "第八节  常见肿瘤举例",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-08-01",
+     "title": "一、  上皮组织肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-08-01-01",
+     "title": "（一）  上皮组织良性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-08-01-02",
+     "title": "（二）  上皮组织恶性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-08-02",
+     "title": "二、  间叶组织肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-08-02-01",
+     "title": "（一）  间叶组织良性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-08-02-02",
+     "title": "（二）  间叶组织恶性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-08-03",
+     "title": "三、  神经外胚叶肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-09",
+     "title": "第九节  癌前病变和原位癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-09-01",
+     "title": "一、  癌前病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-09-02",
+     "title": "二、  异型增生和原位癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-10",
+     "title": "第十节  肿瘤的分子基础",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-10-01",
+     "title": "一、  细胞生长与增殖的调控",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-10-01-01",
+     "title": "（一）  细胞生长与增殖的信号转导过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-01-02",
+     "title": "（二）  细胞周期的调控",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02",
+     "title": "二、  肿瘤发生和演进的分子机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-10-02-01",
+     "title": "（一）  癌基因活化",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-02",
+     "title": "（二）  肿瘤抑制基因功能丧失",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-03",
+     "title": "（三）  代谢重编程",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-04",
+     "title": "（四）  凋亡抵抗",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-05",
+     "title": "（五）  无限增殖能力与细胞永生化",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-06",
+     "title": "（六）  持续的血管生成",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-07",
+     "title": "（七）  获得侵袭和转移能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-08",
+     "title": "（八）  逃避机体免疫系统的监视",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-09",
+     "title": "（九）  基因组不稳定性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-10",
+     "title": "（十）  肿瘤微环境",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-11",
+     "title": "（十一）  表观遗传调控与肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-12",
+     "title": "（十二）  肿瘤细胞表型可塑性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-13",
+     "title": "（十三）  机体微生物组与肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-14",
+     "title": "（十四）  细胞衰老",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-10-02-15",
+     "title": "（十五）  肿瘤发生的多步骤过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-11",
+     "title": "第十一节  环境致瘤因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-11-01",
+     "title": "一、  化学致瘤因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-11-01-01",
+     "title": "（一）  间接化学致癌物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-11-01-02",
+     "title": "（二）  直接化学致癌物",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-11-02",
+     "title": "二、  物理致瘤因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-11-03",
+     "title": "三、  生物致瘤因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-11-03-01",
+     "title": "（三）  细菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-11-03-02",
+     "title": "（四）  寄生虫",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-12",
+     "title": "第十二节  肿瘤与遗传",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第七章环境和营养性疾病",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  环境污染和职业暴露",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  空气污染",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-01-01",
+     "title": "（一）  室外空气污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-02",
+     "title": "（二）  室内空气污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "2.  甲醛",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "二、  职业及环境暴露性污染",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03-01",
+     "title": "（一）  有机溶剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03-02",
+     "title": "（二）  塑料、橡胶及高分子聚合物",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03-03",
+     "title": "（三）  金属元素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03-04",
+     "title": "（四）  非金属元素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03-05",
+     "title": "（五）  农药及灭鼠药污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  个人暴露—成瘾及药物毒性相关疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  吸烟",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-01-01",
+     "title": "（一）  吸烟与心血管疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-01-02",
+     "title": "（二）  吸烟与肺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-01-03",
+     "title": "（三）  吸烟与其他疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、  酒精中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02-01",
+     "title": "（一）  酒精中毒的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-02-02",
+     "title": "（二）  乙醇对器官和组织的作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "3.  心血管系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "4.  其他系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-05",
+     "title": "三、  医源性药物损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-05-01",
+     "title": "（一）  激素替代疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-05-02",
+     "title": "（二）  口服避孕药",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-06",
+     "title": "四、  药物滥用",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-06-01",
+     "title": "（一）  阿片类物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-06-02",
+     "title": "（二）  可卡因",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-06-03",
+     "title": "（三）  苯丙胺类",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-06-04",
+     "title": "（四）  致幻剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  营养性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "一、  肥胖",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-01-01",
+     "title": "（一）  肥胖的病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-01-02",
+     "title": "（二）  肥胖的危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-01-03",
+     "title": "（三）  肥胖的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "二、  营养不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02-01",
+     "title": "（二）  维生素缺乏症",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第八章遗传性疾病和儿童疾病",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  遗传性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  与遗传性疾病相关的基因异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-01-01",
+     "title": "（一）  蛋白质编码基因突变",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "二、  遗传性疾病的类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02-01",
+     "title": "（二）  多基因遗传病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02-02",
+     "title": "（三）  染色体病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02-03",
+     "title": "（四）  其他遗传性疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "三、  遗传性疾病举例",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03-01",
+     "title": "（一）  单基因遗传病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03-02",
+     "title": "（二）  染色体病",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  儿童疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  出生缺陷",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-01-01",
+     "title": "（一）  出生缺陷的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-01-02",
+     "title": "（二）  出生缺陷的分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "二、  坏死性小肠结肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-03",
+     "title": "三、  儿童肿瘤和肿瘤样病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-03-01",
+     "title": "（一）  良性肿瘤和肿瘤样病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-03-02",
+     "title": "（二）  恶性肿瘤",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第九章心血管系统疾病",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  动脉粥样硬化",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-01-01",
+     "title": "（一）  危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-01-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02-01",
+     "title": "（一）  基本病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-02",
+     "title": "（二）  主要动脉的病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  高血压病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-01-01",
+     "title": "（一）  危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-01-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  类型和病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02-01",
+     "title": "（一）  良性高血压",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "2.  动脉病变期",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "3.  内脏病变期",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04-01",
+     "title": "（二）  恶性高血压",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  动脉瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  风湿病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "二、  基本病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "三、  风湿病的各器官病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03-01",
+     "title": "（一）  风湿性心脏病",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-02",
+     "title": "（二）  风湿性关节炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-03",
+     "title": "（三）  皮肤病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-04",
+     "title": "（四）  风湿性动脉炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-05",
+     "title": "（五）  风湿性脑病",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05",
+     "title": "第五节  感染性心内膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-05-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-02",
+     "title": "二、  病理变化及临床病理联系",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-02-01",
+     "title": "（一）  急性感染性心内膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-02-02",
+     "title": "（二）  亚急性感染性心内膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-03",
+     "title": "2.  血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06",
+     "title": "第六节  心瓣膜病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-06-01",
+     "title": "一、  二尖瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-02",
+     "title": "二、  二尖瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-03",
+     "title": "三、  主动脉瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-04",
+     "title": "四、  主动脉瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-07",
+     "title": "第七节  心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-07-01",
+     "title": "一、  扩张型心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-07-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-02",
+     "title": "二、  肥厚型心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-07-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-02-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-03",
+     "title": "三、  限制型心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-07-03-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-03-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-04",
+     "title": "四、  致心律失常性右室心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-07-04-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-04-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-07-05",
+     "title": "五、  特异性心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-08",
+     "title": "第八节  心肌炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-08-01",
+     "title": "一、  病毒性心肌炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-08-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-08-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-08-02",
+     "title": "二、  细菌性心肌炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-08-03",
+     "title": "三、  孤立性心肌炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-08-04",
+     "title": "四、  免疫反应性心肌炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-09",
+     "title": "第九节  心包炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-09-01",
+     "title": "一、  急性心包炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-09-01-01",
+     "title": "（一）  浆液性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-09-01-02",
+     "title": "（二）  纤维蛋白性及浆液纤维蛋白性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-09-01-03",
+     "title": "（三）  化脓性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-09-01-04",
+     "title": "（四）  出血性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-09-02",
+     "title": "二、  慢性心包炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-09-02-01",
+     "title": "（一）  非特殊型慢性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-09-02-02",
+     "title": "（二）  特殊型慢性心包炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-10",
+     "title": "第十节  先天性心脏病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-10-01",
+     "title": "一、  房间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-10-02",
+     "title": "二、  室间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-10-03",
+     "title": "三、  法洛四联症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-10-04",
+     "title": "四、  动脉导管未闭",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-10-05",
+     "title": "五、  主动脉缩窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-10-06",
+     "title": "六、  大动脉转位",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-11",
+     "title": "第十一节  心脏肿瘤与肿瘤心脏病学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十章呼吸系统疾病",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  呼吸道和肺的炎症性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  鼻炎、鼻窦炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-01-01",
+     "title": "（一）  鼻炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "2.  慢性鼻炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02-01",
+     "title": "（二）  鼻窦炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "二、  咽炎、喉炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03-01",
+     "title": "（一）  咽炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-03-02",
+     "title": "（二）  喉炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-04",
+     "title": "三、  急性气管支气管炎和细支气管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04-01",
+     "title": "（一）  急性气管支气管炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-04-02",
+     "title": "（二）  急性细支气管炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-05",
+     "title": "四、  肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-05-01",
+     "title": "（一）  细菌性肺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-05-02",
+     "title": "（二）  病毒性肺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-05-03",
+     "title": "（三）  严重急性呼吸综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-06",
+     "title": "1.  肺部病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-06-01",
+     "title": "（四）  支原体肺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  慢性阻塞性肺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  慢性支气管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-01-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  肺气肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-02",
+     "title": "（二）  类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "3.  其他类型肺气肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-03-01",
+     "title": "（三）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-03-02",
+     "title": "（四）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  支气管哮喘",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-00-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-00-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-00-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04",
+     "title": "第四节  支气管扩张症",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-04-00-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-00-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-00-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05",
+     "title": "第五节  肺尘埃沉着病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-05-01",
+     "title": "一、  肺硅沉着病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-02",
+     "title": "2.  肺组织的弥漫性纤维化病变肺组织内除",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-02-01",
+     "title": "（三）  分期和病变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-02-02",
+     "title": "（四）  并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-03",
+     "title": "二、  肺石棉沉着病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-03-01",
+     "title": "（一）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-03-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-05-03-03",
+     "title": "（三）  并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-06",
+     "title": "第六节  慢性肺源性心脏病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-06-00-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-06-00-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-06-00-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-07",
+     "title": "第七节  呼吸窘迫综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-07-01",
+     "title": "一、  成人呼吸窘迫综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-07-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-07-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-07-02",
+     "title": "二、  新生儿呼吸窘迫综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-07-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-07-02-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08",
+     "title": "第八节  呼吸系统常见肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-08-01",
+     "title": "一、  鼻咽癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-08-01-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-01-03",
+     "title": "（三）  组织学类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-01-04",
+     "title": "（四）  扩散途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-01-05",
+     "title": "（五）  结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-02",
+     "title": "二、  喉癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-08-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-02-02",
+     "title": "（二）  扩散途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-03",
+     "title": "三、  肺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-08-03-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-03-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-03-03",
+     "title": "（三）  扩散途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-03-04",
+     "title": "（四）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-08-03-05",
+     "title": "（五）  非小细胞肺癌的基因改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-09",
+     "title": "第九节  胸膜疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-09-01",
+     "title": "一、  胸膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-09-02",
+     "title": "二、  胸膜间皮瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-09-02-01",
+     "title": "（一）  良性及浸润前间皮肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-09-02-02",
+     "title": "（二）  间皮瘤",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十一章消化系统疾病",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  食管的炎症、狭窄与扩张",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  食管的炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-01-01",
+     "title": "（一）  反流性食管炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  食管狭窄、扩张与贲门弛缓不能",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02-01",
+     "title": "（一）  食管狭窄",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-02",
+     "title": "（二）  食管扩张",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-03",
+     "title": "（三）  贲门弛缓不能",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  胃炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  急性胃炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  慢性胃炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-02",
+     "title": "（二）  类型及病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  特殊类型胃炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  消化性溃疡病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-00-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-00-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-00-03",
+     "title": "（三）  结局及并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "2.  并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-01-01",
+     "title": "（四）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第四节  阑尾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-00-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-00-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-04-00-03",
+     "title": "（三）  结局及并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-05",
+     "title": "第五节  非特异性肠炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-05-01",
+     "title": "一、  炎症性肠病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05-01-01",
+     "title": "（一）  克罗恩病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-05-01-02",
+     "title": "（二）  溃疡性结肠炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-05-02",
+     "title": "二、  急性出血性坏死性肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05-03",
+     "title": "三、  菌群失调性肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06",
+     "title": "第六节  病毒性肝炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-06-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06-02",
+     "title": "二、  基本病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06-02-01",
+     "title": "（一）  肝细胞变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-02-02",
+     "title": "（二）  肝细胞坏死与凋亡",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-02-03",
+     "title": "（三）  炎症细胞浸润",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-02-04",
+     "title": "（四）  再生",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-02-05",
+     "title": "（五）  纤维化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03",
+     "title": "三、  各型病毒性肝炎的病变特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06-03-01",
+     "title": "（一）  甲型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03-02",
+     "title": "（二）  乙型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03-03",
+     "title": "（三）  丙型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03-04",
+     "title": "（四）  丁型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03-05",
+     "title": "（五）  戊型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-03-06",
+     "title": "（六）  庚型肝炎病理改变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-04",
+     "title": "四、  临床病理类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06-04-01",
+     "title": "（一）  普通型病毒性肝炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-04-02",
+     "title": "（二）  重型病毒性肝炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-06-05",
+     "title": "五、  携带者状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-06-06",
+     "title": "六、  其他病毒引起的肝炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-07",
+     "title": "第七节  酒精性肝病和非酒精性脂肪性肝病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-07-01",
+     "title": "一、  酒精性肝病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-07-01-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-07-01-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-07-02",
+     "title": "二、  非酒精性脂肪性肝病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-07-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-07-02-02",
+     "title": "（二）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-08",
+     "title": "第八节  肝硬化",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-08-01",
+     "title": "一、  病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-02",
+     "title": "3.  胆汁淤积",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-03",
+     "title": "二、  发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-04",
+     "title": "三、  分类或分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-05",
+     "title": "四、  病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-06",
+     "title": "五、  临床病理联系",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-08-06-01",
+     "title": "（一）  门静脉高压症",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-08-06-02",
+     "title": "（二）  肝功能障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-08-07",
+     "title": "六、  转归和并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-09",
+     "title": "第九节  肝代谢性疾病与血液循环障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-09-01",
+     "title": "一、  肝代谢性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-09-01-01",
+     "title": "（一）  肝豆状核变性",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-09-01-02",
+     "title": "（二）  血色素沉着病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-09-02",
+     "title": "二、  肝血液循环障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-09-02-01",
+     "title": "（一）  门静脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-09-02-02",
+     "title": "（二）  肝静脉阻塞",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-10",
+     "title": "第十节  胆囊炎与胆石症",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-10-01",
+     "title": "一、  胆囊炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-10-02",
+     "title": "二、  胆石症",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-10-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-10-02-02",
+     "title": "（二）  胆石的种类和特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-11",
+     "title": "第十一节  胰腺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-11-01",
+     "title": "一、  急性胰腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-11-01-01",
+     "title": "（一）  病理类型及病变特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-11-01-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-11-02",
+     "title": "二、  慢性胰腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12",
+     "title": "第十二节  消化系统常见肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-12-01",
+     "title": "一、  食管癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-01-03",
+     "title": "（三）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-02",
+     "title": "2.  转移",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-02-01",
+     "title": "（四）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-03",
+     "title": "二、  胃癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-03-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-03-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-03-03",
+     "title": "（三）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-04",
+     "title": "2.  转移",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-04-01",
+     "title": "（四）  胃癌的组织发生",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-05",
+     "title": "三、  结直肠癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-05-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-05-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-05-03",
+     "title": "（三）  分期与预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-05-04",
+     "title": "（四）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-06",
+     "title": "2.  转移",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-07",
+     "title": "四、  原发性肝癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-07-01",
+     "title": "（一）  肝细胞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-08",
+     "title": "3.  扩散",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-08-01",
+     "title": "（二）  肝内胆管癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-09",
+     "title": "五、  胰腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-09-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-09-02",
+     "title": "（二）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-09-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-12-10",
+     "title": "六、  胆道肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-12-11",
+     "title": "七、  胃肠道间质瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十二章淋巴造血系统疾病",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  淋巴结的良性病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "一、  反应性淋巴结炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-01-01",
+     "title": "（一）  急性非特异性淋巴结炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-01-02",
+     "title": "（二）  慢性非特异性淋巴结炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "二、  特异性淋巴结炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02-01",
+     "title": "（一）  淋巴结真菌感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-02",
+     "title": "（二）  猫抓病",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-03",
+     "title": "（三）  传染性单核细胞增多症",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-02-04",
+     "title": "（四）  组织细胞性坏死性淋巴结炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  淋巴组织肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "一、  淋巴组织肿瘤概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-01-01",
+     "title": "（一）  淋巴组织肿瘤的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-01-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-01-03",
+     "title": "（三）  淋巴细胞的分化与淋巴瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "二、  非霍奇金淋巴瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03",
+     "title": "三、  霍奇金淋巴瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03-01",
+     "title": "（一）  病理改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-03-02",
+     "title": "（二）  组织学分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-03-03",
+     "title": "（三）  病理诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-03-04",
+     "title": "（四）  临床分期和预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  髓系肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-03-01",
+     "title": "一、  急性髓系白血病",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-02",
+     "title": "1.  病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-03",
+     "title": "3.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-04",
+     "title": "二、  骨髓增殖性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-04-01",
+     "title": "（一）  骨髓增殖性肿瘤概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-04-02",
+     "title": "（二）  慢性髓系白血病",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  组织细胞和树突状细胞肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04-01",
+     "title": "一、  组织细胞和树突状细胞肿瘤概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-02",
+     "title": "二、  朗格汉斯细胞组织细胞增生症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十三章泌尿系统疾病",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  肾小球疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "一、  病因和发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "二、  基本病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03",
+     "title": "三、  类型和病理特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03-01",
+     "title": "（一）  急性弥漫性增生性肾小球肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-02",
+     "title": "（二）  急进性肾小球肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-03",
+     "title": "（三）  膜性肾小球病",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-04",
+     "title": "（四）  膜增生性肾小球肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-05",
+     "title": "（五）  系膜增生性肾小球肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-06",
+     "title": "（六）  局灶性节段性肾小球硬化",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-07",
+     "title": "（七）  微小病变性肾小球病",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-08",
+     "title": "（九）  慢性肾小球肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-04",
+     "title": "四、  临床病理联系",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-04-01",
+     "title": "（一）  肾小球疾病综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-04-02",
+     "title": "（二）  临床表现的病理学基础",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-05",
+     "title": "1.  尿的变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  肾小管间质性肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  肾盂肾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-01-02",
+     "title": "（二）  类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "二、  药物和中毒引起的肾小管间质性肾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02-01",
+     "title": "（一）  急性药物性间质性肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-02-02",
+     "title": "（二）  镇痛药性肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-02-03",
+     "title": "（三）  马兜铃酸肾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  肾和膀胱常见肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  肾细胞癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-01-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-01-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  肾母细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-02-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "三、  尿路上皮肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-03-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十四章生殖系统和乳腺疾病",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  子宫颈疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  慢性子宫颈炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "二、  子宫颈鳞状上皮内病变和子宫颈癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02-01",
+     "title": "（一）  子宫颈鳞状上皮内病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02-02",
+     "title": "（二）  子宫颈浸润癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "1.  病理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "2.  扩散",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  子宫体疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "一、  子宫内膜异位症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "二、  子宫内膜增生症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03",
+     "title": "三、  子宫肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03-01",
+     "title": "（一）  子宫内膜腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-03-02",
+     "title": "（二）  子宫平滑肌肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第三节  妊娠滋养细胞疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "一、  葡萄胎",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02",
+     "title": "二、  绒毛膜癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02-02",
+     "title": "（二）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-03",
+     "title": "三、  胎盘部位滋养细胞肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-03-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-03-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-04",
+     "title": "四、  上皮样滋养细胞肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-04-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-04-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04",
+     "title": "第四节  卵巢肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-04-01",
+     "title": "一、  卵巢上皮性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-01-01",
+     "title": "（一）  浆液性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-01-02",
+     "title": "（二）  黏液性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-02",
+     "title": "二、  卵巢性索间质肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-02-01",
+     "title": "（一）  粒层细胞瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-02-02",
+     "title": "（二）  卵泡膜细胞瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-03",
+     "title": "三、  卵巢生殖细胞肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-03-01",
+     "title": "（一）  畸胎瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-03-02",
+     "title": "（二）  无性细胞瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-03-03",
+     "title": "（三）  胚胎性癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-03-04",
+     "title": "（四）  卵黄囊瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05",
+     "title": "第五节  前列腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-05-01",
+     "title": "一、  前列腺增生症",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-01-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-01-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-02",
+     "title": "二、  前列腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-02-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-06",
+     "title": "第六节  睾丸和阴茎肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-06-01",
+     "title": "一、  睾丸肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-02",
+     "title": "二、  阴茎肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-02-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-06-02-02",
+     "title": "（二）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-07",
+     "title": "第七节  乳腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-07-01",
+     "title": "一、  乳腺增生性病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-07-01-01",
+     "title": "（一）  乳腺导管增生",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-07-01-02",
+     "title": "（二）  硬化性腺病",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-07-02",
+     "title": "二、  乳腺纤维腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-07-03",
+     "title": "三、  乳腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-07-03-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-07-03-02",
+     "title": "（二）  扩散",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-07-04",
+     "title": "四、  男性乳腺发育",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十五章内分泌系统疾病",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  垂体疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-01",
+     "title": "一、  下丘脑、垂体后叶疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-02",
+     "title": "二、  垂体前叶功能亢进与低下",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-02-01",
+     "title": "（一）  性早熟症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-02",
+     "title": "（二）  垂体性巨人症及肢端肥大症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-03",
+     "title": "（三）  高催乳素血症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-04",
+     "title": "（四）  垂体性侏儒症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-05",
+     "title": "（五）  西蒙兹综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-06",
+     "title": "（六）  希恩综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-03",
+     "title": "三、  垂体肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-03-01",
+     "title": "（一）  垂体神经内分泌瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-03-02",
+     "title": "（二）  转移性垂体神经内分泌瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  甲状腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  弥漫性非毒性甲状腺肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-01-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "2.  胶质贮积期",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02-01",
+     "title": "（二）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "二、  弥漫性毒性甲状腺肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03-01",
+     "title": "（一）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-04",
+     "title": "1.  肉眼观",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-05",
+     "title": "2.  光镜下",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-05-01",
+     "title": "（二）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-06",
+     "title": "三、  甲状腺功能低下",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-07",
+     "title": "四、  甲状腺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-07-01",
+     "title": "（一）  亚急性甲状腺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-07-02",
+     "title": "（二）  慢性甲状腺炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-08",
+     "title": "五、  甲状腺肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-08-01",
+     "title": "（一）  甲状腺腺瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-08-02",
+     "title": "（二）  低风险滤泡源性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-08-03",
+     "title": "（三）  甲状腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  甲状旁腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03-01",
+     "title": "一、  甲状旁腺功能亢进",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-02",
+     "title": "二、  甲状旁腺腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-03",
+     "title": "三、  甲状旁腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  肾上腺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04-01",
+     "title": "一、  肾上腺皮质功能亢进",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-01-01",
+     "title": "（二）  醛固酮增多症",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-04-02",
+     "title": "二、  肾上腺皮质功能低下",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-03",
+     "title": "三、  肾上腺肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-03-01",
+     "title": "（一）  肾上腺皮质腺瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-04-03-02",
+     "title": "（二）  肾上腺皮质癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-04-03-03",
+     "title": "（三）  肾上腺髓质肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05",
+     "title": "第五节  胰岛疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-05-01",
+     "title": "一、  糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05-01-01",
+     "title": "（一）  分类、病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-02",
+     "title": "1.  原发性糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-05-02-01",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-05-03",
+     "title": "二、  胰岛细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-06",
+     "title": "第六节  神经内分泌肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-06-01",
+     "title": "一、  神经内分泌系统概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-06-01-01",
+     "title": "（一）  概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-06-01-02",
+     "title": "（二）  神经内分泌细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-06-02",
+     "title": "二、  各系统神经内分泌肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-06-02-01",
+     "title": "（一）  胃肠道神经内分泌瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-06-02-02",
+     "title": "（二）  胰腺神经内分泌瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-06-02-03",
+     "title": "（三）  肺和胸腺神经内分泌肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-06-02-04",
+     "title": "（四）  皮肤及其他部位的神经内分泌肿瘤",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十六章神经系统疾病",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  神经系统疾病的基本病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  神经元及其神经纤维的基本病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-01-01",
+     "title": "（一）  神经元的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-01-02",
+     "title": "（二）  神经纤维的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  神经胶质细胞的基本病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02-01",
+     "title": "（一）  星形胶质细胞的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-02",
+     "title": "（二）  少突胶质细胞的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-03",
+     "title": "（三）  小胶质细胞的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-04",
+     "title": "（四）  室管膜细胞的基本病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  中枢神经系统疾病常见并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  颅内压增高和脑疝形成",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-01-01",
+     "title": "（一）  颅内压增高",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-01-02",
+     "title": "（二）  脑疝形成",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "二、  脑水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "三、  脑积水",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  中枢神经系统感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "一、  细菌性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-01-01",
+     "title": "（一）  脑膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02",
+     "title": "3.  临床病理联系",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-02-01",
+     "title": "（二）  脑脓肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-03",
+     "title": "二、  病毒性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-03-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-03-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-03-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-04",
+     "title": "三、  海绵状脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-04-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-04-02",
+     "title": "（二）  病理变化及临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  神经系统变性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-04-01",
+     "title": "一、  阿尔茨海默病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-02",
+     "title": "二、  帕金森病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-02-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-02-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  缺氧与脑血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05-01",
+     "title": "一、  缺血性脑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-01-01",
+     "title": "（一）  病变的影响因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-02",
+     "title": "二、  阻塞性脑血管病",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-03",
+     "title": "三、  脑出血",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-03-01",
+     "title": "（一）  脑内出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-03-02",
+     "title": "（二）  蛛网膜下腔出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-03-03",
+     "title": "（三）  混合性出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06",
+     "title": "第六节  脱髓鞘疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-06-01",
+     "title": "一、  多发性硬化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-01-02",
+     "title": "（二）  病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-01-03",
+     "title": "（三）  临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-02",
+     "title": "二、  急性播散性脑脊髓炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-03",
+     "title": "三、  急性坏死出血性白质脑炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-07",
+     "title": "第七节  神经系统肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-07-01",
+     "title": "一、  中枢神经系统肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-07-01-01",
+     "title": "（一）  胶质瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-07-02",
+     "title": "2.  儿童型弥漫性胶质瘤分为儿童型弥",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-07-02-01",
+     "title": "（三）  髓母细胞瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-07-02-02",
+     "title": "（四）  脑膜瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-07-03",
+     "title": "二、  外周神经肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-07-03-01",
+     "title": "（一）  神经鞘瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-07-03-02",
+     "title": "（二）  神经纤维瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-07-04",
+     "title": "三、  转移性肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十七章骨关节和软组织疾病",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  骨和软骨的基本病变",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  骨的基本病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "二、  软骨的基本病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  骨的代谢性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-01",
+     "title": "一、  儿童佝偻病和成人骨软化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-02",
+     "title": "二、  骨质疏松症",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03",
+     "title": "第三节  骨髓炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-04",
+     "title": "第四节  非化脓性关节炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-04-01",
+     "title": "一、  骨关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-02",
+     "title": "二、  痛风性关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05",
+     "title": "第五节  骨和软骨肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-05-01",
+     "title": "一、  动脉瘤样骨囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-02",
+     "title": "二、  骨巨细胞瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-03",
+     "title": "三、  纤维结构不良",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-04",
+     "title": "四、  骨软骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-05",
+     "title": "五、  软骨肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-06",
+     "title": "六、  骨肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-07",
+     "title": "七、  未分化小圆细胞肉瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-08",
+     "title": "2.  病理改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06",
+     "title": "第六节  软组织疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-06-01",
+     "title": "一、  软组织非肿瘤性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-01-01",
+     "title": "（一）  神经源性肌萎缩",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-01-02",
+     "title": "（二）  肌营养不良",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-02",
+     "title": "二、  软组织肿瘤性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-02-01",
+     "title": "（一）  孤立性纤维性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-03",
+     "title": "2.  病理改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-03-01",
+     "title": "（二）  隆突性皮肤纤维肉瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-04",
+     "title": "2.  病理改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-04-01",
+     "title": "（三）  上皮样血管内皮瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-04-02",
+     "title": "（四）  滑膜肉瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-05",
+     "title": "2.  病理改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-06",
+     "title": "3.  临床病理联系",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十八章传染病",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  传染病概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  病原生物侵入机体的途径和在体内的播散",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-01-01",
+     "title": "（一）  病原生物侵入机体的途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-01-02",
+     "title": "（二）  病原生物在宿主体内的播散",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  病原生物的致病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02-01",
+     "title": "（一）  病毒的致病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-02",
+     "title": "（二）  细菌的致病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  结核病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  结核病概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-01-01",
+     "title": "（一）  病因和发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-02",
+     "title": "（二）  基本病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-03",
+     "title": "（三）  基本病理变化的转化规律",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "1.  转向愈合",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-03",
+     "title": "2.  转向恶化",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-04",
+     "title": "二、  肺结核病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-04-01",
+     "title": "（一）  原发性肺结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-04-02",
+     "title": "（二）  继发性肺结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-04-03",
+     "title": "（三）  肺结核病血源播散所致病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-05",
+     "title": "三、  肺外结核病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-05-01",
+     "title": "（一）  肠结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-05-02",
+     "title": "（二）  结核性腹膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-05-03",
+     "title": "（三）  结核性脑膜炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-05-04",
+     "title": "（四）  泌尿生殖系统结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-06",
+     "title": "1.  肾结核病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-06-01",
+     "title": "（五）  骨与关节结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-06-02",
+     "title": "（六）  淋巴结结核病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  伤寒",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-00-01",
+     "title": "（一）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-00-02",
+     "title": "（二）  病理变化及临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  细菌性痢疾",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-00-01",
+     "title": "（一）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-00-02",
+     "title": "（二）  病理变化与临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-05",
+     "title": "第五节  钩端螺旋体病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-05-00-01",
+     "title": "（一）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-05-00-02",
+     "title": "（二）  病理变化及临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-06",
+     "title": "第六节  流行性出血热",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-06-00-01",
+     "title": "（一）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-06-00-02",
+     "title": "（二）  病理变化及临床病理联系",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-07",
+     "title": "第七节  冠状病毒感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-07-01",
+     "title": "一、  严重急性呼吸综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07-02",
+     "title": "二、  新型冠状病毒感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08",
+     "title": "第八节  性传播疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-08-01",
+     "title": "一、  淋病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-02",
+     "title": "二、  尖锐湿疣",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-03",
+     "title": "三、  梅毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-03-01",
+     "title": "（一）  病因及传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-08-03-02",
+     "title": "（二）  基本病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-08-03-03",
+     "title": "（三）  临床病理类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-09",
+     "title": "第九节  深部真菌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-09-00-01",
+     "title": "（一）  发病机制及病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-09-00-02",
+     "title": "（二）  常见深部真菌病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10",
+     "title": "第十节  寄生虫病",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-10-01",
+     "title": "一、  阿米巴病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-10-01-01",
+     "title": "（一）  肠阿米巴病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-01-02",
+     "title": "（二）  肠外阿米巴病",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-02",
+     "title": "二、  血吸虫病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-10-02-01",
+     "title": "（一）  病因及感染途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-02-02",
+     "title": "（二）  基本病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-02-03",
+     "title": "（三）  主要器官的病变及其后果",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-03",
+     "title": "三、  棘球蚴病",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-10-03-01",
+     "title": "（一）  病因及发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-03-02",
+     "title": "（二）  基本病理变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-10-03-03",
+     "title": "（三）  主要器官病变及其后果",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第十九章病理学诊断与研究技术",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  大体、组织和细胞病理学技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-00-01",
+     "title": "（一）  大体观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-00-02",
+     "title": "（二）  组织病理学观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-00-03",
+     "title": "（三）  细胞病理学观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-00-04",
+     "title": "（四）  液体活检技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  组织化学和免疫组织（细胞）化学技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02-00-01",
+     "title": "（一）  组织化学技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-00-02",
+     "title": "（二）  免疫组织化学和免疫细胞化学",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  电子显微镜技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第四节  显微切割技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04-00-01",
+     "title": "（一）  激光扫描共聚焦显微技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-00-02",
+     "title": "（二）  超分辨显微成像技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-05",
+     "title": "第六节  原位杂交技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-05-00-01",
+     "title": "（一）  探针的选择和标记",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-05-00-02",
+     "title": "（二）  原位杂交的主要程序",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-05-00-03",
+     "title": "（三）  荧光原位杂交",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-05-00-04",
+     "title": "（四）  原位杂交技术的应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-06",
+     "title": "第七节  聚合酶链反应技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-06-00-01",
+     "title": "（一）  逆转录聚合酶链反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-06-00-02",
+     "title": "（二）  实时定量聚合酶链反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-06-00-03",
+     "title": "（三）  原位聚合酶链反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-07",
+     "title": "第八节  流式细胞术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-07-00-01",
+     "title": "（一）  流式细胞仪的工作原理",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-07-00-02",
+     "title": "（二）  流式细胞术的应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-08",
+     "title": "第九节  图像采集和分析技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-08-00-01",
+     "title": "（一）  病理图像采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-08-00-02",
+     "title": "（二）  病理图像分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-09",
+     "title": "第十节  比较基因组杂交技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-10",
+     "title": "第十一节  生物芯片技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-10-00-01",
+     "title": "（一）  基因芯片",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-10-00-02",
+     "title": "（二）  蛋白质芯片",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-10-00-03",
+     "title": "（三）  组织芯片",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-11",
+     "title": "第十二节  基因测序技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-12",
+     "title": "第十三节  转录组测序技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-13",
+     "title": "第十五节  生物信息学技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-14",
+     "title": "第十六节  人工智能病理技术",
+     "level": 2
+    }
+   ]
+  }
+ ]
+}

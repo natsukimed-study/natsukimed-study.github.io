@@ -1,0 +1,4145 @@
+{
+ "textbookId": "ebh",
+ "course": "耳鼻咽喉头颈外科学",
+ "title": "耳鼻咽喉头颈外科学（第10版）",
+ "file": "耳鼻咽喉头颈外科学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  耳鼻咽喉头颈外科学发展史",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  传统医学在耳鼻咽喉头颈外科方面的探索",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "二、  现代耳鼻咽喉头颈外科学的形成",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-03",
+     "title": "三、  耳鼻咽喉头颈外科学在我国的发展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  耳鼻咽喉头颈外科学疾病概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02-01",
+     "title": "一、  先天性畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-02",
+     "title": "二、  感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-03",
+     "title": "三、  变态反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-04",
+     "title": "1.  临床特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-05",
+     "title": "四、  创伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-06",
+     "title": "五、  异物",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-07",
+     "title": "1.  临床特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-08",
+     "title": "六、  肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-09",
+     "title": "1.  临床特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-10",
+     "title": "2.  处理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-11",
+     "title": "七、  全身疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-12",
+     "title": "6.  泌尿系统疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-13",
+     "title": "一、  耳科学新进展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-14",
+     "title": "4.  耳聋诊断及基因治疗进展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-15",
+     "title": "二、  鼻科学新进展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-16",
+     "title": "三、  咽喉科学新进展",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-17",
+     "title": "四、  头颈科学新进展",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章耳鼻咽喉头颈外科检查基本",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  基本检查工具与方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  检查者和患者的位置",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  检查器械",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "1.  额镜的使用",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "三、  耳鼻咽喉头颈外科诊查治疗综合",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  专科诊疗设备",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  相关诊疗方法",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第一章耳的应用解剖学及生理学",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  耳的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  颞骨",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  外耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "三、  中耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03-01",
+     "title": "（一）  鼓室",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04",
+     "title": "5.  鼓室的血管与神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04-01",
+     "title": "（二）  咽鼓管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-02",
+     "title": "（三）  鼓窦",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-03",
+     "title": "（四）  乳突",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05",
+     "title": "四、  内耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-05-01",
+     "title": "（一）  骨迷路",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05-02",
+     "title": "（二）  膜迷路",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05-03",
+     "title": "（三）  内耳的血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05-04",
+     "title": "（四）  第Ⅷ对脑神经及其传导通路",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  面神经的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  面神经的组成及各神经纤维的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-01-01",
+     "title": "（一）  运动神经纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-02",
+     "title": "（二）  副交感神经纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-03",
+     "title": "（三）  味觉纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-04",
+     "title": "（四）  感觉神经纤维",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  面神经的走行",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "三、  面神经的分段",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "2.  运动神经核段",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-05",
+     "title": "3.  桥小脑角段",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-06",
+     "title": "4.  内耳道段",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-07",
+     "title": "四、  颞骨内面神经的分支",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-08",
+     "title": "五、  面神经的血液供应",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  听觉生理",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  听觉的一般特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "二、  声音传入内耳的途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02-01",
+     "title": "（二）  骨传导",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "三、  外耳及中耳的生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03-01",
+     "title": "（一）  外耳的生理",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-03-02",
+     "title": "（二）  中耳的生理",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "四、  耳蜗的生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-04-01",
+     "title": "（一）  耳蜗的感音功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04-02",
+     "title": "（二）  耳蜗的编码功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04-03",
+     "title": "（三）  耳声发射",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04-04",
+     "title": "（四）  传出神经对耳蜗功能的调控",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04-05",
+     "title": "（五）  耳蜗生物电现象",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05",
+     "title": "五、  听觉中枢生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  平衡生理",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04-01",
+     "title": "一、  半规管的生理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-02",
+     "title": "二、  球囊及椭圆囊的生理功能",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第二章耳的检查法",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  耳的一般检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  耳郭及耳周检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-01-01",
+     "title": "（一）  耳郭畸形检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-02",
+     "title": "（二）  耳郭囊肿检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-03",
+     "title": "（三）  耳郭炎症检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-04",
+     "title": "（四）  耳后炎症检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-05",
+     "title": "（五）  耳前或耳下检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  外耳道及鼓膜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "三、  耳内镜检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  咽鼓管功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  咽鼓管吹张法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  吞咽试验法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "三、  波利策法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-04",
+     "title": "四、  导管吹张法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05",
+     "title": "五、  鼓室滴药法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-06",
+     "title": "六、  咽鼓管造影术",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-07",
+     "title": "七、  鼓室压力图测试",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-08",
+     "title": "八、  咽鼓管声测法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-09",
+     "title": "九、  咽鼓管测压",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第三节  听功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-01",
+     "title": "一、  音叉试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-01-01",
+     "title": "（一）  林纳试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-02",
+     "title": "（二）  韦伯试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-03",
+     "title": "（三）  施瓦巴赫试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-04",
+     "title": "（四）  盖莱试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02",
+     "title": "二、  纯音听力计检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-02-01",
+     "title": "（一）  纯音听阈测试法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02-02",
+     "title": "（二）  纯音听力图的分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03",
+     "title": "2.  感音神经性听力损失由于气导和",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-04",
+     "title": "3.  混合性聋",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05",
+     "title": "三、  阈上听功能测试",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-05-01",
+     "title": "（一）  重振试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-05-02",
+     "title": "（二）  听觉疲劳和病理性适应现象测试",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-06",
+     "title": "四、  言语测听法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-07",
+     "title": "五、  耳声发射检测法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-08",
+     "title": "六、  声导抗测试法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-08-01",
+     "title": "（一）  鼓室导抗测量",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-09",
+     "title": "七、  电反应测听法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-09-01",
+     "title": "（一）  耳蜗电图描记法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-09-02",
+     "title": "（二）  听性脑干反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-09-03",
+     "title": "（四）  多频稳态诱发反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-10",
+     "title": "八、  小儿行为听力测试",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-10-01",
+     "title": "（一）  行为观察测听法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-10-02",
+     "title": "（二）  视觉强化测听法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-10-03",
+     "title": "（三）  游戏测听法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-10-04",
+     "title": "（四）  婴幼儿言语测听法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第四节  前庭功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-04-01",
+     "title": "一、  平衡功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-01-01",
+     "title": "（一）  一般性检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-01-02",
+     "title": "（二）  姿势描记法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-02",
+     "title": "二、  眼震检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-02-01",
+     "title": "（一）  眼震一般检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-02-02",
+     "title": "（二）  眼震视图",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03",
+     "title": "三、  耳石器官及其神经通路检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05",
+     "title": "第五节  耳部影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-05-01",
+     "title": "三、  耳部MRI",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第三章耳的症状学",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  耳痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "2.  创伤性",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  耳漏",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  听力损失",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第四节  耳鸣",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04-01",
+     "title": "二、  主观性耳鸣",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-05",
+     "title": "第五节  眩晕",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第四章先天性耳畸形",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  先天性耳前瘘管",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  先天性外耳及中耳畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  先天性内耳畸形",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  大前庭水管综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  不完全分隔Ⅱ型",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第五章耳外伤",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  耳郭外伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  鼓膜外伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  颞骨骨折",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第六章外耳疾病",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  耳郭假性囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  耳郭化脓性软骨膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  外耳湿疹",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  外耳道耵聍栓塞",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节  外耳道异物",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06",
+     "title": "第六节  外耳道炎及疖",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-07",
+     "title": "第七节  外耳道真菌病",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第七章中耳炎性疾病",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  大疱性鼓膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  分泌性中耳炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "1.  咽鼓管功能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-03",
+     "title": "2.  检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04",
+     "title": "1.  非手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-05",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第三节  急性化脓性中耳炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "1.  咽鼓管途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-03",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-04",
+     "title": "2.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第四节  慢性化脓性中耳炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-04-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-02",
+     "title": "3.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05",
+     "title": "第五节  中耳胆脂瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-05-01",
+     "title": "1.  袋状内陷学说",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-02",
+     "title": "3.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-06",
+     "title": "第六节  中耳炎后遗疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-06-01",
+     "title": "一、  粘连性中耳炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第八章耳源性颅内、外并发症",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "1.  颅内并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "2.  颅外并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  颅内并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  硬脑膜外脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  耳源性脑膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "1.  全身中毒症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "三、  耳源性脑脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-05",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-06",
+     "title": "四、  乙状窦血栓性静脉炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  颅外并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  耳后骨膜下脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  颈部贝佐尔德脓肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "三、  迷路炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-04",
+     "title": "四、  耳源性面瘫",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第九章耳硬化症",
+   "sections": [
+    {
+     "anchor": "ch11-00-01",
+     "title": "4.  免疫因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-00-02",
+     "title": "2.  听功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-00-03",
+     "title": "1.  镫骨型耳硬化症分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-00-04",
+     "title": "2.  耳蜗型耳硬化症分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-00-05",
+     "title": "1.  观察或保守治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十章耳源性眩晕",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  眩晕症",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "1.  前庭性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  梅尼埃病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "1.  临床诊断的诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "2.  疑似诊断的诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "5.  前庭和听力康复治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  良性阵发性位置性眩晕",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "2.  检查（1） 变位试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "1.  诊断标准",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十一章听力损失及耳聋防治",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  听力损失及耳聋概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "一、  听力损失分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "二、  听力损失分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  突发性聋",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "一、  病因及发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03",
+     "title": "5.  听觉过敏或重听",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-04",
+     "title": "1.  常规检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-05",
+     "title": "4.  全聋型",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  先天性听力损失",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  听力辅助技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04-01",
+     "title": "一、  气导助听器",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-02",
+     "title": "二、  骨导助听装置",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-03",
+     "title": "三、  助听器选配",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-04",
+     "title": "四、  人工耳蜗植入",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-04-05",
+     "title": "五、  听觉脑干植入",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十二章耳鸣",
+   "sections": [
+    {
+     "anchor": "ch14-00-01",
+     "title": "4.  根据耳鸣产生的部位分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-02",
+     "title": "2.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-03",
+     "title": "1.  病史",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十三章面神经疾病",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  周围性面瘫",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  概论",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "1. 神经失用",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "2. 轴突中断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "3. 神经内膜中断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-05",
+     "title": "4. 神经束膜中断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-06",
+     "title": "5. 神经完全中断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-07",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-08",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-09",
+     "title": "3.  面神经损害部位的判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-10",
+     "title": "4.  面神经损害程度的判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-11",
+     "title": "二、  常见周围性面瘫的类型及治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-11-01",
+     "title": "（一）  贝尔面瘫",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-12",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-13",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-14",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-15",
+     "title": "2.  外科治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-15-01",
+     "title": "（三）  医源性面瘫",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  半面痉挛",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十四章耳部肿瘤",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  耳郭与外耳道肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-01",
+     "title": "一、  良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-01-01",
+     "title": "（四）  外耳道耵聍腺肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-01-02",
+     "title": "（五）  耳郭与外耳道的其他常见良性肿物",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02",
+     "title": "二、  耳郭及外耳道恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-02-01",
+     "title": "（一）  外耳道鳞癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-02",
+     "title": "（二）  腺样囊性癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-03",
+     "title": "（三）  耵聍腺癌",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02-04",
+     "title": "（四）  恶性黑色素瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  中耳肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-01-01",
+     "title": "（一）  鼓室体瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-02",
+     "title": "（二）  中耳其他良性肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "二、  恶性肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十五章耳内镜外科技术",
+   "sections": [
+    {
+     "anchor": "ch17-00-01",
+     "title": "一、  耳内镜的发展历史与优缺点",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02",
+     "title": "二、  耳内镜手术适应证和禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02-01",
+     "title": "（一）  适应证",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-03",
+     "title": "1.  鼓膜切开及鼓膜置管术",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-03-01",
+     "title": "（二）  禁忌证",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-04",
+     "title": "三、  耳内镜的发展与展望",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第一章鼻的应用解剖学及生理学",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  鼻的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  外鼻",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-01-01",
+     "title": "（一）  外形",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-02",
+     "title": "（二）  外鼻软骨支架",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-03",
+     "title": "（三）  外鼻骨支架",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-04",
+     "title": "（四）  外鼻的皮肤",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-05",
+     "title": "（五）  外鼻静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-06",
+     "title": "（六）  外鼻神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-01-07",
+     "title": "（七）  淋巴回流",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "二、  鼻腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02-01",
+     "title": "（一）  鼻前庭",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-02",
+     "title": "（二）  固有鼻腔",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-03",
+     "title": "（三）  鼻腔黏膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-04",
+     "title": "（四）  鼻腔血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-05",
+     "title": "（五）  鼻腔淋巴",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-06",
+     "title": "（六）  鼻腔神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "3.  自主神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04",
+     "title": "三、  鼻窦",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04-01",
+     "title": "（一）  上颌窦",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-04-02",
+     "title": "（二）  筛窦",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-04-03",
+     "title": "（三）  额窦",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-04-04",
+     "title": "（四）  蝶窦",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05",
+     "title": "四、  鼻窦的血管、淋巴和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-05-01",
+     "title": "（一）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-02",
+     "title": "（二）  淋巴",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05-03",
+     "title": "（三）  感觉神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  鼻的生理学",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-00-01",
+     "title": "（一）  呼吸功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-00-02",
+     "title": "（三）  嗅觉功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-00-03",
+     "title": "（四）  免疫功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-00-04",
+     "title": "（五）  发声共鸣功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-00-05",
+     "title": "（六）  鼻的反射功能",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第二章鼻的检查法",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  外鼻及鼻腔检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  外鼻检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  鼻腔检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02-01",
+     "title": "（一）  鼻前庭检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02-02",
+     "title": "（二）  鼻腔检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "1.  前鼻镜检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  鼻窦检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "3.  上颌窦穿刺冲洗法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  鼻腔及鼻窦内镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-01",
+     "title": "一、  硬性鼻内镜检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-01-01",
+     "title": "（一）  鼻腔内镜检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-01-02",
+     "title": "（二）  鼻窦内镜检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-02",
+     "title": "二、  软管鼻内镜检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  鼻功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  呼吸功能检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02",
+     "title": "二、  嗅觉检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02-01",
+     "title": "（一）  主观检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-02",
+     "title": "（二）  客观检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-05",
+     "title": "第五节  鼻腔及鼻窦影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-05-01",
+     "title": "二、  影像导航系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05-02",
+     "title": "三、  磁共振成像检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第三章鼻的症状学",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  鼻塞",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  鼻溢液",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  鼻痒及喷嚏",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第四节  嗅觉障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-05",
+     "title": "第五节  鼻源性头痛",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第四章鼻的先天性疾病",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  鼻部脑膜脑膨出",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  先天性后鼻孔闭锁",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "1.  鼻内镜检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第五章鼻外伤",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  鼻骨骨折",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "一、  额窦骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02",
+     "title": "二、  筛窦骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-03",
+     "title": "三、  上颌骨骨折",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04",
+     "title": "2.  面中部骨折的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第三节  脑脊液鼻漏",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "1.  脑脊液定性分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-02",
+     "title": "2.  漏口定位",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第六章外鼻炎症性疾病",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  鼻前庭炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  鼻疖",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02-01",
+     "title": "3.  眶蜂窝织炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-02",
+     "title": "1.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  酒渣鼻",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第七章急性鼻腔和鼻窦炎性疾病",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  急性鼻炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "2.  避免接触感染源",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-02",
+     "title": "1.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  急性鼻窦炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "1.  局部因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "1.  局部症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-03",
+     "title": "1.  局部治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-04",
+     "title": "3.  上颌窦穿刺冲洗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-05",
+     "title": "4.  全身治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第八章慢性鼻炎",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  变应性鼻炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "8. 其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-02",
+     "title": "1. 食物过敏原",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03",
+     "title": "2. 口服药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-04",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  非变应性鼻炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-03",
+     "title": "第三节  萎缩性鼻炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-03-01",
+     "title": "1.  局部治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第九章慢性鼻窦炎",
+   "sections": [
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  不伴鼻息肉的慢性鼻窦炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-01-00-01",
+     "title": "（一）  微生物因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-00-02",
+     "title": "（二）  局部因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-00-03",
+     "title": "（三）  全身因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-01",
+     "title": "1.  过敏反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-01-01",
+     "title": "（四）  其他因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-02",
+     "title": "2.  辅助检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-03",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-04",
+     "title": "4.  环境控制",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  伴鼻息肉的慢性鼻窦炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02-00-01",
+     "title": "（一）  病原微生物",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01",
+     "title": "3.  金黄色葡萄球菌超抗原",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02-01-01",
+     "title": "（二）  免疫机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-02",
+     "title": "（三）  组织重塑",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-03",
+     "title": "（四）  其他因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-04",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-05",
+     "title": "（二）  生物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-06",
+     "title": "（三）  手术治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第十章真菌性鼻窦炎",
+   "sections": [
+    {
+     "anchor": "ch27-00-01",
+     "title": "1.  真菌球",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第十一章儿童和婴幼儿鼻腔、鼻窦炎症性疾病",
+   "sections": [
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  儿童鼻炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-01-01",
+     "title": "一、  感染性鼻炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-02",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-03",
+     "title": "1.  抗生素",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-04",
+     "title": "二、  变应性鼻炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第二节  儿童鼻窦炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-02-01",
+     "title": "1.  抗生素",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-03",
+     "title": "第三节  婴幼儿上颌骨骨髓炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-03-01",
+     "title": "1.  全身症状",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第十二章鼻源性并发症",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  鼻源性眶内并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第二节  鼻源性颅内并发症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch30",
+   "title": "第十三章鼻中隔疾病",
+   "sections": [
+    {
+     "anchor": "ch30-01",
+     "title": "第一节  鼻中隔偏曲",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第二节  鼻中隔血肿和脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第三节  鼻中隔穿孔",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第十四章鼻出血",
+   "sections": [
+    {
+     "anchor": "ch31-00-01",
+     "title": "1.  局部病因",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-00-02",
+     "title": "4.  影像学检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第十五章鼻腔及鼻窦异物",
+   "sections": []
+  },
+  {
+   "anchor": "ch33",
+   "title": "第十六章鼻及鼻窦囊肿",
+   "sections": [
+    {
+     "anchor": "ch33-01",
+     "title": "第一节  鼻前庭囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-02",
+     "title": "第二节  鼻窦囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-02-01",
+     "title": "一、  鼻窦黏液囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-02",
+     "title": "2.  眼部表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-03",
+     "title": "3.  面部表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-04",
+     "title": "1.  诊断依据",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-05",
+     "title": "二、  鼻窦浆液（黏液）囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-06",
+     "title": "一、  含牙囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-07",
+     "title": "二、  牙根囊肿",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第十七章鼻腔鼻窦肿瘤",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02",
+     "title": "第二节  良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02-01",
+     "title": "一、  骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-02",
+     "title": "二、  软骨瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-03",
+     "title": "三、  神经鞘瘤与神经纤维瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-04",
+     "title": "四、  血管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-05",
+     "title": "五、  脑膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-06",
+     "title": "六、  内翻性乳头状瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03",
+     "title": "第三节  恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-03-01",
+     "title": "一、  鼻腔鼻窦恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-02",
+     "title": "2.  上颌窦恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-03",
+     "title": "二、  鼻淋巴瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第十八章鼻内镜外科技术",
+   "sections": [
+    {
+     "anchor": "ch35-01",
+     "title": "第一节  鼻内镜外科技术发展",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-01-01",
+     "title": "一、  鼻内镜外科发展史",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-02",
+     "title": "二、  基本原理",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-03",
+     "title": "三、  应用范围",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-04",
+     "title": "四、  鼻内镜设备和手术器械",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-05",
+     "title": "2.  硬性鼻内镜",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02",
+     "title": "第三节  内镜下鼻腔手术",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-02-01",
+     "title": "1.  鼻中隔黏膜下矫正术",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02-02",
+     "title": "2.  鼻腔止血术",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-03",
+     "title": "第四节  鼻内镜手术并发症",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-03-01",
+     "title": "1.  引起手术并发症的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-03-02",
+     "title": "3.  手术并发症的预防与处理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch36",
+   "title": "第一章咽的应用解剖学及生理学",
+   "sections": [
+    {
+     "anchor": "ch36-01",
+     "title": "第一节  咽的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch36-01-01",
+     "title": "一、  咽的分部",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-02",
+     "title": "二、  咽壁的构造",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-02-01",
+     "title": "（一）  咽壁分层",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-03",
+     "title": "4.  外膜层",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-03-01",
+     "title": "（二）  筋膜间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-04",
+     "title": "三、  咽的淋巴组织",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-04-01",
+     "title": "（一）  腺样体",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-04-02",
+     "title": "（二）  腭扁桃体",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-04-03",
+     "title": "（三）  舌扁桃体",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-04-04",
+     "title": "（四）  咽鼓管扁桃体",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-04-05",
+     "title": "（五）  咽侧索",
+     "level": 4
+    },
+    {
+     "anchor": "ch36-01-05",
+     "title": "四、  咽的血管及神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-06",
+     "title": "3.  神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-02",
+     "title": "第二节  咽的生理学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch37",
+   "title": "第二章咽的检查法",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  口咽检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  鼻咽检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-03",
+     "title": "第三节  喉咽检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-04",
+     "title": "第四节  咽部影像学检查",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第三章咽的症状学",
+   "sections": [
+    {
+     "anchor": "ch38-01",
+     "title": "第一节  咽痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02",
+     "title": "第二节  咽异常感觉",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-03",
+     "title": "第三节  吞咽困难",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-04",
+     "title": "第四节  声音异常",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch39",
+   "title": "第四章咽炎",
+   "sections": [
+    {
+     "anchor": "ch39-01",
+     "title": "第一节  急性咽炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02",
+     "title": "第二节  慢性咽炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02-01",
+     "title": "1.  局部因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-02-02",
+     "title": "3.  局部治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第五章扁桃体炎",
+   "sections": [
+    {
+     "anchor": "ch40-01",
+     "title": "第一节  急性扁桃体炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02",
+     "title": "第二节  慢性扁桃体炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02-01",
+     "title": "1.  非手术疗法",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03",
+     "title": "第三节  扁桃体切除术",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-03-01",
+     "title": "1.  扁桃体剥离术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch41",
+   "title": "第六章腺样体疾病",
+   "sections": [
+    {
+     "anchor": "ch41-01",
+     "title": "第一节  急性腺样体炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-02",
+     "title": "第二节  腺样体肥大",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch42",
+   "title": "第七章咽部脓肿",
+   "sections": [
+    {
+     "anchor": "ch42-01",
+     "title": "第一节  扁桃体周脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-01-01",
+     "title": "2.  脓肿形成后",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-02",
+     "title": "第二节  咽后脓肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-03",
+     "title": "第三节  咽旁脓肿",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch43",
+   "title": "第八章咽部神经性疾病和感觉异常",
+   "sections": [
+    {
+     "anchor": "ch43-01",
+     "title": "第一节  运动障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch43-01-01",
+     "title": "一、  软腭瘫痪",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-01-02",
+     "title": "二、  咽缩肌瘫痪",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-01-03",
+     "title": "三、  咽肌痉挛",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-02",
+     "title": "第二节  感觉障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch43-02-01",
+     "title": "一、  咽感觉减退或缺失",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-02-02",
+     "title": "二、  舌咽神经痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-02-03",
+     "title": "三、  咽异感症",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-02-04",
+     "title": "3.  其他治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch44",
+   "title": "第九章咽肿瘤",
+   "sections": [
+    {
+     "anchor": "ch44-01",
+     "title": "第一节  良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-01-01",
+     "title": "一、  鼻咽良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-02",
+     "title": "3.  触诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-03",
+     "title": "二、  口咽良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-04",
+     "title": "三、  喉咽良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-02",
+     "title": "第二节  恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-02-01",
+     "title": "一、  鼻咽癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-02-02",
+     "title": "二、  扁桃体恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-02-03",
+     "title": "三、  喉咽恶性肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch45",
+   "title": "第十章咽异物、咽灼伤、咽狭窄和闭锁",
+   "sections": [
+    {
+     "anchor": "ch45-01",
+     "title": "第一节  咽异物",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-02",
+     "title": "第二节  咽灼伤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch46",
+   "title": "第十一章阻塞性睡眠呼吸暂停低通气综合征",
+   "sections": [
+    {
+     "anchor": "ch46-01",
+     "title": "第三节  咽狭窄及闭锁",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-01-01",
+     "title": "1.  解剖因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-02",
+     "title": "2.  非解剖性因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-03",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-04",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-05",
+     "title": "3.  实验室检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-06",
+     "title": "3.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch46-01-07",
+     "title": "2.  非手术治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch47",
+   "title": "第一章喉的应用解剖学及生理学",
+   "sections": [
+    {
+     "anchor": "ch47-01",
+     "title": "第一节  喉的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch47-01-01",
+     "title": "一、  喉软骨",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-02",
+     "title": "二、  喉韧带与膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-03",
+     "title": "三、  喉肌",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-04",
+     "title": "四、  喉黏膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-05",
+     "title": "五、  喉腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-06",
+     "title": "六、  喉的血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-06-01",
+     "title": "（一）  动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch47-01-06-02",
+     "title": "（二）  静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch47-01-07",
+     "title": "七、  喉的淋巴",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-08",
+     "title": "八、  喉的神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-09",
+     "title": "九、  小儿喉的解剖特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-02",
+     "title": "第二节  喉的生理学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch48",
+   "title": "第二章喉的检查法",
+   "sections": [
+    {
+     "anchor": "ch48-01",
+     "title": "第一节  喉的外部检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-02",
+     "title": "第二节  间接喉镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-03",
+     "title": "第三节  纤维喉镜与电子喉镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-04",
+     "title": "第四节  直接喉镜与支撑喉镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-05",
+     "title": "第五节  动态喉镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-06",
+     "title": "第六节  喉的影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-07",
+     "title": "第七节  喉的其他检查法",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch49",
+   "title": "第三章喉的症状学",
+   "sections": [
+    {
+     "anchor": "ch49-01",
+     "title": "第一节  声嘶",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-01-01",
+     "title": "1.  支配声带运动的神经受损",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-01-02",
+     "title": "3.  癔症性声嘶",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02",
+     "title": "第二节  吸气性呼吸困难",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-03",
+     "title": "第三节  喉喘鸣",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-04",
+     "title": "第四节  喉痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-05",
+     "title": "第五节  咯血",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-06",
+     "title": "第六节  吞咽困难",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch50",
+   "title": "第四章喉的先天性疾病",
+   "sections": [
+    {
+     "anchor": "ch50-01",
+     "title": "第一节  先天性喉蹼",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-02",
+     "title": "第二节  先天性喉软化",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch51",
+   "title": "第五章喉外伤",
+   "sections": [
+    {
+     "anchor": "ch51-01",
+     "title": "第一节  闭合性喉外伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-01-01",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch51-02",
+     "title": "第三节  喉烫伤及烧灼伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch51-03",
+     "title": "第四节  喉插管损伤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch52",
+   "title": "第六章喉的急性炎症性疾病",
+   "sections": [
+    {
+     "anchor": "ch52-01",
+     "title": "第一节  急性会厌炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-01-01",
+     "title": "2.  局部症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-01-02",
+     "title": "2.  对因治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-02",
+     "title": "第二节  急性喉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-02-01",
+     "title": "3.  过敏反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-03",
+     "title": "第三节  小儿急性喉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch52-03-01",
+     "title": "1.  对症治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch52-04",
+     "title": "第四节  小儿急性喉气管支气管炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch53",
+   "title": "第七章喉的慢性炎症性疾病",
+   "sections": [
+    {
+     "anchor": "ch53-01",
+     "title": "第一节  慢性喉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-02",
+     "title": "第二节  声带小结",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-03",
+     "title": "第三节  声带息肉",
+     "level": 2
+    },
+    {
+     "anchor": "ch53-04",
+     "title": "第四节  喉关节炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch54",
+   "title": "第八章喉的神经性疾病",
+   "sections": [
+    {
+     "anchor": "ch54-01",
+     "title": "第一节  喉的感觉神经性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch54-02",
+     "title": "第三节  喉痉挛",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch55",
+   "title": "第九章喉肿瘤",
+   "sections": [
+    {
+     "anchor": "ch55-01",
+     "title": "第一节  喉良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-01-01",
+     "title": "一、  喉乳头状瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-02",
+     "title": "二、  喉血管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-03",
+     "title": "三、  喉纤维瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-01-04",
+     "title": "四、  喉神经纤维瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02",
+     "title": "第二节  喉恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch55-02-01",
+     "title": "一、  喉癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-02",
+     "title": "二、  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-03",
+     "title": "2.  喉部分切除术",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-04",
+     "title": "三、  放射治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-05",
+     "title": "四、  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-06",
+     "title": "五、  其他类型的喉恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-02-07",
+     "title": "6.  非鳞状上皮的恶性上皮肿瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch56",
+   "title": "第十章喉的其他疾病",
+   "sections": [
+    {
+     "anchor": "ch56-01",
+     "title": "第一节  喉异物",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-02",
+     "title": "第二节  喉水肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-03",
+     "title": "第三节  喉囊肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-03-01",
+     "title": "一、  喉气囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-03-02",
+     "title": "二、  喉黏液囊肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-04",
+     "title": "第四节  喉角化症及喉白斑病",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-05",
+     "title": "第五节  喉淀粉样变",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-06",
+     "title": "第六节  喉气管狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-06-01",
+     "title": "4.  特异性炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-06-02",
+     "title": "2.  喉喘鸣、咳嗽",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-07",
+     "title": "第七节  反流性咽喉炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch57",
+   "title": "第十一章喉阻塞",
+   "sections": [
+    {
+     "anchor": "ch57-00-01",
+     "title": "3.  吸气性软组织凹陷",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch58",
+   "title": "第十二章气管插管术及气管切开术",
+   "sections": [
+    {
+     "anchor": "ch58-01",
+     "title": "第一节  气管插管术",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-02",
+     "title": "第二节  气管切开术",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-02-01",
+     "title": "1.  喉阻塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-02-02",
+     "title": "3.  操作步骤",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-02-03",
+     "title": "3.  维持下呼吸道通畅",
+     "level": 3
+    },
+    {
+     "anchor": "ch58-03",
+     "title": "第三节  环甲膜切开术",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch59",
+   "title": "第十三章临床嗓音学和言语病理学",
+   "sections": [
+    {
+     "anchor": "ch59-01",
+     "title": "第一节  发声障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch59-01-01",
+     "title": "2.  音调反常",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-02",
+     "title": "1.  一般检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-03",
+     "title": "2.  发声功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-04",
+     "title": "2.  发声训练",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-05",
+     "title": "3.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-01-06",
+     "title": "4.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02",
+     "title": "第二节  言语障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch59-02-01",
+     "title": "1.  言语缺陷",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-02-02",
+     "title": "2.  语音缺陷",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch60",
+   "title": "第一章气管、支气管及食管的应用解剖学及生理学",
+   "sections": [
+    {
+     "anchor": "ch60-01",
+     "title": "第一节  气管、支气管的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-02",
+     "title": "第二节  食管的应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-03",
+     "title": "第三节  气管、支气管生理学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch61",
+   "title": "第二章气管、支气管及食管的内镜检查",
+   "sections": [
+    {
+     "anchor": "ch61-01",
+     "title": "第一节  支气管镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-01-01",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-02",
+     "title": "2.  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-03",
+     "title": "1.  受检者准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-04",
+     "title": "2.  器械准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-05",
+     "title": "2.  全身麻醉",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-06",
+     "title": "1.  硬支气管镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-01-07",
+     "title": "2.  纤维支气管镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-02",
+     "title": "第二节  食管镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-02-01",
+     "title": "一、  硬食管镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-02-02",
+     "title": "二、  纤维食管镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-02-03",
+     "title": "三、  电子食管镜检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch62",
+   "title": "第三章气管、食管的症状学",
+   "sections": [
+    {
+     "anchor": "ch62-01",
+     "title": "第一节  气管、支气管的症状学",
+     "level": 2
+    },
+    {
+     "anchor": "ch62-02",
+     "title": "第二节  食管的症状学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch63",
+   "title": "第四章气管、支气管异物",
+   "sections": [
+    {
+     "anchor": "ch63-00-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-00-02",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-00-03",
+     "title": "3.  气管、支气管异物取出的手术方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch63-00-04",
+     "title": "4.  急性呼吸衰竭",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch64",
+   "title": "第五章呼吸功能失常与下呼吸道分泌物潴留",
+   "sections": []
+  },
+  {
+   "anchor": "ch65",
+   "title": "第六章食管异物",
+   "sections": [
+    {
+     "anchor": "ch65-00-01",
+     "title": "1.  食管镜检查术及食管异物取出术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch66",
+   "title": "第七章食管腐蚀伤",
+   "sections": [
+    {
+     "anchor": "ch66-00-01",
+     "title": "1.  急性期",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-00-02",
+     "title": "2.  缓解期",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch67",
+   "title": "第八章颈段气管癌",
+   "sections": [
+    {
+     "anchor": "ch67-00-01",
+     "title": "4.  脱落细胞学检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch68",
+   "title": "第九章颈段食管癌",
+   "sections": []
+  },
+  {
+   "anchor": "ch69",
+   "title": "第一章颈部应用解剖学",
+   "sections": [
+    {
+     "anchor": "ch69-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-01-01",
+     "title": "一、  颈部的境界、分区和三角",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-01-01",
+     "title": "（一）  颈部境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-01-01-02",
+     "title": "（二）  颈部分区和三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-01-02",
+     "title": "1.  颏下三角",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-01-03",
+     "title": "2.  重要血管和神经的体表投影",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-02",
+     "title": "第二节  颈部肌肉",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-03",
+     "title": "第三节  颈筋膜及筋膜间隙",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-04",
+     "title": "第四节  颈部血管",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-05",
+     "title": "第五节  颈部神经",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-06",
+     "title": "第六节  颈部淋巴结",
+     "level": 2
+    },
+    {
+     "anchor": "ch69-07",
+     "title": "第七节  甲状腺及甲状旁腺",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch70",
+   "title": "第二章颈部检查法",
+   "sections": [
+    {
+     "anchor": "ch70-01",
+     "title": "第一节  颈部一般检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-02",
+     "title": "第二节  颈部影像学检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-03",
+     "title": "第三节  颈部细胞学及病理学检查",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch71",
+   "title": "第三章颈部先天性疾病",
+   "sections": [
+    {
+     "anchor": "ch71-01",
+     "title": "第一节  甲状舌管囊肿及瘘管",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-02",
+     "title": "第二节  鳃裂囊肿及瘘管",
+     "level": 2
+    },
+    {
+     "anchor": "ch71-03",
+     "title": "第三节  颈部淋巴管畸形",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch72",
+   "title": "第四章颈部炎性疾病",
+   "sections": [
+    {
+     "anchor": "ch72-01",
+     "title": "第一节  颈部急、慢性淋巴结炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch72-02",
+     "title": "第二节  颈部淋巴结结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch72-03",
+     "title": "第三节  颈部蜂窝织炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch73",
+   "title": "第五章颈部血管性疾病",
+   "sections": [
+    {
+     "anchor": "ch73-01",
+     "title": "第一节  颈动脉体瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-02",
+     "title": "第二节  颈动静脉瘘",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch74",
+   "title": "第六章颈部创伤",
+   "sections": [
+    {
+     "anchor": "ch74-01",
+     "title": "第一节  颈部闭合性创伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch74-01-01",
+     "title": "一、  气管闭合性创伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-01-02",
+     "title": "二、  咽及食管闭合性创伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-01-03",
+     "title": "2.  吐血或呕血",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-01-04",
+     "title": "三、  颈动脉创伤性栓塞",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-02",
+     "title": "第二节  颈部开放性创伤",
+     "level": 2
+    },
+    {
+     "anchor": "ch74-02-01",
+     "title": "一、  开放性血管损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-02-02",
+     "title": "二、  开放性气管损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch74-02-03",
+     "title": "三、  开放性咽及食管损伤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch75",
+   "title": "第七章颈部肿块",
+   "sections": [
+    {
+     "anchor": "ch75-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch75-01-01",
+     "title": "1.  颈部先天性肿块",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-02",
+     "title": "2.  颈部良性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-03",
+     "title": "3.  颈部恶性肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-04",
+     "title": "一、  甲状腺腺瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-05",
+     "title": "二、  结节性甲状腺肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-06",
+     "title": "三、  甲状腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-07",
+     "title": "四、  甲状旁腺肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-08",
+     "title": "1.  定性检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-01-09",
+     "title": "2.  定位检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch76",
+   "title": "第八章头颈部恶性肿瘤的综合治疗",
+   "sections": [
+    {
+     "anchor": "ch76-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch76-01-01",
+     "title": "一、  早期病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-01-02",
+     "title": "二、  中晚期病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-02",
+     "title": "第二节  头颈部缺损的修复与重建",
+     "level": 2
+    },
+    {
+     "anchor": "ch76-02-01",
+     "title": "一、  修复与重建目的",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-02-02",
+     "title": "二、  修复与重建原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-02-03",
+     "title": "三、  修复的方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-03",
+     "title": "第三节  颈淋巴结清扫术",
+     "level": 2
+    },
+    {
+     "anchor": "ch76-03-01",
+     "title": "一、  颈淋巴结的分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-03-02",
+     "title": "二、  颈淋巴结转移的评估及分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-03-03",
+     "title": "三、  颈淋巴结清扫术的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-03-04",
+     "title": "四、  头颈部鳞癌的颈淋巴结治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch76-03-05",
+     "title": "五、  颈淋巴结清扫术的并发症及处理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch77",
+   "title": "第一章颅底应用解剖学",
+   "sections": [
+    {
+     "anchor": "ch77-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch77-01-01",
+     "title": "一、  颅底外科学历史",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-01-02",
+     "title": "二、  颅底分区和解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-01-03",
+     "title": "3.  肌肉、血管和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-01-04",
+     "title": "三、  颅底疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-02",
+     "title": "第二节  前颅底应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch77-02-01",
+     "title": "一、  界限和骨性结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-02-02",
+     "title": "二、  血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-02-03",
+     "title": "三、  神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-02-04",
+     "title": "四、  常见疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-03",
+     "title": "第三节  中颅底应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch77-03-01",
+     "title": "一、  骨性解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-03-02",
+     "title": "二、  血管解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-03-03",
+     "title": "三、  神经解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-03-04",
+     "title": "四、  常见疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-04",
+     "title": "第四节  侧颅底、小脑脑桥角应用解剖学",
+     "level": 2
+    },
+    {
+     "anchor": "ch77-04-01",
+     "title": "一、  侧颅底的境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-04-02",
+     "title": "二、  侧颅底的骨性标志",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-04-03",
+     "title": "三、  侧颅底的血管、神经和肌肉",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-04-04",
+     "title": "2.  颈内动脉岩骨部",
+     "level": 3
+    },
+    {
+     "anchor": "ch77-04-05",
+     "title": "四、  咽旁间隙、颞下窝和翼腭窝",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch78",
+   "title": "第二章颅底症状学",
+   "sections": [
+    {
+     "anchor": "ch78-01",
+     "title": "第一节  前颅底症状学",
+     "level": 2
+    },
+    {
+     "anchor": "ch78-02",
+     "title": "第二节  中颅底症状学",
+     "level": 2
+    },
+    {
+     "anchor": "ch78-03",
+     "title": "第三节  侧颅底症状学",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch79",
+   "title": "第三章颅底影像检查法",
+   "sections": [
+    {
+     "anchor": "ch79-00-01",
+     "title": "一、  计算机体层摄影",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-00-02",
+     "title": "二、  磁共振成像",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-00-03",
+     "title": "三、  数字减影血管造影",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch80",
+   "title": "第四章前颅底肿瘤",
+   "sections": [
+    {
+     "anchor": "ch80-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch80-02",
+     "title": "第二节  良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch80-03",
+     "title": "第三节  恶性肿瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch81",
+   "title": "第五章中颅底肿瘤",
+   "sections": [
+    {
+     "anchor": "ch81-00-01",
+     "title": "一、  垂体瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-02",
+     "title": "2.  肿瘤压迫垂体周围组织的症群",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-03",
+     "title": "二、  颅咽管瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-04",
+     "title": "三、  鞍结节脑膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-05",
+     "title": "四、  三叉神经鞘瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-06",
+     "title": "五、  脊索瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch82",
+   "title": "第六章侧颅底病变",
+   "sections": [
+    {
+     "anchor": "ch82-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch82-02",
+     "title": "第二节  面神经瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch82-02-01",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch82-02-02",
+     "title": "2.  面神经功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch82-03",
+     "title": "第三节  颞骨巨细胞瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch82-04",
+     "title": "第四节  颈静脉球体瘤",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch83",
+   "title": "第七章小脑脑桥角肿瘤",
+   "sections": [
+    {
+     "anchor": "ch83-01",
+     "title": "第一节  听神经瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch83-02",
+     "title": "第二节  其他小脑脑桥角肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch83-02-01",
+     "title": "二、  脑膜瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch83-02-02",
+     "title": "三、  斜坡脊索瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch84",
+   "title": "第八章颅底手术概述",
+   "sections": [
+    {
+     "anchor": "ch84-00-01",
+     "title": "一、  颅底的复杂性",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-02",
+     "title": "3.  疾病的复杂性",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-03",
+     "title": "二、  手术方法的进步",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-04",
+     "title": "1.  从开放手术到微创手术",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-05",
+     "title": "2.  导航和成像技术的进步",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-06",
+     "title": "三、  手术适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-07",
+     "title": "1.  肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-08",
+     "title": "2.  炎症和感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-09",
+     "title": "3.  先天性疾病和畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-10",
+     "title": "4.  血管疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-11",
+     "title": "5.  其他疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-12",
+     "title": "四、  风险和挑战",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-13",
+     "title": "1.  手术并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-14",
+     "title": "2.  手术技术的挑战",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-15",
+     "title": "五、  未来的发展",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-16",
+     "title": "1.  微创技术的进一步发展",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-17",
+     "title": "2.  高级成像和导航技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch84-00-18",
+     "title": "4.  远程和虚拟现实技术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch85",
+   "title": "第一章耳鼻咽喉头颈部结核",
+   "sections": []
+  },
+  {
+   "anchor": "ch86",
+   "title": "第二章耳鼻咽喉头颈部梅毒",
+   "sections": []
+  },
+  {
+   "anchor": "ch87",
+   "title": "第三章耳鼻咽喉头颈部艾滋病",
+   "sections": []
+  },
+  {
+   "anchor": "ch88",
+   "title": "第四章耳鼻咽喉其他特殊炎症",
+   "sections": [
+    {
+     "anchor": "ch88-01",
+     "title": "第一节  耳鼻咽喉白喉",
+     "level": 2
+    },
+    {
+     "anchor": "ch88-01-01",
+     "title": "3.  继发感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-01-02",
+     "title": "2.  病原治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-02",
+     "title": "第二节  耳鼻咽喉麻风",
+     "level": 2
+    },
+    {
+     "anchor": "ch88-03",
+     "title": "第三节  鼻硬结病",
+     "level": 2
+    },
+    {
+     "anchor": "ch88-03-01",
+     "title": "2.  硬结期",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

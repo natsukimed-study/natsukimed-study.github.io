@@ -1,0 +1,6465 @@
+{
+ "textbookId": "dx",
+ "course": "诊断学",
+ "title": "诊断学（第10版）",
+ "file": "诊断学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "绪论",
+   "sections": [
+    {
+     "anchor": "ch01-00-01",
+     "title": "一、  诊断学的学习内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "二、  诊断学的学习方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "三、  建立和完善正确的诊断思维",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04",
+     "title": "四、  学习诊断学的要求",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  发热",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  皮肤黏膜出血",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  水肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03-01",
+     "title": "1.  毛细血管血流动力学改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-02",
+     "title": "2.  钠水潴留",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-03",
+     "title": "1.  全身性水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  咳嗽与咳痰",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-05",
+     "title": "第五节  咯血",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-05-01",
+     "title": "4.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-05-02",
+     "title": "1.  伴发热",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-06",
+     "title": "第六节  发绀",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-06-01",
+     "title": "2.  血液中存在异常血红蛋白衍生物",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-07",
+     "title": "第七节  呼吸困难",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-07-01",
+     "title": "2.  心源性呼吸困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-08",
+     "title": "第八节  胸痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-08-01",
+     "title": "1.  胸壁疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-09",
+     "title": "第九节  心悸",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-10",
+     "title": "第十节  恶心与呕吐",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-10-01",
+     "title": "1.  反射性呕吐",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-10-02",
+     "title": "2.  中枢性呕吐",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-11",
+     "title": "第十一节  烧心与反流",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-11-01",
+     "title": "5.  功能性消化道疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-12",
+     "title": "第十二节  吞咽困难",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-12-01",
+     "title": "1.  机械性吞咽困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-12-02",
+     "title": "2.  动力性吞咽困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-12-03",
+     "title": "2.  伴呛咳",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-12-04",
+     "title": "4.  伴吞咽疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-13",
+     "title": "第十三节  呕血",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-13-01",
+     "title": "1.  消化系统疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-13-02",
+     "title": "3.  全身性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-14",
+     "title": "第十四节  便血",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-14-01",
+     "title": "1.  下消化道疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-15",
+     "title": "第十五节  腹痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-15-01",
+     "title": "1.  急性腹痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-15-02",
+     "title": "2.  慢性腹痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-16",
+     "title": "第十六节  腹泻",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-16-01",
+     "title": "1.  急性腹泻",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-16-02",
+     "title": "2.  慢性腹泻",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-16-03",
+     "title": "7.  伴关节痛或关节肿胀",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-17",
+     "title": "第十七节  便秘",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-18",
+     "title": "第十八节  黄疸",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-18-01",
+     "title": "1.  按病因学分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-18-02",
+     "title": "2.  按胆红素性质分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19",
+     "title": "第十九节  腰背痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-19-00-01",
+     "title": "（一）  按引起腰背痛的病因可分为五大类",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-19-01",
+     "title": "1.  外伤性",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19-02",
+     "title": "2.  炎症性",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19-02-01",
+     "title": "（二）  按引起腰背痛的原发病部位可分为四大类",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-19-03",
+     "title": "1.  脊椎病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19-04",
+     "title": "2.  脊柱旁组织病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19-05",
+     "title": "3.  脊神经根病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-19-06",
+     "title": "4.  内脏疾病引起的腰背痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-20",
+     "title": "第二十节  关节痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-20-01",
+     "title": "1.  外伤性",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-20-02",
+     "title": "3.  变态反应和自身免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-21",
+     "title": "第二十一节  血尿",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-21-01",
+     "title": "2.  全身性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-22",
+     "title": "第二十二节  尿频、尿急与尿痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-22-01",
+     "title": "1.  尿频",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-23",
+     "title": "第二十三节  少尿、无尿与多尿",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-23-01",
+     "title": "2.  多尿",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-24",
+     "title": "第二十四节  尿失禁",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-25",
+     "title": "第二十五节  排尿困难",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-25-01",
+     "title": "1.  阻塞性排尿困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-25-02",
+     "title": "2.  功能性排尿困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-26",
+     "title": "第二十六节  阴道流血",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-26-01",
+     "title": "1.  有周期规律的阴道流血",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-26-02",
+     "title": "2.  无周期规律的阴道流血",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-27",
+     "title": "第二十七节  肥胖",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-27-01",
+     "title": "2.  体重指数",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-28",
+     "title": "第二十八节  消瘦",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-28-01",
+     "title": "1.  营养物质摄入不足",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-28-02",
+     "title": "4.  营养物质消耗增加",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-29",
+     "title": "第二十九节  头痛",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-29-01",
+     "title": "1.  颅脑病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-29-02",
+     "title": "2.  颅外病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-29-03",
+     "title": "3.  全身性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-29-04",
+     "title": "2.  头痛部位",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-30",
+     "title": "第三十节  眩晕",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-30-01",
+     "title": "3.  全身疾病性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-30-02",
+     "title": "4.  眼源性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-30-03",
+     "title": "1.  周围性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-30-04",
+     "title": "2.  中枢性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-30-05",
+     "title": "3.  全身疾病性眩晕",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-31",
+     "title": "第三十一节  晕厥",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-31-01",
+     "title": "1.  血管舒缩障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-31-02",
+     "title": "4.  血液成分异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-32",
+     "title": "第三十二节  抽搐与惊厥",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-32-01",
+     "title": "1.  脑部疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-32-02",
+     "title": "2.  全身性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-33",
+     "title": "第三十三节  意识障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-33-01",
+     "title": "6.  外源性中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-34",
+     "title": "第三十四节  睡眠障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-35",
+     "title": "第三十五节  情感症状",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-35-01",
+     "title": "一、  抑郁",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-35-02",
+     "title": "二、  焦虑",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第一章  问诊的重要性与医德要求",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  问诊的重要性",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  问诊的医德要求",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "1.  严肃认真",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第二章  问诊的内容",
+   "sections": [
+    {
+     "anchor": "ch03-00-01",
+     "title": "一、  一般项目",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-02",
+     "title": "二、  主诉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-03",
+     "title": "三、  现病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-04",
+     "title": "四、  既往史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-05",
+     "title": "五、  系统回顾",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-06",
+     "title": "六、  个人史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-07",
+     "title": "七、  婚姻史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-08",
+     "title": "八、  月经史与生育史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-09",
+     "title": "九、  家族史",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第三章  问诊的方法与技巧",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  问诊的基本方法与技巧",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  重点问诊的方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第三节  特殊情况的问诊技巧",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-00-01",
+     "title": "（一）  缄默与忧伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-02",
+     "title": "（二）  焦虑与抑郁",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-03",
+     "title": "（三）  多话与唠叨",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-04",
+     "title": "（四）  愤怒与敌意",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-05",
+     "title": "（五）  多种症状并存",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-06",
+     "title": "（六）  说谎和对医生不信任",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-07",
+     "title": "（七）  文化程度低和语言障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-08",
+     "title": "（八）  危重病人和晚期病人",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-09",
+     "title": "（九）  残疾病人",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-10",
+     "title": "（十）  老年人",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-11",
+     "title": "（十一）  儿童",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-00-12",
+     "title": "（十二）  精神疾病病人",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第一章基本方法",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  视诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  触诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  触诊方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "二、  触诊注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  叩诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "一、  叩诊方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "二、  叩诊注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-03",
+     "title": "三、  叩诊音",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第四节  听诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04-01",
+     "title": "一、  听诊方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-02",
+     "title": "二、  听诊注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-03",
+     "title": "2. 切忌隔着衣服听诊，听诊器体件应直接",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-04",
+     "title": "3. 应根据病情和听诊的需要，嘱病人采取",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-05",
+     "title": "4. 要正确使用听诊器。听诊器通常由耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-05",
+     "title": "第五节  嗅诊",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第二章一般检查",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  全身状态检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  性别",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  年龄",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "三、  生命体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-03-01",
+     "title": "（一）  体温",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-02",
+     "title": "（二）  呼吸",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-03",
+     "title": "（三）  脉搏",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-04",
+     "title": "（四）  血压",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04",
+     "title": "四、  发育与体型",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04-01",
+     "title": "（一）  发育",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-02",
+     "title": "（二）  体型",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05",
+     "title": "五、  营养状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-06",
+     "title": "六、  意识状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-07",
+     "title": "七、  语调与语态",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-08",
+     "title": "八、  面容与表情",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-09",
+     "title": "九、  体位",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-10",
+     "title": "十、  姿势",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-11",
+     "title": "十一、  步态",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  皮肤",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-00-01",
+     "title": "（一）  颜色",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-02",
+     "title": "（二）  湿度",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-03",
+     "title": "（三）  弹性",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-04",
+     "title": "（四）  皮疹",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-05",
+     "title": "（五）  脱屑",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-06",
+     "title": "（六）  皮下出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-07",
+     "title": "（七）  蜘蛛痣与肝掌",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-08",
+     "title": "（八）  水肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-00-09",
+     "title": "（九）  皮下结节",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "5.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-01-01",
+     "title": "（十）  瘢痕",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-01-02",
+     "title": "（十一）  毛发",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  淋巴结",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  表浅淋巴结分布",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-01-01",
+     "title": "（一）  头颈部",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-02",
+     "title": "（二）  上肢",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-03",
+     "title": "（三）  下肢",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  检查方法及顺序",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02-01",
+     "title": "（一）  检查方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02-02",
+     "title": "（二）  检查顺序",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03",
+     "title": "三、  淋巴结肿大病因及表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-03-01",
+     "title": "（一）  局限性淋巴结肿大",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03-02",
+     "title": "（二）  全身性淋巴结肿大",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-04",
+     "title": "2.  非感染性疾病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第三章头部检查",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  头发和头皮",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  头颅",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  颜面及其器官",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-01-01",
+     "title": "（一）  视功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-02",
+     "title": "（二）  外眼检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-03",
+     "title": "（三）  眼前节检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-01-04",
+     "title": "（四）  眼底检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "二、  耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-03",
+     "title": "1.  外耳",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-04",
+     "title": "三、  鼻",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-05",
+     "title": "四、  口",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第四章颈部检查",
+   "sections": [
+    {
+     "anchor": "ch08-00-01",
+     "title": "一、  颈部外形与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-02",
+     "title": "二、  颈部姿势与运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-03",
+     "title": "三、  颈部皮肤与包块",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-04",
+     "title": "四、  颈部血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-05",
+     "title": "五、  甲状腺",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-06",
+     "title": "六、  气管",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第五章胸部检查",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  胸部的体表标志",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  骨骼标志",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "二、  垂直线标志",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "三、  自然陷窝和解剖区域",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-04",
+     "title": "四、  肺和胸膜的界限",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  胸壁、胸廓与乳房",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  胸壁",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "1.  静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-03",
+     "title": "二、  胸廓",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04",
+     "title": "三、  乳房",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04-01",
+     "title": "（一）  视诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-04-02",
+     "title": "（二）  触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-04-03",
+     "title": "（三）  乳房的常见病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第三节  肺和胸膜",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "一、  视诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-01-01",
+     "title": "（一）  呼吸运动",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-01-02",
+     "title": "（二）  呼吸频率",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "3.  呼吸深度的变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02-01",
+     "title": "（三）  呼吸节律",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-03",
+     "title": "1.  潮式呼吸",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-04",
+     "title": "二、  触诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-04-01",
+     "title": "（一）  胸廓扩张度",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-04-02",
+     "title": "（二）  语音震颤",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-04-03",
+     "title": "（三）  胸膜摩擦感",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-05",
+     "title": "三、  叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-05-01",
+     "title": "（一）  叩诊的方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-05-02",
+     "title": "（二）  影响叩诊音的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-05-03",
+     "title": "（三）  叩诊音的分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-05-04",
+     "title": "（四）  正常叩诊音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-06",
+     "title": "1.  正常胸部叩诊音",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-07",
+     "title": "2.  肺界的叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-07-01",
+     "title": "（五）  胸部异常叩诊音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-08",
+     "title": "四、  听诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-08-01",
+     "title": "（一）  正常呼吸音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-08-02",
+     "title": "（二）  异常呼吸音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-09",
+     "title": "1.  异常肺泡呼吸音",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-09-01",
+     "title": "（三）  啰音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-09-02",
+     "title": "（四）  语音共振",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-09-03",
+     "title": "（五）  胸膜摩擦音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-10",
+     "title": "五、  胸部和肺体格检查的步骤和主要内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-11",
+     "title": "1. 胸部视诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-12",
+     "title": "5. 胸部触诊对称性胸廓的扩张度搏动",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-13",
+     "title": "2. 呼吸频率节律和形式",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-14",
+     "title": "6. 胸部叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-15",
+     "title": "3. 胸部呼吸动度对称性膨隆辅助呼吸肌的动用",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-16",
+     "title": "7. 胸部听诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第四节  呼吸系统常见疾病的主要症状和体征",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-04-01",
+     "title": "一、  大叶性肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-02",
+     "title": "二、  慢性阻塞性肺疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-03",
+     "title": "三、  支气管哮喘",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-04",
+     "title": "四、  胸腔积液",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-05",
+     "title": "五、  气胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05",
+     "title": "第五节  心脏检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-05-01",
+     "title": "一、  视诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-01-01",
+     "title": "（一）  胸廓畸形",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-01-02",
+     "title": "（二）  心尖搏动",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-02",
+     "title": "1.  影响心尖搏动位置的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-03",
+     "title": "2.  影响心尖搏动强度与范围的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-03-01",
+     "title": "（三）  心前区搏动",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-04",
+     "title": "二、  触诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-04-01",
+     "title": "（一）  心尖搏动及心前区搏动",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-04-02",
+     "title": "（二）  震颤",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-04-03",
+     "title": "（三）  心包摩擦感",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-05",
+     "title": "三、  叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-05-01",
+     "title": "（一）  叩诊方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-05-02",
+     "title": "（二）  叩诊顺序",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-05-03",
+     "title": "（三）  正常心浊音界",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-05-04",
+     "title": "（四）  心浊音界各部的组成",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-05-05",
+     "title": "（五）  心浊音界改变及其临床意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-06",
+     "title": "四、  听诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05-06-01",
+     "title": "（一）  心脏瓣膜听诊区",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-06-02",
+     "title": "（二）  听诊顺序",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-06-03",
+     "title": "（三）  听诊内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-05-07",
+     "title": "4.  心音的改变及其临床意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-06",
+     "title": "第六节  血管检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-06-01",
+     "title": "一、  脉搏",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-06-01-01",
+     "title": "（一）  脉率",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-01-02",
+     "title": "（二）  脉律",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-01-03",
+     "title": "（三）  紧张度与动脉壁状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-01-04",
+     "title": "（四）  强弱",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-01-05",
+     "title": "（五）  脉波",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02",
+     "title": "二、  血压",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-06-02-01",
+     "title": "（一）  测量方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02-02",
+     "title": "（二）  汞柱式血压计操作规程",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02-03",
+     "title": "（三）  动态血压监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02-04",
+     "title": "（四）  家庭自测血压",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02-05",
+     "title": "（五）  正常血压和高血压",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-02-06",
+     "title": "（六）  血压异常的临床意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-03",
+     "title": "三、  血管杂音及周围血管征",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-06-03-01",
+     "title": "（一）  静脉杂音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-03-02",
+     "title": "（二）  动脉杂音",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-06-03-03",
+     "title": "（三）  周围血管征",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-07",
+     "title": "第七节  循环系统常见疾病的主要症状和体征",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-07-01",
+     "title": "一、  二尖瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-02",
+     "title": "1.5cm",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-03",
+     "title": "二、  二尖瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-04",
+     "title": "1.  视诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-05",
+     "title": "三、  主动脉瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-06",
+     "title": "四、  主动脉瓣关闭不全",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-07",
+     "title": "五、  心包积液",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-07-08",
+     "title": "六、  心力衰竭",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第六章腹部检查",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  腹部的体表标志与分区",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  体表标志",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  腹部分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02-01",
+     "title": "（一）  四区分法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-02",
+     "title": "（二）  九区分法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  视诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  腹部外形",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-01-01",
+     "title": "（一）  腹部膨隆",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-01-02",
+     "title": "（二）  腹部凹陷",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  呼吸运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "三、  腹壁静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "四、  胃肠型和蠕动波",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-05",
+     "title": "五、  腹壁其他情况",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-06",
+     "title": "2.  色素",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  听诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  肠鸣音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  血管杂音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "三、  摩擦音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-04",
+     "title": "四、  搔刮试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  叩诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  腹部叩诊音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "二、  肝脏及胆囊叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "三、  胃泡鼓音区及脾脏叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-04",
+     "title": "四、  移动性浊音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-05",
+     "title": "1. 肠梗阻时肠管内有大量液体潴留，可因",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-06",
+     "title": "五、  肋脊角叩击痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-07",
+     "title": "六、  膀胱叩诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05",
+     "title": "第五节  触诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-05-01",
+     "title": "一、  腹壁紧张度",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-01-01",
+     "title": "（一）  腹壁紧张度增加",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-01-02",
+     "title": "（二）  腹壁紧张度减低",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-02",
+     "title": "二、  压痛及反跳痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-03",
+     "title": "三、  脏器触诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-03-01",
+     "title": "（一）  肝脏触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-04",
+     "title": "1.  触诊方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-04-01",
+     "title": "（二）  脾脏触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-05",
+     "title": "2.  第Ⅱ线测量和第Ⅲ线测量",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-05-01",
+     "title": "（三）  胆囊触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-05-02",
+     "title": "（四）  肾脏触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-05-03",
+     "title": "（五）  膀胱触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-05-04",
+     "title": "（六）  胰腺触诊",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-06",
+     "title": "四、  腹部肿块",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-06-01",
+     "title": "（一）  正常腹部可触到的结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-06-02",
+     "title": "（二）  异常肿块",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-05-07",
+     "title": "2.  大小",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-08",
+     "title": "4.  质地",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-09",
+     "title": "五、  液波震颤",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-05-10",
+     "title": "六、  振水音",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06",
+     "title": "第六节  腹部常见疾病的主要症状和体征",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-06-01",
+     "title": "一、  消化性溃疡",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-02",
+     "title": "1.  疼痛的特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-03",
+     "title": "二、  急性腹膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-04",
+     "title": "三、  肝硬化",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-05",
+     "title": "四、  急性阑尾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-06",
+     "title": "五、  肠梗阻",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-06-07",
+     "title": "六、  腹部肿块",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第七章生殖器、肛门、直肠检查",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  男性生殖器检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  阴茎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "二、  阴囊",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "三、  前列腺",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04",
+     "title": "四、  精囊",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  女性生殖器检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  外生殖器",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  内生殖器",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  肛门与直肠检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-01",
+     "title": "一、  视诊",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-02",
+     "title": "二、  触诊",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第八章脊柱与四肢检查",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  脊柱检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  脊柱弯曲度",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-01-01",
+     "title": "（一）  生理性弯曲",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-01-02",
+     "title": "（二）  病理性变形",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  脊柱活动度",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "73.5°115°",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-04",
+     "title": "三、  脊柱压痛与叩击痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-05",
+     "title": "四、  脊柱检查的几种特殊试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-05-01",
+     "title": "（一）  颈椎特殊试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-05-02",
+     "title": "（二）  腰骶椎特殊试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  四肢与关节检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  上肢",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-01-01",
+     "title": "（一）  长度",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-02",
+     "title": "（二）  肩关节",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-03",
+     "title": "（三）  肘关节",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-04",
+     "title": "（四）  腕关节及手",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  下肢",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02-01",
+     "title": "（一）  髋关节",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "4.  肿块、窦道及瘢痕",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03-01",
+     "title": "（二）  膝关节",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "1.  形态异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-05",
+     "title": "6.  几种特殊试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-05-01",
+     "title": "（三）  踝关节与足",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第九章神经系统检查",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  脑神经检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-00-01",
+     "title": "（一）  嗅神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-02",
+     "title": "（二）  视神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-03",
+     "title": "（三）  动眼神经、滑车神经、展神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-04",
+     "title": "（四）  三叉神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-05",
+     "title": "（五）  面神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-06",
+     "title": "（六）  前庭蜗神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-07",
+     "title": "（七）  舌咽神经、迷走神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-08",
+     "title": "（八）  副神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-09",
+     "title": "（九）  舌下神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  运动功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-00-01",
+     "title": "（一）  肌容积",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-00-02",
+     "title": "（二）  肌力",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-00-03",
+     "title": "（三）  肌张力",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-00-04",
+     "title": "（四）  不自主运动",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-00-05",
+     "title": "（五）  共济运动",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "3.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-01-01",
+     "title": "（六）  姿势与步态",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03",
+     "title": "第三节  感觉功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-03-00-01",
+     "title": "（一）  浅感觉检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-00-02",
+     "title": "（二）  深感觉检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-03-01",
+     "title": "1.  运动觉",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-03-01-01",
+     "title": "（三）  复合感觉检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04",
+     "title": "第四节  神经反射检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-04-00-01",
+     "title": "（一）  浅反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-00-02",
+     "title": "（二）  深反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-00-03",
+     "title": "（三）  病理反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-04-00-04",
+     "title": "（四）  脑膜刺激征",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-05",
+     "title": "第五节  自主神经功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-05-00-01",
+     "title": "（一）  眼心反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-05-00-02",
+     "title": "（二）  卧立位试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-05-00-03",
+     "title": "（三）  皮肤划痕试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-05-00-04",
+     "title": "（四）  竖毛反射",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-05-00-05",
+     "title": "（五）  发汗试验",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十章全身体格检查",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  全身体格检查的基本要求",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  全身体格检查的基本项目",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "2.  头颈部",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "3.  前胸部和侧胸部",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03",
+     "title": "4.  背部",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-04",
+     "title": "5.  腹部",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-05",
+     "title": "6.  上肢",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-06",
+     "title": "7.  下肢",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-07",
+     "title": "10.  共济运动、步态与腰椎运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  特殊情况的体格检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-00-01",
+     "title": "（一）  智力障碍病人的检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-00-02",
+     "title": "（二）  情绪障碍或有精神疾病病人的检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-00-03",
+     "title": "（三）  病重或生理缺陷病人的检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-00-04",
+     "title": "（四）  检查条件不佳的情景",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03-00-05",
+     "title": "（五）  某些意外紧急情况下的体格检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  老年病人的体格检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-00-01",
+     "title": "（一）  注意随着年龄增加而可能出现的老化改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-04-00-02",
+     "title": "（二）  老年病人体检时特别注意事项",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-05",
+     "title": "第五节  重点体格检查",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第一章概论",
+   "sections": [
+    {
+     "anchor": "ch15-00-01",
+     "title": "一、  实验诊断的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-01-01",
+     "title": "（一）  基本概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-01-02",
+     "title": "（二）  实验诊断的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-02",
+     "title": "4.  基因检测与遗传学诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-02-01",
+     "title": "（三）  实验诊断的应用范围",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-02-02",
+     "title": "（四）  实验诊断的现状及发展趋势",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-02-03",
+     "title": "（五）  实验诊断学、临床检验诊断学与检验医学",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-03",
+     "title": "二、  实验诊断的质量体系和影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-03-01",
+     "title": "（一）  完善质量保证体系",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-03-02",
+     "title": "（二）  影响实验诊断的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-04",
+     "title": "三、  病人标本的采集和处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-04-01",
+     "title": "（一）  血液标本",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-05",
+     "title": "1.  血液标本的种类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-06",
+     "title": "2.  采血部位",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-07",
+     "title": "4.  标本采集后的处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-07-01",
+     "title": "（二）  骨髓标本",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-07-02",
+     "title": "（三）  排泄物、体液标本",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-08",
+     "title": "四、  实验诊断的结果判定",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-08-01",
+     "title": "（一）  参考区间",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-08-02",
+     "title": "（二）  医学决定水平",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-08-03",
+     "title": "（三）  危急值",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-09",
+     "title": "五、  实验诊断的临床应用和评价",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-09-01",
+     "title": "（一）  正确选择实验室检查项目",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-09-02",
+     "title": "（二）  常用诊断性实验的评价指标",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-09-03",
+     "title": "（三）  检验结果解释需与临床结合",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-09-04",
+     "title": "（四）  与非特异性检查项目的组合",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-00-10",
+     "title": "六、  学习方法和要求",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第二章临床血液学检测",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  血液一般检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-01",
+     "title": "一、  红细胞数和血红蛋白浓度测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-01-01",
+     "title": "（一）  红细胞及血红蛋白增多",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-01-02",
+     "title": "（二）  红细胞及血红蛋白减少",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-01-03",
+     "title": "（三）  红细胞形态改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-02",
+     "title": "1.  大小异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-03",
+     "title": "2.  形态异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-04",
+     "title": "3.  着色异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-05",
+     "title": "二、  白细胞的检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-05-01",
+     "title": "（一）  白细胞计数",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-05-02",
+     "title": "（二）  白细胞的分类计数",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-05-03",
+     "title": "（三）  类白血病反应时的白细胞变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-06",
+     "title": "三、  网织红细胞的检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-06-01",
+     "title": "（一）  网织红细胞测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-07",
+     "title": "2.  网织红细胞减少",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-07-01",
+     "title": "（二）  网织红细胞生成指数",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-08",
+     "title": "四、  血小板的检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-08-01",
+     "title": "（一）  血小板计数",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-08-02",
+     "title": "（二）  血小板平均容积和血小板分布宽度测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-08-03",
+     "title": "（三）  血小板状态观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-09",
+     "title": "五、  红细胞沉降率测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-10",
+     "title": "六、  血细胞比容测定和红细胞有关参数的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-10-01",
+     "title": "（一）  血细胞比容测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-10-02",
+     "title": "（二）  红细胞平均值的计算",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-10-03",
+     "title": "（三）  红细胞体积分布宽度测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-11",
+     "title": "七、  血细胞仪器分析图的临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-11-01",
+     "title": "（一）  白细胞散点图",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-11-02",
+     "title": "（二）  红细胞体积分布直方图",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-11-03",
+     "title": "（三）  血小板直方图",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  贫血的实验室检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  贫血的常用实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-01-01",
+     "title": "（一）  外周血细胞检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-02",
+     "title": "（二）  骨髓细胞形态学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-03",
+     "title": "（三）  流式细胞术检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-04",
+     "title": "（四）  遗传学及基因学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-05",
+     "title": "（五）  铁代谢相关指标检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-06",
+     "title": "（七）  血红蛋白电泳",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-01-07",
+     "title": "（八）  确定是否存在溶血的筛查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "二、  溶血性贫血的实验室检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02-01",
+     "title": "（一）  溶血性贫血的筛查检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "1.  血浆游离血红蛋白测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-04",
+     "title": "2.  血清结合珠蛋白测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-05",
+     "title": "3.  血浆高铁血红素白蛋白测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-06",
+     "title": "5.  红细胞寿命测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-06-01",
+     "title": "（二）  红细胞膜缺陷的检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-07",
+     "title": "3.  自身溶血试验及纠正试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-07-01",
+     "title": "（三）  红细胞酶缺陷的检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-08",
+     "title": "1.  高铁血红蛋白还原试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-09",
+     "title": "4.  丙酮酸激酶（PK）活性测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-09-01",
+     "title": "（四）  珠蛋白生成异常的检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-10",
+     "title": "1.  血红蛋白电泳",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-11",
+     "title": "2.  胎儿血红蛋白酸洗脱试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-12",
+     "title": "3.  胎儿血红蛋白测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-12-01",
+     "title": "（五）  自身免疫性溶血性贫血检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-13",
+     "title": "2.  冷凝集素试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-13-01",
+     "title": "（六）  阵发性睡眠性血红蛋白尿症有关检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-14",
+     "title": "1.  蔗糖溶血试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-15",
+     "title": "3.  蛇毒因子溶血试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  骨髓细胞学检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03-01",
+     "title": "一、  骨髓细胞学检测的临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-02",
+     "title": "1.  骨髓细胞学检测的临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-03",
+     "title": "2.  检查的适应证与禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-04",
+     "title": "二、  骨髓细胞学检测的方法和内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-04-01",
+     "title": "（一）  肉眼观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-04-02",
+     "title": "（二）  低倍镜下检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-04-03",
+     "title": "（三）  油镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-04-04",
+     "title": "（四）  骨髓象的分析与报告",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-05",
+     "title": "三、  血细胞发育过程中形态演变的一般规律",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-06",
+     "title": "四、  血细胞的正常形态学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-07",
+     "title": "1.  粒细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-08",
+     "title": "2.  红细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-09",
+     "title": "3.  淋巴细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-10",
+     "title": "4.  浆细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-11",
+     "title": "5.  单核细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-12",
+     "title": "6.  巨核细胞系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-13",
+     "title": "五、  血细胞的细胞化学染色",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-13-01",
+     "title": "（一）  髓过氧化物酶染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-13-02",
+     "title": "（二）  中性粒细胞碱性磷酸酶染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-13-03",
+     "title": "（五）  糖原染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-13-04",
+     "title": "（六）  铁染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-14",
+     "title": "六、  细胞免疫表型测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-14-01",
+     "title": "（一）  检测方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-14-02",
+     "title": "（二）  细胞免疫表型测定的临床应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-14-03",
+     "title": "（三）  急性白血病细胞免疫表型特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-15",
+     "title": "七、  细胞遗传学及基因分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-15-01",
+     "title": "（一）  血液肿瘤的染色体分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-03-15-02",
+     "title": "（二）  血液肿瘤基因分析",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  血型鉴定与交叉配血试验",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04-01",
+     "title": "一、  红细胞血型系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-02",
+     "title": "二、  其他血型系统",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第三章血栓与止血检测",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  血管壁检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  筛检试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-01-01",
+     "title": "（一）  出血时间测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-01-02",
+     "title": "（二）  毛细血管脆性试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  诊断试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02-01",
+     "title": "（一）  血管性血友病因子抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-02",
+     "title": "（二）  血管性血友病因子活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-02-03",
+     "title": "（四）  血浆凝血酶调节蛋白抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  血小板检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  筛检试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-01-01",
+     "title": "（一）  血小板计数",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-01-02",
+     "title": "（二）  血块收缩试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "1.  凝块法",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "二、  诊断试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03-01",
+     "title": "（一）  单克隆抗体特异性捕获血小板抗原试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-03-02",
+     "title": "（二）  血小板黏附试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-03-03",
+     "title": "（三）  血小板聚集试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-03-04",
+     "title": "（五）  血小板促凝活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  凝血因子检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "一、  筛检试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-01-01",
+     "title": "（一）  凝血时间测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-01-02",
+     "title": "（二）  血浆凝血酶原时间测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-01-03",
+     "title": "（三）  活化部分凝血活酶时间测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02",
+     "title": "二、  诊断试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-02-01",
+     "title": "（二）  血浆因子Ⅱ、Ⅴ、Ⅶ、Ⅹ促凝活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-02",
+     "title": "（三）  血浆纤维蛋白原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-03",
+     "title": "（四）  凝血因子ⅩⅢ筛查试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-04",
+     "title": "（五）  可溶性纤维蛋白单体复合物测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  抗凝系统检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-04-01",
+     "title": "一、  生理性抗凝因子检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-01-01",
+     "title": "（一）  血浆抗凝血酶活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-02",
+     "title": "二、  病理性抗凝物质的筛检试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-02-01",
+     "title": "（一）  凝血酶时间",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-03",
+     "title": "三、  病理性抗凝物质的诊断试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04-03-01",
+     "title": "（一）  狼疮抗凝物测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-03-02",
+     "title": "（二）  抗心磷脂抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-04-03-03",
+     "title": "（三）  凝血因子抑制物检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  纤溶活性检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05-01",
+     "title": "一、  筛检试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-01-01",
+     "title": "（一）  血浆纤维蛋白（原）降解产物测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-01-02",
+     "title": "（三）  优球蛋白溶解时间测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-02",
+     "title": "二、  诊断试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-02-01",
+     "title": "（一）  血浆组织型纤溶酶原激活物活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-02-02",
+     "title": "（二）  血浆纤溶酶原活性测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-05-02-03",
+     "title": "（三）  硫酸鱼精蛋白副凝试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06",
+     "title": "第六节  检测项目的选择与应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-06-01",
+     "title": "一、  筛检试验的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-01-01",
+     "title": "（一）  一期止血缺陷筛检试验的选择与应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-01-02",
+     "title": "（二）  二期止血缺陷筛检试验的选择与应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-01-03",
+     "title": "（三）  纤溶亢进筛检试验的选择与应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-02",
+     "title": "二、  出血性疾病检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-03",
+     "title": "三、  诊断血栓性疾病项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-03-01",
+     "title": "（一）  血栓前状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-04",
+     "title": "1.  筛选试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-05",
+     "title": "2.  常用试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-06",
+     "title": "3.  特殊试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-06-01",
+     "title": "（二）  易栓症",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-06-02",
+     "title": "（一）  普通肝素和低分子量肝素治疗的监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-07",
+     "title": "2.  LMWH",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06-07-01",
+     "title": "（二）  抗凝药治疗的监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-07-02",
+     "title": "（三）  溶血栓治疗的监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-07-03",
+     "title": "（四）  抗血小板药治疗的监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-06-07-04",
+     "title": "（五）  降纤药治疗的监测",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第四章排泄物、分泌物及体液检测",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  尿液检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  尿液标本采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "3.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "二、  尿液一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04",
+     "title": "三、  尿液化学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-05",
+     "title": "4.  尿液胆红素与尿胆原",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-06",
+     "title": "四、  尿液显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-07",
+     "title": "1.  细胞",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-08",
+     "title": "五、  尿液其他检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-08-01",
+     "title": "（一）  人绒毛膜促性腺激素",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-08-02",
+     "title": "（二）  本周蛋白",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-09",
+     "title": "六、  尿液检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  粪便检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-01",
+     "title": "一、  粪便标本采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-02",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-03",
+     "title": "二、  粪便一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-04",
+     "title": "5.  寄生虫和结石",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-05",
+     "title": "三、  粪便隐血试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-06",
+     "title": "四、  粪便显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-07",
+     "title": "3.  细菌和真菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-08",
+     "title": "五、  粪便检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-09",
+     "title": "3.  消化吸收功能筛查试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03",
+     "title": "第三节  痰液检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-03-01",
+     "title": "一、  痰液标本采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03-02",
+     "title": "二、  痰液一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03-03",
+     "title": "三、  痰液显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-03-04",
+     "title": "四、  痰液检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04",
+     "title": "第四节  脑脊液检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-04-01",
+     "title": "一、  脑脊液标本采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-02",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-03",
+     "title": "二、  脑脊液一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-04",
+     "title": "三、  脑脊液化学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-05",
+     "title": "3.  氯化物",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-06",
+     "title": "4.  酶学",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-07",
+     "title": "四、  脑脊液显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-04-08",
+     "title": "五、  脑脊液检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05",
+     "title": "第五节  浆膜腔积液检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-05-01",
+     "title": "一、  浆膜腔积液标本采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-02",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-03",
+     "title": "二、  浆膜腔积液一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-04",
+     "title": "三、  浆膜腔积液化学和免疫学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-05",
+     "title": "4.  酶活性检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-06",
+     "title": "四、  浆膜腔积液显微镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-07",
+     "title": "五、  浆膜腔积液病原生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-08",
+     "title": "六、  浆膜腔积液检测项目的选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-05-08-01",
+     "title": "（一）  浆膜腔积液检测项目的选择",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-05-08-02",
+     "title": "（二）  浆膜腔积液检测项目的应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06",
+     "title": "第六节  生殖系统体液检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-06-01",
+     "title": "一、  阴道分泌物检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-01-01",
+     "title": "（一）  阴道分泌物标本采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-02",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-02-01",
+     "title": "（二）  阴道分泌物一般性状检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-02-02",
+     "title": "（三）  阴道清洁度检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-02-03",
+     "title": "（四）  阴道分泌物病原生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-02-04",
+     "title": "（五）  子宫颈（阴道）脱落细胞学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-03",
+     "title": "1.  无上皮内病变或恶性病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-04",
+     "title": "2.  鳞状上皮细胞异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-04-01",
+     "title": "（六）  阴道分泌物检测项目的选择与应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-05",
+     "title": "二、  精液检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-05-01",
+     "title": "（一）  精液标本采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-06",
+     "title": "2.  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-06-01",
+     "title": "（二）  精液一般性状检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-06-02",
+     "title": "（三）  精液显微镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-07",
+     "title": "1.  精子活动率和活动力",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-07-01",
+     "title": "（四）  精液病原生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-07-02",
+     "title": "（五）  精液其他检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-07-03",
+     "title": "（六）  精液检测项目的选择与应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-08",
+     "title": "1.  精液检测项目的选择",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-09",
+     "title": "2.  精液检查项目的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-10",
+     "title": "三、  前列腺液检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-06-10-01",
+     "title": "（一）  前列腺液标本采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-10-02",
+     "title": "（二）  前列腺液一般性状检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-10-03",
+     "title": "（三）  前列腺液显微镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-10-04",
+     "title": "（四）  前列腺液病原生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-06-10-05",
+     "title": "（五）  前列腺液检测项目的选择与应用",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第五章常用肾脏功能实验室检测",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  肾小球功能检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  血肌酐测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  内生肌酐清除率测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "三、  血尿素测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04",
+     "title": "四、  肾小球滤过率测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-05",
+     "title": "七、  尿液总蛋白",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-06",
+     "title": "八、  尿白蛋白",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  肾小管功能检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  近端肾小管功能检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-01-01",
+     "title": "（三）  视黄醇结合蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "二、  远端肾小管功能检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-02-01",
+     "title": "（一）  昼夜尿比密试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-02-02",
+     "title": "（三）  尿渗量（尿渗透压）测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-03",
+     "title": "2.  鉴别肾前性、肾性少尿",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  血尿酸检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  肾小管性酸中毒的检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  氯化铵负荷（酸负荷）试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05",
+     "title": "第五节  肾功能检测项目的选择与应用",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第六章常用肝脏功能实验室检测",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  蛋白质代谢功能检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "1.  血清总蛋白及白蛋白增高",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "2.  血清总蛋白及白蛋白降低",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "三、  铜蓝蛋白",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "四、  血清蛋白电泳",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05",
+     "title": "五、  血清前白蛋白测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-06",
+     "title": "1.  降低",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-07",
+     "title": "六、  血浆凝血因子测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-08",
+     "title": "七、  血氨测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  血清酶检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02-01",
+     "title": "一、  血清氨基转移酶及其同工酶测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-01-01",
+     "title": "（一）  血清氨基转移酶",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-02",
+     "title": "二、  碱性磷酸酶及其同工酶测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-02-01",
+     "title": "（一）  碱性磷酸酶",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-02-02",
+     "title": "（二）  碱性磷酸酶同工酶",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-02-03",
+     "title": "四、  乳酸脱氢酶及其同工酶测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-04",
+     "title": "七、  单胺氧化酶",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-05",
+     "title": "八、  脯氨酰羟化酶测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  胆红素与胆汁酸代谢检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03-01",
+     "title": "一、  胆红素代谢检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-01-01",
+     "title": "（一）  血清总胆红素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-01-02",
+     "title": "（二）  血清结合胆红素与非结合胆红素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-01-03",
+     "title": "（三）  尿液胆红素检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-01-04",
+     "title": "（四）  尿中尿胆原检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-02",
+     "title": "1.  尿胆原增多",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-03",
+     "title": "2.  尿胆原减少或缺如",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-04",
+     "title": "二、  胆汁酸代谢检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第四节  肝脏功能检测项目的选择与应用",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第七章临床常用生物化学检测",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  血糖及相关指标检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "一、  空腹血糖检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "二、  口服葡萄糖耐量试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03",
+     "title": "5.  鉴别低血糖",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-04",
+     "title": "三、  血清胰岛素检测和胰岛素释放试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05",
+     "title": "1.  糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-06",
+     "title": "五、  糖化血红蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-07",
+     "title": "六、  糖化白蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  血清脂质和脂蛋白检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  血清脂质检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-01-01",
+     "title": "（一）  总胆固醇测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-02",
+     "title": "（二）  甘油三酯测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "二、  血清脂蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02-01",
+     "title": "（一）  乳糜微粒测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-02",
+     "title": "（二）  高密度脂蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-03",
+     "title": "（三）  低密度脂蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-04",
+     "title": "（四）  脂蛋白（a）测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-03",
+     "title": "三、  血清载脂蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-03-01",
+     "title": "（一）  载脂蛋白AⅠ测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-04",
+     "title": "2.  apoAⅠ减低",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03",
+     "title": "第三节  血清电解质检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-03-01",
+     "title": "一、  血清阳离子检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-01-01",
+     "title": "（一）  血钾测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-02",
+     "title": "2.  血钾减低",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-02-01",
+     "title": "（二）  血钠测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-02-02",
+     "title": "（三）  血钙测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-03",
+     "title": "二、  血清阴离子检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-03-01",
+     "title": "（一）  血氯测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-03-02",
+     "title": "（二）  血磷测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-04",
+     "title": "第四节  血清铁及相关指标检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-04-01",
+     "title": "一、  血清铁检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-02",
+     "title": "二、  血清转铁蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-03",
+     "title": "三、  血清总铁结合力检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-04",
+     "title": "四、  血清转铁蛋白饱和度检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-05",
+     "title": "五、  血清铁蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-06",
+     "title": "六、  红细胞内游离原卟啉检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-05",
+     "title": "第五节  心肌损伤标志物检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-05-01",
+     "title": "一、  心肌蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-05-01-01",
+     "title": "（三）  肌红蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-05-01-02",
+     "title": "（四）  脂肪酸结合蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-05-02",
+     "title": "二、  心肌酶检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-05-02-01",
+     "title": "（一）  肌酸激酶测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-05-03",
+     "title": "1.  怀疑有心肌损伤疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-05-04",
+     "title": "2.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-05-04-01",
+     "title": "（三）  乳酸脱氢酶测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-05-04-02",
+     "title": "（四）  乳酸脱氢酶同工酶测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06",
+     "title": "第六节  内分泌激素检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-06-01",
+     "title": "一、  甲状腺激素及相关指标检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-01-01",
+     "title": "（一）  甲状腺素和游离甲状腺素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-02",
+     "title": "1.  TT3",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-03",
+     "title": "2.  FT3",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-03-01",
+     "title": "（三）  反三碘甲状腺原氨酸测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-03-02",
+     "title": "（四）  甲状腺素结合球蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-03-03",
+     "title": "（五）  甲状腺球蛋白测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-04",
+     "title": "二、  甲状旁腺素与调节钙、磷代谢激素检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-04-01",
+     "title": "（一）  甲状旁腺素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-04-02",
+     "title": "（二）  降钙素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-04-03",
+     "title": "（三）  维生素D",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-05",
+     "title": "三、  肾上腺激素检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-05-01",
+     "title": "（一）  血清皮质醇和尿游离皮质醇测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-05-02",
+     "title": "（二）  血浆和尿液醛固酮测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-06",
+     "title": "1.  血浆",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-06-01",
+     "title": "（三）  血浆肾素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-06-02",
+     "title": "（六）  血、尿儿茶酚胺测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-06-03",
+     "title": "（七）  尿液香草扁桃酸测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-07",
+     "title": "四、  性腺激素检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-07-01",
+     "title": "（一）  孕酮测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-07-02",
+     "title": "（二）  雌二醇测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-08",
+     "title": "1.  男性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-09",
+     "title": "2.  女性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-09-01",
+     "title": "（三）  睾酮测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-10",
+     "title": "1.  男性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-11",
+     "title": "2.  女性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-12",
+     "title": "五、  垂体激素检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-12-01",
+     "title": "（一）  促甲状腺激素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-12-02",
+     "title": "（二）  促肾上腺皮质激素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-12-03",
+     "title": "（三）  生长激素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-12-04",
+     "title": "（四）  催乳素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-12-05",
+     "title": "（五）  抗利尿激素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-06-13",
+     "title": "六、  人绒毛膜促性腺激素检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-06-14",
+     "title": "3.  监测流产",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-07",
+     "title": "第七节  其他血清酶学检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-07-01",
+     "title": "一、  淀粉酶检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-07-02",
+     "title": "二、  脂肪酶检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-07-03",
+     "title": "三、  胆碱酯酶检测",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第八章临床常用免疫学检测",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  固有免疫应答检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "一、  自然杀伤细胞免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02",
+     "title": "13.8%±5.9%",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02-01",
+     "title": "（二）  抗体依赖性细胞介导的细胞毒测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-03",
+     "title": "二、  补体系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-03-01",
+     "title": "（一）  总补体溶血活性检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-03-02",
+     "title": "（二）  补体C1q",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-03-03",
+     "title": "（三）  补体C3",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-04",
+     "title": "2.  病理性变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04-01",
+     "title": "（四）  补体C4",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-05",
+     "title": "1.  生理性变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-06",
+     "title": "2.  病理性变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-06-01",
+     "title": "（六）  补体结合试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-07",
+     "title": "三、  细胞因子检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-08",
+     "title": "2.  sIL-2R",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-08-01",
+     "title": "（二）  肿瘤坏死因子测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-08-02",
+     "title": "（三）  干扰素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-08-03",
+     "title": "（四）  集落刺激因子测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-08-04",
+     "title": "（五）  生长因子测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-08-05",
+     "title": "（六）  趋化因子测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第二节  适应性免疫应答检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "一、  体液免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-01-01",
+     "title": "（二）  免疫球蛋白",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-02",
+     "title": "二、  细胞免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-03",
+     "title": "63.1%±10.8%61%～85%CD3+CD4+（Th）",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-04",
+     "title": "42.8%±9.5%28%～58%CD3+CD8+（CTL）",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-05",
+     "title": "19.6%±5.9%19%～48%CD4+/CD8",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-06",
+     "title": "2.2±0.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03",
+     "title": "第三节  肿瘤标志物检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-03-01",
+     "title": "一、  蛋白质类肿瘤标志物检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-01-01",
+     "title": "（一）  甲胎蛋白及其异质体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-02",
+     "title": "（二）  异常凝血酶原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-03",
+     "title": "（三）  癌胚抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-04",
+     "title": "（四）  前列腺特异抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-05",
+     "title": "（五）  鳞状细胞癌抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-06",
+     "title": "（七）  胃泌素释放肽前体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-02",
+     "title": "二、  糖类肿瘤标志物检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-03",
+     "title": "三、  酶类肿瘤标志物检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-04",
+     "title": "四、  激素类肿瘤标志物检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-05",
+     "title": "五、  肿瘤标志物的选用",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04",
+     "title": "第四节  自身抗体检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-04-01",
+     "title": "一、  类风湿因子检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-02",
+     "title": "二、  抗核抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-02-01",
+     "title": "（一）  抗核抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-03",
+     "title": "4.  核点型",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-03-01",
+     "title": "（二）  可提取性核抗原抗体谱测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-03-02",
+     "title": "（四）  抗胞质抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-04",
+     "title": "三、  抗组织细胞抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-04-01",
+     "title": "（一）  抗肾小球基底膜抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-04-02",
+     "title": "（二）  胃壁细胞抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-04-03",
+     "title": "（三）  甲状腺抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-05",
+     "title": "3.  促甲状腺激素受体抗体",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-05-01",
+     "title": "（四）  抗平滑肌抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-05-02",
+     "title": "（五）  抗心肌抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-05-03",
+     "title": "（六）  肝脏相关自身抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-06",
+     "title": "四、  其他抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04-06-01",
+     "title": "（一）  抗中性粒细胞胞质抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-06-02",
+     "title": "（二）  抗心磷脂抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-06-03",
+     "title": "（三）  抗乙酰胆碱受体抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-06-04",
+     "title": "（五）  抗角蛋白抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-04-06-05",
+     "title": "（六）  冷球蛋白检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05",
+     "title": "第五节  感染免疫检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-05-01",
+     "title": "一、  细菌感染免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-01-01",
+     "title": "（二）  伤寒和副伤寒沙门菌免疫测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-01-02",
+     "title": "（三）  脑膜炎奈瑟菌免疫测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-01-03",
+     "title": "（四）  布鲁氏菌病免疫测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-01-04",
+     "title": "（五）  结核分枝杆菌免疫测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-02",
+     "title": "1.  结核分枝杆菌抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-02-01",
+     "title": "（六）  幽门螺杆菌抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-02-02",
+     "title": "（七）  其他免疫检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-03",
+     "title": "二、  病毒感染免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-03-01",
+     "title": "（四）  柯萨奇病毒抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-03-02",
+     "title": "（五）  轮状病毒抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-03-03",
+     "title": "（七）  人获得性免疫缺陷病毒抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-04",
+     "title": "三、  寄生虫感染免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-04-01",
+     "title": "（一）  日本血吸虫免疫学测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-04-02",
+     "title": "（二）  囊虫抗体和抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-04-03",
+     "title": "（三）  疟原虫抗体和抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-05",
+     "title": "四、  其他病原体免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-05-01",
+     "title": "（一）  衣原体抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-05-02",
+     "title": "（二）  支原体抗体和抗原测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-05-03",
+     "title": "（三）  梅毒螺旋体抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-05-06",
+     "title": "1.  非特异性抗体的定性试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05-07",
+     "title": "2.  梅毒螺旋体的特异性抗体的确诊试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06",
+     "title": "第六节  移植免疫检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-06-01",
+     "title": "一、  移植类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06-02",
+     "title": "二、  排斥反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06-03",
+     "title": "3.  排斥反应的效应机制（1） CD4",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06-04",
+     "title": "三、  移植前免疫检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06-05",
+     "title": "四、  移植后免疫监测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-07",
+     "title": "第七节  超敏反应性疾病检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-07-01",
+     "title": "一、 Ⅰ型超敏反应检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-07-01-01",
+     "title": "（一）  皮肤试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-01-02",
+     "title": "（二）  激发试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-01-03",
+     "title": "（六）  嗜酸性粒细胞和嗜碱性粒细胞检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-02",
+     "title": "二、  Ⅱ型超敏反应检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-07-02-01",
+     "title": "（一）  抗血细胞抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-02-02",
+     "title": "（二）  自身抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-03",
+     "title": "三、  Ⅲ型超敏反应检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-07-03-01",
+     "title": "（一）  抗原特异性循环免疫复合物检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-03-02",
+     "title": "（二）  抗原非特异性循环免疫复合物检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-07-04",
+     "title": "0.1抗球蛋白法结合RF",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-07-05",
+     "title": "四、  Ⅳ型超敏反应检测",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第九章临床常见病原体检测",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  标本的采集与处理",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-01-01",
+     "title": "一、  标本采集运送和接收拒收原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-02",
+     "title": "二、  常用标本的采集方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-03",
+     "title": "1.  血液",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-04",
+     "title": "4.  呼吸道标本",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-05",
+     "title": "5.  脑脊液与其他无菌体液",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-06",
+     "title": "8.  创伤、皮肤软组织和脓肿标本",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-07",
+     "title": "9.  活检组织",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  常见病原体检测方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02-01",
+     "title": "一、  感染病病原体特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-02",
+     "title": "二、  检测方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-02-01",
+     "title": "（一）  直接显微镜检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-02-02-02",
+     "title": "（二）  病原体的分离培养和鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-02-02-03",
+     "title": "（三）  抗原检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-02-02-04",
+     "title": "（四）  病原体核酸检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-02-02-05",
+     "title": "（五）  抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-02-02-06",
+     "title": "（六）  细菌毒素检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  细菌耐药性检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "一、  耐药性及其发生机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-01-01",
+     "title": "（一）  耐药病原体",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-03-01-02",
+     "title": "（二）  耐药机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-03-02",
+     "title": "4.  细菌膜的改变和外排泵出系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-03",
+     "title": "二、  检查项目、结果和临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-03-01",
+     "title": "（一）  药物敏感试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-03-03-02",
+     "title": "（二）  临床重要耐药菌检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-03-03-03",
+     "title": "（三）  病原体耐药基因的检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04",
+     "title": "第四节  病原体检查项目临床应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-04-01",
+     "title": "一、  不同病原体感染的检测项目应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04-01-01",
+     "title": "（一）  细菌感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-01-02",
+     "title": "（二）  病毒感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-01-03",
+     "title": "（三）  真菌感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-01-04",
+     "title": "（四）  寄生虫病",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-01-05",
+     "title": "（五）  其他病原体感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-02",
+     "title": "二、  不同临床感染类型的检测项目应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04-02-01",
+     "title": "（一）  社区获得性感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-03",
+     "title": "7.  性传播疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04-03-01",
+     "title": "（二）  医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-04-04",
+     "title": "2.  传染链",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04-05",
+     "title": "4.  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05",
+     "title": "第五节  病毒性肝炎检测",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-05-01",
+     "title": "一、  甲型肝炎病毒检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-02",
+     "title": "二、  乙型肝炎病毒检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-02-01",
+     "title": "（一）  乙型肝炎五项检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-05-03",
+     "title": "1.  HBsAg",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-04",
+     "title": "三、  丙型肝炎病毒检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-04-01",
+     "title": "（二）  丙型肝炎病毒抗体测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-05-05",
+     "title": "四、  丁型肝炎病毒检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-06",
+     "title": "1.  HDVAg",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-07",
+     "title": "五、  戊型肝炎病毒检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-05-08",
+     "title": "六、  庚型肝炎病毒检测",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第一章心电图",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  临床心电学的基本知识",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "一、  心电图产生原理",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-02",
+     "title": "二、  心电图各波段的组成和命名",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03",
+     "title": "三、  心电图导联体系",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  心电图的测量和正常数据",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "一、  心电图测量",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-01-01",
+     "title": "（一）  心率的测量",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-02",
+     "title": "（二）  各波段振幅的测量",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-03",
+     "title": "（三）  各波段时间的测量",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-04",
+     "title": "（四）  平均心电轴",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "3.  临床意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02-01",
+     "title": "（五）  心脏循长轴转位",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-03",
+     "title": "二、  正常心电图波形特点和正常值",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-04",
+     "title": "三、  小儿心电图特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第三节  心房肥大和心室肥厚",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03-01",
+     "title": "一、  心房肥大",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-01-01",
+     "title": "（一）  右心房肥大",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-01-02",
+     "title": "（二）  左心房肥大",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-01-03",
+     "title": "（三）  双心房肥大",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-02",
+     "title": "二、  心室肥厚",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-02-01",
+     "title": "（一）  左心室肥厚",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-02-02",
+     "title": "（二）  右心室肥厚",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-02-03",
+     "title": "（三）  双侧心室肥厚",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-03",
+     "title": "一、  心肌缺血的心电图类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-04",
+     "title": "二、  临床意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-05",
+     "title": "三、  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04",
+     "title": "第五节  心肌梗死",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04-01",
+     "title": "一、  基本图形及机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-02",
+     "title": "二、  心肌梗死的心电图演变及分期",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-03",
+     "title": "四、  心肌梗死的分类和鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05",
+     "title": "第六节  心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-05-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-02",
+     "title": "二、  窦性心律及窦性心律失常",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-03",
+     "title": "三、  期前收缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-04",
+     "title": "四、  逸搏与逸搏心律",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-05",
+     "title": "五、  异位性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-06",
+     "title": "六、  扑动与颤动",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-07",
+     "title": "七、  传导异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05-07-01",
+     "title": "（一）  传导阻滞",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-05-07-02",
+     "title": "（二）  干扰与脱节",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-05-07-03",
+     "title": "（三）  预激综合征",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-06",
+     "title": "第七节  电解质紊乱和药物影响",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-06-01",
+     "title": "一、  电解质紊乱",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-02",
+     "title": "二、  药物影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-03",
+     "title": "1.  洋地黄对心电图的影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-07",
+     "title": "第八节  心电图的分析方法和临床应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-07-01",
+     "title": "一、  心电图分析方法和步骤",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-07-02",
+     "title": "二、  心电图的临床应用",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二章其他常用心电学检查",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  动态心电图",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "一、  仪器的基本结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-02",
+     "title": "二、  导联系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03",
+     "title": "三、  临床应用范围",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-04",
+     "title": "四、  注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-05",
+     "title": "五、  分析报告",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  心电图运动负荷试验",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02-01",
+     "title": "一、  运动试验的生理和病理基础",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-02",
+     "title": "二、  运动负荷量的确定和运动方案的选择",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-03",
+     "title": "2.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-04",
+     "title": "4.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-05",
+     "title": "5.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-06",
+     "title": "6.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-07",
+     "title": "8.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-08",
+     "title": "8.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-09",
+     "title": "9.6",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-10",
+     "title": "2.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-11",
+     "title": "2.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-12",
+     "title": "2.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-13",
+     "title": "4.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-14",
+     "title": "5.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-15",
+     "title": "6.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-16",
+     "title": "8.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-17",
+     "title": "三、  运动试验的导联系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-18",
+     "title": "四、  运动试验方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-19",
+     "title": "五、  运动试验的适应证和禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-20",
+     "title": "六、  运动试验结果的判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-21",
+     "title": "七、  运动试验的安全性",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第三章肺功能检查",
+   "sections": [
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  通气功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-01-01",
+     "title": "一、  肺容积",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-02",
+     "title": "二、  通气功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-02-01",
+     "title": "（一）  肺通气量",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-02-02",
+     "title": "（二）  用力肺活量",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-02-03",
+     "title": "（三）  最大呼气中期流量",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-02-04",
+     "title": "（四）  肺泡通气量",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-02-05",
+     "title": "（五）  临床应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  换气功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02-00-01",
+     "title": "（一）  气体分布",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-00-02",
+     "title": "（三）  肺泡弥散功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第三节  小气道功能检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-00-01",
+     "title": "（一）  闭合容积",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03-00-02",
+     "title": "（三）  频率依赖性肺顺应性",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04",
+     "title": "第四节  血气分析",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-04-01",
+     "title": "一、  血气分析的指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-01-01",
+     "title": "（一）  动脉血氧分压",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-02",
+     "title": "（三）  动脉血氧饱和度",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-03",
+     "title": "（四）  混合静脉血氧分压",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-04",
+     "title": "（五）  动脉血氧含量",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-05",
+     "title": "（六）  动脉血二氧化碳分压",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-06",
+     "title": "（七）  pH",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02",
+     "title": "2. ［H",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-02-01",
+     "title": "（八）  标准碳酸氢盐",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02-02",
+     "title": "（九）  实际碳酸氢盐",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02-03",
+     "title": "（十）  缓冲碱",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02-04",
+     "title": "（十一）  剩余碱",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02-05",
+     "title": "（十三）  阴离子间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-03",
+     "title": "二、  酸碱平衡失调的类型及血气特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-03-01",
+     "title": "（一）  单纯酸碱平衡失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-03-02",
+     "title": "（二）  二重酸碱平衡失调",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-03-03",
+     "title": "（三）  三重酸碱失衡",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-04",
+     "title": "三、  酸碱平衡失调的判断方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-04-01",
+     "title": "（一）  酸碱平衡诊断卡",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-04-02",
+     "title": "（二）  临床应用动脉血气判断酸碱失调的步骤",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第四章内镜检查",
+   "sections": [
+    {
+     "anchor": "ch27-01",
+     "title": "第一节  基本原理简介",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02",
+     "title": "第二节  上消化道内镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02-01",
+     "title": "一、  适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-02",
+     "title": "二、  禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-03",
+     "title": "三、  检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-03-01",
+     "title": "（一）  检查前准备",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-03-02",
+     "title": "（二）  检查方法要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-04",
+     "title": "四、  并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-05",
+     "title": "2.  严重并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-06",
+     "title": "五、  常见上消化道疾病的内镜表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-07",
+     "title": "1.  慢性胃炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03",
+     "title": "第三节  下消化道内镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-03-01",
+     "title": "一、  适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-02",
+     "title": "二、  禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-03",
+     "title": "三、  检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-03-01",
+     "title": "（一）  检查前准备",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-03-03-02",
+     "title": "（二）  检查操作",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-03-04",
+     "title": "四、  并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-05",
+     "title": "五、  结肠疾病的内镜诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04",
+     "title": "第四节  支气管镜检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-04-01",
+     "title": "一、  适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04-02",
+     "title": "二、  禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04-03",
+     "title": "三、  检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04-04",
+     "title": "四、  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04-04-01",
+     "title": "（一）  协助疾病诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-04-04-02",
+     "title": "（二）  协助疾病的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-04-05",
+     "title": "五、  并发症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第一章病历书写的基本要求",
+   "sections": [
+    {
+     "anchor": "ch28-00-00-01",
+     "title": "（一）  内容真实，书写及时",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-00-00-02",
+     "title": "（二）  格式规范，项目完整",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-00-00-03",
+     "title": "（三）  表述准确，用词恰当",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-00-00-04",
+     "title": "（四）  字迹工整，签名清晰",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-00-00-05",
+     "title": "（五）  审阅严格，修改规范",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-00-00-06",
+     "title": "（六）  法律意识，尊重权利",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第二章病历书写格式及内容",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  住院期间病历",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-01-01",
+     "title": "一、  住院病历和入院记录",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-01-01",
+     "title": "（一）  住院病历",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-02",
+     "title": "5.  发病以来一般情况",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-02-01",
+     "title": "（二）  入院记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03",
+     "title": "二、  病程记录",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-03-01",
+     "title": "（一）  首次病程记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-02",
+     "title": "（二）  日常病程记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-03",
+     "title": "（三）  上级医师查房记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-04",
+     "title": "（四）  疑难病例讨论记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-05",
+     "title": "（五）  交（接）班记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-06",
+     "title": "（六）  转科及接收记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-07",
+     "title": "（七）  阶段小结",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-08",
+     "title": "（八）  抢救记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-09",
+     "title": "（九）  有创诊疗操作记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-10",
+     "title": "（十一）  术前小结",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-11",
+     "title": "（十二）  术前讨论记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-12",
+     "title": "（十三）  麻醉术前访视记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-13",
+     "title": "（十四）  麻醉记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-14",
+     "title": "（十五）  手术记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-15",
+     "title": "（十六）  手术安全核查记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-16",
+     "title": "（十七）  手术清点记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-17",
+     "title": "（十八）  术后（首次）病程记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-18",
+     "title": "（十九）  麻醉术后访视记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-19",
+     "title": "（二十）  出院记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-20",
+     "title": "（二十一）  死亡记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-21",
+     "title": "（二十二）  死亡病例讨论记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-03-22",
+     "title": "（二十三）  病重（病危）病人护理记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-04",
+     "title": "三、  同意书",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-04-01",
+     "title": "（一）  手术同意书",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-04-02",
+     "title": "（二）  麻醉同意书",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-04-03",
+     "title": "（三）  输血治疗知情同意书",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-04-04",
+     "title": "（四）  特殊检查、特殊治疗同意书",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-05",
+     "title": "四、  住院病历中其他记录和文件",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-05-01",
+     "title": "（一）  病危（重）通知书",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-05-02",
+     "title": "（二）  医嘱单",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-05-03",
+     "title": "（三）  辅助检查报告单",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-05-04",
+     "title": "（四）  体温单",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-01-06",
+     "title": "五、  住院病案首页",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第二节  门（急）诊病历",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02-01",
+     "title": "二、  门（急）诊病历记录",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-01-01",
+     "title": "（一）  初诊病历记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-02-02",
+     "title": "6.  处理措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-02-01",
+     "title": "（二）  复诊病历记录",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-02-03",
+     "title": "三、  急诊留观记录",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-04",
+     "title": "四、  门（急）诊抢救记录",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03",
+     "title": "第三节  表格式住院病历",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-04",
+     "title": "第四节  电子病历",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-04-01",
+     "title": "一、  电子病历和电子病历系统的概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-04-02",
+     "title": "二、  电子病历系统的主要功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-04-03",
+     "title": "4.  医嘱管理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-04-04",
+     "title": "三、  电子病历的书写和管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-04-04-01",
+     "title": "（一）  书写规范",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-04-04-02",
+     "title": "（二）  管理规范",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-04-05",
+     "title": "3.  归档管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05",
+     "title": "第一节  搜集临床资料",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch30",
+   "title": "第一章诊断疾病的步骤",
+   "sections": [
+    {
+     "anchor": "ch30-01",
+     "title": "第二节  分析、综合、评价资料",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第三节  提出初步诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第四节  验证和修正诊断",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第二章临床思维方法",
+   "sections": [
+    {
+     "anchor": "ch31-01",
+     "title": "第一节  临床思维的两大要素及应注意的问题",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-01-01",
+     "title": "一、  临床思维的两大要素",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-02",
+     "title": "二、  诊断思维中应注意的问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02",
+     "title": "第二节  临床思维的基本方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-02-01",
+     "title": "5.  人工智能在临床诊断和临床思维中的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-03",
+     "title": "第三节  临床诊断思维的基本原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-03-01",
+     "title": "4.  应考虑当地流行和发生的传染病与地方病",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-04",
+     "title": "第四节  循证医学在临床诊断思维中的应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-04-01",
+     "title": "一、  临床诊断思维的特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-04-02",
+     "title": "二、  常见诊断失误的原因",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第三章临床诊断的内容",
+   "sections": [
+    {
+     "anchor": "ch32-01",
+     "title": "第一节  诊断的内容与格式",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-02",
+     "title": "第二节  诊断书写要求",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch33",
+   "title": "第一章导尿术",
+   "sections": [
+    {
+     "anchor": "ch33-00-01",
+     "title": "6.  导尿操作",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-00-02",
+     "title": "7.  导尿后处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-00-03",
+     "title": "4.  控制导尿的速度",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-00-04",
+     "title": "5.  做好导尿管的管理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第二章胸膜腔穿刺术和经皮胸膜、肺穿刺活体组织检查术",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  胸膜腔穿刺术",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-01-01",
+     "title": "2.  治疗性",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02",
+     "title": "1.  术前准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-03",
+     "title": "2.  操作",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04",
+     "title": "3.  术后处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02",
+     "title": "第二节  经皮胸膜、肺穿刺活体组织检查术",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02-01",
+     "title": "1.  胸膜针刺活检的适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-02",
+     "title": "2.  肺穿刺活检的适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-02-01",
+     "title": "（一）  术前准备",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-02-03",
+     "title": "1.  病人准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-03-01",
+     "title": "（二）  胸膜活检的操作步骤",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-02-04",
+     "title": "3.  活检方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-04-01",
+     "title": "（三）  肺活检的操作步骤",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-02-05",
+     "title": "1.  胸膜穿刺活检的并发症",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-06",
+     "title": "2.  肺穿刺活检的并发症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第三章心包穿刺术",
+   "sections": []
+  },
+  {
+   "anchor": "ch36",
+   "title": "第四章腹腔穿刺术",
+   "sections": [
+    {
+     "anchor": "ch36-00-01",
+     "title": "2.  材料准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-02",
+     "title": "3.  操作者准备",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-03",
+     "title": "2.  放液不宜过快过多",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch37",
+   "title": "第五章肝脏穿刺活体组织检查术及肝脏穿刺抽脓术",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  肝脏穿刺活体组织检查术",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-01-01",
+     "title": "1.  快速穿刺术",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-02",
+     "title": "2.  超声引导下细针穿刺术",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  肝脏穿刺抽脓术",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第六章经皮肾穿刺活检术",
+   "sections": []
+  },
+  {
+   "anchor": "ch39",
+   "title": "第七章骨髓穿刺术及骨髓活体组织检查术",
+   "sections": [
+    {
+     "anchor": "ch39-00-00-01",
+     "title": "（一）  骨髓穿刺术",
+     "level": 4
+    },
+    {
+     "anchor": "ch39-00-00-02",
+     "title": "（二）  骨髓活组织检查术",
+     "level": 4
+    },
+    {
+     "anchor": "ch39-00-01",
+     "title": "6.  加压固定",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第八章淋巴结穿刺术及活体组织检查术",
+   "sections": [
+    {
+     "anchor": "ch40-00-00-01",
+     "title": "（一）  淋巴结穿刺术",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-00-00-02",
+     "title": "（二）  淋巴结活体组织检查术",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch41",
+   "title": "第九章腰椎穿刺术",
+   "sections": [
+    {
+     "anchor": "ch41-00-01",
+     "title": "1.  诊断性穿刺",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-00-02",
+     "title": "2.  治疗性穿刺",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-00-03",
+     "title": "7.  术后处理",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch42",
+   "title": "第十章直立倾斜试验",
+   "sections": []
+  },
+  {
+   "anchor": "ch43",
+   "title": "第十一章中心静脉压测定",
+   "sections": [
+    {
+     "anchor": "ch43-00-01",
+     "title": "4.  测压",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch44",
+   "title": "第十二章眼底检查法",
+   "sections": [
+    {
+     "anchor": "ch44-00-01",
+     "title": "2.  检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch45",
+   "title": "第十三章结核菌素皮肤试验",
+   "sections": [
+    {
+     "anchor": "ch45-00-01",
+     "title": "4.  根据皮试结果判断临床意义",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5339 @@
+{
+ "textbookId": "jsb",
+ "course": "精神病学",
+ "title": "精神病学（第9版）",
+ "file": "精神病学-第9版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  精神病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "二、  精神障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  脑与精神活动",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-02-01",
+     "title": "一、  脑结构与精神活动",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-02",
+     "title": "二、  脑神经化学与精神活动",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02-03",
+     "title": "三、  脑可塑性与精神活动",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  精神障碍的病因相关因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03-01",
+     "title": "一、  精神障碍的生物学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-01-01",
+     "title": "（一）  遗传与环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-01-02",
+     "title": "（二）  神经发育异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-01-03",
+     "title": "（三）  感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-02",
+     "title": "二、  精神障碍的心理、社会因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-03-02-01",
+     "title": "（一）  应激与精神障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-02-02",
+     "title": "（二）  人格特征与精神障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-03",
+     "title": "三、  关于精神障碍病因学的思考",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-04",
+     "title": "第四节  展望",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章精神障碍的症状学",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  常见精神症状和体征",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  感知觉障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-01-01",
+     "title": "（一）  感觉障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-02",
+     "title": "（二）  知觉障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  思维障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02-01",
+     "title": "（一）  思维形式障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-02",
+     "title": "（二）  思维内容障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "三、  注意障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-04",
+     "title": "四、  记忆障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-05",
+     "title": "五、  智能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-06",
+     "title": "六、  定向力障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-07",
+     "title": "七、  情感障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-08",
+     "title": "八、  意志障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-09",
+     "title": "九、  动作行为障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-10",
+     "title": "十、  意识障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-10-01",
+     "title": "（一）  以意识清晰度降低为主的意识障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-11",
+     "title": "十一、  自知力障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  常见精神疾病综合征",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章精神障碍的检查与诊断",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  精神科医患关系",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  精神障碍检查",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  精神检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-01-01",
+     "title": "（一）  精神检查的步骤",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-02",
+     "title": "（二）  精神检查的技巧",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-03",
+     "title": "（三）  精神检查的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-04",
+     "title": "（四）  特殊情况的精神检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  病史采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02-01",
+     "title": "（一）  病史采集的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-02",
+     "title": "（二）  病史采集的程序",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-03",
+     "title": "（三）  病史资料的采信",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-04",
+     "title": "（四）  病史采集的方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "三、  躯体检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03-01",
+     "title": "（一）  目的和意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-02",
+     "title": "（二）  内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "四、  标准化量表",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04-01",
+     "title": "（一）  智力测验",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04-02",
+     "title": "（二）  人格测验",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-04-03",
+     "title": "（三）  精神症状评定量表",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05",
+     "title": "五、  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-05-01",
+     "title": "（一）  常规筛查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05-02",
+     "title": "（二）  毒理学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05-03",
+     "title": "（三）  血药浓度监测",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05-04",
+     "title": "（四）  病原学 / 病因学检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06",
+     "title": "六、  特殊检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-06-01",
+     "title": "（一）  脑电图",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-06-02",
+     "title": "（三）  其他精神科常用的物理检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  精神障碍诊断的原则和思路",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  诊断原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-01-01",
+     "title": "（一）  症状学诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-01-02",
+     "title": "（二）  等级诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-01-03",
+     "title": "（三）  共病诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "二、  诊断思路",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02-01",
+     "title": "（二）  多轴诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "三、  标准化诊断性精神检查工具",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  精神科病历书写",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04-00-01",
+     "title": "（一）  一般检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-00-02",
+     "title": "（二）  认知活动",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-00-03",
+     "title": "（三）  情感活动",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-00-04",
+     "title": "（四）  意志行为",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章精神障碍分类与诊断标准",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  精神障碍分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  精神障碍分类历史与现状",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "三、  常用精神障碍分类系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  精神障碍诊断标准",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  精神障碍诊断标准",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章神经发育障碍",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  智力发育障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-02-02",
+     "title": "（二）  环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03-01",
+     "title": "（一）  早期症状及心理行为特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-02",
+     "title": "（二）  不同严重程度智力发育障碍的临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03-03",
+     "title": "（三）  其他症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-04",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-05",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-05-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-05-02",
+     "title": "（二）  病因学诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-05-03",
+     "title": "（三）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-06",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-07",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-08",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-08-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-08-02",
+     "title": "（二）  环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-08-03",
+     "title": "（三）  脑结构与功能异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-09",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-09-01",
+     "title": "（一）  语音障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-09-02",
+     "title": "（二）  言语流畅性障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-09-03",
+     "title": "（三）  语言障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-10",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-11",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-11-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-11-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-12",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第三节  孤独症谱系障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-04",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-06",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-07",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-08",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-08-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-08-02",
+     "title": "（二）  器质性因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-08-03",
+     "title": "（三）  环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-08-04",
+     "title": "（四）  神经影像学研究",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-09",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-10",
+     "title": "2.  数学功能受损",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-11",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-12",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-12-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-12-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-13",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第五节  发育性运动协调障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-02",
+     "title": "（二）  环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-03",
+     "title": "（三）  脑结构与功能的异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-04",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-05",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-05-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-05-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-06",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-07",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-08",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-08-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-08-02",
+     "title": "（二）  其他危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-08-03",
+     "title": "（三）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-09",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-10",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-11",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-11-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-11-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-12",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-12-01",
+     "title": "（一）  心理教育",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-12-02",
+     "title": "（二）  心理行为治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-12-03",
+     "title": "（三）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-12-04",
+     "title": "（四）  学习干预与学校支持",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-12-05",
+     "title": "（五）  其他治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第七节  抽动障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-02",
+     "title": "（二）  神经生物学",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-03",
+     "title": "（三）  神经免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-04",
+     "title": "（四）  社会心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-05",
+     "title": "（五）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-03-01",
+     "title": "（一）  抽动的常见形式与特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-04",
+     "title": "2.  发声性抽动",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-04-01",
+     "title": "（二）  抽动障碍的几种临床亚型",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-05",
+     "title": "四、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-06",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-06-01",
+     "title": "（一）  临床诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-06-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-07",
+     "title": "1.  小舞蹈症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章精神分裂症及其他原发性精神病性障碍",
+   "sections": [
+    {
+     "anchor": "ch06-00-01",
+     "title": "六、  预防与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  精神分裂症",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-01-01",
+     "title": "（一）  概念的变迁",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-02",
+     "title": "（二）  流行病学",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02-01",
+     "title": "（一）  遗传",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-02",
+     "title": "（二）  神经发育",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-03",
+     "title": "（三）  神经影像",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-04",
+     "title": "（四）  神经生化",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02-05",
+     "title": "（五）  心理社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-03-01",
+     "title": "（一）  前驱期症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03-02",
+     "title": "（二）  显症期症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05",
+     "title": "五、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-05-01",
+     "title": "（一）  病程",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05-02",
+     "title": "（二）  预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06",
+     "title": "六、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-06-01",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06-02",
+     "title": "（二）  物理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06-03",
+     "title": "（三）  心理与社会干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-07",
+     "title": "4.  社区服务",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  分裂情感障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-04-01",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-05",
+     "title": "五、  治疗与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  分裂型障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-05",
+     "title": "五、  治疗与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  急性短暂性精神病性障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-03",
+     "title": "三、  临床特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-04-05",
+     "title": "五、  治疗与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05",
+     "title": "第五节  妄想性障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-05-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-03",
+     "title": "三、  临床特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-05-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-05-05",
+     "title": "1.  躯体疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-06",
+     "title": "五、  治疗与预后",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章双相及相关障碍",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  病因与发病机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、  遗传与环境因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "3.  分子遗传学研究",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-03",
+     "title": "二、  神经生化因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-04",
+     "title": "1.  5- 羟色胺（5-HT）假说",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-05",
+     "title": "三、  神经内分泌功能异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-06",
+     "title": "四、  脑电生理变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-07",
+     "title": "五、  神经影像改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  临床表现",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  躁狂发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "二、  抑郁发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-03",
+     "title": "1.  精神运动性改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-04",
+     "title": "2.  生物学症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-05",
+     "title": "三、  混合发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-06",
+     "title": "四、  其他症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-07",
+     "title": "一、  双相障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-08",
+     "title": "二、  环性心境",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-09",
+     "title": "三、  特殊类型双相障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第五节  病程与预后",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-05",
+     "title": "第六节  诊断与鉴别诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-05-01",
+     "title": "一、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-02",
+     "title": "2.  常见双相障碍亚型诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-03",
+     "title": "二、  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06",
+     "title": "第七节  治疗与预防",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-06-01",
+     "title": "一、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-02",
+     "title": "2.  双相抑郁发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-03",
+     "title": "二、  预防复发",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章抑郁障碍",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、  疾病负担",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  病因与发病机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  遗传",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、  神经生化",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "三、  神经内分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "四、  神经影像学",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-05",
+     "title": "五、  神经电生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-06",
+     "title": "六、  心理社会因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  临床表现",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "一、  核心症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "二、  心理症状群",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-03",
+     "title": "三、  躯体症状群",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节  临床分型",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04-01",
+     "title": "一、  单次发作抑郁障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-02",
+     "title": "二、  复发性抑郁障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-03",
+     "title": "三、  恶劣心境障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-04",
+     "title": "四、  混合性抑郁和焦虑障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节  评估、诊断与鉴别诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05-01",
+     "title": "一、  评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02",
+     "title": "二、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02-01",
+     "title": "（一）  抑郁障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-02-02",
+     "title": "（二）  恶劣心境障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-02-03",
+     "title": "（三）  混合性抑郁和焦虑障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-03",
+     "title": "三、  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06",
+     "title": "第六节  治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06-01",
+     "title": "一、  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-01-01",
+     "title": "（一）  全病程治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-01-02",
+     "title": "（二）  个体化合理用药",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-01-03",
+     "title": "（三）  量化评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-01-04",
+     "title": "（四）  联合用药",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-01-05",
+     "title": "（五）  建立治疗联盟",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-02",
+     "title": "二、  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-02-01",
+     "title": "（一）  抗抑郁药的种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-03",
+     "title": "1.  新型抗抑郁药",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-03-01",
+     "title": "（二）  抗抑郁药的不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04",
+     "title": "三、  心理治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-04-01",
+     "title": "（一）  支持性心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04-02",
+     "title": "（二）  认知行为疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04-03",
+     "title": "（三）  精神动力学治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04-04",
+     "title": "（四）  人际心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04-05",
+     "title": "（五）  婚姻家庭治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-05",
+     "title": "四、  物理治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-05-01",
+     "title": "（一）  电抽搐治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-05-02",
+     "title": "（二）  重复经颅磁刺激治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-05-03",
+     "title": "（三）  迷走神经刺激",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-05-04",
+     "title": "（四）  深部脑刺激",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-06",
+     "title": "五、  补充和替代治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07",
+     "title": "第七节  预后与康复",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章焦虑或恐惧性相关障碍",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  广泛性焦虑障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02-02",
+     "title": "（二）  神经生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "3.  神经内分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03-01",
+     "title": "（三）  社会心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-04-01",
+     "title": "（一）  精神性焦虑",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-02",
+     "title": "（二）  躯体性焦虑",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-03",
+     "title": "（三）  警觉性增高",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-04",
+     "title": "（四）  自主神经功能紊乱",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-05",
+     "title": "（五）  其他症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-05",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-05-01",
+     "title": "（一）  诊断标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-05-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-06",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  惊恐障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-02",
+     "title": "（二）  神经生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02-03",
+     "title": "（三）  心理社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03",
+     "title": "第三节  场所恐惧症",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-03-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-03-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04",
+     "title": "第四节  社交焦虑障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-04-05",
+     "title": "2.  特殊恐怖症",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-04-06",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-05",
+     "title": "第五节  特定恐惧症",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-06",
+     "title": "第六节  分离焦虑障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-07",
+     "title": "第七节  选择性缄默症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章强迫症及相关障碍",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  强迫症",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02-01",
+     "title": "（一）  遗传因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-02",
+     "title": "（二）  神经生化",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-03",
+     "title": "（三）  神经内分泌",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-04",
+     "title": "（四）  神经影像学",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-05",
+     "title": "（五）  神经电生理",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02-06",
+     "title": "（六）  心理社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-03-01",
+     "title": "（一）  强迫思维",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-04",
+     "title": "2.  强迫性穷思竭虑",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04-01",
+     "title": "（二）  强迫行为",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-04-02",
+     "title": "（三）  强迫意向",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-04-03",
+     "title": "（四）  回避行为",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-04-04",
+     "title": "（五）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-05",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-06",
+     "title": "1.  诊断要点",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-06-01",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-07",
+     "title": "五、  病程",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-08",
+     "title": "六、  治疗和预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-08-01",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-08-02",
+     "title": "（二）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-08-03",
+     "title": "（三）  物理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  躯体变形障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-05",
+     "title": "1.  诊断要点",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-05-01",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-06",
+     "title": "五、  病程",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-07",
+     "title": "六、  治疗和预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-07-01",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-07-02",
+     "title": "（二）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  其他强迫相关障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  嗅觉牵连障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  疑病症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "三、  囤积障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-04",
+     "title": "四、  聚焦于躯体的重复行为障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-04-01",
+     "title": "（一）  拔毛症",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-04-02",
+     "title": "（二）  皮肤搔抓症",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章应激相关障碍",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  应激源",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "二、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "三、  易感因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04",
+     "title": "四、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04-01",
+     "title": "（一）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-04-02",
+     "title": "（二）  社会心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-01-05",
+     "title": "五、  预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  创伤后应激障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-05-01",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-05-02",
+     "title": "（二）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-06",
+     "title": "六、  预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  复合性创伤后应激障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-06",
+     "title": "六、  预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-07",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-08",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-09",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-09-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-09-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-10",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-10-01",
+     "title": "（一）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-10-02",
+     "title": "（二）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-11",
+     "title": "五、  预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04",
+     "title": "第五节  适应障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-03-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-03-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05",
+     "title": "第六节  反应性依恋障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-05-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-02",
+     "title": "二、  病因及风险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-04",
+     "title": "四、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-05",
+     "title": "五、  共病与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-05-06",
+     "title": "六、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06",
+     "title": "第七节  脱抑制性社会参与障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-06-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06-02",
+     "title": "二、  病因及风险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06-04",
+     "title": "四、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06-05",
+     "title": "五、  共病与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-06-06",
+     "title": "六、  治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章分离性障碍",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02-01",
+     "title": "（一）  遗传",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-02",
+     "title": "（二）  神经生化",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-03",
+     "title": "（三）  脑结构与功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-02-04",
+     "title": "（四）  心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "3.  人格特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03-01",
+     "title": "（五）  社会文化因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-03-02",
+     "title": "（六）  相关理论解释",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-04",
+     "title": "三、  临床分类及临床特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-04-01",
+     "title": "（一）  临床分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-04-02",
+     "title": "（二）  临床特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-05",
+     "title": "四、  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-06",
+     "title": "一、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-06-01",
+     "title": "（一）  运动障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-06-02",
+     "title": "（二）  感觉障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-06-03",
+     "title": "（三）  认知障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-07",
+     "title": "二、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-07-01",
+     "title": "（一）  诊断原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-07-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-01-08",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第三节  分离性遗忘症",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  生物学基础",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03-01",
+     "title": "（一）  分离性遗忘症主要诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第四节  出神障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  风险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "二、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-03",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-04",
+     "title": "一、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-05",
+     "title": "二、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04",
+     "title": "第六节  分离性身份障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-04-01",
+     "title": "一、  诊断要点",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-04-03",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-05",
+     "title": "第七节  部分分离性身份障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-06",
+     "title": "第八节  人格解体 - 现实解体障碍",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章躯体痛苦及躯体体验障碍",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  躯体痛苦障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "二、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03",
+     "title": "三、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03-01",
+     "title": "（一）  心理社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-03-02",
+     "title": "（二）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-04",
+     "title": "四、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-04-01",
+     "title": "（一）  躯体痛苦障碍患者的共同临床特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-04-02",
+     "title": "（二）  躯体痛苦障碍的各系统常见临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-05",
+     "title": "4.  神经系统症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-06",
+     "title": "五、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-06-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-07",
+     "title": "1.  诊断要点",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-07-01",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-08",
+     "title": "六、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-08-01",
+     "title": "（一）  治疗时应注意的问题",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-08-02",
+     "title": "（二）  治疗目标及治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-08-03",
+     "title": "（三）  治疗方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-09",
+     "title": "七、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  身体完整性烦恼",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "一、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-03-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-03-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-05",
+     "title": "五、  病程与预后",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章进食与排泄障碍",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  神经性厌食",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02-01",
+     "title": "（一）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03",
+     "title": "3.  神经内分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03-01",
+     "title": "（二）  心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03-02",
+     "title": "（三）  社会文化因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-04",
+     "title": "三、  临床表现与分型",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-04-01",
+     "title": "（一）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-04-02",
+     "title": "（二）  分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-05",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-05-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-05-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-06-01",
+     "title": "（一）  躯体治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06-02",
+     "title": "（二）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06-03",
+     "title": "（三）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-07",
+     "title": "六、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  神经性贪食",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "一、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-05",
+     "title": "五、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  暴食障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-06",
+     "title": "六、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04",
+     "title": "第四节  回避 - 限制性摄食障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-04-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-04-05",
+     "title": "五、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05",
+     "title": "第五节  异食癖",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-05-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-05-06",
+     "title": "六、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06",
+     "title": "第六节  反刍 - 反流障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-06-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-06-06",
+     "title": "六、  病程与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07",
+     "title": "第七节  排泄障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-07-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07-04-01",
+     "title": "（一）  遗尿症诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-07-04-02",
+     "title": "（二）  遗粪症诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-07-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-07-06",
+     "title": "六、  病程与预后",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章物质使用及成瘾行为所致障碍",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  基本概念",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-01-01",
+     "title": "（一）  精神活性物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-02",
+     "title": "（二）  新精神活性物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-03",
+     "title": "（三）  依赖",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-04",
+     "title": "（四）  滥用",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-05",
+     "title": "（五）  耐受性",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-06",
+     "title": "（六）  戒断状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-07",
+     "title": "（七）  强化",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "二、  精神活性物质的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "三、  精神活性物质滥用的相关因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03-01",
+     "title": "（一）  社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03-02",
+     "title": "（二）  心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03-03",
+     "title": "（三）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "四、  物质使用和成瘾行为所致障碍诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  阿片类物质",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "二、  阿片类物质的药理作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03",
+     "title": "三、  戒断反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-04",
+     "title": "四、  过量与中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-05-01",
+     "title": "（一）  急性中毒治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-02",
+     "title": "（二）  戒断症状治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-03",
+     "title": "（三）  维持治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-05-04",
+     "title": "（四）  社会心理干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03",
+     "title": "第三节  大麻",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-03-01",
+     "title": "一、  使用大麻的效应",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-01-01",
+     "title": "（一）  精神效应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-02",
+     "title": "（二）  心血管效应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-03",
+     "title": "（三）  精神运动效应和操作能力改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-04",
+     "title": "（四）  致死毒性",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-01-05",
+     "title": "（五）  其他效应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02",
+     "title": "二、  大麻成瘾的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-03-02-01",
+     "title": "（一）  急性中毒处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02-02",
+     "title": "（二）  抑郁、焦虑情绪处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02-03",
+     "title": "（三）  精神病性症状的处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-03-02-04",
+     "title": "（四）  大麻成瘾的心理行为治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04",
+     "title": "第四节  镇静催眠、抗焦虑药",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-04-01",
+     "title": "一、  巴比妥类药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-02",
+     "title": "二、  非选择性苯二氮䓬受体激动剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-02-01",
+     "title": "（一）  药理作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-02-02",
+     "title": "（二）  危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-02-03",
+     "title": "（三）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-03",
+     "title": "三、  选择性苯二氮䓬受体激动剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-04",
+     "title": "一、  中枢神经系统兴奋剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-04-01",
+     "title": "（一）  苯丙胺类兴奋剂的药理作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-04-02",
+     "title": "（二）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-04-05",
+     "title": "二、  致幻剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-04-06",
+     "title": "三、  吸入剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05",
+     "title": "第六节  酒精",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-05-01",
+     "title": "一、  酒精的吸收和代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-02",
+     "title": "二、  酒精的药理作用和机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-03",
+     "title": "三、  酒精使用所致相关障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-03-01",
+     "title": "（四）  酒精所致精神病性障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-03-02",
+     "title": "（五）  酒精所致神经系统障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-05-04-01",
+     "title": "（一）  急性酒精中毒治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-04-02",
+     "title": "（二）  戒断症状的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-04-03",
+     "title": "（三）  预防复发治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-05-04-04",
+     "title": "（四）  心理社会干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-06",
+     "title": "第七节  尼古丁",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-06-01",
+     "title": "一、  尼古丁的药理作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-02",
+     "title": "二、  相关危害",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-03",
+     "title": "三、  尼古丁成瘾治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-04",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-06-05",
+     "title": "2.  心理治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-07",
+     "title": "第八节  咖啡因",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-07-01",
+     "title": "一、  咖啡因的药理作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-07-02",
+     "title": "二、  相关危害",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-08",
+     "title": "第九节  成瘾行为所致障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-08-01",
+     "title": "一、  赌博障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-08-01-01",
+     "title": "（一）  赌博障碍危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-08-01-02",
+     "title": "（二）  赌博障碍诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-08-01-03",
+     "title": "（三）  赌博障碍治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章冲动控制障碍、破坏性行为或去社会障碍",
+   "sections": [
+    {
+     "anchor": "ch16-00-01",
+     "title": "二、  游戏障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-00-01-01",
+     "title": "（一）  游戏障碍危害",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-00-01-02",
+     "title": "（二）  游戏障碍心理特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-00-01-03",
+     "title": "（三）  游戏障碍治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  冲动控制障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-01",
+     "title": "一、  纵火狂",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-02",
+     "title": "二、  偷窃狂",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-03",
+     "title": "三、  强迫性性行为障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-04",
+     "title": "四、  间歇性暴怒障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  破坏性行为或去社会障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  对立违抗障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-01-01",
+     "title": "（一）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "1.  生物学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "3.  心理社会因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03-01",
+     "title": "（二）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-03-02",
+     "title": "（三）  诊断与鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-04",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-04-01",
+     "title": "（四）  治疗和预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-05",
+     "title": "二、  品行障碍与去社会品行障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-05-01",
+     "title": "（一）  品行障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02-06",
+     "title": "2.  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-07",
+     "title": "3.  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-08",
+     "title": "4.  治疗和预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-08-01",
+     "title": "（二）  去社会品行障碍",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章人格障碍及相关人格特质",
+   "sections": [
+    {
+     "anchor": "ch17-00-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02-01",
+     "title": "（一）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-02-02",
+     "title": "（二）  心理社会环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-03-01",
+     "title": "（一）  不同分类与诊断系统的比较",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-03-02",
+     "title": "（二）  常见的人格障碍类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-04",
+     "title": "四、  诊断和鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-04-01",
+     "title": "（一）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-04-02",
+     "title": "（二）  判断严重程度",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-04-03",
+     "title": "（三）  突出的人格特质或模式",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-04-04",
+     "title": "（四）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-05",
+     "title": "五、  治疗和预后",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十八章性心理障碍和做作性障碍",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  性心理障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02-01",
+     "title": "（一）  生物学因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-02",
+     "title": "（二）  心理因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-03",
+     "title": "（三）  社会因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-05",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-06",
+     "title": "六、  康复与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  做作性障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-03-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-03-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-04",
+     "title": "四、  治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十九章神经认知障碍",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  谵妄",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-04-02",
+     "title": "（二）  谵妄的诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-04-03",
+     "title": "（三）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-05",
+     "title": "五、  治疗与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  轻度神经认知障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-04",
+     "title": "四、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-04-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-04-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-05",
+     "title": "五、  治疗与预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  遗忘障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-01",
+     "title": "一、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-02",
+     "title": "二、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-03",
+     "title": "三、  诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-03-01",
+     "title": "（一）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-03-02",
+     "title": "（二）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-03-04",
+     "title": "四、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  痴呆",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  阿尔茨海默病所致痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-01-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-04",
+     "title": "（四）  诊断与鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-01-05",
+     "title": "（五）  治疗与预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02",
+     "title": "二、  脑血管病所致痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-02-04",
+     "title": "（四）  诊断及鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-03",
+     "title": "1.  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-04",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-04-01",
+     "title": "（五）  治疗与预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-05",
+     "title": "三、  路易体病所致痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-05-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-05-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-05-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-06",
+     "title": "4.  其他症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-06-01",
+     "title": "（四）  诊断及鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-07",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-07-01",
+     "title": "（五）  治疗与预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-08",
+     "title": "四、  额颞叶痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-08-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-08-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-08-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-08-04",
+     "title": "（四）  诊断及鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-08-05",
+     "title": "（五）  治疗与预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-09",
+     "title": "五、  精神活性物质（包括治疗药物）所致痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-09-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-09-02",
+     "title": "（二）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-09-03",
+     "title": "（三）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-09-04",
+     "title": "（四）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-09-05",
+     "title": "（五）  风险及预后",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-10",
+     "title": "六、  其他疾病所致痴呆",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-10-01",
+     "title": "（一）  帕金森病所致痴呆",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-10-02",
+     "title": "（二）  梅毒所致痴呆",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-10-03",
+     "title": "（三）  颅内感染所致痴呆",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-10-04",
+     "title": "（四）  颅内肿瘤所致痴呆",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-04-11",
+     "title": "七、  痴呆引起的行为或精神紊乱",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十章与妊娠、分娩或产褥期有关的精神或行为障碍",
+   "sections": [
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "一、  流行病学",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "一、  遗传因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "二、  神经生物学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "三、  心理社会因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第三节  临床表现",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-02-01",
+     "title": "一、  情绪症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-02",
+     "title": "二、  认知与行为症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02-03",
+     "title": "三、  躯体症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第四节  临床分型",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03-01",
+     "title": "一、  围产期抑郁障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-02",
+     "title": "二、  围产期焦虑障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-03",
+     "title": "三、  围产期躁狂发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-04",
+     "title": "四、  围产期创伤和创伤后应激障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第五节  诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04-01",
+     "title": "一、  评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-02",
+     "title": "2.  心理评定量表",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-03",
+     "title": "4.  评估患者获得和参与非药物治疗的可能性",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-03-01",
+     "title": "（二）  与产褥期有关的精神或行为障碍的评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-04",
+     "title": "二、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-04-01",
+     "title": "（一）  描述",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-04-02",
+     "title": "（二）  诊断要求",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-04-03",
+     "title": "（三）  分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-05",
+     "title": "一、  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-06",
+     "title": "二、  非药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-06-01",
+     "title": "（一）  社会干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-02",
+     "title": "（二）  社会支持",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-03",
+     "title": "（三）  心理治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-04",
+     "title": "（四）  辅助治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-07",
+     "title": "三、  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-08",
+     "title": "四、  电抽搐治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十一章睡眠 - 觉醒障碍",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  失眠",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "二、  病因与发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02-01",
+     "title": "（一）  病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-02-02",
+     "title": "（二）  发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-03",
+     "title": "三、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03-01",
+     "title": "（一）  睡眠相关症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-03-02",
+     "title": "（二）  日间症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-04",
+     "title": "四、  评估、诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-04-01",
+     "title": "（一）  评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-05",
+     "title": "2.  睡眠的主观评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05-01",
+     "title": "（二）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-05-02",
+     "title": "（三）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-06",
+     "title": "五、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-06-01",
+     "title": "（一）  非药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-06-02",
+     "title": "（二）  药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-07",
+     "title": "3.  常用治疗药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-08",
+     "title": "一、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-08-01",
+     "title": "（一）  发作性睡病",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-08-02",
+     "title": "（二）  特发性睡眠增多",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-09",
+     "title": "二、  评估、诊断与鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-09-01",
+     "title": "（一）  评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-09-02",
+     "title": "（二）  诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-09-03",
+     "title": "（三）  鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-10",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-10-01",
+     "title": "（一）  发作性睡病",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-11",
+     "title": "1.  一般治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-12",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-12-01",
+     "title": "（二）  特发性睡眠增多",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第三节  睡眠相关呼吸障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  阻塞性睡眠呼吸暂停",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-01-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-04",
+     "title": "（四）  评估、诊断与鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "1.  评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02-01",
+     "title": "（五）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-03",
+     "title": "二、  儿童阻塞性睡眠呼吸暂停",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-04",
+     "title": "三、  中枢性睡眠呼吸暂停",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-04-01",
+     "title": "（一）  临床特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-04-02",
+     "title": "（二）  评估、诊断与鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-04-03",
+     "title": "（三）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-05",
+     "title": "四、  睡眠相关肺泡低通气障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-05-01",
+     "title": "（一）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-05-02",
+     "title": "（二）  评估、诊断与鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-05-03",
+     "title": "（三）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-06",
+     "title": "一、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-06-01",
+     "title": "（一）  睡眠 - 觉醒时相延迟障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-06-02",
+     "title": "（二）  睡眠 - 觉醒时相前移障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-07",
+     "title": "二、  评估与诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-07-01",
+     "title": "（一）  评估方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-07-02",
+     "title": "（二）  诊断标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-08",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03",
+     "title": "第五节  睡眠相关运动障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-03-01",
+     "title": "一、  不宁腿综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-01-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-01-02",
+     "title": "（二）  病因与发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-01-03",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-01-04",
+     "title": "（四）  评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-01-05",
+     "title": "（五）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-01-06",
+     "title": "（六）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-02",
+     "title": "二、  周期性肢体运动障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-02-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-02-02",
+     "title": "（二）  诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03-02-03",
+     "title": "（三）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-04",
+     "title": "第六节  异态睡眠障碍",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-04-01",
+     "title": "一、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-02",
+     "title": "二、  诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-03",
+     "title": "三、  治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-04-03-01",
+     "title": "（一）  睡行症",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-04-03-02",
+     "title": "（二）  睡惊症",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-04-03-03",
+     "title": "（三）  快速眼动睡眠行为障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-04-03-04",
+     "title": "（四）  梦魇",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十二章精神科急诊及危机干预",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  精神科急诊",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-01-01",
+     "title": "（一）  精神科急诊范围",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-01-02",
+     "title": "（二）  急诊评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-01-03",
+     "title": "（三）  诊断与处理原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-02",
+     "title": "二、  自杀行为",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02-01",
+     "title": "（一）  概述",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-02-02",
+     "title": "（二）  自杀的危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-03",
+     "title": "1.  心理学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04",
+     "title": "2.  社会学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-05",
+     "title": "3.  生物学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-06",
+     "title": "4.  疾病因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-06-01",
+     "title": "（三）  自杀风险评估与识别",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-06-02",
+     "title": "（四）  自杀的预防与治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-07",
+     "title": "三、  攻击行为及危险评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-07-01",
+     "title": "（一）  与攻击行为相关的危险因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-08",
+     "title": "1.  生物学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-09",
+     "title": "2.  心理学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-10",
+     "title": "3.  社会学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-11",
+     "title": "4.  疾病相关因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-11-01",
+     "title": "（二）  攻击行为危险性评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-11-02",
+     "title": "（三）  攻击行为的处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-12",
+     "title": "1.  攻击行为的处理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-13",
+     "title": "2.  攻击行为的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第二节  危机干预",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-02",
+     "title": "二、  危机的类型与结局",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-02-01",
+     "title": "（一）  危机的类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-02-02",
+     "title": "（二）  危机的结局",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-03",
+     "title": "三、  危机干预的概念、方法与步骤",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-03-01",
+     "title": "（一）  危机干预的概念",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-03-02",
+     "title": "（二）  危机干预的方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-03-03",
+     "title": "（三）  危机干预的步骤",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十三章会诊 - 联络精神病学",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-01-01",
+     "title": "一、  躯体疾病与精神疾病的身心统一观",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-02",
+     "title": "二、  精神科联络会诊的定义、历史发展及现状",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-03",
+     "title": "三、  精神科联络会诊的基本原则与工作模式",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-03-01",
+     "title": "（一）  基本原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-01-03-02",
+     "title": "（二）  综合医院精神科联络会诊流程",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-01-04",
+     "title": "一、  焦虑、抑郁",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-05",
+     "title": "二、  自杀企图与行为",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-06",
+     "title": "三、  精神病性症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-07",
+     "title": "四、  激越",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-08",
+     "title": "五、  睡眠障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-09",
+     "title": "六、  疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-10",
+     "title": "七、  缺乏客观检查所见的躯体症状主诉",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-11",
+     "title": "八、  谵妄",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十四章治疗学",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "一、  历史和分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-01-01",
+     "title": "（一）  第一代抗精神病药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-01-02",
+     "title": "（二）  第二代抗精神病药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-02",
+     "title": "二、  作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03",
+     "title": "三、  常用抗精神病药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03-01",
+     "title": "（一）  第一代抗精神病药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-03-02",
+     "title": "（二）  第二代抗精神病药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-04",
+     "title": "四、  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-04-01",
+     "title": "（一）  适应证与禁忌证",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-04-02",
+     "title": "（二）  用法和剂量",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-05",
+     "title": "五、  不良反应和处理",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-06",
+     "title": "2.  其他神经系统不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-07",
+     "title": "六、  药物间的相互作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第三节  抗抑郁药",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "一、  新型抗抑郁药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-01-01",
+     "title": "（一）  选择性5- 羟色胺再摄取抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-02",
+     "title": "（四）  去甲肾上腺素和多巴胺再摄取抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-03",
+     "title": "（五）  选择性去甲肾上腺素再摄取抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-04",
+     "title": "（六）  5- 羟色胺阻滞和再摄取抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-05",
+     "title": "（七）  褪黑素受体激动剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-06",
+     "title": "（八）  多模式抗抑郁药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01-07",
+     "title": "（九）  植物药或中成药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "二、  传统抗抑郁药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02-01",
+     "title": "（一）  三环类抗抑郁药",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-03",
+     "title": "1.  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-03-01",
+     "title": "（二）  单胺氧化酶抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-04",
+     "title": "一、  碳酸锂",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-04-01",
+     "title": "（一）  体内处置和作用机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-04-02",
+     "title": "（二）  临床应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-04-03",
+     "title": "（三）  不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-05",
+     "title": "二、  丙戊酸盐",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-05-01",
+     "title": "（一）  临床应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-05-02",
+     "title": "（二）  不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-06",
+     "title": "三、  卡马西平 / 奥卡西平",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-07",
+     "title": "四、  拉莫三嗪",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-08",
+     "title": "一、  苯二氮䓬类药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第六节  物理治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03-01",
+     "title": "一、  改良电抽搐治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-01-01",
+     "title": "（一）  适应证和禁忌证",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-01-02",
+     "title": "（二）  治疗方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-01-03",
+     "title": "（三）  不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-02",
+     "title": "二、  经颅磁刺激治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-02-01",
+     "title": "（二）  不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-03",
+     "title": "三、  深部脑刺激治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-04",
+     "title": "四、  其他",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二十五章精神障碍的预防和康复",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  精神障碍的预防",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-02",
+     "title": "二、  精神障碍预防的三个层次",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03",
+     "title": "1.  一级预防",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03-01",
+     "title": "（一）  一般性预防干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-03-02",
+     "title": "（二）  选择性预防干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-03-03",
+     "title": "（三）  指征性预防干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-04",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-05",
+     "title": "3.  精神障碍康复的主要内容和任务",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-06",
+     "title": "二、  医院康复",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-06-01",
+     "title": "（一）  医院康复的工作内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-06-02",
+     "title": "（二）  医院康复训练措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-07",
+     "title": "1.  生活技能训练",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-07-01",
+     "title": "（三）  日间医院",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-08",
+     "title": "三、  社区康复",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-08-01",
+     "title": "（一）  精神障碍社区康复的目的",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-08-02",
+     "title": "（二）  个案管理",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-08-03",
+     "title": "（三）  个体服务计划",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-08-04",
+     "title": "（四）  精神障碍社区康复的工作体系和流程",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-09",
+     "title": "1.  工作体系",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-10",
+     "title": "2.  工作职能",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-11",
+     "title": "3.  服务流程",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第二十六章精神病学相关伦理与法律问题",
+   "sections": [
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-01-01",
+     "title": "一、  精神病学与伦理",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-02",
+     "title": "二、  刑事与民事司法体系中的精神医学问题",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-03",
+     "title": "三、  司法精神病学及相关内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  精神卫生服务相关伦理原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02-01",
+     "title": "一、  基本伦理原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02-01-01",
+     "title": "（二）  不伤害",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-01-02",
+     "title": "（四）  公正",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-02",
+     "title": "二、  具体伦理要求",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02-02-01",
+     "title": "（一）  尊重患者自主权",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-02-02",
+     "title": "（二）  知情同意",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-02-03",
+     "title": "（三）  隐私保护与特许证明",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02-02-04",
+     "title": "（四）  其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第三节  精神障碍患者的法律保护",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-01",
+     "title": "一、  精神卫生立法",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-02",
+     "title": "二、  主要操作规定",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-02-01",
+     "title": "（一）  劳动就业和受教育等权利",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03-02-02",
+     "title": "（二）  民事权利和监护",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03-02-03",
+     "title": "（三）  精神障碍的诊疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03-02-04",
+     "title": "（四）  非自愿医疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04",
+     "title": "第四节  精神障碍与违法行为",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-04-01",
+     "title": "一、  刑事司法相关规定及法律能力评定",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-04-01-01",
+     "title": "（一）  法医精神病鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-02",
+     "title": "（二）  刑事责任能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-03",
+     "title": "（三）  受审能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-04",
+     "title": "（四）  服刑能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-05",
+     "title": "（五）  性自卫能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-01-06",
+     "title": "（六）  作证能力",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04-02",
+     "title": "二、  违法精神障碍患者的处置",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

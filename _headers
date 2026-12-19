@@ -1,0 +1,18 @@
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/sw.js
+  Cache-Control: no-cache
+/prebuilt-data.js
+  Cache-Control: public, max-age=31536000, immutable
+/prebuilt-data-*
+  Cache-Control: public, max-age=31536000, immutable
+/__pub/c/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=2592000
+/教材/*
+  Cache-Control: public, max-age=604800
+/patch/doc/*
+  Cache-Control: public, max-age=86400

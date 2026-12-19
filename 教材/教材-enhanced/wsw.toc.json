@@ -1,0 +1,5288 @@
+{
+ "textbookId": "wsw",
+ "course": "医学微生物学",
+ "title": "医学微生物学（第10版）",
+ "file": "医学微生物学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "绪论",
+   "sections": [
+    {
+     "anchor": "ch01-01",
+     "title": "第一节  微生物和病原微生物",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  微生物的种类与特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "二、  微生物与人类的关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-02-01",
+     "title": "（一）  有益的微生物",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-02-02",
+     "title": "（二）  有害的微生物",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第二节  微生物学和医学微生物学",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03",
+     "title": "第三节  医学微生物学发展简史",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-03-00-01",
+     "title": "（一）  微生物的发现",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-02",
+     "title": "（二）  免疫学的兴起",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-03",
+     "title": "（三）  化学治疗剂和抗生素的发现",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-04",
+     "title": "（一）  新的病原微生物不断发现",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-05",
+     "title": "（二）  微生物基础研究取得显著发展",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-06",
+     "title": "（三）  病原微生物诊断技术的不断进步",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-03-00-07",
+     "title": "（四）  微生物疫苗研发不断突破",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第一章细菌的形态与结构",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  细菌的大小与形态",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  杆菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "三、  螺形菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  细菌的结构",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  细菌的基本结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-01-01",
+     "title": "（一）  细胞壁",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "5.  细胞壁的主要功能及相关的医学意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02-01",
+     "title": "（二）  细胞膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-02",
+     "title": "（三）  细胞质",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-03",
+     "title": "（四）  核质",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "二、  细菌的特殊结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-03-01",
+     "title": "（一）  荚膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-03-02",
+     "title": "（二）  鞭毛",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-04",
+     "title": "1.  鞭毛的结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-05",
+     "title": "2.  鞭毛的功能及其医学意义",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-05-01",
+     "title": "（三）  菌毛- 菌和少数G",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-05-02",
+     "title": "（四）  芽胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-06",
+     "title": "2.  芽胞的功能及其医学意义",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第二章细菌的生理",
+   "sections": [
+    {
+     "anchor": "ch03-00-01",
+     "title": "一、  显微镜观察法",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-02",
+     "title": "2.  电子显微镜",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-03",
+     "title": "二、  染色法",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  细菌的理化性状",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  细菌的化学组成",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  细菌的物理性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "2.  表面积",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  细菌的营养与生长繁殖",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  细菌的营养物质",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "二、  细菌摄取营养物质的机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "三、  细菌的营养类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-04",
+     "title": "四、  影响细菌生长的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-05",
+     "title": "五、  细菌的生长繁殖",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-05-01",
+     "title": "（一）  细菌个体的生长繁殖",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-05-02",
+     "title": "（二）  细菌群体的生长繁殖",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  细菌的新陈代谢",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  细菌的能量代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "1.  发酵",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "二、  细菌的代谢产物",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03-01",
+     "title": "（一）  分解代谢产物和细菌的生化反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-03-02",
+     "title": "（二）  合成代谢产物及其医学上的意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "4.  抗生素",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04",
+     "title": "第四节  细菌的人工培养",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-04-01",
+     "title": "一、  培养细菌的方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-02",
+     "title": "二、  培养基",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-03",
+     "title": "5.  厌氧培养基",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-04",
+     "title": "三、  细菌在培养基中的生长情况",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-04-04-01",
+     "title": "（一）  在液体培养基中生长情况",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-04-02",
+     "title": "（二）  在固体培养基中生长情况",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-04-03",
+     "title": "（三）  在半固体培养基中生长情况",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-04-05",
+     "title": "四、  人工培养细菌的用途",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-05",
+     "title": "第五节  细菌的分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-05-01",
+     "title": "一、  细菌的分类原则与层次",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第三章  消毒灭菌与病原微生物实验室生物安全",
+   "sections": [
+    {
+     "anchor": "ch04-00-01",
+     "title": "二、  细菌的命名法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  消毒与灭菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  消毒灭菌的常用术语",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  物理消毒灭菌法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02-01",
+     "title": "（一）  热力灭菌法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-02",
+     "title": "（二）  辐射杀菌法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-03",
+     "title": "（三）  滤过除菌法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02-04",
+     "title": "（四）  干燥与低温抑菌法",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "三、  化学消毒灭菌法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-04",
+     "title": "0.1%高锰酸钾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-05",
+     "title": "四、  消毒灭菌的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-05-01",
+     "title": "（一）  医疗器械物品的消毒灭菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-05-02",
+     "title": "（二）  室内空气消毒灭菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06",
+     "title": "2.  化学消毒法",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-06-01",
+     "title": "（三）  手和皮肤的消毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06-02",
+     "title": "（四）  黏膜的消毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06-03",
+     "title": "（五）  病人排泄物与分泌物的消毒灭菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06-04",
+     "title": "（六）  病人污染物品的消毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06-05",
+     "title": "（七）  饮水的消毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-06-06",
+     "title": "（八）  环境的消毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07",
+     "title": "五、  影响消毒灭菌效果的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-07-01",
+     "title": "（一）  微生物的种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-02",
+     "title": "（二）  微生物的生理状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-03",
+     "title": "（三）  微生物的数量",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-04",
+     "title": "（四）  消毒剂的性质、浓度与作用时间",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-05",
+     "title": "（五）  温度",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-06",
+     "title": "（六）  酸碱度",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-07-07",
+     "title": "（七）  有机物",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-08",
+     "title": "一、  病原微生物危害程度分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-09",
+     "title": "二、  病原微生物生物安全实验室的分级",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-10",
+     "title": "三、  病原微生物实验室的风险评估",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第四章噬菌体",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  噬菌体的生物学性状",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  毒性噬菌体",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第五章细菌的遗传与变异",
+   "sections": [
+    {
+     "anchor": "ch06-00-01",
+     "title": "2.  检测标本中的未知细菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  细菌变异现象",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、  形态与结构变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "二、  菌落变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "三、  毒力变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04",
+     "title": "四、  抗原性变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-05",
+     "title": "五、  酶活性变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-06",
+     "title": "六、  耐药性变异",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  细菌基因组",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、  细菌基因组的主要组成",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "二、  细菌基因组中的转座元件",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  细菌变异的机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "一、  基因突变",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "三、  基因转移和重组",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  细菌遗传变异在医学上的应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "一、  生物学性状变异与细菌学诊断",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第六章细菌的耐药性",
+   "sections": [
+    {
+     "anchor": "ch07-00-01",
+     "title": "二、  耐药性变异与抗生素使用",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-00-02",
+     "title": "三、  毒力变异与疫苗研发",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-00-03",
+     "title": "四、  营养缺陷型变异与致癌物质检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-00-04",
+     "title": "五、  细菌分类鉴定和流行病学调查方面的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-00-05",
+     "title": "六、  基因工程方面的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  抗菌药物的种类及其作用机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "一、  抗菌药物的种类",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-01-01",
+     "title": "（一）  按抗菌药物的化学结构和性质分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-01-02",
+     "title": "（二）  按抗菌药物的生物来源分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "二、  抗菌药物的作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节  细菌的耐药机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、  细菌耐药的遗传机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-01-01",
+     "title": "（一）  固有耐药性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-02",
+     "title": "（二）  获得耐药性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "二、  细菌耐药的生化机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02-01",
+     "title": "（一）  钝化酶的产生",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-02",
+     "title": "（二）  药物作用靶位的改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-03",
+     "title": "（三）  抗菌药物的渗透障碍",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-04",
+     "title": "（四）  主动外排机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02-05",
+     "title": "（五）  细菌生物被膜形成及其他",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-03",
+     "title": "三、  细菌耐药的表型分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节  细菌耐药性的检测与防控",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、  细菌耐药性的检测",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第七章细菌的感染与免疫",
+   "sections": [
+    {
+     "anchor": "ch08-00-01",
+     "title": "二、  细菌耐药性的防控",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  细菌的致病作用",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、  细菌的侵袭力",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-01-01",
+     "title": "（一）  黏附素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-02",
+     "title": "（二）  荚膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-03",
+     "title": "（三）  鞭毛",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-04",
+     "title": "（四）  侵袭性酶类",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-05",
+     "title": "（五）  侵袭素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-06",
+     "title": "（六）  细菌生物被膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-01-07",
+     "title": "（七）  细菌的免疫逃逸作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、  毒素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02-01",
+     "title": "（一）  外毒素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "1.  外毒素的主要特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03-01",
+     "title": "（二）  内毒素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "1.  内毒素的主要特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-05",
+     "title": "2.  内毒素引起的主要病理生理反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-06",
+     "title": "三、  体内诱生抗原",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-07",
+     "title": "四、  超抗原",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-08",
+     "title": "五、  免疫病理损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  宿主的抗感染免疫",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  固有免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-01-01",
+     "title": "（一）  屏障结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-01-02",
+     "title": "（二）  吞噬细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-01-03",
+     "title": "（三）  其他固有免疫细胞",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-01-04",
+     "title": "（四）  体液因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "3.  抗微生物肽",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "二、  适应性免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03-01",
+     "title": "（一）  体液免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03-02",
+     "title": "（二）  细胞免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03-03",
+     "title": "（三）  黏膜免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "三、  抗胞外菌免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04-01",
+     "title": "（一）  固有免疫的抗胞外菌作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04-02",
+     "title": "（二）  适应性免疫的抗胞外菌作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-05",
+     "title": "四、  抗胞内菌免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-05-01",
+     "title": "（一）  吞噬细胞对胞内菌的作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-05-02",
+     "title": "（二）  细胞免疫对胞内菌的作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-05-03",
+     "title": "（三）  特异性抗体对胞内菌的作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节  感染的发生与发展",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "一、  感染源与传播",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-01-01",
+     "title": "（一）  感染源",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "1.  外源性感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02-01",
+     "title": "（二）  传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03",
+     "title": "二、  感染的发生",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-03-01",
+     "title": "（一）  病原菌因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03-02",
+     "title": "（二）  社会和环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-04",
+     "title": "三、  感染的类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-04-01",
+     "title": "（一）  隐性感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-04-02",
+     "title": "（二）  显性感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-04-03",
+     "title": "（三）  带菌状态",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-05",
+     "title": "一、  医院感染的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-05-01",
+     "title": "（一）  内源性医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-05-02",
+     "title": "（二）  外源性医院感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-06",
+     "title": "二、  医院感染的微生态特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-06-01",
+     "title": "（一）  主要为机会致病菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-06-02",
+     "title": "（二）  常具有耐药性",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-06-03",
+     "title": "（三）  常发生种类的变迁",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-07",
+     "title": "三、  医院感染的危险因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-07-01",
+     "title": "（一）  医院是易感对象的集中地",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-08",
+     "title": "2.  侵入性（介入性）检查与治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-09",
+     "title": "3.  损害免疫系统的因素",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第八章  细菌感染的检查方法与防治原则",
+   "sections": [
+    {
+     "anchor": "ch09-00-01",
+     "title": "四、  医院感染的预防和控制",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-01-01",
+     "title": "（一）  消毒灭菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-01-02",
+     "title": "（二）  隔离预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-01-03",
+     "title": "（三）  合理使用抗菌药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  细菌感染的检查方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  临床微生物学标本的采集与运送原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "二、  细菌的形态学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02-01",
+     "title": "（一）  不染色标本检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-02-02",
+     "title": "（二）  染色标本检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03",
+     "title": "三、  细菌的分离培养与鉴定",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-03-01",
+     "title": "（一）  分离培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-03-02",
+     "title": "（二）  鉴定细菌种类和型别",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04",
+     "title": "四、  细菌感染的免疫学检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-04-01",
+     "title": "（一）  检测病原菌的抗原和毒素",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-02",
+     "title": "（二）  检测抗体",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-04-03",
+     "title": "（三）  检测细胞免疫反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-05",
+     "title": "五、  细菌感染的分子生物学检查方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-05-01",
+     "title": "（一）  核酸扩增",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-05-02",
+     "title": "（二）  基因芯片",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-05-03",
+     "title": "（三）  基因测序",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-01-06",
+     "title": "六、  动物实验",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02",
+     "title": "第二节  细菌感染的防治原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-02-01",
+     "title": "一、  细菌感染的预防措施",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-02-01-01",
+     "title": "（一）  管理传染源",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-01-02",
+     "title": "（二）  切断传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-01-03",
+     "title": "（三）  保护易感人群",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-02-02",
+     "title": "二、  细菌感染的治疗措施",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第九章  球菌",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  葡萄球菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  金黄色葡萄球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "5.  分型与鉴别",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02-01",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-03",
+     "title": "一、 细菌表面结构荚膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04",
+     "title": "二、 毒素",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05",
+     "title": "三、 酶类血浆凝固酶",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-05-01",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-05-02",
+     "title": "（四）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-05-03",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-06",
+     "title": "二、  凝固酶阴性葡萄球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-06-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-06-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-06-03",
+     "title": "（三）  微生物学检查法及防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  链球菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-00-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-00-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-00-03",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-00-04",
+     "title": "（四）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-00-05",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "二、  肺炎链球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-02",
+     "title": "2.  培养特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-03",
+     "title": "4.  抗原结构与分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-03-01",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-04",
+     "title": "1.  致病物质",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-04-01",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-04-02",
+     "title": "（四）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-04-03",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-05",
+     "title": "三、  其他医学相关链球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-05-01",
+     "title": "（一）  甲型溶血性链球菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-06",
+     "title": "3.  牛链球菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02-06-01",
+     "title": "（二）  无乳链球菌和停乳链球菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-02-06-02",
+     "title": "（三）  猪链球菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  肠球菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02",
+     "title": "二、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-02-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-02-02",
+     "title": "（二）  肠球菌的耐药性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-03",
+     "title": "3.  对万古霉素的耐药性",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-03-01",
+     "title": "（三）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-03-04",
+     "title": "三、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  奈瑟菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  脑膜炎奈瑟菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-01-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "1.  致病物质",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02-01",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-02",
+     "title": "（四）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-02-03",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "二、  淋病奈瑟菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-03-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04-04",
+     "title": "1.  致病物质",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十章肠杆菌科",
+   "sections": [
+    {
+     "anchor": "ch11-00-00-01",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-02",
+     "title": "（四）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-03",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-01",
+     "title": "三、  其他医学相关奈瑟菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  肠杆菌科细菌共同特性",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "一、  共同的生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "二、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  埃希菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "二、  致病性及免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-02-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "2.  胃肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04-01",
+     "title": "（一）  标本采集",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-04-02",
+     "title": "（二）  分离培养与鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-05",
+     "title": "1.  肠外感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-05-01",
+     "title": "（三）  卫生细菌学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-02-06",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  志贺菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-03-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-02",
+     "title": "3.  生化反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-03",
+     "title": "二、  致病性及免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-03-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-03-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-03-03",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-03-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03-05",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04",
+     "title": "第四节  沙门菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-04-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-02",
+     "title": "4.81",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-03",
+     "title": "52.14 454质粒1pHCM1",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-04",
+     "title": "0.22",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-05",
+     "title": "47.6质粒2pHCM2",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-06",
+     "title": "0.11",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-07",
+     "title": "50.6",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-08",
+     "title": "4.69",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-09",
+     "title": "52.24 762",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-10",
+     "title": "4.86",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-11",
+     "title": "52.24 605质粒pSLT",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-12",
+     "title": "0.09",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-13",
+     "title": "53.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-14",
+     "title": "4.76",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-15",
+     "title": "52.24 889质粒1pSC138",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-16",
+     "title": "0.14",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-17",
+     "title": "51.3质粒2pSCV50",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-18",
+     "title": "0.05",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-19",
+     "title": "52.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-20",
+     "title": "4.59",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-21",
+     "title": "52.24 678",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-22",
+     "title": "4.86",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-23",
+     "title": "52.14 960",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-24",
+     "title": "4.83",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-25",
+     "title": "52.24 960质粒pSPCV",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-26",
+     "title": "0.06",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-27",
+     "title": "52.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-28",
+     "title": "二、  致病性及免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-28-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-28-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-28-03",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-04-29",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-30",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-31",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-32",
+     "title": "二、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-04-33",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十一章弧菌属",
+   "sections": [
+    {
+     "anchor": "ch12-00-01",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01",
+     "title": "第六节  其他菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  肠杆菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  枸橼酸杆菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第一节  霍乱弧菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-01-01",
+     "title": "（一）  形态与染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-02",
+     "title": "（二）  基因组特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-03",
+     "title": "（三）  培养特性与生化反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-04",
+     "title": "（四）  抗原构造与分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-05",
+     "title": "（五）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-02-03",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第二节  副溶血性弧菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十二章螺杆菌属和弯曲菌属",
+   "sections": [
+    {
+     "anchor": "ch13-00-01",
+     "title": "二、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-01-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-00-01-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-00-02",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-00-03",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  幽门螺杆菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-04",
+     "title": "四、  防治原则",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十三章厌氧性细菌",
+   "sections": [
+    {
+     "anchor": "ch14-00-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-03",
+     "title": "三、  微生物学检查法与防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  梭菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-01-01",
+     "title": "一、  破伤风梭菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-01-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-02",
+     "title": "3.  所致疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-02-01",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-02-02",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-03",
+     "title": "二、  产气荚膜梭菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-03-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-04",
+     "title": "1.  形态与染色",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-04-01",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-05",
+     "title": "2.  所致疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-05-01",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-05-02",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06",
+     "title": "三、  肉毒梭菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-01-06-01",
+     "title": "（一）  生物学特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-01-06-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  艰难拟梭菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-00-01",
+     "title": "（一）  生物学特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-00-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "1.  致病物质",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-02-01-01",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-02-01-02",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch14-03",
+     "title": "第三节  无芽胞厌氧菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-02",
+     "title": "二、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-03-03",
+     "title": "4.  所致疾病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十四章分枝杆菌属",
+   "sections": [
+    {
+     "anchor": "ch15-00-01",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-02",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  结核分枝杆菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-01-01",
+     "title": "（一）  形态与染色",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-02",
+     "title": "（二）  培养特性与生化反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-03",
+     "title": "（三）  基因组",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-04",
+     "title": "（四）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-01-05",
+     "title": "（五）  变异性",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "二、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02-01",
+     "title": "（一）  致病物质",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-02-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "三、  免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03-01",
+     "title": "（一）  固有免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03-02",
+     "title": "（二）  适应性免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-03-03",
+     "title": "（三）  超敏反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "四、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04-01",
+     "title": "（一）  直接涂片染色检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-02",
+     "title": "（二）  分离培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-03",
+     "title": "（三）  核酸检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-04",
+     "title": "（四）  免疫学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-05",
+     "title": "（五）  动物实验",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-06",
+     "title": "（六）  药敏试验",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05",
+     "title": "五、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-05-01",
+     "title": "（一）  预防接种",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05-02",
+     "title": "（二）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  麻风分枝杆菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-02-01",
+     "title": "（一）  瘤型麻风",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-02-02",
+     "title": "（二）  结核样型麻风",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-02-03",
+     "title": "（三）  界线类麻风",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-02-04",
+     "title": "（四）  未定类麻风",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02-03-01",
+     "title": "（一）  涂片染色镜检",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-02-03-02",
+     "title": "（二）  麻风菌素试验",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十五章嗜血杆菌属与鲍特菌属",
+   "sections": [
+    {
+     "anchor": "ch16-00-01",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01",
+     "title": "第三节  非结核分枝杆菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第一节  流感嗜血杆菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "3.  生化反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-05",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第二节  百日咳鲍特菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-02",
+     "title": "4.  抵抗力",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十六章动物源性细菌",
+   "sections": [
+    {
+     "anchor": "ch17-00-01",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  布鲁菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-04",
+     "title": "3.  血清学试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-05",
+     "title": "5.  核酸检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-06",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  耶尔森菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  鼠疫耶尔森菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "2.  培养特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "3.  基因组特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-03-02",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-03-03",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-02-04",
+     "title": "二、  小肠结肠炎耶尔森菌小肠结肠炎亚种",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-05",
+     "title": "三、  假结核耶尔森菌假结核亚种",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03",
+     "title": "第三节  芽胞杆菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-03-01",
+     "title": "一、  炭疽芽胞杆菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02",
+     "title": "2.  培养特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-03-02-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-02",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-02-03",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-03-03",
+     "title": "二、  蜡状芽胞杆菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-04",
+     "title": "第四节  柯克斯体属",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05",
+     "title": "第五节  巴通体属",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-05-01",
+     "title": "一、  汉塞巴通体",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-05-02",
+     "title": "二、  五日热巴通体",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-06",
+     "title": "第六节  弗朗西斯菌属",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十七章放线菌",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第七节  巴斯德菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第一节  放线菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-03",
+     "title": "三、  微生物学检查",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十八章支原体",
+   "sections": [
+    {
+     "anchor": "ch19-00-01",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01",
+     "title": "第二节  诺卡菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "三、  微生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-05",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-06",
+     "title": "1.  形态与结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-07",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  主要致病性支原体",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  肺炎支原体",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "二、  解脲脲原体",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-02-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第十九章立克次体",
+   "sections": [
+    {
+     "anchor": "ch20-00-00-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-00-00-02",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-00-00-03",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-00-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-02",
+     "title": "二、  致病性和免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-03",
+     "title": "3.  致病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01",
+     "title": "第二节  主要致病性立克次体",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "一、  普氏立克次体",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-01-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-01-03",
+     "title": "（三）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "二、  斑疹伤寒立克次体",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-02-02",
+     "title": "（二）  致病性和免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-02-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-02-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "三、  恙虫病东方体",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "1.  形态与染色",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05",
+     "title": "2.  结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-05-02",
+     "title": "（三）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-05-03",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-06",
+     "title": "四、  嗜吞噬细胞无形体",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十章衣原体",
+   "sections": [
+    {
+     "anchor": "ch21-00-01",
+     "title": "五、  查菲埃里希体",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-00-02",
+     "title": "1. 04",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-00-03",
+     "title": "1. 23",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-00-04",
+     "title": "1. 16",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  主要致病性衣原体",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  沙眼衣原体",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "二、  肺炎衣原体",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02-01",
+     "title": "（一）  生物学特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十一章螺旋体",
+   "sections": [
+    {
+     "anchor": "ch22-00-00-01",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-00-01",
+     "title": "三、  鹦鹉热衣原体",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-00-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-00-01-02",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-00-01-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-00-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  钩端螺旋体属",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02",
+     "title": "2.  培养特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-03",
+     "title": "二、  流行环节",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04",
+     "title": "三、  致病性和免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-05",
+     "title": "四、  微生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-06",
+     "title": "2.  病原学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-07",
+     "title": "五、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第二节  密螺旋体属",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "一、  苍白密螺旋体苍白亚种",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-01-02",
+     "title": "（二）  致病性和免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-01-03",
+     "title": "（三）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-02",
+     "title": "二、  其他密螺旋体",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-02-01",
+     "title": "（一）  苍白密螺旋体地方亚种",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-02-02",
+     "title": "（二）  苍白密螺旋体极细亚种",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02-02-03",
+     "title": "（三）  品他密螺旋体",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03",
+     "title": "第三节  疏螺旋体属",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-03-01",
+     "title": "一、  伯氏疏螺旋体",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-02",
+     "title": "（二）  流行环节",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-03",
+     "title": "（三）  致病性和免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-04",
+     "title": "（四）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-01-05",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-02",
+     "title": "二、  回归热螺旋体",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03-02-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-03-03",
+     "title": "1.  形态与染色",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十二章其他细菌",
+   "sections": [
+    {
+     "anchor": "ch23-00-00-01",
+     "title": "（二）  流行环节",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-00-00-02",
+     "title": "（三）  致病性和免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-00-00-03",
+     "title": "（四）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-00-00-04",
+     "title": "（五）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch23-00-01",
+     "title": "三、  奋森疏螺旋体",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  棒状杆菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-02",
+     "title": "3.  基因组特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-05",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  军团菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  假单胞菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-02",
+     "title": "5.  抵抗力",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-04",
+     "title": "三、  微生物学检查法与防治",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-04",
+     "title": "第四节  不动杆菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-05",
+     "title": "第五节  窄食单胞菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-06",
+     "title": "第六节  莫拉菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-07",
+     "title": "第八节  李斯特菌属",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-07-01",
+     "title": "一、  洋葱伯克霍尔德菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-07-02",
+     "title": "二、  唐菖蒲伯克霍尔德菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-07-03",
+     "title": "三、  鼻疽伯克霍尔德菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-07-04",
+     "title": "四、  类鼻疽伯克霍尔德菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-08",
+     "title": "第十节  变形杆菌属",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十三章病毒的基本性状",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  病毒的形态与结构",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "一、  病毒的大小",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-02",
+     "title": "二、  病毒的形态",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03",
+     "title": "三、  病毒的结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-03-01",
+     "title": "（一）  核衣壳",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-03-02",
+     "title": "（三）  其他结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-04",
+     "title": "四、  病毒的化学组成及功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  病毒的增殖",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "一、  病毒的复制周期",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "二、  病毒的异常增殖和干扰现象",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02-01",
+     "title": "（一）  病毒的异常增殖",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-02-02",
+     "title": "（二）  病毒的干扰现象",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第三节  病毒的遗传与变异",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03-01",
+     "title": "一、  病毒的变异现象",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-02",
+     "title": "二、  病毒变异的机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-03",
+     "title": "3.  病毒基因产物间的相互作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-04",
+     "title": "一、  物理因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-05",
+     "title": "二、  化学因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04",
+     "title": "第五节  病毒的分类与命名",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04-01",
+     "title": "一、  病毒分类机构及其病毒分类系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-02",
+     "title": "二、  病毒的分类和命名原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-03",
+     "title": "三、  亚病毒因子",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二十四章病毒的感染与免疫",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  病毒的致病作用",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-00-01",
+     "title": "（一）  病毒对宿主细胞的致病作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-02",
+     "title": "（二）  病毒感染的免疫病理作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-03",
+     "title": "（三）  病毒的免疫逃逸",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-04",
+     "title": "（四）  病毒与肿瘤",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-05",
+     "title": "（五）  其他因素对病毒致病性的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-06",
+     "title": "（一）  隐性感染和显性感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-00-07",
+     "title": "（二）  急性病毒感染和持续性病毒感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "2.  持续性病毒感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  抗病毒免疫",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02-00-01",
+     "title": "（一）  干扰素",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-02-01",
+     "title": "2.  抗病毒活性",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-01-01",
+     "title": "（二）  先天不感受性",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-02-01-02",
+     "title": "（三）  屏障作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-02-01-03",
+     "title": "（四）  细胞作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-02-02",
+     "title": "二、  适应性免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-02-01",
+     "title": "（一）  体液免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-02-02-02",
+     "title": "（二）  细胞免疫",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第二十五章  病毒感染的检查方法与防治原则",
+   "sections": [
+    {
+     "anchor": "ch26-00-01",
+     "title": "2.  CD4",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-02",
+     "title": "三、  抗病毒免疫持续时间",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01",
+     "title": "第一节  病毒感染的检查方法",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-01-01",
+     "title": "一、  标本的采集与送检",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-02",
+     "title": "二、  病毒感染的形态学检查7 颗粒 /",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-03",
+     "title": "1.  电镜和免疫电镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-04",
+     "title": "三、  病毒感染的免疫学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-05",
+     "title": "四、  病毒感染的分子生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-06",
+     "title": "五、  病毒的分离培养与鉴定",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-06-01",
+     "title": "（一）  病毒的培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-07",
+     "title": "2.  鸡胚培养",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-07-01",
+     "title": "（二）  病毒的鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-01-08",
+     "title": "2.  病毒在细胞中增殖的鉴定指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01-08-01",
+     "title": "（三）  病毒的感染性与数量测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第二节  病毒感染的特异性预防",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02-01",
+     "title": "一、  人工主动免疫常用生物制品",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-02-02",
+     "title": "二、  人工被动免疫常用生物制品",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第三节  病毒感染的治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-01",
+     "title": "一、  抗病毒化学制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-02",
+     "title": "2.  非核苷类反转录酶抑制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-03",
+     "title": "二、  干扰素和干扰素诱生剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-04",
+     "title": "2.  干扰素诱生剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-05",
+     "title": "三、  中草药防治病毒感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-06",
+     "title": "四、  新抗生素类",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第二十六章呼吸道病毒",
+   "sections": [
+    {
+     "anchor": "ch27-00-01",
+     "title": "五、  治疗性疫苗",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-00-02",
+     "title": "六、  治疗性抗体",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-00-03",
+     "title": "七、  基因治疗剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-01",
+     "title": "第一节  冠状病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-01-01",
+     "title": "一、  冠状病毒的共同特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-01-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-01-02",
+     "title": "2.  病毒基因组及编码的蛋白冠状病毒基因组为",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-01-02-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-01-02-02",
+     "title": "（一）  病毒复制周期",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-01-02-03",
+     "title": "（二）  病毒变异株",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-01-02-04",
+     "title": "（三）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-01-02-05",
+     "title": "（四）  微生物学检查法和防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02",
+     "title": "第二节  正黏病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-01-01",
+     "title": "（一）  形态与结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-02",
+     "title": "1.  核衣壳",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-02-01",
+     "title": "（二）  复制周期",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-02-02",
+     "title": "（三）  血清型、亚型与变异",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-03",
+     "title": "2.  亚型",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-03-01",
+     "title": "（四）  培养特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-03-02",
+     "title": "（五）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-04",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-04-01",
+     "title": "（一）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-04-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-05",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-05-01",
+     "title": "（一）  病毒分离与鉴定",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-05-02",
+     "title": "（二）  病毒抗原检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-05-03",
+     "title": "（三）  病毒核酸检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-05-04",
+     "title": "（四）  特异性抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-02-06",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03",
+     "title": "第三节  副黏病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-03-01",
+     "title": "一、  麻疹病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-01-01",
+     "title": "（一）  生物学性状",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-03-02",
+     "title": "1.  形态结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-02-01",
+     "title": "（二）  致病性与免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-03-02-02",
+     "title": "（三）  微生物学检查法与防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch27-03-03",
+     "title": "二、  腮腺炎病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-04",
+     "title": "三、  副流感病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03-05",
+     "title": "四、  亨德拉病毒和尼帕病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04",
+     "title": "第四节  肺病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-04-01",
+     "title": "一、  呼吸道合胞病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-04-02",
+     "title": "二、  人偏肺病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-05",
+     "title": "第五节  其他呼吸道病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-05-01",
+     "title": "一、  腺病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-05-02",
+     "title": "二、  风疹病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-05-03",
+     "title": "三、  鼻病毒和肠道病毒D68",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第二十七章肠道病毒",
+   "sections": [
+    {
+     "anchor": "ch28-00-01",
+     "title": "四、  呼肠病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  脊髓灰质炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第二节  柯萨奇病毒和埃可病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-03",
+     "title": "第四节  其他肠道病毒",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第二十八章急性胃肠炎病毒",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  轮状病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-02",
+     "title": "2.  基因组及其编码蛋白",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-04",
+     "title": "三、  微生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-05",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第二节  杯状病毒",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch30",
+   "title": "第二十九章肝炎病毒",
+   "sections": [
+    {
+     "anchor": "ch30-00-01",
+     "title": "2.  肠道腺病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-00-02",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-00-02-01",
+     "title": "（一）  形态与结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-00-02-02",
+     "title": "（二）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-00-02-03",
+     "title": "（三）  动物模型与细胞培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-00-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-00-03-01",
+     "title": "（一）  传染源与传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-00-03-02",
+     "title": "（二）  致病与免疫机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-00-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-00-05",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01",
+     "title": "第二节  乙型肝炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-01-01",
+     "title": "（一）  形态与结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-02",
+     "title": "1.  大球形颗粒",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-02-01",
+     "title": "（二）  基因组与编码蛋白",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-02-02",
+     "title": "（四）  血清型和基因型",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-02-03",
+     "title": "（五）  动物模型与细胞培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-02-04",
+     "title": "（六）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-03",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-03-01",
+     "title": "（一）  传染源",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-03-02",
+     "title": "（二）  传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-03-03",
+     "title": "（三）  致病与免疫机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-04",
+     "title": "4.  免疫耐受与慢性肝炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-05",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-06",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-06-01",
+     "title": "（一）  主动免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-01-06-02",
+     "title": "（二）  被动免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第三节  丙型肝炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-02-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02-01-01",
+     "title": "（一）  形态与结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-02-01-02",
+     "title": "（二）  基因型",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-02-01-03",
+     "title": "（三）  动物模型与细胞培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-02-01-04",
+     "title": "（四）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第四节  丁型肝炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-04",
+     "title": "第五节  戊型肝炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-04-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第三十章虫媒病毒",
+   "sections": [
+    {
+     "anchor": "ch31-00-01",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-00-02",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-00-03",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01",
+     "title": "第一节  流行性乙型脑炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-01-01",
+     "title": "（一）  形态结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-01-02",
+     "title": "（二）  培养特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-01-03",
+     "title": "（三）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-02",
+     "title": "二、  流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-02-01",
+     "title": "（一）  传染源和宿主",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-02-02",
+     "title": "（二）  传播媒介和传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-02-03",
+     "title": "（三）  流行地区和季节",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-02-04",
+     "title": "（四）  易感人群",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-03",
+     "title": "三、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-03-01",
+     "title": "（一）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-03-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-04",
+     "title": "四、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-04-01",
+     "title": "（一）  特异性抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-04-02",
+     "title": "（二）  病毒抗原检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-04-03",
+     "title": "（三）  病毒核酸检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-04-04",
+     "title": "（四）  病毒分离培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-05",
+     "title": "五、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-06",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-06-01",
+     "title": "（一）  形态结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-06-02",
+     "title": "（二）  培养特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-07",
+     "title": "二、  流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-08",
+     "title": "三、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-09",
+     "title": "四、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-09-01",
+     "title": "（一）  病毒抗原检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-09-02",
+     "title": "（二）  特异性抗体检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-09-03",
+     "title": "（三）  病毒核酸检测",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-09-04",
+     "title": "（四）  病毒的分离培养",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-10",
+     "title": "五、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02",
+     "title": "第三节  森林脑炎病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-03",
+     "title": "第四节  大别班达病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-04",
+     "title": "第五节  其他重要虫媒病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-04-01",
+     "title": "一、  西尼罗病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-04-02",
+     "title": "二、  寨卡病毒",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第三十一章出血热病毒",
+   "sections": [
+    {
+     "anchor": "ch32-00-01",
+     "title": "三、  黄热病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-02",
+     "title": "四、  基孔肯雅病毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-03",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-03-01",
+     "title": "（一）  形态结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-03-02",
+     "title": "（二）  培养特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-03-03",
+     "title": "（三）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-04",
+     "title": "二、  流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-04-01",
+     "title": "（一）  传染源和储存宿主",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-04-02",
+     "title": "（二）  传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-04-03",
+     "title": "（三）  易感人群",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-05",
+     "title": "三、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-05-01",
+     "title": "（一）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-05-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-06",
+     "title": "四、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-06-01",
+     "title": "（一）  免疫学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-06-02",
+     "title": "（二）  病毒分离",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-07",
+     "title": "五、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-00-07-01",
+     "title": "（一）  预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-07-02",
+     "title": "（二）  治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-01",
+     "title": "第二节  克里米亚 - 刚果出血热病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-01-01",
+     "title": "一、  生物学和流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-03",
+     "title": "三、  微生物学检查法和防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02",
+     "title": "第三节  埃博拉病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-02-01",
+     "title": "一、  生物学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-02",
+     "title": "二、  流行病学特征",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-03",
+     "title": "三、  致病性与免疫性",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch33",
+   "title": "第三十二章疱疹病毒",
+   "sections": [
+    {
+     "anchor": "ch33-00-01",
+     "title": "四、  微生物学检查法和防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01",
+     "title": "第一节  单纯疱疹病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-02-01",
+     "title": "（一）  感染类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-01-02-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-01-02-03",
+     "title": "（三）  免疫",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-01-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02",
+     "title": "第二节  水痘 - 带状疱疹病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-02-01",
+     "title": "（一）  感染类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-02-02-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-02-03",
+     "title": "三、  微生物学检查法与防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02-03-01",
+     "title": "（一）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-02-03-02",
+     "title": "（二）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03",
+     "title": "第三节  人巨细胞病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-03-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-02-01",
+     "title": "（一）  感染类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03-02-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03-03",
+     "title": "三、  微生物学检查法与防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-04",
+     "title": "2.  特异性抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-05",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-06",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-06-01",
+     "title": "（一）  致病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03-06-02",
+     "title": "（二）  所致疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03-06-03",
+     "title": "（三）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-03-07",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-08",
+     "title": "1.  血清学诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-03-09",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-04",
+     "title": "第五节  其他人疱疹病毒",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第三十三章逆转录病毒",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  人类免疫缺陷病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02-01",
+     "title": "（一）  传染源和传播途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-02-02",
+     "title": "（二）  致病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-03",
+     "title": "1.  单核巨噬细胞损伤",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04",
+     "title": "2.  CD4",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04-01",
+     "title": "（三）  临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-05",
+     "title": "3.  艾滋病期",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-05-01",
+     "title": "（四）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-01-06",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-07",
+     "title": "3.  病毒核酸检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-08",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-09",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-10",
+     "title": "一、  生物学性状",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第三十四章其他病毒",
+   "sections": [
+    {
+     "anchor": "ch35-00-01",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-02",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-03",
+     "title": "1.  特异性抗体检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01",
+     "title": "第一节  狂犬病病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-01-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-01-01",
+     "title": "（一）  形态结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-01-02",
+     "title": "（二）  病毒的复制周期",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-01-03",
+     "title": "（三）  病毒毒力变异",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-01-04",
+     "title": "（四）  抵抗力",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-02",
+     "title": "二、  致病性与免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-02-01",
+     "title": "（一）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-02-02",
+     "title": "（二）  免疫性",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-01-03",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02",
+     "title": "第二节  人乳头瘤病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-02-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02-02",
+     "title": "二、  致病性和免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02-03",
+     "title": "三、  微生物学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02-04",
+     "title": "四、  防治原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-03",
+     "title": "第三节  痘病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-04",
+     "title": "第四节  细小病毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-05",
+     "title": "第五节  博尔纳病毒",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch36",
+   "title": "第三十五章  朊粒",
+   "sections": [
+    {
+     "anchor": "ch36-00-01",
+     "title": "一、  生物学性状",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-02",
+     "title": "二、  致病性和免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-03",
+     "title": "2.  主要的动物朊粒病",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-04",
+     "title": "三、  微生物学检查法",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-05",
+     "title": "1.  PrP",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-06",
+     "title": "3.  遗传学分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-00-07",
+     "title": "四、  防治原则",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch37",
+   "title": "第三十六章真菌学总论",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  真菌的生物学性状",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-01-01",
+     "title": "一、  真菌的形态",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-01-01",
+     "title": "（一）  单细胞真菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-01-02",
+     "title": "（二）  多细胞真菌",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-02",
+     "title": "二、  真菌的结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-02-01",
+     "title": "（一）  真菌的基本结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-02-02",
+     "title": "（二）  真菌细胞壁组成",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-02-03",
+     "title": "（三）  真菌细胞膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-02-04",
+     "title": "（四）  真菌的隔膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-02-05",
+     "title": "（五）  真菌细胞核",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-03",
+     "title": "三、  真菌的繁殖",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-03-01",
+     "title": "（一）  无性繁殖",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-04",
+     "title": "1.  单细胞真菌繁殖",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-05",
+     "title": "2.  多细胞真菌繁殖",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-05-01",
+     "title": "（二）  有性繁殖",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-01-06",
+     "title": "四、  真菌的培养特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-01-07",
+     "title": "五、  真菌的变异性与抵抗力",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  真菌的致病性与免疫性",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02-01",
+     "title": "一、  致病性",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-01-01",
+     "title": "（一）  真菌感染",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-01-02",
+     "title": "（二）  真菌性超敏反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-01-03",
+     "title": "（三）  真菌毒素中毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-02",
+     "title": "二、  免疫性",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-03",
+     "title": "一、  标本的采集",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-04",
+     "title": "二、  形态学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-05",
+     "title": "三、  血清学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-06",
+     "title": "四、  核酸检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-03",
+     "title": "第四节  真菌感染的防治原则",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第三十七章主要病原性真菌",
+   "sections": [
+    {
+     "anchor": "ch38-00-01",
+     "title": "一、  作用于真菌细胞壁的抗真菌药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-00-02",
+     "title": "二、  作用于真菌细胞膜的抗真菌药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-00-03",
+     "title": "三、  影响真菌核酸合成的抗真菌药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-01",
+     "title": "第一节  浅部感染真菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-01-01",
+     "title": "一、  皮肤癣菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-01-01-01",
+     "title": "（一）  表皮癣菌属",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-01-02",
+     "title": "（二）  毛癣菌属",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-01-03",
+     "title": "（三）  小孢子菌属",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-02",
+     "title": "二、  角层癣菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02",
+     "title": "第二节  皮下组织感染真菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02-01",
+     "title": "一、  孢子丝菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-02",
+     "title": "二、  着色真菌",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03",
+     "title": "第三节  深部感染真菌",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-03-01",
+     "title": "一、  念珠菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-01-01",
+     "title": "（一）  生物学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-01-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-01-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-01-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-02",
+     "title": "二、  隐球菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-02-01",
+     "title": "（一）  生物学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-02-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-02-03",
+     "title": "（三）  微生物学检查法",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-02-04",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-03",
+     "title": "三、  曲霉属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-03-01",
+     "title": "（一）  生物学特征",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-03-02",
+     "title": "（二）  致病性",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-04",
+     "title": "1.  肺曲霉病",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-04-01",
+     "title": "（三）  微生物学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-04-02",
+     "title": "（四）  防治原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03-05",
+     "title": "四、  镰刀菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-06",
+     "title": "五、  毛霉属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-03-07",
+     "title": "六、  肺孢子菌属",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-04",
+     "title": "第四节  地方性流行真菌",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch39",
+   "title": "第三十八章  人体微生物群的构成和功能",
+   "sections": [
+    {
+     "anchor": "ch39-01",
+     "title": "第一节  人体微生物群的构成",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-01-01",
+     "title": "一、  人体细菌群",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-01-02",
+     "title": "三、  人体微生物群构成的影响因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-01-03",
+     "title": "一、  正常微生物群的主要生理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-01-04",
+     "title": "二、  微生物群与人体的相互关系",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第三十九章人体微生物群与疾病",
+   "sections": [
+    {
+     "anchor": "ch40-01",
+     "title": "第一节  微生态失调与感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-01-01",
+     "title": "一、  微生态失调与消化系统感染性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-02",
+     "title": "二、  微生态失调与口腔感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-03",
+     "title": "三、  微生态失调与呼吸系统感染性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-04",
+     "title": "四、  微生态失调与生殖道感染性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-05",
+     "title": "五、  微生态失调与皮肤感染性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02",
+     "title": "第二节  微生态失调与非感染性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02-01",
+     "title": "一、  微生态失调与代谢性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-02",
+     "title": "二、  微生态失调与肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-03",
+     "title": "三、  微生态失调与炎症性肠病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-04",
+     "title": "四、  微生态失调与超敏反应性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-05",
+     "title": "五、  微生态失调与神经心理性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03",
+     "title": "第三节  微生态失调的防治",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-03-01",
+     "title": "一、  微生态调节剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03-02",
+     "title": "二、  微生物群移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03-03",
+     "title": "三、  抗生素的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03-04",
+     "title": "四、  饮食和中药",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

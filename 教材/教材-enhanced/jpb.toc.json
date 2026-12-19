@@ -1,0 +1,3246 @@
+{
+ "textbookId": "jpb",
+ "course": "局部解剖学",
+ "title": "局部解剖学（第10版）",
+ "file": "局部解剖学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章    头部",
+   "sections": [
+    {
+     "anchor": "ch01-00-01",
+     "title": "一、  境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "二、  表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02-01",
+     "title": "（一）  体表及骨性标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-02-02",
+     "title": "（二）  体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "1.  脑膜中动脉的投影本干经过前垂直线",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04",
+     "title": "一、  面部浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04-01",
+     "title": "（一）  皮肤和浅筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04-02",
+     "title": "（二）  面肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-04-03",
+     "title": "（三）  血管、淋巴引流和神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-05",
+     "title": "二、  面侧区",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-05-01",
+     "title": "（一）  腮腺咬肌区",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-05-02",
+     "title": "（二）  面侧深区",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-06",
+     "title": "三、  面部的间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-07",
+     "title": "一、  颅顶",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-07-01",
+     "title": "（一）  额顶枕区",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-07-02",
+     "title": "（二）  颞区",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-07-03",
+     "title": "（三）  颅顶骨",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-08",
+     "title": "二、  颅底内面",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-08-01",
+     "title": "（一）  颅前窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-08-02",
+     "title": "（二）  颅中窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-08-03",
+     "title": "（三）  颅后窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-08-04",
+     "title": "（四）  脑的静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-00-09",
+     "title": "1.  通过面部静脉与翼静脉丛的交通途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-10",
+     "title": "2.  通过导静脉的交通途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-11",
+     "title": "3.  通过板障静脉的交通途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01",
+     "title": "第四节  头部解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch01-01-01",
+     "title": "一、  解剖面部",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-01-01",
+     "title": "（一）  切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-01-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-02",
+     "title": "2.  解剖面动、静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-03",
+     "title": "3.  解剖腮腺区",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-04",
+     "title": "4.  解剖眶上神经、眶下神经和颏神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-05",
+     "title": "5.  解剖泪器",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-06",
+     "title": "7.  解剖颞肌及颞下颌关节",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-07",
+     "title": "9.  解剖面侧深区浅部",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-08",
+     "title": "10.  解剖面侧深区深部",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-09",
+     "title": "11.  解剖舌下间隙的内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-10",
+     "title": "二、  解剖颅部",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-10-01",
+     "title": "（一）  切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-10-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-11",
+     "title": "1.  解剖浅筋膜内结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-12",
+     "title": "2.  解剖帽状腱膜、腱膜下间隙和颅骨外膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-12-01",
+     "title": "（三）  开颅取脑",
+     "level": 4
+    },
+    {
+     "anchor": "ch01-01-13",
+     "title": "2.  打开硬脑膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-14",
+     "title": "3.  取脑",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-01-15",
+     "title": "5.  解剖颅底内面",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-02",
+     "title": "第五节  临床病例分析病例1 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章    颈部",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-01-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-01-02",
+     "title": "（二）  分区",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-02",
+     "title": "（二）  体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  颈部的层次结构",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-01-01",
+     "title": "（一）  浅静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-02",
+     "title": "（二）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-01-03",
+     "title": "（三）  颈外侧浅淋巴结和颈前浅淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  颈筋膜及其间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02-01",
+     "title": "（一）  颈筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02-02-02",
+     "title": "（二）  颈筋膜间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第三节  颈前区",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "一、  舌骨上区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-01-01",
+     "title": "（一）  颏下三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-01-02",
+     "title": "（二）  下颌下三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "2.  内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-03",
+     "title": "二、  舌骨下区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-03-01",
+     "title": "（一）  颈动脉三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-03-02",
+     "title": "（二）  肌三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-03-04",
+     "title": "2.  内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第四节  胸锁乳突肌区和颈根部",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-01",
+     "title": "一、  胸锁乳突肌区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-01-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-01-02",
+     "title": "（二）  内容及其毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-02",
+     "title": "二、  颈根部",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-02-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-04-02-02",
+     "title": "（二）  内容及其毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05",
+     "title": "第五节  颈外侧区",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-05-01",
+     "title": "一、  枕三角",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-01-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-01-02",
+     "title": "（二）  内容及其毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-02",
+     "title": "二、  锁骨上三角",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-02-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-02-02",
+     "title": "（二）  内容及其毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-05-03",
+     "title": "三、  颈外侧深淋巴结",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06",
+     "title": "第六节  颈部解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-06-01",
+     "title": "一、  解剖颈前区和胸锁乳突肌区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06-01-01",
+     "title": "（一）  切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-01-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-02",
+     "title": "1.  颈部浅层",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06-03",
+     "title": "2.  舌骨上区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06-04",
+     "title": "二、  解剖颈根部",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06-04-01",
+     "title": "（一）  解剖椎动脉三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-04-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-05",
+     "title": "三、  解剖颈外侧区",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-06-05-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-05-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-06-06",
+     "title": "2.  解剖深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-07",
+     "title": "第七节  临床病例分析病例2 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章    胸部",
+   "sections": [
+    {
+     "anchor": "ch03-00-01",
+     "title": "一、  境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-01-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-01-02",
+     "title": "（二）  分区",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-02",
+     "title": "二、  表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-02-01",
+     "title": "（一）  体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-02-02",
+     "title": "（二）  标志线",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-03",
+     "title": "一、  浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-03-01",
+     "title": "（一）  皮肤",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-03-02",
+     "title": "（二）  浅筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-04",
+     "title": "1.  浅血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-05",
+     "title": "2.  皮神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-05-01",
+     "title": "（三）  乳房",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-06",
+     "title": "二、  深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-06-01",
+     "title": "（一）  深筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-06-02",
+     "title": "（二）  胸廓外肌层",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-06-03",
+     "title": "（三）  胸廓和肋间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-06-04",
+     "title": "（四）  胸廓内血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-06-05",
+     "title": "（五）  胸内筋膜和胸横肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-07",
+     "title": "一、  位置与分部",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-07-01",
+     "title": "（一）  位置",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-07-02",
+     "title": "（二）  分部",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-08",
+     "title": "二、  裂孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-08-01",
+     "title": "（一）  腔静脉孔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-08-02",
+     "title": "（二）  食管裂孔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-08-03",
+     "title": "（三）  主动脉裂孔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-09",
+     "title": "三、  血管、淋巴引流和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-00-09-01",
+     "title": "（一）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-09-02",
+     "title": "（二）  淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-00-09-03",
+     "title": "（三）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01",
+     "title": "第四节  胸膜和胸膜腔",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  胸膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  胸膜腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "三、  胸膜返折线的体表投影",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03-01",
+     "title": "（一）  胸膜前界",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-03-02",
+     "title": "（二）  胸膜下界",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04",
+     "title": "四、  胸膜的血管、淋巴引流和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-04-01",
+     "title": "（一）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-02",
+     "title": "（二）  淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-04-03",
+     "title": "（三）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05",
+     "title": "一、  位置和体表投影",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-05-01",
+     "title": "（一）  位置",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-05-02",
+     "title": "（二）  体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-06",
+     "title": "二、  结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-06-01",
+     "title": "（一）  肺叶",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-06-02",
+     "title": "（二）  肺门和肺根",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-06-03",
+     "title": "（三）  支气管肺段",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07",
+     "title": "三、  血管、淋巴引流和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-07-01",
+     "title": "（一）  肺动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07-02",
+     "title": "（二）  肺静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07-03",
+     "title": "（三）  支气管动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07-04",
+     "title": "（四）  支气管静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07-05",
+     "title": "（五）  淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-07-06",
+     "title": "（六）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-08",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-08-01",
+     "title": "（一）  位置与境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-08-02",
+     "title": "（二）  分区",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-08-03",
+     "title": "（三）  整体观",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-09",
+     "title": "二、  上纵隔",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-09-01",
+     "title": "（一）  胸腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-09-02",
+     "title": "（二）  上腔静脉及其属支",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-09-03",
+     "title": "（三）  主动脉弓及其分支",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-10",
+     "title": "1.  位置",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-10-01",
+     "title": "（四）  气管胸部和支气管",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-11",
+     "title": "三、  下纵隔",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-11-01",
+     "title": "（一）  前纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-11-02",
+     "title": "（二）  中纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-11-03",
+     "title": "（三）  后纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-12",
+     "title": "4.  奇静脉、半奇静脉和副半奇静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-13",
+     "title": "四、  纵隔间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-13-01",
+     "title": "（一）  胸骨后间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-13-02",
+     "title": "（二）  气管前间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-13-03",
+     "title": "（三）  食管后间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-14",
+     "title": "五、  纵隔淋巴结",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-14-01",
+     "title": "（一）  纵隔前淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-14-02",
+     "title": "（二）  气管支气管淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-14-03",
+     "title": "（三）  气管旁淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-14-04",
+     "title": "（四）  纵隔后淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-14-05",
+     "title": "（五）  心包外侧淋巴结和肺韧带淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第七节  胸部解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "一、  解剖胸壁、胸膜和肺",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-01-01",
+     "title": "（一）  切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01-02",
+     "title": "（二）  解剖胸前外侧壁",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "2.  开胸",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02-01",
+     "title": "（三）  探查胸膜腔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-02",
+     "title": "（四）  取肺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-03",
+     "title": "（五）  解剖肺",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03",
+     "title": "二、  解剖纵隔",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-03-01",
+     "title": "（一）  纵隔侧面观",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-02",
+     "title": "（二）  解剖上纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-03",
+     "title": "（三）  解剖中纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-03-04",
+     "title": "（四）  解剖后纵隔",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第八节  临床病例分析病例3 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章    腹部",
+   "sections": [
+    {
+     "anchor": "ch04-00-01",
+     "title": "一、  境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-01-01",
+     "title": "（一）  境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-01-02",
+     "title": "（二）  分区",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-02",
+     "title": "二、  表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-02-01",
+     "title": "（一）  体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-02-02",
+     "title": "（二）  体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-03",
+     "title": "1. 左半肝小部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-04",
+     "title": "1. 右半肝小部分及左半肝大部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-05",
+     "title": "1. 右半肝大部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-06",
+     "title": "2. 胃贲门、胃底及部分胃体",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-07",
+     "title": "2. 胆囊",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-08",
+     "title": "2. 部分胆囊",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-09",
+     "title": "3. 脾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-10",
+     "title": "3. 胃幽门部及部分胃体",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-11",
+     "title": "3. 结肠右曲",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-12",
+     "title": "4. 胰尾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-13",
+     "title": "4. 胆总管、肝固有动脉和门静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-14",
+     "title": "4. 右肾上部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-15",
+     "title": "5. 结肠左曲",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-16",
+     "title": "5. 十二指肠大部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-17",
+     "title": "6. 左肾上部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-18",
+     "title": "6. 胰大部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-19",
+     "title": "7. 两肾一部分及肾上腺",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-20",
+     "title": "8. 腹主动脉及下腔静脉右腰区脐区左腰区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-21",
+     "title": "1. 降结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-22",
+     "title": "1. 升结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-23",
+     "title": "2. 部分空肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-24",
+     "title": "2. 横结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-25",
+     "title": "2. 部分回肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-26",
+     "title": "3. 左肾下部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-27",
+     "title": "3. 大网膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-28",
+     "title": "3. 右肾下部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-29",
+     "title": "4. 左、右输尿管",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-30",
+     "title": "5. 十二指肠小部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-31",
+     "title": "6. 空、回肠各一部分",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-32",
+     "title": "7. 腹主动脉及下腔静脉右腹股沟区腹下区左腹股沟区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-33",
+     "title": "1. 大部分乙状结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-34",
+     "title": "1. 回肠袢",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-35",
+     "title": "1. 盲肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-36",
+     "title": "2. 回肠袢",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-37",
+     "title": "2. 阑尾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-38",
+     "title": "3. 回肠末端",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-39",
+     "title": "4. 部分乙状结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-40",
+     "title": "5. 左、右输尿管",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01",
+     "title": "第二节  腹前外侧壁",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  层次",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-01-01",
+     "title": "（一）  皮肤",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-02",
+     "title": "（二）  浅筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-03",
+     "title": "（三）  肌层",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-04",
+     "title": "（四）  腹横筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-05",
+     "title": "（五）  腹膜外组织",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-06",
+     "title": "（六）  壁腹膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-01-07",
+     "title": "（七）  腹前外侧壁深层的血管和神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "2.  神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03",
+     "title": "二、  局部结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-03-01",
+     "title": "（一）  腹直肌鞘",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-02",
+     "title": "（二）  腹白线和脐环",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-03",
+     "title": "（三）  腹股沟管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-04",
+     "title": "（四）  腹股沟三角",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-03-05",
+     "title": "（五）  腹股沟疝",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-01-04",
+     "title": "三、  睾丸下降与腹股沟疝的关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第三节  结肠上区",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  食管腹部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  胃",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02-01",
+     "title": "（一）  位置与毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-02",
+     "title": "（二）  网膜和韧带",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-03",
+     "title": "（三）  血管和淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-02-04",
+     "title": "（四）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "三、  十二指肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03-01",
+     "title": "（一）  分部及毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-02",
+     "title": "（二）  十二指肠悬肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-03-03",
+     "title": "（三）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-04",
+     "title": "1.  动脉十二指肠血液供",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05",
+     "title": "四、  肝",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05-01",
+     "title": "（一）  位置、毗邻与体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-02",
+     "title": "（二）  韧带与膈下间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-03",
+     "title": "（三）  肝门与肝蒂",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-04",
+     "title": "（四）  肝内管道",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-05",
+     "title": "（五）  分叶与分段",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-06",
+     "title": "（六）  淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-05-07",
+     "title": "（七）  神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-06",
+     "title": "五、  肝外胆道",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-06-01",
+     "title": "（一）  胆囊",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-06-02",
+     "title": "（二）  肝管、肝总管和胆总管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-07",
+     "title": "六、  胰",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-07-01",
+     "title": "（一）  位置、分部与毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-07-02",
+     "title": "（二）  胰管和副胰管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-07-03",
+     "title": "（三）  血管和淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-08",
+     "title": "七、  脾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-08-01",
+     "title": "（一）  位置与毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-08-02",
+     "title": "（二）  韧带",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-08-03",
+     "title": "（三）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-08-04",
+     "title": "（四）  副脾",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-09",
+     "title": "八、  肝门静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-09-01",
+     "title": "（一）  组成和类型",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-09-02",
+     "title": "（二）  位置",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-02-09-03",
+     "title": "（三）  属支与收集范围",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03",
+     "title": "第四节  结肠下区",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-03-01",
+     "title": "一、  空肠和回肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-01-01",
+     "title": "（一）  位置与形态结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-02",
+     "title": "（二）  肠系膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-01-03",
+     "title": "（三）  血管、淋巴引流和神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02",
+     "title": "二、  盲肠和阑尾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-02-01",
+     "title": "（一）  盲肠",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-02-02",
+     "title": "（二）  阑尾",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03",
+     "title": "三、  结肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-03-03-01",
+     "title": "（一）  分部、位置及毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03-02",
+     "title": "（二）  血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-03-03-03",
+     "title": "（三）  淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04",
+     "title": "第五节  腹膜后间隙",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-04-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-02",
+     "title": "二、  肾",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-02-01",
+     "title": "（一）  位置与毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03",
+     "title": "2.  毗邻",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-03-01",
+     "title": "（二）  被膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03-02",
+     "title": "（三）  肾门、肾窦和肾蒂",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03-03",
+     "title": "（四）  肾血管与肾段",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-03-04",
+     "title": "（五）  淋巴引流和神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-04",
+     "title": "三、  输尿管腹部",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-05",
+     "title": "四、  肾上腺",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-06",
+     "title": "五、  腹主动脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-06-01",
+     "title": "（一）  不成对的脏支",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-06-02",
+     "title": "（二）  成对的脏支",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-06-03",
+     "title": "（三）  壁支",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-04-07",
+     "title": "六、  下腔静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-08",
+     "title": "七、  乳糜池",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-09",
+     "title": "八、  腰交感干",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-04-10",
+     "title": "九、  腰丛",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05",
+     "title": "第六节  腹部解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-05-01",
+     "title": "一、  解剖腹前外侧壁",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-01-01",
+     "title": "（一）  切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-01-02",
+     "title": "（二）  层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-02",
+     "title": "1.  解剖浅筋膜内结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-03",
+     "title": "2.  解剖深筋膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-04",
+     "title": "二、  解剖腹膜和腹膜腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-04-01",
+     "title": "（一）  打开腹膜腔",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-02",
+     "title": "（二）  观察肝的位置与毗邻",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-03",
+     "title": "（三）  观察理解腹膜腔与腹腔的概念及境界",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-04",
+     "title": "（四）  观察腹膜形成的结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-05",
+     "title": "（五）  探查膈下间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-06",
+     "title": "（六）  观察结肠下区的间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-04-07",
+     "title": "（七）  观察腹前壁下份的腹膜皱襞和窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-05",
+     "title": "三、  解剖结肠上区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-05-01",
+     "title": "（一）  解剖胃的血管、淋巴结和神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-05-02",
+     "title": "（二）  解剖肝",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-05-03",
+     "title": "（三）  解剖胰、十二指肠上半部和脾的血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-05-04",
+     "title": "（四）  解剖肝十二指肠韧带内的结构和胆囊",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-06",
+     "title": "四、  解剖结肠下区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-06-01",
+     "title": "（一）  辨认各段肠管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-07",
+     "title": "2.  区分空肠和回肠",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-07-01",
+     "title": "（二）  解剖肠系膜上血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-07-02",
+     "title": "（三）  解剖肠系膜下血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-07-03",
+     "title": "（四）  解剖十二指肠及其周围结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-08",
+     "title": "五、  解剖腹膜后间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-05-08-01",
+     "title": "（一）  一般观察",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-08-02",
+     "title": "（二）  解剖腹后壁的血管和淋巴结",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-08-03",
+     "title": "（三）  解剖肾及其周围结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-05-08-04",
+     "title": "（四）  解剖腹腔神经丛、腰交感干、腰丛和腰干",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-06",
+     "title": "第七节  临床病例分析病例4 - 1本章临床病例",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-07",
+     "title": "第一节 概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-07-01",
+     "title": "一、 境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-07-02",
+     "title": "二、 表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-07-02-01",
+     "title": "（一） 体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-07-02-02",
+     "title": "（二） 体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-08",
+     "title": "第二节 盆部",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-08-01",
+     "title": "一、 骨盆整体观",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章  盆部与会阴",
+   "sections": [
+    {
+     "anchor": "ch05-00-01",
+     "title": "二、 盆壁肌",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-02",
+     "title": "三、 盆膈",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-02-01",
+     "title": "（一） 肛提肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-02-02",
+     "title": "（二） 尾骨肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-03",
+     "title": "四、 盆筋膜及其间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-03-01",
+     "title": "（一） 盆筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-03-02",
+     "title": "（二） 盆筋膜间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-04",
+     "title": "五、 盆部的血管、淋巴引流和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-04-01",
+     "title": "（一） 动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-04-02",
+     "title": "（二） 静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-04-03",
+     "title": "（三） 淋巴引流",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-04-04",
+     "title": "（四） 神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-05",
+     "title": "六、 盆腔内的腹膜配布",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-05-01",
+     "title": "（一） 男性盆腔腹膜与腹膜腔陷凹",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-05-02",
+     "title": "（二） 女性盆腔腹膜与腹膜腔陷凹",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-06",
+     "title": "七、 盆腔脏器",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-06-01",
+     "title": "（一） 直肠",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-07",
+     "title": "3. 血管、淋巴引流和神经支配",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-07-01",
+     "title": "（二） 膀胱",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-08",
+     "title": "3. 血管、淋巴引流和神经支配",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-08-01",
+     "title": "（三） 输尿管盆部和壁内部",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-08-02",
+     "title": "（四） 前列腺",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-08-03",
+     "title": "（五） 输精管盆部、射精管和精囊",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-08-04",
+     "title": "（六） 子宫",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-09",
+     "title": "2. 子宫的韧带",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-10",
+     "title": "3. 血管、淋巴引流和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-10-01",
+     "title": "（七） 卵巢",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-10-02",
+     "title": "（八） 输卵管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-10-03",
+     "title": "（九） 阴道",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01",
+     "title": "第三节 会阴",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-01-01",
+     "title": "一、 肛区",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-01-01",
+     "title": "（一） 肛管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-01-02",
+     "title": "（二） 坐骨肛门窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-02",
+     "title": "二、 尿生殖区",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-02-01",
+     "title": "（一） 男性尿生殖区",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-01-03",
+     "title": "1. 层次结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-01-03-01",
+     "title": "（二） 女性尿生殖区",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第四节 盆部解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、 观察辨认盆部结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-01-01",
+     "title": "（一） 盆部体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-02",
+     "title": "（二） 观察大、小骨盆及其分界",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-03",
+     "title": "（三） 观察盆膈",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-04",
+     "title": "（四） 观察盆壁肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-05",
+     "title": "（五） 探查盆筋膜间隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-06",
+     "title": "（六） 观察盆腔脏器与腹膜的配布",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "1. 男性盆腔脏器和腹膜概观",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-03",
+     "title": "2. 女性盆腔脏器和腹膜概观",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-03-01",
+     "title": "（七） 观察男性盆腔脏器及其毗邻关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-03-02",
+     "title": "（八） 观察女性盆腔脏器及其毗邻关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-04",
+     "title": "3. 子宫、输卵管和卵巢",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05",
+     "title": "二、 解剖盆部主要血管、淋巴结和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-05-01",
+     "title": "（一） 解剖直肠上血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-02",
+     "title": "（二） 解剖直肠下血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-03",
+     "title": "（三） 解剖骶正中动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-04",
+     "title": "（四） 解剖男性盆部血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-05",
+     "title": "（五） 解剖女性盆部血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-05-06",
+     "title": "（六） 解剖盆部神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第五节 会阴解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-03-01",
+     "title": "一、 切口与翻皮",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02",
+     "title": "二、 解剖尿生殖区",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-02-01",
+     "title": "（一） 解剖阴囊",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-02",
+     "title": "（二） 解剖会阴浅隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-02-03",
+     "title": "（三） 解剖会阴深隙",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03",
+     "title": "三、 解剖肛区",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-03-03-01",
+     "title": "（一） 解剖观察坐骨肛门窝",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03-02",
+     "title": "（二） 解剖肛门外括约肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03-03",
+     "title": "（三） 解剖阴部内血管和阴部神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03-03-04",
+     "title": "（四） 显露坐骨肛门窝各壁",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第六节 临床病例分析病例5 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章脊柱区",
+   "sections": [
+    {
+     "anchor": "ch06-00-01",
+     "title": "一、 境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-00-02",
+     "title": "二、 表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-00-03",
+     "title": "3. 骶骨sacrum",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01",
+     "title": "第二节 层次结构",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "一、 浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-01-01",
+     "title": "（一） 皮肤",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-02",
+     "title": "（二） 浅筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01-03",
+     "title": "（三） 皮神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-02",
+     "title": "1. 项区",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-02-01",
+     "title": "（四） 浅血管",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-03",
+     "title": "二、 深筋膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04",
+     "title": "三、 肌层",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-04-01",
+     "title": "（一） 浅层肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-02",
+     "title": "（二） 中层肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-04-03",
+     "title": "（三） 深层肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05",
+     "title": "四、 深部血管和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-05-01",
+     "title": "（一） 动脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05-02",
+     "title": "（二） 静脉",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-05-03",
+     "title": "（三） 神经",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06",
+     "title": "五、 脊柱",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-06-01",
+     "title": "（一） 椎骨及其连结",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06-02",
+     "title": "（二） 椎间孔",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-06-03",
+     "title": "（三） 椎管",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-07",
+     "title": "六、 椎管内容物",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-07-01",
+     "title": "（一） 脊髓被膜和脊膜腔",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-08",
+     "title": "1. 被膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-09",
+     "title": "2. 脊膜腔",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-01-09-01",
+     "title": "（二） 脊神经根",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-09-02",
+     "title": "（三） 脊髓的血管和脊神经脊膜支",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-09-03",
+     "title": "（四） 椎静脉丛",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第三节 脊柱区解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、 切口与翻皮",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "二、 层次解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02-01",
+     "title": "（一） 解剖浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-02-02",
+     "title": "（二） 解剖深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-02-03",
+     "title": "3. 翻起斜方肌和背阔肌",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-04",
+     "title": "4. 解剖中间肌和腰上三角",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-05",
+     "title": "5. 解剖背筋膜深层",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-06",
+     "title": "8. 解剖椎管",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第四节 临床病例分析病例6 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章  上肢",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节 概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "一、 境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "二、 表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-02-01",
+     "title": "（一） 体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-03",
+     "title": "1. 肩部",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-04",
+     "title": "4. 腕部和手部",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-04-01",
+     "title": "（二） 对比关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-04-02",
+     "title": "（三） 上肢的轴线与提携角",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-04-03",
+     "title": "（四） 体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02",
+     "title": "第二节 肩部",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-02-01",
+     "title": "一、 腋区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-01-01",
+     "title": "（一） 腋窝的构成",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-01-02",
+     "title": "（二） 腋窝的内容",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-02",
+     "title": "二、 三角肌区和肩胛区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-02-01",
+     "title": "（一） 三角肌区",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-03",
+     "title": "1. 浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-02-03-01",
+     "title": "（二） 肩胛区",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-03-02",
+     "title": "（三） 肌与肩袖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-03-03",
+     "title": "（四） 肩关节",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-02-04",
+     "title": "三、 肩胛动脉网",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03",
+     "title": "第三节 臂部",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-03-01",
+     "title": "一、 臂前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-02",
+     "title": "1. 皮肤与浅筋膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-03",
+     "title": "2. 浅静脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-03-01",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-04",
+     "title": "1. 深筋膜与骨筋膜鞘臂部深筋膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-05",
+     "title": "3. 血管",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-06",
+     "title": "4. 神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-07",
+     "title": "二、 臂后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-07-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-07-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-08",
+     "title": "一、 肘前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-08-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-08-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-09",
+     "title": "二、 肘后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-03-09-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-09-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-03-10",
+     "title": "三、 肘关节动脉网",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04",
+     "title": "第五节 前臂部",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-04-01",
+     "title": "一、 前臂前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-01-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-02",
+     "title": "二、 前臂后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-04-02-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-04-02-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05",
+     "title": "第六节 腕和手",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-05-01",
+     "title": "一、 腕",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-01-01",
+     "title": "（一） 腕前区",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-02",
+     "title": "2. 深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-02-01",
+     "title": "（二） 腕后区",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-03",
+     "title": "2. 深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-04",
+     "title": "二、 手掌",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-04-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-04-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-05",
+     "title": "三、 手背",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-05-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-05-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-06",
+     "title": "2. 筋膜间隙",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-07",
+     "title": "四、 手指",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-05-07-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-05-07-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06",
+     "title": "第七节 上肢的解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-06-01",
+     "title": "一、 解剖胸前区和腋窝",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-01-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-01-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-02",
+     "title": "1. 解剖浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-03",
+     "title": "2. 解剖深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-04",
+     "title": "二、 解剖臂前区、肘前区和前臂前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-04-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-04-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-05",
+     "title": "1. 解剖浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-06",
+     "title": "2. 解剖臂部深筋膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-07",
+     "title": "3. 解剖肱二头肌内、外侧沟",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-08",
+     "title": "5. 解剖肘前区——肘窝",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-09",
+     "title": "6. 解剖前臂前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-10",
+     "title": "三、 解剖腕前区和手掌面",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-10-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-10-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-11",
+     "title": "2. 解剖掌腱膜和骨筋膜鞘",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-12",
+     "title": "3. 解剖尺神经、尺动脉及其分支",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-13",
+     "title": "4. 解剖正中神经及其分支",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-14",
+     "title": "6. 解剖掌深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-14-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-14-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-15",
+     "title": "2. 解剖肩胛区和三角肌区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-16",
+     "title": "3. 解剖臂后区和肘后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-17",
+     "title": "4. 解剖前臂后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-18",
+     "title": "五、 解剖腕后区和手背面",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-06-18-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-18-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-06-19",
+     "title": "1. 解剖浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-07",
+     "title": "第八节 临床病例分析病例7 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章下肢",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节 概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "一、 境界与分区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "二、 表面解剖",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02-01",
+     "title": "（一） 体表标志",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "2. 膝部",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "4. 踝部和足部",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04-01",
+     "title": "（二） 对比关系",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04-02",
+     "title": "（三） 颈干角和膝外翻角",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-01-04-03",
+     "title": "（四） 体表投影",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节 臀部",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、 境界",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "二、 浅层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "三、 深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03-01",
+     "title": "（一） 深筋膜",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03-02",
+     "title": "（二） 臀肌",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-03-03",
+     "title": "（三） 梨状肌上、下孔及其穿行结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "2. 梨状肌下孔",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04-01",
+     "title": "（四） 坐骨小孔及其穿行结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04-02",
+     "title": "（五） 髋周围动脉网",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03",
+     "title": "第三节 股部",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-03-01",
+     "title": "一、 股前内侧区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-02",
+     "title": "1. 浅动脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-02-01",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03",
+     "title": "二、 股后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-03-03-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-03-03-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04",
+     "title": "第四节 膝部",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-04-01",
+     "title": "一、 膝前区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04-01-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04-02",
+     "title": "二、 膝后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-04-02-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04-02-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-04-03",
+     "title": "三、 膝关节动脉网",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05",
+     "title": "第五节 小腿部",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-05-01",
+     "title": "一、 小腿前外侧区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-01-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-02",
+     "title": "二、 小腿后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-05-02-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-02-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-05-03",
+     "title": "2. 血管神经束",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06",
+     "title": "第六节 踝部和足部",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-06-01",
+     "title": "一、 踝前区和足背",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-01-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-01-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-02",
+     "title": "5. 足背筋膜间隙及内容足背深筋膜分",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-03",
+     "title": "二、 踝后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-03-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-03-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04",
+     "title": "三、 足底",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-06-04-01",
+     "title": "（一） 浅层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-06-04-02",
+     "title": "（二） 深层结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07",
+     "title": "第七节 下肢的解剖操作",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-07-01",
+     "title": "一、 解剖股前内侧区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-01-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-01-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-02",
+     "title": "1. 解剖浅筋膜内结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-03",
+     "title": "4. 解剖股三角及其内容",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-04",
+     "title": "二、 解剖小腿前外侧区和足背",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-04-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-04-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-05",
+     "title": "1. 解剖浅筋膜内结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-06",
+     "title": "3. 解剖小腿前外侧区深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-07",
+     "title": "三、 解剖臀区和股后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-07-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-07-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-08",
+     "title": "3. 解剖深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-09",
+     "title": "四、 解剖腘窝和小腿后区",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-09-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-09-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-10",
+     "title": "3. 解剖深层结构",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-11",
+     "title": "五、 解剖足底",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-07-11-01",
+     "title": "（一） 切口与翻皮",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-11-02",
+     "title": "（二） 层次解剖",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-07-12",
+     "title": "4. 解剖足底深层肌及血管和神经",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-08",
+     "title": "第八节 临床病例分析病例8 - 1本章临床病例",
+     "level": 2
+    }
+   ]
+  }
+ ]
+}

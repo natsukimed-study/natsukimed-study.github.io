@@ -1,0 +1,3858 @@
+{
+ "textbookId": "yl",
+ "course": "药理学",
+ "title": "药理学（第10版）",
+ "file": "药理学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章药理学总论——绪言",
+   "sections": [
+    {
+     "anchor": "ch01-00-01",
+     "title": "一、  药理学的性质与任务",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "二、  药理学发展简史",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "1.  实验药理学的奠基",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-04",
+     "title": "三、  新药开发与研究",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-05",
+     "title": "四、  药理学发展前景",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章药物代谢动力学",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  药物跨膜转运",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "一、  药物跨膜转运的方式",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02",
+     "title": "二、  影响药物跨膜转运的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-02-01",
+     "title": "（一）  药物的解离度和体液的酸碱度",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-02",
+     "title": "（三）  血流量",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-02-03",
+     "title": "（四）  细胞膜转运体的量和功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03",
+     "title": "一、  吸收",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-03-01",
+     "title": "（一）  口服给药",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-02",
+     "title": "（二）  注射给药",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-03",
+     "title": "（三）  呼吸道吸入给药",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-04",
+     "title": "（四）  局部用药",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-03-05",
+     "title": "（五）  舌下给药",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04",
+     "title": "二、  分布",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-04-01",
+     "title": "（一）  组织器官血流量",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-02",
+     "title": "（二）  血浆蛋白结合率",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-03",
+     "title": "（三）  组织细胞结合",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-04-04",
+     "title": "（五）  体内屏障",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05",
+     "title": "三、  代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-05-01",
+     "title": "（一）  药物代谢意义",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05-02",
+     "title": "（二）  药物代谢时相",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05-03",
+     "title": "（三）  药物代谢酶",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-05-04",
+     "title": "（四）  影响药物代谢的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06",
+     "title": "四、  排泄",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-01-06-01",
+     "title": "（一）  肾脏排泄",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06-02",
+     "title": "（二）  消化道排泄",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-01-06-03",
+     "title": "（三）  其他途径的排泄",
+     "level": 4
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第三节  房室模型",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-02-01",
+     "title": "一、  一室模型",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-02",
+     "title": "二、  二室模型",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02-03",
+     "title": "三、  多室模型",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03",
+     "title": "第四节  药物消除动力学",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-03-01",
+     "title": "一、  药物的血药浓度 - 时间关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-03-02",
+     "title": "二、  药物消除动力学类型",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04",
+     "title": "第五节  药物代谢动力学重要参数",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-04-01",
+     "title": "一、  峰浓度和达峰时间",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-02",
+     "title": "二、  曲线下面积",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-03",
+     "title": "三、  生物利用度",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-04",
+     "title": "四、  表观分布容积",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-05",
+     "title": "五、  消除速率常数",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-06",
+     "title": "六、  消除半衰期",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-04-07",
+     "title": "七、  清除率",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05",
+     "title": "第六节  药物剂量的设计和优化",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-05-01",
+     "title": "一、  多次给药的稳态血浆浓度",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-02",
+     "title": "二、  靶浓度",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-03",
+     "title": "三、  维持剂量",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-04",
+     "title": "四、  负荷剂量",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-05-05",
+     "title": "五、  个体化治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章药物效应动力学",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  药物的基本作用",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "一、  药物作用与药理效应",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-02",
+     "title": "二、  治疗效果",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-03",
+     "title": "三、  不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  药物剂量与效应关系",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03",
+     "title": "第三节  药物与受体",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-03-01",
+     "title": "一、  受体研究的历史",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-02",
+     "title": "二、  受体的概念和特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03",
+     "title": "三、  受体与药物的相互作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-03-01",
+     "title": "（一）  经典的受体学说—占领学说",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-03-02",
+     "title": "（二）  受体药物反应动力学",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-04",
+     "title": "四、  作用于受体的药物分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-04-01",
+     "title": "（一）  激动药",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05",
+     "title": "五、  受体类型及信号转导",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-03-05-01",
+     "title": "（二）  配体门控离子通道受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05-02",
+     "title": "（三）  酶联膜受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05-03",
+     "title": "（四）  细胞内受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-05-04",
+     "title": "（五）  鸟苷酸环化酶受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-03-06",
+     "title": "六、  受体的调节",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章影响药物效应的因素",
+   "sections": [
+    {
+     "anchor": "ch04-01",
+     "title": "第一节  药物因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-01-01",
+     "title": "一、  药物制剂和给药途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-01-02",
+     "title": "二、  药物相互作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02",
+     "title": "第二节  机体因素",
+     "level": 2
+    },
+    {
+     "anchor": "ch04-02-01",
+     "title": "一、  年龄",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-02",
+     "title": "二、  性别",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-03",
+     "title": "三、  遗传因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-04",
+     "title": "四、  疾病状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-05",
+     "title": "五、  心理因素 - 安慰剂效应",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-02-06",
+     "title": "六、  长期用药引起的机体反应性变化",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章传出神经系统药理概论",
+   "sections": [
+    {
+     "anchor": "ch05-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02",
+     "title": "第二节  传出神经系统的递质和受体",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-02-01",
+     "title": "一、  传出神经系统的递质",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-01-01",
+     "title": "（一）  化学传递学说的发展",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-02",
+     "title": "（二）  传出神经突触的超微结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-03",
+     "title": "（三）  传出神经递质的生物合成和贮存",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-04",
+     "title": "（四）  传出神经递质的释放",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-01-05",
+     "title": "（五）  传出神经递质作用的消失",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02",
+     "title": "二、  传出神经系统的受体",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-02-02-01",
+     "title": "（一）  传出神经系统受体命名",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02-02",
+     "title": "（二）  传出神经系统受体亚型",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-02-02-03",
+     "title": "（三）  传出神经系统受体功能及其分子机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-03",
+     "title": "第三节  传出神经系统的生理功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04",
+     "title": "第四节  传出神经系统药物基本作用及其分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch05-04-01",
+     "title": "一、  传出神经系统药物基本作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-01-01",
+     "title": "（一）  直接作用于受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-01-02",
+     "title": "（二）  影响递质",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02",
+     "title": "二、  传出神经系统药物分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-04-02-01",
+     "title": "（一） 胆碱受体激动药",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-02",
+     "title": "（一） 胆碱受体阻断药",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-03",
+     "title": "（三） 肾上腺素受体激动药",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-04-02-04",
+     "title": "（三） 肾上腺素受体阻断药",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章胆碱受体激动药",
+   "sections": [
+    {
+     "anchor": "ch06-00-01",
+     "title": "一、  胆碱酯类",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-00-02",
+     "title": "1.  心血管系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-00-03",
+     "title": "4.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-00-04",
+     "title": "二、  生物碱类",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章抗胆碱酯酶药和胆碱酯酶复活药",
+   "sections": [
+    {
+     "anchor": "ch07-01",
+     "title": "第一节  胆碱酯酶",
+     "level": 2
+    },
+    {
+     "anchor": "ch07-01-01",
+     "title": "一、  易逆性抗胆碱酯酶药",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-01-01",
+     "title": "（一）  作用机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-01-02",
+     "title": "（二）  一般特性",
+     "level": 4
+    },
+    {
+     "anchor": "ch07-01-02",
+     "title": "二、  有机磷酸酯类",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-03",
+     "title": "3.  急性中毒的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch07-01-04",
+     "title": "4.  慢性中毒的解救",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章胆碱受体阻断药（Ⅰ）—",
+   "sections": [
+    {
+     "anchor": "ch08-01",
+     "title": "第一节  阿托品及其类似生物碱",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-01-01",
+     "title": "0.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-02",
+     "title": "1.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-03",
+     "title": "2.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-04",
+     "title": "5.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-05",
+     "title": "2.  眼",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-06",
+     "title": "4.  心血管系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-01-07",
+     "title": "3.  眼科应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02",
+     "title": "第二节  阿托品的合成代用品",
+     "level": 2
+    },
+    {
+     "anchor": "ch08-02-01",
+     "title": "一、  合成扩瞳药",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-02",
+     "title": "0.25",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-03",
+     "title": "0.5＜0.25环喷托酯",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04",
+     "title": "二、  合成解痉药",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-02-04-01",
+     "title": "（一）  季铵类解痉药",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-02-04-02",
+     "title": "（二）  叔胺类解痉药",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章胆碱受体阻断药（Ⅱ）—",
+   "sections": [
+    {
+     "anchor": "ch09-01",
+     "title": "第一节  神经节阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch09-01-01",
+     "title": "一、  除极化型肌松药",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-01-02",
+     "title": "二、  非除极化型肌松药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章肾上腺素受体激动药",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  构效关系及分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "一、  构效关系",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "二、  分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  α肾上腺素受体激动药去甲肾上腺素",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  α、β肾上腺素受体激动药肾上腺素",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "2.  过敏性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  β肾上腺素受体激动药异丙肾上腺素",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章肾上腺素受体阻断药",
+   "sections": [
+    {
+     "anchor": "ch11-01",
+     "title": "第一节  α肾上腺素受体阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-01-01",
+     "title": "1.  非选择性α受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-02",
+     "title": "一、  非选择性α受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-03",
+     "title": "3.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-01-04",
+     "title": "1.  治疗外周血管痉挛性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02",
+     "title": "第二节  β肾上腺素受体阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch11-02-01",
+     "title": "1.1肾",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-02",
+     "title": "2.2≤909～12≥10肝、肾",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-03",
+     "title": "1.7NA",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-04",
+     "title": "0.15NA红细胞、肾α、β受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-05",
+     "title": "1. β受体阻断作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-02-06",
+     "title": "一、  非选择性β受体阻断药普萘洛尔",
+     "level": 3
+    },
+    {
+     "anchor": "ch11-03",
+     "title": "第三节  α、β肾上腺素受体阻断药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章中枢神经系统药理学概论",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  中枢神经系统的生物学基础",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "一、  神经元",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "二、  神经胶质细胞",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-03",
+     "title": "三、  突触",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-04",
+     "title": "四、  神经环路",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  中枢神经递质及其受体",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "一、  乙酰胆碱",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-02",
+     "title": "二、  去甲肾上腺素",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-03",
+     "title": "三、  多巴胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-04",
+     "title": "四、  5- 羟色胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-05",
+     "title": "五、  γ- 氨基丁酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-06",
+     "title": "六、  谷氨酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-07",
+     "title": "七、  组胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-07-01",
+     "title": "（二）  中枢组胺受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-07-02",
+     "title": "（三）  中枢组胺的功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-08",
+     "title": "八、  神经肽",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-08-01",
+     "title": "（一）  神经肽的合成与代谢",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-08-02",
+     "title": "（二）  神经肽受体",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-08-03",
+     "title": "（三）  神经肽的功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  中枢神经系统药理学特点",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章全身麻醉药",
+   "sections": [
+    {
+     "anchor": "ch13-00-01",
+     "title": "3.  双孔结构域K",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  吸入麻醉药",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "12.10",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "2.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03",
+     "title": "1.80",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-04",
+     "title": "0.45",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-05",
+     "title": "0.69",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-06",
+     "title": "0.47脑/ 血分布系数",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-07",
+     "title": "1.14",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-08",
+     "title": "1.45",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-09",
+     "title": "1.30",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-10",
+     "title": "1.70",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-11",
+     "title": "1.06MAC/%",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-12",
+     "title": "1.92",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-13",
+     "title": "0.75",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-14",
+     "title": "1.68",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-15",
+     "title": "6.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-16",
+     "title": "1.71",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-17",
+     "title": "100.00",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-18",
+     "title": "80.00",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章局部麻醉药",
+   "sections": [
+    {
+     "anchor": "ch14-00-01",
+     "title": "8.90中等短效差C2H5",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-02",
+     "title": "8.45极慢长效中等丁卡因CH3NH",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-03",
+     "title": "7.90快中等好OC2H5NHCCH2NC2H5CH3CH3布比卡因",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-04",
+     "title": "8.20较慢长效中等ONHCNCH3C4H9CH3",
+     "level": 3
+    },
+    {
+     "anchor": "ch14-00-05",
+     "title": "8.10较慢长效中等罗哌卡因ONHCNCH3C3H7",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章镇静催眠药和促觉醒药",
+   "sections": [
+    {
+     "anchor": "ch15-01",
+     "title": "第一节  镇静催眠药",
+     "level": 2
+    },
+    {
+     "anchor": "ch15-01-01",
+     "title": "一、  苯二氮䓬类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-02",
+     "title": "二、  非苯二氮䓬类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-03",
+     "title": "三、  巴比妥类",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04",
+     "title": "四、  其他镇静催眠药",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-01-04-01",
+     "title": "（一）  褪黑素受体激动药",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-02",
+     "title": "（二）  抗组胺药",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-03",
+     "title": "（三）  食欲素受体阻断药",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-04",
+     "title": "（四）  丁螺环酮",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-04-05",
+     "title": "（五）  水合氯醛",
+     "level": 4
+    },
+    {
+     "anchor": "ch15-01-05",
+     "title": "五、  镇静催眠药使用原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-02",
+     "title": "第二节  促觉醒药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章抗癫痫药和抗惊厥药",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  癫痫及临床分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-01",
+     "title": "1. 单纯性局限性发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-02",
+     "title": "2. 复合性局限性发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-03",
+     "title": "1. 失神发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-04",
+     "title": "2. 肌阵挛性发作",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-01-05",
+     "title": "4. 癫痫持续状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  抗癫痫药",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-02-01",
+     "title": "一、  抗癫痫药作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-02",
+     "title": "二、  常用抗癫痫药",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-02-03",
+     "title": "三、  抗癫痫药的用药原则及注意事项",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  抗惊厥药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章治疗中枢神经系统退行性疾病药",
+   "sections": [
+    {
+     "anchor": "ch17-01",
+     "title": "第一节  抗帕金森病药",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-01-01",
+     "title": "一、  帕金森病发病机制简介",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02",
+     "title": "二、  拟多巴胺类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-02-01",
+     "title": "（一）  多巴胺的前体药左旋多巴",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-03",
+     "title": "1.  早期反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-04",
+     "title": "2.  长期反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-01-04-01",
+     "title": "（二）  左旋多巴的增效药",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-04-02",
+     "title": "（三）  多巴胺受体激动药溴隐亭",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-04-03",
+     "title": "（四）  促多巴胺释放药金刚烷胺",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-01-05",
+     "title": "三、  抗胆碱药",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02",
+     "title": "第二节  治疗阿尔茨海默病药",
+     "level": 2
+    },
+    {
+     "anchor": "ch17-02-01",
+     "title": "一、  阿尔茨海默病发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-02",
+     "title": "二、  胆碱酯酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-02-03",
+     "title": "四、  Aβ抗体仑卡奈单抗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第十八章抗精神失常药",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  抗精神分裂症药",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "一、  典型抗精神分裂症药",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-01-01",
+     "title": "（一）  吩噻嗪类",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "1.  对中枢神经系统的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-02-01",
+     "title": "（二）  硫杂蒽类",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-02",
+     "title": "（三）  丁酰苯类",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02-03",
+     "title": "（四）  其他典型抗精神分裂症药五氟利多",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "二、  非典型抗精神分裂症药",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-04",
+     "title": "一、  三环类抗抑郁药",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-05",
+     "title": "五、  其他抗抑郁药曲唑酮",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第十九章中枢镇痛药",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第三节  吗啡及阿片受体完全激动药",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "1.  中枢神经系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "2.  平滑肌",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "4.  免疫系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-04",
+     "title": "3.  依赖性",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第四节  阿片受体部分激动药",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第五节  其他中枢镇痛药",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第六节  阿片受体拮抗药纳洛酮",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第二十章解热镇痛抗炎药和抗痛风药",
+   "sections": [
+    {
+     "anchor": "ch20-00-01",
+     "title": "一、  药理作用与机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-02",
+     "title": "二、  常见不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-00-03",
+     "title": "5.  心血管系统不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01",
+     "title": "第二节  非选择性环氧合酶抑制药",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "一、  水杨酸类",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "二、  苯胺类对乙酰氨基酚",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "三、  吲哚类吲哚美辛",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-04",
+     "title": "四、  芳基乙酸类双氯芬酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-05",
+     "title": "五、  芳基丙酸类",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-06",
+     "title": "六、  烯醇酸类吡罗昔康",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-07",
+     "title": "七、  吡唑酮类",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-08",
+     "title": "八、  烷酮类萘丁美酮",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-09",
+     "title": "九、  异丁芬酸类舒林酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第四节  抗痛风药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第二十一章离子通道概论及钙通道阻滞药",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  离子通道概论",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "一、  离子通道研究简史",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "二、  离子通道的特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03",
+     "title": "三、  离子通道的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03-01",
+     "title": "（一）  钠通道",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-03-02",
+     "title": "（二）  钙通道",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-03-03",
+     "title": "（三）  钾通道",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-04",
+     "title": "2.  钙依赖性钾通道（Ca",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05",
+     "title": "四、  离子通道的生理功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05-01",
+     "title": "（一）  决定细胞的兴奋性、不应性和传导性",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-05-02",
+     "title": "（三）  调节血管平滑肌的舒缩活动",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-05-03",
+     "title": "（四）  参与细胞跨膜信号转导过程",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-05-04",
+     "title": "（五）  维持细胞正常形态和功能完整性",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-06",
+     "title": "五、  离子通道的调控",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  作用于钠通道和钾通道的药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  作用于钠通道的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "二、  作用于钾通道的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02-01",
+     "title": "（一）  钾通道阻滞药",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-02-02-02",
+     "title": "（二）  钾通道开放药",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-03",
+     "title": "第三节  钙通道阻滞药",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-03-01",
+     "title": "一、  钙通道阻滞药分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-02",
+     "title": "二、  钙通道阻滞药的药动学特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-03",
+     "title": "三、  钙通道阻滞药的作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-04",
+     "title": "四、  钙通道阻滞药的药理作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-05",
+     "title": "1.  对心肌的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-06",
+     "title": "2.  对平滑肌的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-07",
+     "title": "4.  对红细胞和血小板结构与功能的影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-08",
+     "title": "五、  钙通道阻滞药的临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-03-09",
+     "title": "六、  钙通道阻滞药的不良反应及相互作用",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第二十二章抗心律失常药",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  心律失常的电生理学基础",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "一、  正常心脏电生理特性",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-02",
+     "title": "二、  心律失常的发生机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-03",
+     "title": "3.  后除极",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04",
+     "title": "一、  抗心律失常药的基本作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-04-01",
+     "title": "（一）  降低自律性",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-04-02",
+     "title": "（二）  减少后除极",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-04-03",
+     "title": "（三）  延长有效不应期",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-05",
+     "title": "二、  抗心律失常药的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第三节  常用抗心律失常药",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "五、  其他类伊伐布雷定",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第二十三章作用于肾素 - 血管紧张素系统的药物",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  肾素 - 血管紧张素系统",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  肾素抑制药",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03",
+     "title": "第三节  血管紧张素转化酶抑制药",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-03-01",
+     "title": "一、  化学结构与分类2+ 的结合",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-02",
+     "title": "二、  药理作用与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-03",
+     "title": "1.  基本药理作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-04",
+     "title": "2.  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-05",
+     "title": "三、  不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-06",
+     "title": "四、  常用血管紧张素转化酶抑制药卡托普利",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-03-07",
+     "title": "一、  基本药理作用与应用",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第二十四章利尿药",
+   "sections": [
+    {
+     "anchor": "ch24-00-01",
+     "title": "1.  钠钾二氯共转运体抑制药（Na",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-00-02",
+     "title": "2.  钠氯共转运体抑制药（Na",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  利尿药作用的生理学基础",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-00-01",
+     "title": "（一）  肾小球滤过",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-00-02",
+     "title": "（二）  肾小管和集合管的重吸收",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  常用利尿药",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "一、  钠钾二氯共转运体抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-02",
+     "title": "二、  钠氯共转运体抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-03",
+     "title": "三、  醛固酮受体阻断药+ 和",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-04",
+     "title": "四、  上皮钠通道阻滞药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-05",
+     "title": "五、  碳酸酐酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-06",
+     "title": "2.  代谢性酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-07",
+     "title": "六、  精氨酸升压素受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-08",
+     "title": "七、  渗透性利尿药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第二十五章抗高血压药",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  抗高血压药物分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-01-01",
+     "title": "3.  肾上腺素受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-02",
+     "title": "4.  肾素 - 血管紧张素系统抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-01-03",
+     "title": "5.  交感神经抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  常用抗高血压药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02-01",
+     "title": "一、  利尿药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-02",
+     "title": "二、  钙通道阻滞药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-03",
+     "title": "三、 β肾上腺素受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-02-04",
+     "title": "四、  血管紧张素转化酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03",
+     "title": "第三节  其他抗高血压药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-03-01",
+     "title": "一、  中枢性降压药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-02",
+     "title": "二、  血管平滑肌扩张药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-03",
+     "title": "三、  神经节阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-04",
+     "title": "五、  去甲肾上腺素能神经末梢阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-05",
+     "title": "六、  钾通道开放药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-06",
+     "title": "七、  肾素抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-03-07",
+     "title": "八、  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch25-04",
+     "title": "第四节  高血压药物治疗的新概念",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-04-00-01",
+     "title": "（一）  有效治疗与终身治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-04-00-02",
+     "title": "（二）  保护靶器官",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-04-00-03",
+     "title": "（三）  平稳降压",
+     "level": 4
+    },
+    {
+     "anchor": "ch25-04-00-04",
+     "title": "（四）  联合用药与单片复方制剂",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第二十六章治疗心力衰竭的药物",
+   "sections": [
+    {
+     "anchor": "ch26-00-01",
+     "title": "一、  心力衰竭的病理生理学",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-01-01",
+     "title": "（一）  心力衰竭时心肌功能及结构变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-00-01-02",
+     "title": "（二）  心力衰竭时神经内分泌变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-00-02",
+     "title": "二、  治疗心力衰竭药物的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-03",
+     "title": "4.  正性肌力药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-04",
+     "title": "7.  其他治疗心力衰竭药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-05",
+     "title": "一、  血管紧张素转化酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-06",
+     "title": "二、  血管紧张素Ⅱ受体（AT1）阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-07",
+     "title": "三、  血管紧张素受体 - 脑啡肽酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-08",
+     "title": "四、  醛固酮受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-01",
+     "title": "第三节  利尿药",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-02",
+     "title": "第四节  β肾上腺素受体阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03",
+     "title": "第五节  正性肌力药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-03-01",
+     "title": "一、  强心苷类",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-02",
+     "title": "1.  对心脏的作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-03",
+     "title": "2.  治疗某些心律失常",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-04",
+     "title": "二、  非苷类正性肌力药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-03-04-01",
+     "title": "（一）  儿茶酚胺类",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-03-04-02",
+     "title": "（二）  磷酸二酯酶抑制药",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-04",
+     "title": "第六节  扩血管药",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-05",
+     "title": "第七节  钙增敏药及钙通道阻滞药",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-05-01",
+     "title": "一、  钙增敏药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-05-02",
+     "title": "1.  钙增敏药可通过多种机制调节肌丝对Ca",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-05-03",
+     "title": "二、  钙通道阻滞药",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-06",
+     "title": "第八节  其他治疗心力衰竭的药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch26-06-01",
+     "title": "二、  可溶性鸟苷酸环化酶激动药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第二十七章抗心绞痛药",
+   "sections": [
+    {
+     "anchor": "ch27-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02",
+     "title": "第二节  常用的抗心绞痛药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-02-01",
+     "title": "一、  硝酸酯类",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-02",
+     "title": "2.  改变心肌血液分布，增加缺血区血液灌注",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-03",
+     "title": "二、 β肾上腺素受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-02-04",
+     "title": "三、  钙通道阻滞药",
+     "level": 3
+    },
+    {
+     "anchor": "ch27-03",
+     "title": "第三节  其他抗心绞痛药物曲美他嗪",
+     "level": 2
+    },
+    {
+     "anchor": "ch27-04",
+     "title": "第四节  心绞痛的联合用药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch28",
+   "title": "第二十八章抗动脉粥样硬化药",
+   "sections": [
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  调血脂药",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-01-00-01",
+     "title": "（一）  他汀类",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-00-02",
+     "title": "（二）  胆固醇吸收抑制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-01",
+     "title": "2.  胆固醇吸收抑制药依折麦布",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-01-01",
+     "title": "（一）  贝特类",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-01-02",
+     "title": "（二）  烟酸类",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-02",
+     "title": "三、  降低Lp（a）的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-01-03",
+     "title": "四、  其他新型调血脂药",
+     "level": 3
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第四节  黏多糖和多糖类",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第二十九章作用于血液及造血系统的药物",
+   "sections": [
+    {
+     "anchor": "ch29-01",
+     "title": "第一节  抗凝血药",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-01-01",
+     "title": "一、  凝血酶间接抑制药肝素",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-02",
+     "title": "二、  凝血酶直接抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-01-03",
+     "title": "四、  新型口服抗凝药",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02",
+     "title": "第二节  抗血小板药",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-02-01",
+     "title": "一、  抑制血小板花生四烯酸代谢的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-02-01-01",
+     "title": "（一）  环氧合酶抑制药",
+     "level": 4
+    },
+    {
+     "anchor": "ch29-02-02",
+     "title": "五、  凝血酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-03",
+     "title": "第三节  纤维蛋白溶解药",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-04",
+     "title": "第四节  促凝血药维生素 K",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-05",
+     "title": "第五节  抗贫血药及造血细胞生长因子",
+     "level": 2
+    },
+    {
+     "anchor": "ch29-05-01",
+     "title": "一、  抗贫血药",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05-02",
+     "title": "0.5有月经的妇女",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05-03",
+     "title": "2.0孕妇",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05-04",
+     "title": "3.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05-05",
+     "title": "1.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-05-06",
+     "title": "二、  造血细胞生长因子",
+     "level": 3
+    },
+    {
+     "anchor": "ch29-06",
+     "title": "第六节  血容量扩充药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch30",
+   "title": "第三十章影响自体活性物质的药物",
+   "sections": [
+    {
+     "anchor": "ch30-01",
+     "title": "第一节  膜磷脂代谢产物类药物及阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-01-01",
+     "title": "一、  花生四烯酸的代谢和生物转化",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-02",
+     "title": "二、  前列腺素类和血栓素",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-03",
+     "title": "三、  白三烯及阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第二节  组胺和抗组胺药",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-02-01",
+     "title": "一、  组胺及其受体激动药",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02-02",
+     "title": "二、  组胺受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第三节  5- 羟色胺类药物及阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03-01",
+     "title": "一、  5- 羟色胺及其受体激动药5- 羟色胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-03-02",
+     "title": "二、  5- 羟色胺受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-04",
+     "title": "第四节  一氧化氮及其供体与阻断药",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-05",
+     "title": "第五节  腺苷类",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-06",
+     "title": "第六节  多肽类",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-06-01",
+     "title": "一、  内皮素",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-06-02",
+     "title": "二、  激肽类",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-06-03",
+     "title": "2.  影响激肽释放酶 - 激肽系统的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-06-04",
+     "title": "三、  胰高血糖素样肽 -1",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第三十一章作用于呼吸系统的药物",
+   "sections": [
+    {
+     "anchor": "ch31-01",
+     "title": "第一节  平喘药",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-01-01",
+     "title": "一、  抗炎平喘药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-02",
+     "title": "二、  支气管扩张药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-02-01",
+     "title": "（二）  茶碱类",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-01-03",
+     "title": "2.  慢性阻塞性肺疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-04",
+     "title": "三、  抗过敏平喘药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-01-04-01",
+     "title": "（一）  炎症细胞膜稳定药色甘酸钠",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-02",
+     "title": "第二节  镇咳与祛痰药",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-02-01",
+     "title": "一、  镇咳药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02-01-01",
+     "title": "（一）  中枢性镇咳药",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-02-01-02",
+     "title": "（二）  外周性镇咳药那可汀",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-02-02",
+     "title": "二、  祛痰药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02-02-01",
+     "title": "（一）  痰液稀释药",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-02-03",
+     "title": "2.  刺激性祛痰药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02-03-01",
+     "title": "（二）  黏痰溶解药",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-02-04",
+     "title": "1.  黏痰溶解药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-03",
+     "title": "第三节  慢性阻塞性肺疾病治疗药",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-03-01",
+     "title": "二、  抗胆碱药",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-03-02",
+     "title": "三、  复方制剂",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第三十二章作用于消化系统的药物",
+   "sections": [
+    {
+     "anchor": "ch32-01",
+     "title": "第一节  治疗消化性溃疡药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-01-01",
+     "title": "一、  抗酸药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-02",
+     "title": "二、  抑制胃酸分泌药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-02-01",
+     "title": "（二）  H",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-01-02-02",
+     "title": "（四）  胃泌素受体阻断药",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-01-02-03",
+     "title": "（五）  其他伏诺拉生",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-01-03",
+     "title": "三、  胃黏膜保护药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-01-04",
+     "title": "四、  抗幽门螺杆菌药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02",
+     "title": "第二节  消化系统功能调节药",
+     "level": 2
+    },
+    {
+     "anchor": "ch32-02-01",
+     "title": "一、  助消化药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-02",
+     "title": "二、  止吐药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-03",
+     "title": "4.  5 - 羟色胺（5-HT）受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-04",
+     "title": "三、  促胃肠动力药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-05",
+     "title": "四、  止泻药与吸附药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-06",
+     "title": "五、  泻药",
+     "level": 3
+    },
+    {
+     "anchor": "ch32-02-06-01",
+     "title": "（一）  渗透性泻药",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-02-06-02",
+     "title": "（二）  刺激性泻药",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-02-06-03",
+     "title": "（三）  润滑性泻药",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-02-06-04",
+     "title": "（四）  软化性泻药",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-02-07",
+     "title": "六、  利胆药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch33",
+   "title": "第三十三章子宫平滑肌兴奋药和抑制药",
+   "sections": [
+    {
+     "anchor": "ch33-01",
+     "title": "第一节  子宫平滑肌兴奋药",
+     "level": 2
+    },
+    {
+     "anchor": "ch33-01-01",
+     "title": "一、  缩宫素",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-02",
+     "title": "二、  垂体后叶素",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-03",
+     "title": "三、  麦角生物碱",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-04",
+     "title": "四、  前列腺素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-01-05",
+     "title": "五、  依沙吖啶",
+     "level": 3
+    },
+    {
+     "anchor": "ch33-02",
+     "title": "第二节  子宫平滑肌抑制药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第三十四章性激素类药及避孕药",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  雌激素类药及抗雌激素类药",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-01-01",
+     "title": "一、  雌激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-02",
+     "title": "1.  生殖系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-03",
+     "title": "7.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-04",
+     "title": "二、  抗雌激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-05",
+     "title": "一、  孕激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-06",
+     "title": "1.  生殖系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-01-07",
+     "title": "二、  抗孕激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02",
+     "title": "第三节  雄激素类药和抗雄激素类药",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02-01",
+     "title": "一、  雄激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-02",
+     "title": "2.  同化作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02-03",
+     "title": "二、  抗雄激素类药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03",
+     "title": "第四节  避孕药",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-03-01",
+     "title": "一、  主要抑制排卵的避孕药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-02",
+     "title": "1.  口服制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-03",
+     "title": "2.  长效注射避孕药",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-03-04",
+     "title": "二、  其他避孕药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第三十五章肾上腺皮质激素类药物",
+   "sections": [
+    {
+     "anchor": "ch35-01",
+     "title": "第一节  糖皮质激素",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-01-01",
+     "title": "1.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-02",
+     "title": "1.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-03",
+     "title": "1.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-04",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-05",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-06",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-07",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-08",
+     "title": "4.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-09",
+     "title": "3.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-10",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-11",
+     "title": "4.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-12",
+     "title": "4.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-13",
+     "title": "0.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-14",
+     "title": "5.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-15",
+     "title": "5.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-16",
+     "title": "5.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-17",
+     "title": "5.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-18",
+     "title": "4.00＞20012～36长效地塞米松20～30",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-19",
+     "title": "1.  对代谢的影响",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-20",
+     "title": "3.  免疫抑制与抗过敏作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-21",
+     "title": "5.  其他作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-22",
+     "title": "1.  严重感染或炎症",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-23",
+     "title": "2.  免疫相关疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-24",
+     "title": "1.  长期大剂量应用引起的不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-01-25",
+     "title": "2.  停药反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-02",
+     "title": "第二节  盐皮质激素",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-03",
+     "title": "第三节  促皮质素及皮质激素抑制药",
+     "level": 2
+    },
+    {
+     "anchor": "ch35-03-01",
+     "title": "一、  促肾上腺皮质激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-03-02",
+     "title": "二、  皮质激素抑制药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch36",
+   "title": "第三十六章甲状腺激素及抗甲状腺药",
+   "sections": [
+    {
+     "anchor": "ch36-01",
+     "title": "第一节  甲状腺激素",
+     "level": 2
+    },
+    {
+     "anchor": "ch36-01-01",
+     "title": "一、  甲状腺激素合成、分泌及调节",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-02",
+     "title": "2.  碘活化和酪氨酸碘化碘化物在过氧化物",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-03",
+     "title": "3.  偶联",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-04",
+     "title": "5.  调节",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-01-05",
+     "title": "二、  甲状腺激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-02",
+     "title": "第二节  抗甲状腺药",
+     "level": 2
+    },
+    {
+     "anchor": "ch36-02-01",
+     "title": "一、  硫脲类",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-02-02",
+     "title": "二、  碘及碘化物",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-02-03",
+     "title": "三、 β肾上腺素受体阻断药",
+     "level": 3
+    },
+    {
+     "anchor": "ch36-02-04",
+     "title": "四、  放射性碘",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch37",
+   "title": "第三十七章治疗糖尿病的药物",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  胰岛素",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-01-01",
+     "title": "3.  胰岛素抵抗",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  其他降血糖药",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02-01",
+     "title": "一、  双胍类",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-02",
+     "title": "二、  促胰岛素分泌药",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-02-01",
+     "title": "（一）  磺酰脲类",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-02-02",
+     "title": "（二）  格列奈类",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-03",
+     "title": "六、  胰岛素增敏药",
+     "level": 3
+    },
+    {
+     "anchor": "ch37-02-04",
+     "title": "七、 α- 葡萄糖苷酶抑制药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第三十八章抗骨质疏松药",
+   "sections": [
+    {
+     "anchor": "ch38-01",
+     "title": "第一节  骨质疏松症的病理生理机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02",
+     "title": "第二节  抗骨质疏松症的药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02-01",
+     "title": "一、  骨吸收抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-01-01",
+     "title": "（一）  双膦酸盐类",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-01-02",
+     "title": "（三）  降钙素类降钙素",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-01-03",
+     "title": "（四）  雌激素类",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-02",
+     "title": "二、  骨形成促进药",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-02-01",
+     "title": "（一）  甲状旁腺激素",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-02-02",
+     "title": "（二）  氟化物",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-02-03",
+     "title": "（三）  雄激素",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-02-04",
+     "title": "（四）  其他骨形成促进药",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-03",
+     "title": "三、  骨吸收抑制和骨形成促进双重作用药",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-03-01",
+     "title": "（一）  硬骨抑素单克隆抗体罗莫佐单抗",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-03-02",
+     "title": "（二）  雷奈酸锶",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-04",
+     "title": "四、  骨矿化促进药",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-04-01",
+     "title": "（一）  钙剂与维生素D",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-04-02",
+     "title": "（二）  维生素K",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-03",
+     "title": "第三节  骨质疏松症药物的合理应用",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch39",
+   "title": "第三十九章抗菌药物概论",
+   "sections": [
+    {
+     "anchor": "ch39-01",
+     "title": "第一节  抗菌药物的常用术语",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02",
+     "title": "第二节  抗菌药物的作用机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-02-01",
+     "title": "1.  抑制细菌细胞壁的合成",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-02-02",
+     "title": "4.  影响核酸和叶酸代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-03",
+     "title": "第三节  细菌的耐药性",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-03-01",
+     "title": "2.  耐药性的种类",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-03-02",
+     "title": "3.  耐药的机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-03-03",
+     "title": "5.  多重耐药的产生与对策",
+     "level": 3
+    },
+    {
+     "anchor": "ch39-04",
+     "title": "第四节  抗菌药物合理应用原则",
+     "level": 2
+    },
+    {
+     "anchor": "ch39-04-01",
+     "title": "4.  抗菌药物的联合应用",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第四十章β - 内酰胺类抗生素",
+   "sections": [
+    {
+     "anchor": "ch40-01",
+     "title": "第一节  分类、抗菌作用机制和耐药机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-01-01",
+     "title": "一、 β-内酰胺类抗生素分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-01-01",
+     "title": "（一）  青霉素类",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-01-01-02",
+     "title": "（二）  头孢菌素类",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-01-01-03",
+     "title": "（三）  其他β-内酰胺类",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-01-01-04",
+     "title": "（四） β-内酰胺酶抑制药",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-01-01-05",
+     "title": "（五） β-内酰胺类抗生素的复方制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-01-02",
+     "title": "二、  抗菌作用机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-01-03",
+     "title": "三、  耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02",
+     "title": "第二节  青霉素类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02-01",
+     "title": "一、  窄谱青霉素类青霉素G",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-02",
+     "title": "二、  耐酶青霉素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-03",
+     "title": "三、  广谱青霉素类+ 菌和G",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-04",
+     "title": "四、  抗铜绿假单胞菌广谱青霉素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-02-05",
+     "title": "五、  抗革兰氏阴性杆菌青霉素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-03",
+     "title": "第三节  头孢菌素类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-04",
+     "title": "第四节  其他β-内酰胺类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-04-01",
+     "title": "一、  碳青霉烯类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-04-02",
+     "title": "二、  头霉素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-04-03",
+     "title": "三、  氧头孢烯类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-04-04",
+     "title": "四、  单环β - 内酰胺类",
+     "level": 3
+    },
+    {
+     "anchor": "ch40-05",
+     "title": "第五节  β - 内酰胺酶抑制药及其复方制剂",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-05-01",
+     "title": "一、 β-内酰胺酶抑制药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch41",
+   "title": "第四十一章大环内酯类、林可霉素类及多肽类抗生素",
+   "sections": [
+    {
+     "anchor": "ch41-00-01",
+     "title": "二、 β-内酰胺类抗生素的复方制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-01",
+     "title": "第一节  大环内酯类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-01-01",
+     "title": "一、  抗菌作用及机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-01-02",
+     "title": "二、  耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-01-03",
+     "title": "三、  药动学",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-01-04",
+     "title": "四、  常用大环内酯类抗生素红霉素",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-02",
+     "title": "第二节  林可霉素类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-03",
+     "title": "第三节  多肽类抗生素",
+     "level": 2
+    },
+    {
+     "anchor": "ch41-03-01",
+     "title": "一、  万古霉素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-03-02",
+     "title": "二、  多黏菌素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch41-03-03",
+     "title": "三、  环酯肽类",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch42",
+   "title": "第四十二章氨基糖苷类抗生素",
+   "sections": [
+    {
+     "anchor": "ch42-00-01",
+     "title": "一、  抗菌作用和机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-00-02",
+     "title": "二、  耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-00-03",
+     "title": "三、  体内过程",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-00-04",
+     "title": "四、  临床应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-00-05",
+     "title": "五、  不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch42-00-06",
+     "title": "六、  常用氨基糖苷类抗生素链霉素",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch43",
+   "title": "第四十三章四环素类及氯霉素类",
+   "sections": [
+    {
+     "anchor": "ch43-01",
+     "title": "第一节  四环素类",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch44",
+   "title": "第四十四章人工合成抗菌药",
+   "sections": [
+    {
+     "anchor": "ch44-01",
+     "title": "第一节  喹诺酮类抗菌药",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-01-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-01-02",
+     "title": "二、  常用氟喹诺酮类药物诺氟沙星",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-02",
+     "title": "第二节  磺胺类抗菌药",
+     "level": 2
+    },
+    {
+     "anchor": "ch44-02-01",
+     "title": "一、  概述",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-02-02",
+     "title": "二、  常用磺胺类药物磺胺嘧啶与磺胺甲唑",
+     "level": 3
+    },
+    {
+     "anchor": "ch44-03",
+     "title": "第三节  其他合成类抗菌药甲氧苄啶",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch45",
+   "title": "第四十五章抗病毒药",
+   "sections": [
+    {
+     "anchor": "ch45-01",
+     "title": "第一节  抗病毒药的作用机制",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-02",
+     "title": "第二节  广谱抗病毒药",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-03",
+     "title": "第四节  抗疱疹病毒药",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-04",
+     "title": "第六节  抗肝炎病毒药",
+     "level": 2
+    },
+    {
+     "anchor": "ch45-04-01",
+     "title": "一、  抗乙肝病毒药阿德福韦酯",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-04-02",
+     "title": "二、  抗丙肝病毒药",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch46",
+   "title": "第四十六章抗真菌药",
+   "sections": [
+    {
+     "anchor": "ch46-01",
+     "title": "第一节  多烯类抗真菌药",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-02",
+     "title": "第二节  唑类抗真菌药",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-03",
+     "title": "第三节  棘白菌素类抗真菌药",
+     "level": 2
+    },
+    {
+     "anchor": "ch46-04",
+     "title": "第四节  丙烯胺类抗真菌药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch47",
+   "title": "第四十七章抗结核药及抗麻风病药",
+   "sections": [
+    {
+     "anchor": "ch47-01",
+     "title": "第一节  抗结核药",
+     "level": 2
+    },
+    {
+     "anchor": "ch47-01-01",
+     "title": "一、  一线抗结核药异烟肼",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-02",
+     "title": "二、  二线抗结核药对氨基水杨酸钠",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-03",
+     "title": "三、  新一代抗结核药贝达喹啉",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-01-04",
+     "title": "四、  抗结核药的应用原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch47-02",
+     "title": "第二节  抗麻风病药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch48",
+   "title": "第四十八章抗寄生虫药",
+   "sections": [
+    {
+     "anchor": "ch48-01",
+     "title": "第一节  抗疟药",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-01-01",
+     "title": "一、  疟原虫的生活史及疟疾的发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-01-02",
+     "title": "1.  人体内的发育阶段",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-01-03",
+     "title": "二、  抗疟药的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-01-04",
+     "title": "三、  常见的抗疟药",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-01-04-01",
+     "title": "（一）  主要用于控制症状的药物氯喹CHCH",
+     "level": 4
+    },
+    {
+     "anchor": "ch48-01-04-02",
+     "title": "（二）  主要用于控制远期复发和传播的药物伯氨喹H3CON",
+     "level": 4
+    },
+    {
+     "anchor": "ch48-01-04-03",
+     "title": "（三）  主要用于病因性预防的药物乙胺嘧啶NH2NClNH2NC2H5",
+     "level": 4
+    },
+    {
+     "anchor": "ch48-01-04-04",
+     "title": "（四）  抗疟药的合理应用",
+     "level": 4
+    },
+    {
+     "anchor": "ch48-02",
+     "title": "第二节  抗阿米巴病药及抗滴虫药",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-02-01",
+     "title": "一、  抗阿米巴病药",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-02-02",
+     "title": "二、  抗滴虫药",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-03",
+     "title": "第三节  抗血吸虫病药和抗丝虫病药",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-03-01",
+     "title": "一、  抗血吸虫病药",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-03-02",
+     "title": "二、  抗丝虫病药",
+     "level": 3
+    },
+    {
+     "anchor": "ch48-04",
+     "title": "第四节  抗肠蠕虫药",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch49",
+   "title": "第四十九章抗恶性肿瘤药",
+   "sections": [
+    {
+     "anchor": "ch49-01",
+     "title": "第一节  抗恶性肿瘤药的药理学基础",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-01-01",
+     "title": "一、  抗肿瘤药的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-01-02",
+     "title": "二、  细胞毒类抗肿瘤药的药理和耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-01-02-01",
+     "title": "（一）  细胞毒类抗肿瘤药的作用机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-01-02-02",
+     "title": "（二）  细胞毒类抗肿瘤药耐药机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-01-03",
+     "title": "三、  靶向药物的药理和耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-01-03-01",
+     "title": "（一）  分子靶向药物的药理作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-01-03-02",
+     "title": "（二）  分子靶向药物的耐药机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-01-04",
+     "title": "四、  免疫治疗药物的药理和耐药机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-01-04-01",
+     "title": "（一）  免疫治疗药物的药理作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-01-04-02",
+     "title": "（二）  免疫治疗药物的耐药机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-02",
+     "title": "第二节  细胞毒类抗肿瘤药",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-02-01",
+     "title": "一、  影响核酸生物合成的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-02",
+     "title": "1.  二氢叶酸还原酶抑制药甲氨蝶呤",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-03",
+     "title": "2.  胸苷酸合成酶抑制药氟尿嘧啶",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-04",
+     "title": "3.  嘌呤核苷酸互变抑制药巯嘌呤",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-05",
+     "title": "4.  核苷酸还原酶抑制药羟基脲",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-06",
+     "title": "4.  拓扑异构酶抑制药喜树碱类",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-07",
+     "title": "5.  其他烷化剂替莫唑胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-08",
+     "title": "四、  抑制蛋白质合成与功能的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-09",
+     "title": "1.  微管蛋白活性抑制药长春碱类",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-10",
+     "title": "2.  干扰核糖体功能的药物三尖杉生物碱类",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-11",
+     "title": "3.  影响氨基酸供应的药物门冬酰胺酶",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03",
+     "title": "第三节  靶向药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-03-00-01",
+     "title": "（一）  单克隆抗体类",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-03-00-02",
+     "title": "（二）  小分子化合物类",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-03-01",
+     "title": "1.  单靶点的抗肿瘤小分子化合物",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03-02",
+     "title": "2.  多靶点抗肿瘤的小分子化合物索拉非尼",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-03-02-01",
+     "title": "（三）  抗体药物偶联物",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-04",
+     "title": "第四节  免疫治疗药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-04-00-01",
+     "title": "（一）  免疫检查点抑制药",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-04-00-02",
+     "title": "（二）  免疫细胞治疗药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-04-00-03",
+     "title": "（三）  双特异性抗体药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-05",
+     "title": "第五节  内分泌治疗药物",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-05-01",
+     "title": "3.  雄激素类",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-05-02",
+     "title": "4.  孕酮类甲羟孕酮",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-05-03",
+     "title": "5.  抗雄激素类氟他胺",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-05-04",
+     "title": "7.  芳香化酶抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-06",
+     "title": "第六节  其他抗恶性肿瘤药亚砷酸",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-07",
+     "title": "第七节  抗恶性肿瘤药的主要不良反应",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-07-00-01",
+     "title": "（一）  细胞毒类药物不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-07-01",
+     "title": "1.  近期毒性",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-07-01-01",
+     "title": "（二）  分子靶向抗肿瘤药主要不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-07-01-02",
+     "title": "（三）  免疫检查点抑制药主要不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch49-07-02",
+     "title": "2.  消化系统不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-07-03",
+     "title": "3.  肝脏不良反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-07-04",
+     "title": "7.  肾炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch50",
+   "title": "第五十章影响免疫功能的药物",
+   "sections": [
+    {
+     "anchor": "ch50-01",
+     "title": "第一节  免疫应答和免疫病理反应",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-01-01",
+     "title": "一、  免疫应答",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-01-02",
+     "title": "二、  免疫病理反应",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02",
+     "title": "第二节  免疫抑制药",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-02-01",
+     "title": "一、  免疫抑制药的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-02",
+     "title": "二、  常用的免疫抑制药",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-02-01",
+     "title": "（一）  糖皮质激素类药物糖皮质激素",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-02-02-02",
+     "title": "（二）  钙调磷酸酶抑制药",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-02-02-03",
+     "title": "（四）  生物制剂",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-03",
+     "title": "第三节  免疫增强药",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-03-01",
+     "title": "一、  免疫增强药的分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-03-02",
+     "title": "二、  常用的免疫增强药卡介苗",
+     "level": 3
+    }
+   ]
+  }
+ ]
+}

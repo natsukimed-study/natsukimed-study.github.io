@@ -1,0 +1,6482 @@
+{
+ "textbookId": "nk",
+ "course": "内科学",
+ "title": "内科学（第10版）",
+ "file": "内科学-第10版.html",
+ "chapters": [
+  {
+   "anchor": "ch01",
+   "title": "第一章总论",
+   "sections": [
+    {
+     "anchor": "ch01-00-01",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-02",
+     "title": "6.  支气管镜与胸腔镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch01-00-03",
+     "title": "3.  基于病因或发病机制的治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch02",
+   "title": "第二章急性上呼吸道感染和急性气管支气管炎",
+   "sections": [
+    {
+     "anchor": "ch02-01",
+     "title": "第一节  急性上呼吸道感染",
+     "level": 2
+    },
+    {
+     "anchor": "ch02-01-01",
+     "title": "3.  抗病毒药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch02-02",
+     "title": "第二节  急性气管支气管炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch03",
+   "title": "第三章慢性阻塞性肺疾病",
+   "sections": [
+    {
+     "anchor": "ch03-01",
+     "title": "第一节  慢性支气管炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-01-01",
+     "title": "1.  吸烟",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-01-01-01",
+     "title": "（一） 急性加重期的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-01-01-02",
+     "title": "（二） 缓解期治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02",
+     "title": "第二节  慢性阻塞性肺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch03-02-00-01",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-01",
+     "title": "1.  肺功能评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02",
+     "title": "2.  症状评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch03-02-02-01",
+     "title": "（一） 稳定期的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch03-02-02-02",
+     "title": "（二） 急性加重期治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch04",
+   "title": "第四章支气管哮喘",
+   "sections": [
+    {
+     "anchor": "ch04-00-01",
+     "title": "1.  气道免疫 - 炎症机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-01-01",
+     "title": "（三） 肺功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-01-02",
+     "title": "（一） 诊断标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-02",
+     "title": "1.  典型哮喘的临床症状和体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-02-01",
+     "title": "（二） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch04-00-03",
+     "title": "1. 附加LAMA皮质激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch04-00-04",
+     "title": "2. 评估表型，考虑±生物制剂",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch05",
+   "title": "第五章支气管扩张症",
+   "sections": [
+    {
+     "anchor": "ch05-00-01",
+     "title": "1.  影像学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-02",
+     "title": "2.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-03",
+     "title": "3.  其他",
+     "level": 3
+    },
+    {
+     "anchor": "ch05-00-03-01",
+     "title": "（二） 评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch05-00-04",
+     "title": "2.  肺脓肿",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch06",
+   "title": "第六章肺部感染性疾病",
+   "sections": [
+    {
+     "anchor": "ch06-01",
+     "title": "第一节  肺炎概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-01-00-01",
+     "title": "（一） 解剖分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-00-02",
+     "title": "（二） 病因分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-01-01",
+     "title": "2.  类似肺炎的疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02",
+     "title": "第二节  细菌性肺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-02-01",
+     "title": "一、  肺炎链球菌肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-02-02",
+     "title": "二、  葡萄球菌肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03",
+     "title": "第三节  病毒性肺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-03-01",
+     "title": "2.  病原学及血清学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-01-01",
+     "title": "（一） 一般治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-02",
+     "title": "（二） 抗病毒治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-01-03",
+     "title": "（三） 免疫治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-02",
+     "title": "1.  糖皮质激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-03-02-01",
+     "title": "（七） 重型、危重型支持治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch06-03-03",
+     "title": "2.  呼吸支持",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04",
+     "title": "第四节  肺炎支原体肺炎、衣原体肺炎与肺军团病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-04-01",
+     "title": "一、  肺炎支原体肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-02",
+     "title": "二、  肺炎衣原体肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-04-03",
+     "title": "三、  肺军团病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05",
+     "title": "第五节  肺真菌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch06-05-01",
+     "title": "一、  肺念珠菌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-02",
+     "title": "二、  肺曲霉病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-03",
+     "title": "三、  肺隐球菌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch06-05-04",
+     "title": "四、  肺孢子菌肺炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch07",
+   "title": "第七章肺脓肿",
+   "sections": [
+    {
+     "anchor": "ch07-00-00-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch08",
+   "title": "第八章肺结核",
+   "sections": [
+    {
+     "anchor": "ch08-00-00-01",
+     "title": "（一） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-00-02",
+     "title": "（二） 诊断方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-00-03",
+     "title": "（三） 肺结核的诊断程序",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-01",
+     "title": "1.  按病变部位分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-01-01",
+     "title": "（二） 化学治疗的主要作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-01-02",
+     "title": "（三） 化学治疗的生物学机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-01-03",
+     "title": "（四） 常用抗结核病药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch08-00-02",
+     "title": "6.  抗结核药品固定剂量复合制剂的应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-03",
+     "title": "0.3",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-04",
+     "title": "0.4环丝氨酸Cs",
+     "level": 3
+    },
+    {
+     "anchor": "ch08-00-04-01",
+     "title": "（一） 抗结核药品种类及用药剂量",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch09",
+   "title": "第九章肺癌",
+   "sections": [
+    {
+     "anchor": "ch09-00-00-01",
+     "title": "（三） 空气污染",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-00-02",
+     "title": "（一） 按解剖学部位分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-00-03",
+     "title": "（一） 原发肿瘤引起的症状和体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-00-04",
+     "title": "（二） 肿瘤局部扩展引起的症状和体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-01",
+     "title": "3.  吞咽困难",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-01-01",
+     "title": "（一） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-02",
+     "title": "2.  胸部CT",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-03",
+     "title": "3.  胸部MRI",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-04",
+     "title": "4.  核素闪烁显像",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-04-01",
+     "title": "（二） 获得病理学诊断的检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch09-00-05",
+     "title": "3.  呼吸内镜检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-06",
+     "title": "4.  针吸活检",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-07",
+     "title": "1.  肺结核",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-08",
+     "title": "1.  NSCLC",
+     "level": 3
+    },
+    {
+     "anchor": "ch09-00-08-01",
+     "title": "（四） 介入治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch10",
+   "title": "第十章间质性肺疾病",
+   "sections": [
+    {
+     "anchor": "ch10-01",
+     "title": "第一节  间质性肺疾病的分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-01-01",
+     "title": "1. 已知原因的ILD",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-02",
+     "title": "2. 特发性间质性肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-03",
+     "title": "3. 肉芽肿性ILD",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04",
+     "title": "4. 罕见ILD",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-01-04-01",
+     "title": "（一） 临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-01-05",
+     "title": "3.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-02",
+     "title": "第二节  特发性肺纤维化",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-02-01",
+     "title": "2.  胸部HRCT",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03",
+     "title": "第三节  结节病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-03-01",
+     "title": "3.  胸外结节病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-03-01-01",
+     "title": "（一） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch10-04",
+     "title": "第四节  其他间质性肺疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch10-04-01",
+     "title": "一、  过敏性肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-02",
+     "title": "二、  嗜酸性粒细胞性肺炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-03",
+     "title": "三、  肺朗格汉斯细胞组织细胞增生症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-04",
+     "title": "四、  肺淋巴管平滑肌瘤病",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-05",
+     "title": "五、  肺泡蛋白沉着症",
+     "level": 3
+    },
+    {
+     "anchor": "ch10-04-06",
+     "title": "六、  特发性肺含铁血黄素沉着症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch11",
+   "title": "第十一章肺血栓栓塞症",
+   "sections": [
+    {
+     "anchor": "ch11-00-00-01",
+     "title": "（一） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-02",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-03",
+     "title": "（一） 急性肺血栓栓塞症",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-04",
+     "title": "（一） 合并胸痛的鉴别",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-05",
+     "title": "（二） 合并呼吸困难的鉴别",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-00-06",
+     "title": "（二） 抗凝治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch11-00-01",
+     "title": "2.  抗凝药物",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch12",
+   "title": "第十二章肺动脉高压",
+   "sections": [
+    {
+     "anchor": "ch12-01",
+     "title": "第一节  肺动脉高压的分类",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-01-01",
+     "title": "1. 动脉性肺动脉高压",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-01-02",
+     "title": "2. 左心疾病所致肺动脉高压",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02",
+     "title": "第二节  特发性肺动脉高压",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-02-01",
+     "title": "1.  血液检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-02-01-01",
+     "title": "（二） 支持治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-02-01-02",
+     "title": "（三） 血管扩张药",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03",
+     "title": "第三节  慢性肺源性心脏病",
+     "level": 2
+    },
+    {
+     "anchor": "ch12-03-00-01",
+     "title": "（一） 肺动脉高压的形成",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-00-02",
+     "title": "（一） 肺、心功能代偿期",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-00-03",
+     "title": "（二） 肺、心功能失代偿期",
+     "level": 4
+    },
+    {
+     "anchor": "ch12-03-01",
+     "title": "1.  呼吸衰竭",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-02",
+     "title": "2.  右心衰竭",
+     "level": 3
+    },
+    {
+     "anchor": "ch12-03-03",
+     "title": "3.  防治并发症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch13",
+   "title": "第十三章胸膜疾病",
+   "sections": [
+    {
+     "anchor": "ch13-01",
+     "title": "第一节  胸腔积液",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-01-00-01",
+     "title": "（一） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-00-02",
+     "title": "（二） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-01-01",
+     "title": "1.  一般性状检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-02",
+     "title": "2.  细胞计数和分类",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03",
+     "title": "3.  生化检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-01-03-01",
+     "title": "（三） 寻找胸腔积液的原因",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02",
+     "title": "第二节  气胸",
+     "level": 2
+    },
+    {
+     "anchor": "ch13-02-00-01",
+     "title": "（三） 特殊类型的气胸",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02",
+     "title": "3.  血气分析和肺功能检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch13-02-02-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-02-02",
+     "title": "（二） 治疗方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch13-02-02-03",
+     "title": "（三） 并发症及其处理",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch14",
+   "title": "第十四章睡眠呼吸障碍",
+   "sections": [
+    {
+     "anchor": "ch14-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02",
+     "title": "第二节  阻塞性睡眠呼吸暂停",
+     "level": 2
+    },
+    {
+     "anchor": "ch14-02-01",
+     "title": "3.  无创气道正压通气",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch15",
+   "title": "第十五章急性呼吸窘迫综合征",
+   "sections": [
+    {
+     "anchor": "ch15-00-01",
+     "title": "2.  肺部超声",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-02",
+     "title": "3.  动脉血气分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-03",
+     "title": "5.  氧合指标",
+     "level": 3
+    },
+    {
+     "anchor": "ch15-00-04",
+     "title": "4.  肺复张",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch16",
+   "title": "第十六章呼吸衰竭与呼吸支持技术",
+   "sections": [
+    {
+     "anchor": "ch16-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-01-00-01",
+     "title": "（一） 按照动脉血气分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-01-00-02",
+     "title": "（二） 按照发病急缓分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-02",
+     "title": "第二节  急性呼吸衰竭",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-03",
+     "title": "第三节  慢性呼吸衰竭",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04",
+     "title": "第四节  呼吸支持技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch16-04-01",
+     "title": "一、  氧疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-02",
+     "title": "二、  人工气道的建立与管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-03",
+     "title": "2.  建立人工气道的方法",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-04",
+     "title": "4.  人工气道的管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-05",
+     "title": "三、  正压机械通气",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-06",
+     "title": "2.  禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-07",
+     "title": "四、  体外膜肺氧合",
+     "level": 3
+    },
+    {
+     "anchor": "ch16-04-07-01",
+     "title": "（五） 脏器功能支持技术",
+     "level": 4
+    },
+    {
+     "anchor": "ch16-04-08",
+     "title": "1.  呼吸支持技术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch17",
+   "title": "第十七章烟草病学概要",
+   "sections": [
+    {
+     "anchor": "ch17-00-01",
+     "title": "一、  心脏的解剖和生理",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-02",
+     "title": "1.  左冠状动脉",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-03",
+     "title": "1.  心室收缩期",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-04",
+     "title": "2.  心室舒张期",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-05",
+     "title": "二、  心血管疾病的诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-05-01",
+     "title": "（一） 非侵入性检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-06",
+     "title": "3.  心脏超声检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-06-01",
+     "title": "（二） 侵入性检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch17-00-07",
+     "title": "2.  左心导管检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-08",
+     "title": "4.  腔内成像技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-09",
+     "title": "5.  血管狭窄功能性判断",
+     "level": 3
+    },
+    {
+     "anchor": "ch17-00-10",
+     "title": "三、  心血管疾病的治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch18",
+   "title": "第二章心力衰竭",
+   "sections": [
+    {
+     "anchor": "ch18-01",
+     "title": "第一节  心力衰竭总论",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-01-01",
+     "title": "2.  慢性心衰",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-01-01",
+     "title": "（一） 基本病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-02",
+     "title": "1.  心肌收缩力降低",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-03",
+     "title": "3.  心脏负荷过重",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-01-03-01",
+     "title": "（二） 诱因",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-01-03-02",
+     "title": "（一） 心脏本身机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02",
+     "title": "第二节  慢性心力衰竭",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-02-01",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-02",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-03",
+     "title": "1.  症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-04",
+     "title": "2.  体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-04-01",
+     "title": "（一） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-04-02",
+     "title": "（三） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-05",
+     "title": "5.  放射性核素检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-05-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-05-02",
+     "title": "（一） 一般治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-06",
+     "title": "1.  生活方式管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch18-02-06-01",
+     "title": "（二） 病因和诱因治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-06-02",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-02-06-03",
+     "title": "（四） 非药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03",
+     "title": "第三节  急性心力衰竭",
+     "level": 2
+    },
+    {
+     "anchor": "ch18-03-00-01",
+     "title": "（一） 临床分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-02",
+     "title": "（一） 初始评估和紧急干预",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-03",
+     "title": "（四） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch18-03-00-04",
+     "title": "（五） 非药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch19",
+   "title": "第三章心律失常",
+   "sections": [
+    {
+     "anchor": "ch19-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-01-00-01",
+     "title": "（一） 冲动形成异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-01",
+     "title": "2.  异位心律",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-01-01",
+     "title": "（二） 冲动传导异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-01-02",
+     "title": "（三） 心电图检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch19-01-02",
+     "title": "3.  持续心电监测",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-01-03",
+     "title": "1.  窦房结功能测定",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02",
+     "title": "第二节  窦性心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-02-01",
+     "title": "一、  窦性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-02",
+     "title": "二、  窦性心动过缓",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-03",
+     "title": "三、  窦性停搏",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-04",
+     "title": "四、  窦房传导阻滞",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-02-05",
+     "title": "五、  病态窦房结综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03",
+     "title": "第三节  房性心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-03-01",
+     "title": "一、  房性期前收缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-02",
+     "title": "二、  房性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-03",
+     "title": "三、  心房扑动",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-03-04",
+     "title": "四、  心房颤动",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04",
+     "title": "第四节  房室交界性心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-04-01",
+     "title": "一、  房室交界性期前收缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-02",
+     "title": "二、  房室交界性逸搏与心律",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-03",
+     "title": "三、  非阵发性房室交界性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-04-04",
+     "title": "四、  房室交界区相关的折返性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05",
+     "title": "第五节  室性心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-05-01",
+     "title": "一、  室性期前收缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05-02",
+     "title": "二、  室性心动过速",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-05-03",
+     "title": "三、  心室扑动与心室颤动",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06",
+     "title": "第六节  心脏传导阻滞",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-06-01",
+     "title": "一、  房室传导阻滞",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-06-02",
+     "title": "二、  室内传导阻滞",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-07",
+     "title": "第七节  抗心律失常药物的合理应用",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-08",
+     "title": "第八节  心律失常的介入治疗和手术治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch19-08-01",
+     "title": "一、  心脏电复律与电除颤",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-02",
+     "title": "二、  心血管植入型电子器械",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-03",
+     "title": "1.  适应证",
+     "level": 3
+    },
+    {
+     "anchor": "ch19-08-04",
+     "title": "3.  起搏方式的选择",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch20",
+   "title": "第四章动脉粥样硬化和冠状动脉粥样硬化性心脏病",
+   "sections": [
+    {
+     "anchor": "ch20-00-01",
+     "title": "三、  导管消融",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01",
+     "title": "第一节  动脉粥样硬化",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-01-01",
+     "title": "3.  高血压病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02",
+     "title": "6.  肥胖",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-01-02-01",
+     "title": "（一） 一般防治措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-01-03",
+     "title": "5.  提倡戒烟限酒",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-02",
+     "title": "第二节  冠状动脉粥样硬化性心脏病概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03",
+     "title": "第三节  慢性冠状动脉综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-03-01",
+     "title": "一、  稳定型心绞痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-01-01",
+     "title": "（二） 心电图（ECG）检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-01-02",
+     "title": "（五） 放射性核素检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-02",
+     "title": "1.  心肌灌注显像及负荷试验",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-02-01",
+     "title": "（七） 有创性检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-02-02",
+     "title": "（一） 发作时治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-02-03",
+     "title": "（二） 缓解期治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-03-03",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-04",
+     "title": "二、  缺血性心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-05",
+     "title": "1.  充血型缺血性心肌病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-03-06",
+     "title": "三、  隐匿型冠心病",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04",
+     "title": "第四节  急性冠脉综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-04-01",
+     "title": "7.3%Ⅰ级",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-02",
+     "title": "10.3%Ⅱ级",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-03",
+     "title": "10.8%Ⅲ级",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-04",
+     "title": "14.1%A",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-05",
+     "title": "8.5%B",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-06",
+     "title": "18.5%C",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-06-01",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-02",
+     "title": "（四） 冠状动脉血运重建术",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-03",
+     "title": "（五） 预后和二级预防",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-04",
+     "title": "（二） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-06-05",
+     "title": "（三） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-07",
+     "title": "1.  特征性改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-08",
+     "title": "2.  动态性改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-08-01",
+     "title": "（五） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-09",
+     "title": "1. 部位中下段胸骨后",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-10",
+     "title": "2. 性质压榨性或窒息性",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-11",
+     "title": "3. 诱因",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-12",
+     "title": "4. 时限",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-13",
+     "title": "5. 频率频繁发作不频繁",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-14",
+     "title": "6. 硝酸甘油疗效显著缓解作用较差或无效气喘或肺水肿极少可有血压升高或无显著改变",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-15",
+     "title": "1. 发热无常有",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-16",
+     "title": "3. 血沉增快无常有",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-17",
+     "title": "4. 血清心肌坏死标志物升高无有心电图变化",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-17-01",
+     "title": "（一） 监护和一般治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch20-04-18",
+     "title": "3.  吸氧",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-04-19",
+     "title": "3.  极化液疗法",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05",
+     "title": "第五节  冠状动脉疾病的其他表现形式",
+     "level": 2
+    },
+    {
+     "anchor": "ch20-05-01",
+     "title": "一、  冠状动脉痉挛",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05-02",
+     "title": "二、  心肌桥",
+     "level": 3
+    },
+    {
+     "anchor": "ch20-05-03",
+     "title": "三、  微血管疾病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch21",
+   "title": "第五章高血压",
+   "sections": [
+    {
+     "anchor": "ch21-01",
+     "title": "第一节  原发性高血压",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-01-00-01",
+     "title": "（一） 与高血压发病有关的因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-01",
+     "title": "2.  环境因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02",
+     "title": "3.  其他因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-02-01",
+     "title": "（二） 高血压的发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-02-02",
+     "title": "（三） 我国人群高血压的特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-03",
+     "title": "3.  选择项目",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-03-01",
+     "title": "（二） 降压药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch21-01-04",
+     "title": "1.51 次 / 日袢利尿剂呋塞米片40～80",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-05",
+     "title": "3.  各类降压药物作用特点",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-06",
+     "title": "4.  降压治疗方案",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-07",
+     "title": "1.  治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-01-08",
+     "title": "2.  降压药选择与应用",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02",
+     "title": "第二节  继发性高血压",
+     "level": 2
+    },
+    {
+     "anchor": "ch21-02-01",
+     "title": "一、  肾实质性高血压",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-02",
+     "title": "二、  肾血管性高血压",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-03",
+     "title": "三、  原发性醛固酮增多症",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-04",
+     "title": "四、  嗜铬细胞瘤和副神经节瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-05",
+     "title": "五、  皮质醇增多症",
+     "level": 3
+    },
+    {
+     "anchor": "ch21-02-06",
+     "title": "六、  主动脉缩窄",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch22",
+   "title": "第六章心肌疾病",
+   "sections": [
+    {
+     "anchor": "ch22-01",
+     "title": "第一节  肥厚型心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-01-01",
+     "title": "3.  心脏磁共振",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-01-01-01",
+     "title": "（一） 诊断标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-01-01-02",
+     "title": "（二） 分型诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-02",
+     "title": "第二节  扩张型心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-02-01",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-02-02",
+     "title": "2.  ARNI",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-03",
+     "title": "第三节  非扩张型左心室心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-03-01",
+     "title": "1.  心电图检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-04",
+     "title": "第四节  致心律失常性右心室心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-04-01",
+     "title": "1.  诊断依据",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-05",
+     "title": "第五节  限制型心肌病",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-05-01",
+     "title": "6.  心脏核素成像",
+     "level": 3
+    },
+    {
+     "anchor": "ch22-06",
+     "title": "第六节  心肌炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch22-06-00-01",
+     "title": "（一） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-06-00-02",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch22-06-00-03",
+     "title": "（二） 药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch23",
+   "title": "第七章先天性心血管病",
+   "sections": [
+    {
+     "anchor": "ch23-01",
+     "title": "第一节  成人常见先天性心血管病",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-01-01",
+     "title": "一、  房间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-02",
+     "title": "二、  室间隔缺损",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-03",
+     "title": "2.  手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-04",
+     "title": "三、  动脉导管未闭",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-05",
+     "title": "四、  卵圆孔未闭",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-06",
+     "title": "五、  肺动脉瓣狭窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-07",
+     "title": "六、  二叶主动脉瓣",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-08",
+     "title": "七、  三尖瓣下移畸形",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-09",
+     "title": "八、  先天性主动脉缩窄",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-10",
+     "title": "九、  主动脉窦瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-11",
+     "title": "十、  冠状动脉瘘",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-12",
+     "title": "十一、  法洛四联症",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-01-13",
+     "title": "十二、  艾森门格综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02",
+     "title": "第二节  成人先天性心脏病的介入治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch23-02-01",
+     "title": "一、  经皮球囊肺动脉瓣成形术",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-02",
+     "title": "二、  经导管封堵术",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-03",
+     "title": "4.  疗效及预后",
+     "level": 3
+    },
+    {
+     "anchor": "ch23-02-04",
+     "title": "三、  先天性心脏病的其他介入治疗术",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch24",
+   "title": "第八章心脏瓣膜病",
+   "sections": [
+    {
+     "anchor": "ch24-01",
+     "title": "第一节  主动脉瓣狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-01-00-01",
+     "title": "（一） 先天性畸形",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-00-02",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-01-01",
+     "title": "3.  充血性心力衰竭",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-01-01-01",
+     "title": "（四） 介入治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02",
+     "title": "第二节  主动脉瓣反流",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-02-00-01",
+     "title": "（二） 慢性主动脉瓣反流",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-00-02",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-02-01",
+     "title": "1.  慢性",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-02-01-01",
+     "title": "（一） 慢性",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03",
+     "title": "第三节  二尖瓣狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-03-01",
+     "title": "2.5cm",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-03-01-01",
+     "title": "（三） 并发症的处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-03-01-02",
+     "title": "（五） 外科手术治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-04",
+     "title": "第四节  二尖瓣反流",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-04-00-01",
+     "title": "（一） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-04-00-02",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-04-00-03",
+     "title": "（二） 慢性",
+     "level": 4
+    },
+    {
+     "anchor": "ch24-04-01",
+     "title": "3.  外科手术治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-04-02",
+     "title": "4.  介入治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-05",
+     "title": "第五节  多瓣膜病",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-05-01",
+     "title": "3.  主动脉瓣狭窄伴二尖瓣反流",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06",
+     "title": "第六节  风湿热",
+     "level": 2
+    },
+    {
+     "anchor": "ch24-06-01",
+     "title": "1. 临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-02",
+     "title": "1. 近期猩红热病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-03",
+     "title": "1. 心脏炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-04",
+     "title": "2. 咽拭子培养溶血性链球菌阳性（1） 杂音a（2） 关节痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-05",
+     "title": "3. 抗链球菌抗体滴度升高（2） 心脏增大（3） 心包炎（3） 发热",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-06",
+     "title": "2. 实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-07",
+     "title": "2. 多发性关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-08",
+     "title": "3. 舞蹈病（2） 心电图",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-09",
+     "title": "4. 环形红斑",
+     "level": 3
+    },
+    {
+     "anchor": "ch24-06-10",
+     "title": "5. 皮下结节",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch25",
+   "title": "第九章心包疾病",
+   "sections": [
+    {
+     "anchor": "ch25-01",
+     "title": "第一节  急性心包炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-02",
+     "title": "第二节  心包积液及心脏压塞",
+     "level": 2
+    },
+    {
+     "anchor": "ch25-03",
+     "title": "第三节  缩窄性心包炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch26",
+   "title": "第十章感染性心内膜炎",
+   "sections": [
+    {
+     "anchor": "ch26-00-00-01",
+     "title": "（一） 心脏病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-00-00-02",
+     "title": "（二） 心外病变",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-00-01",
+     "title": "3.  肾脏",
+     "level": 3
+    },
+    {
+     "anchor": "ch26-00-01-01",
+     "title": "（一） 常规检验",
+     "level": 4
+    },
+    {
+     "anchor": "ch26-00-01-02",
+     "title": "（一） 抗生素治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch27",
+   "title": "第十一章心脏骤停与心脏性猝死",
+   "sections": []
+  },
+  {
+   "anchor": "ch28",
+   "title": "第十二章主动脉和周围血管病",
+   "sections": [
+    {
+     "anchor": "ch28-01",
+     "title": "第一节  主动脉夹层",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-01-00-01",
+     "title": "（三） 心血管系统",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-00-02",
+     "title": "（四） 脏器或者肢体缺血",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-00-03",
+     "title": "（二） 随后的治疗决策应按以下原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-01-00-04",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-02",
+     "title": "第二节  下肢动脉硬化闭塞症",
+     "level": 2
+    },
+    {
+     "anchor": "ch28-02-00-01",
+     "title": "（二） 体征",
+     "level": 4
+    },
+    {
+     "anchor": "ch28-03",
+     "title": "第三节  静脉血栓症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch29",
+   "title": "第十三章心血管神经症",
+   "sections": []
+  },
+  {
+   "anchor": "ch30",
+   "title": "第十四章肿瘤心脏病学",
+   "sections": [
+    {
+     "anchor": "ch30-01",
+     "title": "第一节  肿瘤治疗相关的心功能不全",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-01-01",
+     "title": "1.  超声心动图",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-01-02",
+     "title": "4.  心内膜心肌活检",
+     "level": 3
+    },
+    {
+     "anchor": "ch30-02",
+     "title": "第二节  肿瘤治疗相关的冠状动脉疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03",
+     "title": "第三节  肿瘤治疗相关的心律失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-03-00-01",
+     "title": "（三） 其他类型心律失常",
+     "level": 4
+    },
+    {
+     "anchor": "ch30-04",
+     "title": "第四节  肿瘤治疗相关的高血压",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-05",
+     "title": "第五节  肿瘤治疗相关的血栓性疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch30-06",
+     "title": "第六节  肿瘤治疗相关的其他心血管疾病",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch31",
+   "title": "第十五章其他心血管疾病",
+   "sections": [
+    {
+     "anchor": "ch31-01",
+     "title": "第一节  糖尿病与高血压",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-02",
+     "title": "第二节  糖尿病与冠心病",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-02-01",
+     "title": "3.  脂代谢异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02-02",
+     "title": "5.  高凝状态",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-02-03",
+     "title": "2.  降糖治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-03",
+     "title": "第三节  糖尿病与心力衰竭",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-03-01",
+     "title": "1.  血糖管理",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-03-02",
+     "title": "2.  心衰的药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-04",
+     "title": "第一节  常见疾病相关的消化生理、生化功能",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-05",
+     "title": "第二节  消化系统重要诊疗技术",
+     "level": 2
+    },
+    {
+     "anchor": "ch31-05-00-01",
+     "title": "（三） 肝功能评估",
+     "level": 4
+    },
+    {
+     "anchor": "ch31-05-01",
+     "title": "1.  肝脏合成功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch31-05-02",
+     "title": "2.  肝细胞损伤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch32",
+   "title": "第二章胃食管反流病",
+   "sections": [
+    {
+     "anchor": "ch32-00-00-01",
+     "title": "（一） 食管症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-00-02",
+     "title": "（三） 并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-00-03",
+     "title": "（一） 病人教育",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-00-04",
+     "title": "（二） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch32-00-00-05",
+     "title": "（四） 并发症治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch33",
+   "title": "第三章食管癌",
+   "sections": [
+    {
+     "anchor": "ch33-00-00-01",
+     "title": "（一） 亚硝胺类化合物和真菌毒素",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-00-00-02",
+     "title": "（一） 大体病理",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-00-00-03",
+     "title": "（三） 食管癌的扩散和转移方式",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-00-00-04",
+     "title": "（二） 进展期症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch33-00-01",
+     "title": "1.  内镜治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch34",
+   "title": "第四章胃炎",
+   "sections": [
+    {
+     "anchor": "ch34-01",
+     "title": "第一节  急性胃炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-01-01",
+     "title": "3.  乙醇",
+     "level": 3
+    },
+    {
+     "anchor": "ch34-02",
+     "title": "第二节  慢性胃炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-02-00-01",
+     "title": "（一） 对因治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch34-03",
+     "title": "第三节  特殊类型的胃炎或胃病",
+     "level": 2
+    },
+    {
+     "anchor": "ch34-03-01",
+     "title": "2.  病毒感染",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch35",
+   "title": "第五章消化性溃疡",
+   "sections": [
+    {
+     "anchor": "ch35-00-00-01",
+     "title": "（三） 特殊溃疡",
+     "level": 4
+    },
+    {
+     "anchor": "ch35-00-01",
+     "title": "4.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-02",
+     "title": "1.  抑制胃酸分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-03",
+     "title": "3.  保护胃黏膜",
+     "level": 3
+    },
+    {
+     "anchor": "ch35-00-03-01",
+     "title": "（三） 内镜治疗及外科手术",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch36",
+   "title": "第六章胃癌",
+   "sections": []
+  },
+  {
+   "anchor": "ch37",
+   "title": "第七章肠结核和结核性腹膜炎",
+   "sections": [
+    {
+     "anchor": "ch37-01",
+     "title": "第一节  肠结核",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02",
+     "title": "第二节  结核性腹膜炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch37-02-00-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch37-02-01",
+     "title": "1.  以腹腔积液为主要表现者",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch38",
+   "title": "第八章炎症性肠病",
+   "sections": [
+    {
+     "anchor": "ch38-00-01",
+     "title": "4.  免疫失衡",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-01",
+     "title": "第一节  溃疡性结肠炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-01-00-01",
+     "title": "（一） 消化系统表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-00-02",
+     "title": "（二） 全身反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-00-03",
+     "title": "（一） 控制炎症反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-01-00-04",
+     "title": "（三） 病人教育",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02",
+     "title": "第二节  克罗恩病",
+     "level": 2
+    },
+    {
+     "anchor": "ch38-02-00-01",
+     "title": "（一） 消化系统表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-01",
+     "title": "5.  肛门周围病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch38-02-01-01",
+     "title": "（一） 控制炎症反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch38-02-02",
+     "title": "1.  活动期",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch39",
+   "title": "第九章结直肠癌",
+   "sections": [
+    {
+     "anchor": "ch39-00-00-01",
+     "title": "（三） 高危因素",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch40",
+   "title": "第十章功能性胃肠病",
+   "sections": [
+    {
+     "anchor": "ch40-01",
+     "title": "第一节  功能性消化不良",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-01-00-01",
+     "title": "（二） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch40-02",
+     "title": "第二节  肠易激综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch40-02-00-01",
+     "title": "（二） 药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch41",
+   "title": "第十一章病毒性肝炎",
+   "sections": [
+    {
+     "anchor": "ch41-00-01",
+     "title": "2.  临床分型",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch42",
+   "title": "第十二章脂肪性肝病",
+   "sections": [
+    {
+     "anchor": "ch42-01",
+     "title": "第一节  非酒精性脂肪性肝病",
+     "level": 2
+    },
+    {
+     "anchor": "ch42-01-00-01",
+     "title": "（四） 病人教育",
+     "level": 4
+    },
+    {
+     "anchor": "ch42-02",
+     "title": "第二节  酒精性肝病",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch43",
+   "title": "第十三章自身免疫性肝病",
+   "sections": [
+    {
+     "anchor": "ch43-01",
+     "title": "第一节  自身免疫性肝炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch43-01-01",
+     "title": "2.  免疫学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-02",
+     "title": "第二节  原发性胆汁性胆管炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch43-03",
+     "title": "第三节  原发性硬化性胆管炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch43-03-00-01",
+     "title": "（三） 介入或手术",
+     "level": 4
+    },
+    {
+     "anchor": "ch43-03-01",
+     "title": "3.  肝移植",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-03-02",
+     "title": "1.  IgG4-SC",
+     "level": 3
+    },
+    {
+     "anchor": "ch43-03-03",
+     "title": "2.  IgG4-AIH",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch44",
+   "title": "第十四章药物性肝病",
+   "sections": []
+  },
+  {
+   "anchor": "ch45",
+   "title": "第十五章肝硬化",
+   "sections": [
+    {
+     "anchor": "ch45-00-01",
+     "title": "1.  肝功能减退",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-00-01-01",
+     "title": "（一） 消化道出血",
+     "level": 4
+    },
+    {
+     "anchor": "ch45-00-02",
+     "title": "2.  假性神经递质",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-00-02-01",
+     "title": "（五） 并发症诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch45-00-03",
+     "title": "6.  肝肾综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-00-03-01",
+     "title": "（一） 保护或改善肝功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch45-00-03-02",
+     "title": "（二） 门静脉高压症状及其并发症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch45-00-04",
+     "title": "1.  腹腔积液",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-00-05",
+     "title": "4.  调节神经递质",
+     "level": 3
+    },
+    {
+     "anchor": "ch45-00-05-01",
+     "title": "（四） 其他并发症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch45-00-05-02",
+     "title": "（六） 病人教育",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch46",
+   "title": "第十六章原发性肝癌",
+   "sections": [
+    {
+     "anchor": "ch46-00-00-01",
+     "title": "（一） 大体病理分型",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-00-00-02",
+     "title": "（三） 转移途径",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-00-00-03",
+     "title": "（一） 肝癌标志物",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-00-00-04",
+     "title": "（二） 影像学",
+     "level": 4
+    },
+    {
+     "anchor": "ch46-00-01",
+     "title": "2.  消融治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch47",
+   "title": "第十七章急性肝衰竭",
+   "sections": [
+    {
+     "anchor": "ch47-00-00-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch47-00-00-02",
+     "title": "（二） 常规治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch48",
+   "title": "第十八章肝外胆系结石及炎症",
+   "sections": [
+    {
+     "anchor": "ch48-01",
+     "title": "第一节  胆囊结石及胆囊炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch48-01-00-01",
+     "title": "（三） 胆囊结石的并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch48-02",
+     "title": "第二节  肝外胆管结石及胆管炎",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch49",
+   "title": "第十九章胆道系统肿瘤",
+   "sections": [
+    {
+     "anchor": "ch49-01",
+     "title": "第一节  胆道系统良性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-02",
+     "title": "第二节  胆道系统恶性肿瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch49-02-01",
+     "title": "一、  胆囊癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch49-02-02",
+     "title": "二、  胆管癌",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch50",
+   "title": "第二十章胰腺炎",
+   "sections": [
+    {
+     "anchor": "ch50-01",
+     "title": "第一节  急性胰腺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-01-00-01",
+     "title": "（二） 胰腺局部并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-01-00-02",
+     "title": "（三） 胰腺等脏器影像变化",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-01-00-03",
+     "title": "（二） 器官支持",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-01-00-04",
+     "title": "（三） 减少胰液分泌",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-01-00-05",
+     "title": "（四） 控制炎症",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-01-00-06",
+     "title": "（十） 胰腺局部并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-02",
+     "title": "第二节  慢性胰腺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch50-02-00-01",
+     "title": "（一） 症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-02-01",
+     "title": "3.  胰腺内分泌功能不全的表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch50-02-01-01",
+     "title": "（一） 影像学",
+     "level": 4
+    },
+    {
+     "anchor": "ch50-02-01-02",
+     "title": "（一） 腹痛",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch51",
+   "title": "第二十一章胰腺癌",
+   "sections": [
+    {
+     "anchor": "ch51-00-00-01",
+     "title": "（一） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch51-00-00-02",
+     "title": "（二） 影像学检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch52",
+   "title": "第二十二章腹痛",
+   "sections": [
+    {
+     "anchor": "ch52-00-00-01",
+     "title": "（一） 腹部疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch52-00-00-02",
+     "title": "（二） 腹部以外疾病或全身性疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch52-00-00-03",
+     "title": "（六） 伴随症状",
+     "level": 4
+    },
+    {
+     "anchor": "ch52-00-00-04",
+     "title": "（一） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch52-00-00-05",
+     "title": "（二） 影像学检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch53",
+   "title": "第二十三章慢性腹泻",
+   "sections": [
+    {
+     "anchor": "ch53-00-00-01",
+     "title": "（一） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch53-00-00-02",
+     "title": "（二） 影像及内镜检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch53-00-00-03",
+     "title": "（二） 对症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch53-00-01",
+     "title": "3.  止泻",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch54",
+   "title": "第二十四章便秘",
+   "sections": []
+  },
+  {
+   "anchor": "ch55",
+   "title": "第二十五章消化道出血",
+   "sections": [
+    {
+     "anchor": "ch55-00-00-01",
+     "title": "（四） 判断出血部位及病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch55-00-01",
+     "title": "3.  下消化道出血",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-00-01-01",
+     "title": "（一） 尿液检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch55-00-02",
+     "title": "3.  尿蛋白检测",
+     "level": 3
+    },
+    {
+     "anchor": "ch55-00-02-01",
+     "title": "（二） 肾功能检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch56",
+   "title": "第二章原发性肾小球疾病",
+   "sections": [
+    {
+     "anchor": "ch56-01",
+     "title": "第一节  肾小球疾病概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-01-01",
+     "title": "1.  体液免疫",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-02",
+     "title": "第二节  急性肾小球肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-03",
+     "title": "第三节  急进性肾小球肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-03-00-01",
+     "title": "（一） 引起急性肾损伤的非肾小球疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch56-03-00-02",
+     "title": "（二） 引起急进性肾炎综合征的其他肾小球疾病",
+     "level": 4
+    },
+    {
+     "anchor": "ch56-03-00-03",
+     "title": "（一） 强化疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch56-04",
+     "title": "第五节  肾病综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-04-00-01",
+     "title": "（二） 对症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch56-04-01",
+     "title": "1.  感染",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-05",
+     "title": "第六节  无症状性血尿和 / 或蛋白尿",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-06",
+     "title": "第七节  慢性肾小球肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch56-06-01",
+     "title": "1.  积极控制高血压和减少尿蛋白",
+     "level": 3
+    },
+    {
+     "anchor": "ch56-06-02",
+     "title": "2.  限制食物中蛋白质及磷的入量",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch57",
+   "title": "第三章继发性肾病",
+   "sections": [
+    {
+     "anchor": "ch57-01",
+     "title": "第一节  狼疮性肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-02",
+     "title": "第二节  糖尿病肾脏病",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-02-01",
+     "title": "1.73mG3a轻中度下降45～59G3b中重度下降30～44G4重度下降15～29G5肾衰竭＜15",
+     "level": 3
+    },
+    {
+     "anchor": "ch57-03",
+     "title": "第三节  血管炎肾损害",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-04",
+     "title": "第四节  高尿酸肾损害",
+     "level": 2
+    },
+    {
+     "anchor": "ch57-04-01",
+     "title": "4.  容量丢失",
+     "level": 3
+    },
+    {
+     "anchor": "ch57-04-02",
+     "title": "5.  低氧血症",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch58",
+   "title": "第四章间质性肾炎",
+   "sections": [
+    {
+     "anchor": "ch58-01",
+     "title": "第一节  急性间质性肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-02",
+     "title": "第二节  慢性间质性肾炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch58-02-00-01",
+     "title": "（三） 肾毒性药物或毒物",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch59",
+   "title": "第五章尿路感染",
+   "sections": [
+    {
+     "anchor": "ch59-00-00-01",
+     "title": "（二） 发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch59-00-01",
+     "title": "1.  感染途径",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-02",
+     "title": "3.  易感因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-02-01",
+     "title": "（二） 肾盂肾炎",
+     "level": 4
+    },
+    {
+     "anchor": "ch59-00-03",
+     "title": "1.  急性肾盂肾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-03-01",
+     "title": "（一） 尿液检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch59-00-04",
+     "title": "3.  尿细菌学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-05",
+     "title": "1.  定位诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-05-01",
+     "title": "（二） 尿路感染的鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch59-00-06",
+     "title": "2.  不同类型尿路感染的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch59-00-06-01",
+     "title": "（三） 其他类型尿路感染的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch59-00-06-02",
+     "title": "（四） 疗效评定",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch60",
+   "title": "第六章肾小管疾病",
+   "sections": [
+    {
+     "anchor": "ch60-01",
+     "title": "第一节  肾小管性酸中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch60-01-01",
+     "title": "一、  远端肾小管酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-02",
+     "title": "二、  近端肾小管酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-03",
+     "title": "三、  混合型肾小管酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch60-01-04",
+     "title": "四、  高血钾型肾小管酸中毒+ 及",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch61",
+   "title": "第七章肾血管疾病",
+   "sections": [
+    {
+     "anchor": "ch61-01",
+     "title": "第一节  肾动脉狭窄",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-02",
+     "title": "第二节  肾动脉栓塞和血栓形成",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-03",
+     "title": "第三节  小动脉性肾硬化症",
+     "level": 2
+    },
+    {
+     "anchor": "ch61-03-01",
+     "title": "一、  良性小动脉性肾硬化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-03-02",
+     "title": "二、  恶性小动脉性肾硬化症",
+     "level": 3
+    },
+    {
+     "anchor": "ch61-04",
+     "title": "第四节  肾静脉血栓形成",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch62",
+   "title": "第八章遗传性肾病",
+   "sections": [
+    {
+     "anchor": "ch62-01",
+     "title": "第一节  常染色体显性遗传性多囊肾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch62-01-00-01",
+     "title": "（一） 肾脏表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-01",
+     "title": "5.  疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch62-01-01-01",
+     "title": "（二） 肾外表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-01-02",
+     "title": "（二） 诊断方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-01-03",
+     "title": "（二） 控制并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-02",
+     "title": "4.  疼痛",
+     "level": 3
+    },
+    {
+     "anchor": "ch62-01-02-01",
+     "title": "（一） 肾脏表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-02-02",
+     "title": "（二） 肾外表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch62-01-02-03",
+     "title": "（一） 组织病理检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch63",
+   "title": "第九章急性肾损伤",
+   "sections": []
+  },
+  {
+   "anchor": "ch64",
+   "title": "第十章慢性肾衰竭",
+   "sections": [
+    {
+     "anchor": "ch64-00-00-01",
+     "title": "（一） 定义和分期",
+     "level": 4
+    },
+    {
+     "anchor": "ch64-00-01",
+     "title": "2.  蛋白质、糖类、脂类和维生素代谢紊乱",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-00-02",
+     "title": "4.  呼吸系统症状",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-00-03",
+     "title": "9.  骨骼病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-00-04",
+     "title": "3.  严格控制血糖",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-00-05",
+     "title": "1.  纠正酸中毒和水、电解质紊乱",
+     "level": 3
+    },
+    {
+     "anchor": "ch64-00-06",
+     "title": "3.  贫血的治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch65",
+   "title": "第十一章肾脏替代治疗",
+   "sections": [
+    {
+     "anchor": "ch65-00-00-01",
+     "title": "（三） 适应证与治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch65-00-00-02",
+     "title": "（二） 适应证与治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch65-00-01",
+     "title": "3.  腹膜转运功能评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch65-00-01-01",
+     "title": "（三） 并发症",
+     "level": 4
+    },
+    {
+     "anchor": "ch65-00-02",
+     "title": "5.  造血干细胞疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch65-00-03",
+     "title": "6.  脾功能亢进",
+     "level": 3
+    },
+    {
+     "anchor": "ch65-00-03-01",
+     "title": "（三） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch65-00-04",
+     "title": "8.  造血细胞的培养与检测技术",
+     "level": 3
+    },
+    {
+     "anchor": "ch65-00-04-01",
+     "title": "（三） 保持正常血液成分及功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch65-00-04-02",
+     "title": "（四） 去除异常血液成分和抑制异常功能",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch66",
+   "title": "第二章贫血概述",
+   "sections": [
+    {
+     "anchor": "ch66-00-01",
+     "title": "1.  造血干 / 祖细胞异常所致贫血",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-00-02",
+     "title": "2.  造血调节异常所致贫血",
+     "level": 3
+    },
+    {
+     "anchor": "ch66-00-03",
+     "title": "3.  造血原料不足或利用障碍所致贫血",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch67",
+   "title": "第三章缺铁性贫血",
+   "sections": [
+    {
+     "anchor": "ch67-00-00-01",
+     "title": "（一） 病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch67-00-00-02",
+     "title": "（二） 发病机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch67-00-00-03",
+     "title": "（一） 诊断",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch68",
+   "title": "第四章巨幼细胞贫血",
+   "sections": [
+    {
+     "anchor": "ch68-00-00-01",
+     "title": "（一） 叶酸代谢及缺乏的原因",
+     "level": 4
+    },
+    {
+     "anchor": "ch68-00-00-02",
+     "title": "（二） 补充缺乏的营养物质",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch69",
+   "title": "第五章再生障碍性贫血",
+   "sections": [
+    {
+     "anchor": "ch69-00-00-01",
+     "title": "（一） 诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-00-00-02",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-00-00-03",
+     "title": "（一） 支持治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-00-01",
+     "title": "2.  对症治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-00-01-01",
+     "title": "（二） 针对发病机制的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch69-00-02",
+     "title": "1.  免疫抑制治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch69-00-03",
+     "title": "2.  促造血治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch70",
+   "title": "第六章溶血性贫血",
+   "sections": [
+    {
+     "anchor": "ch70-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-01-00-01",
+     "title": "（一） 红细胞自身异常所致的HA",
+     "level": 4
+    },
+    {
+     "anchor": "ch70-01-01",
+     "title": "1.  红细胞膜异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-02",
+     "title": "2.  遗传性红细胞酶缺陷",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-03",
+     "title": "3.  遗传性珠蛋白生成障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-03-01",
+     "title": "（二） 红细胞外部因素所致的HA",
+     "level": 4
+    },
+    {
+     "anchor": "ch70-01-04",
+     "title": "1.  免疫性HA",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-05",
+     "title": "2.  血管性HA",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-01-05-01",
+     "title": "（一） 红细胞破坏增加",
+     "level": 4
+    },
+    {
+     "anchor": "ch70-02",
+     "title": "第二节  遗传性球形红细胞增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-03",
+     "title": "第四节  血红蛋白病",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-03-01",
+     "title": "一、  珠蛋白生成障碍性贫血",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-03-02",
+     "title": "二、  异常血红蛋白病",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-04",
+     "title": "第五节  自身免疫性溶血性贫血",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-04-01",
+     "title": "一、  温抗体型AIHA",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-04-02",
+     "title": "1.  血象及骨髓象",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-04-02-01",
+     "title": "（二） 控制溶血发作",
+     "level": 4
+    },
+    {
+     "anchor": "ch70-04-03",
+     "title": "二、  冷抗体型AIHA",
+     "level": 3
+    },
+    {
+     "anchor": "ch70-05",
+     "title": "第六节  阵发性睡眠性血红蛋白尿症",
+     "level": 2
+    },
+    {
+     "anchor": "ch70-05-00-01",
+     "title": "（一） 支持对症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch70-05-00-02",
+     "title": "（二） 控制溶血发作",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch71",
+   "title": "第七章白细胞减少和粒细胞缺乏症",
+   "sections": [
+    {
+     "anchor": "ch71-00-01",
+     "title": "1. 免疫性因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch71-00-02",
+     "title": "2. 非免疫性因素",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch72",
+   "title": "第八章骨髓增生异常性肿瘤",
+   "sections": [
+    {
+     "anchor": "ch72-00-01",
+     "title": "3.  病理检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch72-00-02",
+     "title": "0.5＜0.850～＜100好＞2～＜580～＜100＜50",
+     "level": 3
+    },
+    {
+     "anchor": "ch72-00-03",
+     "title": "1.5＜80中等5～10差＞10极差",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch73",
+   "title": "第九章白血病",
+   "sections": [
+    {
+     "anchor": "ch73-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-02",
+     "title": "第二节  急性白血病",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-02-00-01",
+     "title": "（一） 正常骨髓造血功能受抑制表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch73-02-01",
+     "title": "3.  出血",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02-01-01",
+     "title": "（二） 白血病细胞增殖浸润的表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch73-02-02",
+     "title": "4.  免疫学检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02-03",
+     "title": "0.5TdTTdTCD14CD24CD7CD15CD1aCD64",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-02-03-01",
+     "title": "（一） 一般治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch73-03",
+     "title": "第三节  慢性髓系白血病",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-03-01",
+     "title": "4.  其他药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch73-04",
+     "title": "第四节  慢性淋巴细胞白血病",
+     "level": 2
+    },
+    {
+     "anchor": "ch73-04-00-01",
+     "title": "（二） 化学治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch74",
+   "title": "第十章淋巴瘤",
+   "sections": [
+    {
+     "anchor": "ch74-01",
+     "title": "第一节  霍奇金淋巴瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch74-01-00-01",
+     "title": "（一） 临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch74-02",
+     "title": "第二节  非霍奇金淋巴瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch74-02-00-01",
+     "title": "（三） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch74-02-00-02",
+     "title": "（一） 以化疗为主的化、放疗结合的综合治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch74-02-00-03",
+     "title": "（二） 生物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch75",
+   "title": "第十一章多发性骨髓瘤",
+   "sections": [
+    {
+     "anchor": "ch75-00-01",
+     "title": "2.  贫血",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-00-01-01",
+     "title": "（五） 血液学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch75-00-01-02",
+     "title": "（一） 诊断标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch75-00-02",
+     "title": "2. 骨髓瘤引起的相关表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-00-03",
+     "title": "2. 骨髓单克隆浆细胞比例10%～59%",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-00-04",
+     "title": "1. 血红蛋白＞100g/L",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-00-05",
+     "title": "1. 血红蛋白＜85g/L",
+     "level": 3
+    },
+    {
+     "anchor": "ch75-00-05-01",
+     "title": "（一） 治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch75-00-06",
+     "title": "6.  支持治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch76",
+   "title": "第十二章骨髓增殖性肿瘤",
+   "sections": [
+    {
+     "anchor": "ch76-01",
+     "title": "第一节  真性红细胞增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch76-02",
+     "title": "第二节  原发性血小板增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch76-02-00-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch76-03",
+     "title": "第三节  原发性骨髓纤维化",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch77",
+   "title": "第十三章脾功能亢进",
+   "sections": []
+  },
+  {
+   "anchor": "ch78",
+   "title": "第十四章出血性疾病概述",
+   "sections": [
+    {
+     "anchor": "ch78-00-01",
+     "title": "0.5+有不稳定3～6素）Ⅷ抗血友病球蛋肝、脾、巨核-",
+     "level": 3
+    },
+    {
+     "anchor": "ch78-00-02",
+     "title": "1.  凝血活酶生成",
+     "level": 3
+    },
+    {
+     "anchor": "ch78-00-02-01",
+     "title": "（一） 抗凝系统的组成和作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-02-02",
+     "title": "（二） 纤溶系统的组成与激活",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-03",
+     "title": "2.  纤溶系统激活",
+     "level": 3
+    },
+    {
+     "anchor": "ch78-00-03-01",
+     "title": "（一） 血管壁异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-03-02",
+     "title": "（二） 血小板异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-04",
+     "title": "1.  血小板数量异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch78-00-05",
+     "title": "2.  血小板质量异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch78-00-05-01",
+     "title": "（三） 凝血异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-05-02",
+     "title": "（五） 复合性止血机制异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-05-03",
+     "title": "（一） 病史",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-05-04",
+     "title": "（二） 体格检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch78-00-05-05",
+     "title": "（二） 止血治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch79",
+   "title": "第十五章紫癜性疾病",
+   "sections": [
+    {
+     "anchor": "ch79-01",
+     "title": "第一节  过敏性紫癜",
+     "level": 2
+    },
+    {
+     "anchor": "ch79-01-01",
+     "title": "1.  诊断标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-01-01-01",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch79-01-02",
+     "title": "1.  对症治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-01-03",
+     "title": "2.  肾上腺糖皮质激素与免疫抑制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-02",
+     "title": "第二节  原发免疫性血小板减少症",
+     "level": 2
+    },
+    {
+     "anchor": "ch79-02-00-01",
+     "title": "（三） 分型与分期",
+     "level": 4
+    },
+    {
+     "anchor": "ch79-02-01",
+     "title": "4.  血小板输注",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-02-01-01",
+     "title": "（三） 新诊断患者的一线治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch79-02-02",
+     "title": "1.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-03",
+     "title": "第三节  血栓性血小板减少性紫癜",
+     "level": 2
+    },
+    {
+     "anchor": "ch79-03-01",
+     "title": "2.  鉴别诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch79-03-01-01",
+     "title": "（二） 药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch80",
+   "title": "第十六章凝血障碍性疾病",
+   "sections": [
+    {
+     "anchor": "ch80-01",
+     "title": "第一节  血友病",
+     "level": 2
+    },
+    {
+     "anchor": "ch80-01-00-01",
+     "title": "（一） 诊断参考标准",
+     "level": 4
+    },
+    {
+     "anchor": "ch80-02",
+     "title": "第二节  血管性血友病",
+     "level": 2
+    },
+    {
+     "anchor": "ch80-02-00-01",
+     "title": "（一） 诊断要点",
+     "level": 4
+    },
+    {
+     "anchor": "ch80-02-01",
+     "title": "3.  其他治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch81",
+   "title": "第十七章弥散性血管内凝血",
+   "sections": [
+    {
+     "anchor": "ch81-00-01",
+     "title": "1. 风险评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch81-00-02",
+     "title": "2. 进行全面的凝血参数检测",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch82",
+   "title": "第十八章血栓性疾病",
+   "sections": [
+    {
+     "anchor": "ch82-00-00-01",
+     "title": "（二） 血液成分改变",
+     "level": 4
+    },
+    {
+     "anchor": "ch82-00-01",
+     "title": "3.  抗凝系统减弱",
+     "level": 3
+    },
+    {
+     "anchor": "ch82-00-01-01",
+     "title": "（二） 不同类型血栓形成的临床特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch82-00-02",
+     "title": "2.  各种血栓形成及栓塞的症状、体征",
+     "level": 3
+    },
+    {
+     "anchor": "ch82-00-03",
+     "title": "2.  静脉血栓治疗原则",
+     "level": 3
+    },
+    {
+     "anchor": "ch82-00-04",
+     "title": "3.  动脉血栓治疗原则",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch83",
+   "title": "第十九章输血和输血反应",
+   "sections": [
+    {
+     "anchor": "ch83-00-00-01",
+     "title": "（二） 非溶血性不良反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch83-00-01",
+     "title": "3.  传播疾病",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch84",
+   "title": "第二十章造血干细胞移植",
+   "sections": [
+    {
+     "anchor": "ch84-00-01",
+     "title": "2.  病毒感染",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch85",
+   "title": "第二十一章CAR-T 细胞免疫疗法在血液病中的应用",
+   "sections": [
+    {
+     "anchor": "ch85-00-01",
+     "title": "3.  清除淋巴细胞治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-01",
+     "title": "第一节  内分泌学原理",
+     "level": 2
+    },
+    {
+     "anchor": "ch85-01-01",
+     "title": "一、  内分泌系统三维模型",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-01-02",
+     "title": "二、  激素",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-01-02-01",
+     "title": "（二） 激素的合成、释放与分泌",
+     "level": 4
+    },
+    {
+     "anchor": "ch85-01-03",
+     "title": "2.  激素的分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-01-03-01",
+     "title": "（五） 激素的调节",
+     "level": 4
+    },
+    {
+     "anchor": "ch85-01-04",
+     "title": "3.  内分泌系统和其他系统的相互作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-01-05",
+     "title": "三、  代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-02",
+     "title": "第二节  内分泌和代谢性疾病的诊断",
+     "level": 2
+    },
+    {
+     "anchor": "ch85-02-01",
+     "title": "一、  临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-02-02",
+     "title": "二、  功能诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-02-03",
+     "title": "三、  定位诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-02-04",
+     "title": "四、  病因诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-03",
+     "title": "第三节  内分泌和代谢性疾病的治疗",
+     "level": 2
+    },
+    {
+     "anchor": "ch85-03-01",
+     "title": "一、  内分泌腺功能亢进的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch85-03-02",
+     "title": "二、  内分泌腺功能减退的治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch86",
+   "title": "第二章下丘脑疾病",
+   "sections": [
+    {
+     "anchor": "ch86-00-01",
+     "title": "一、  下丘脑的解剖结构与功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch86-00-01-01",
+     "title": "（一） 下丘脑解剖结构",
+     "level": 4
+    },
+    {
+     "anchor": "ch86-00-01-02",
+     "title": "（二） 下丘脑功能",
+     "level": 4
+    },
+    {
+     "anchor": "ch86-00-01-03",
+     "title": "（三） 下丘脑的内分泌功能及调控",
+     "level": 4
+    },
+    {
+     "anchor": "ch86-00-02",
+     "title": "二、  下丘脑相关疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch86-00-03",
+     "title": "1.  内分泌功能障碍表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch86-00-04",
+     "title": "2.  定位诊断和病因诊断",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch87",
+   "title": "第三章垂体前叶疾病",
+   "sections": [
+    {
+     "anchor": "ch87-01",
+     "title": "第一节  垂体瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch87-01-00-01",
+     "title": "（二） 占位效应",
+     "level": 4
+    },
+    {
+     "anchor": "ch87-01-01",
+     "title": "1.  定性诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-02",
+     "title": "第二节  肢端肥大症和巨人症",
+     "level": 2
+    },
+    {
+     "anchor": "ch87-02-01",
+     "title": "1.  垂体肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-02-01-01",
+     "title": "（一） 定性诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch87-02-02",
+     "title": "2.  GH",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-02-03",
+     "title": "3.  其他垂体功能的评估",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-02-03-01",
+     "title": "（二） 定位诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch87-03",
+     "title": "第三节  腺垂体功能减退症",
+     "level": 2
+    },
+    {
+     "anchor": "ch87-03-01",
+     "title": "一、  获得性",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-02",
+     "title": "2.  垂体缺血性坏死，如希恩综合征等",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-03",
+     "title": "3.  蝶鞍区手术、创伤和放疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-04",
+     "title": "7.  垂体卒中",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-05",
+     "title": "8.  其他，如空泡蝶鞍等",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-06",
+     "title": "二、  遗传性",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-07",
+     "title": "三、  特发性原因不明",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-08",
+     "title": "9.  遗传性",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-09",
+     "title": "1.  正常参考值：出现低血糖（＜",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-10",
+     "title": "2.  正常人试验后血皮质醇",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-03-10-01",
+     "title": "（二） 激素替代治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch87-03-11",
+     "title": "2.  促性腺激素缺乏的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-04",
+     "title": "第四节  生长激素缺乏性矮小症",
+     "level": 2
+    },
+    {
+     "anchor": "ch87-04-01",
+     "title": "3.  智力与年龄相称",
+     "level": 3
+    },
+    {
+     "anchor": "ch87-04-01-01",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch87-04-02",
+     "title": "5.  其他",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch88",
+   "title": "第四章垂体后叶疾病",
+   "sections": [
+    {
+     "anchor": "ch88-01",
+     "title": "第一节  尿崩症",
+     "level": 2
+    },
+    {
+     "anchor": "ch88-01-01",
+     "title": "1.  获得性",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-01-01-01",
+     "title": "（二） 诊断方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch88-01-01-02",
+     "title": "（四） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch88-01-01-03",
+     "title": "（一） 激素替代疗法",
+     "level": 4
+    },
+    {
+     "anchor": "ch88-01-01-04",
+     "title": "（二） 其他抗利尿药物",
+     "level": 4
+    },
+    {
+     "anchor": "ch88-02",
+     "title": "第二节  抗利尿不适当综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch88-02-00-01",
+     "title": "（三） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch88-02-01",
+     "title": "1.  病史",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-02-02",
+     "title": "2.  体格检查水肿或腹水+---",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-02-03",
+     "title": "3.  实验室检查血尿素、肌酐高 / 正常高 / 正常低低 / 正常血尿酸高高低低血钾低 / 正常低 / 正常正常正常血白蛋白低 / 正常高 / 正常正常正常ab正常低血皮质醇正常 / 高正常 / 高c血浆肾素高高低低d尿钠排泄率低低高高注：",
+     "level": 3
+    },
+    {
+     "anchor": "ch88-02-04",
+     "title": "2.  对症治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch89",
+   "title": "第五章甲状腺疾病",
+   "sections": [
+    {
+     "anchor": "ch89-01",
+     "title": "第一节  甲状腺功能亢进症",
+     "level": 2
+    },
+    {
+     "anchor": "ch89-01-01",
+     "title": "一、  甲状腺功能亢进症",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-02",
+     "title": "1.  过度刺激促甲状腺激素（TSH）受体",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-03",
+     "title": "2.  自主甲状腺激素分泌",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-04",
+     "title": "二、  非甲状腺功能亢进症",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-05",
+     "title": "1.  甲状腺破坏，激素释放增多",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-06",
+     "title": "2.  非甲状腺来源的甲状腺激素增多",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-06-01",
+     "title": "（一） 甲状腺毒症表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-01-07",
+     "title": "8.  皮肤、毛发",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-08",
+     "title": "1.  眼睑退缩＜2mm",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-09",
+     "title": "2.  轻度软组织受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-10",
+     "title": "3.  眼球突出度不超过正常上限3mm",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-11",
+     "title": "4.  一过性复视或没有复视",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-12",
+     "title": "5.  用润滑型眼药水能缓解角膜暴露症状中重度",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-13",
+     "title": "1.  眼睑退缩≥2mm",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-14",
+     "title": "2.  中度或重度软组织受累",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-15",
+     "title": "3.  眼球突出度超出正常上限≥3mm",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-16",
+     "title": "4.  间歇性或持续性复视极重度",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-17",
+     "title": "2.  严重暴露性角膜病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-17-01",
+     "title": "（四） 与其他疾病的鉴别",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-01-18",
+     "title": "1.  适应证和禁忌证",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-19",
+     "title": "3.  治疗效果",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-01-19-01",
+     "title": "（三） 手术治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-01-19-02",
+     "title": "（四） 其他治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-02",
+     "title": "第二节  甲状腺功能减退症",
+     "level": 2
+    },
+    {
+     "anchor": "ch89-02-00-01",
+     "title": "（一） 根据病变发生的部位",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-02-00-02",
+     "title": "（二） 鉴别诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch89-02-01",
+     "title": "1.  甲状腺激素替代治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-03",
+     "title": "第三节  甲状腺炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch89-04",
+     "title": "第四节  甲状腺肿",
+     "level": 2
+    },
+    {
+     "anchor": "ch89-05",
+     "title": "第五节  甲状腺结节和甲状腺癌",
+     "level": 2
+    },
+    {
+     "anchor": "ch89-05-01",
+     "title": "一、  甲状腺结节",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-05-02",
+     "title": "二、  甲状腺癌",
+     "level": 3
+    },
+    {
+     "anchor": "ch89-05-03",
+     "title": "2.  放射性碘治疗（",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch90",
+   "title": "第六章甲状旁腺疾病",
+   "sections": [
+    {
+     "anchor": "ch90-01",
+     "title": "第一节  甲状旁腺功能亢进症",
+     "level": 2
+    },
+    {
+     "anchor": "ch90-02",
+     "title": "第二节  甲状旁腺功能减退症",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch91",
+   "title": "第七章肾上腺疾病",
+   "sections": [
+    {
+     "anchor": "ch91-01",
+     "title": "第一节  库欣综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch91-01-01",
+     "title": "1.  库欣病",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-01-02",
+     "title": "5.  原发性色素沉着结节性肾上腺皮质病",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-01-02-01",
+     "title": "（一） 诊断依据",
+     "level": 4
+    },
+    {
+     "anchor": "ch91-01-02-02",
+     "title": "（一） 库欣病",
+     "level": 4
+    },
+    {
+     "anchor": "ch91-02",
+     "title": "第二节  原发性醛固酮增多症",
+     "level": 2
+    },
+    {
+     "anchor": "ch91-02-01",
+     "title": "1.  醛固酮瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-03",
+     "title": "第三节  原发性慢性肾上腺皮质功能减退症",
+     "level": 2
+    },
+    {
+     "anchor": "ch91-03-00-01",
+     "title": "（三） 激素检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch91-04",
+     "title": "第四节  先天性肾上腺皮质增生症",
+     "level": 2
+    },
+    {
+     "anchor": "ch91-04-01",
+     "title": "一、  21- 羟化酶缺乏症",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-04-02",
+     "title": "二、  11β- 羟化酶缺乏症",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-04-03",
+     "title": "三、  3β- 羟类固醇脱氢酶缺陷症",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-04-04",
+     "title": "四、  17α- 羟化酶缺陷症",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-04-05",
+     "title": "五、  先天性类脂性肾上腺增生",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-04-06",
+     "title": "六、  先天性肾上腺皮质增生症的治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch91-05",
+     "title": "第五节  嗜铬细胞瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch91-05-00-01",
+     "title": "（一） 心血管系统表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch91-05-00-02",
+     "title": "（二） 代谢紊乱",
+     "level": 4
+    },
+    {
+     "anchor": "ch91-05-00-03",
+     "title": "（三） 其他临床表现",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch92",
+   "title": "第八章糖尿病",
+   "sections": [
+    {
+     "anchor": "ch92-01",
+     "title": "第一节  糖尿病",
+     "level": 2
+    },
+    {
+     "anchor": "ch92-01-00-01",
+     "title": "（三） 混合型糖尿病",
+     "level": 4
+    },
+    {
+     "anchor": "ch92-01-01",
+     "title": "1.  单基因糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-01-02",
+     "title": "1.  遗传因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-01-03",
+     "title": "3.  发病机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-01-03-01",
+     "title": "（一） 基本临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch92-01-03-02",
+     "title": "（二） 常见类型糖尿病的临床特点",
+     "level": 4
+    },
+    {
+     "anchor": "ch92-01-04",
+     "title": "3.  某些特殊类型糖尿病",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-01-04-01",
+     "title": "（一） 糖代谢异常严重程度或控制程度的检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch92-01-04-02",
+     "title": "（二） 胰岛β细胞功能检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch92-01-05",
+     "title": "4.  4～7.0女性＞1.3非空腹＜10.0",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-01-06",
+     "title": "2.  注射制剂",
+     "level": 3
+    },
+    {
+     "anchor": "ch92-02",
+     "title": "第二节  糖尿病酮症酸中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch92-03",
+     "title": "第三节  高渗高血糖综合征",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "anchor": "ch93",
+   "title": "第九章低血糖症与胰岛素瘤",
+   "sections": [
+    {
+     "anchor": "ch93-01",
+     "title": "第一节  低血糖症",
+     "level": 2
+    },
+    {
+     "anchor": "ch93-01-00-01",
+     "title": "（一） 非糖尿病患者的低血糖症",
+     "level": 4
+    },
+    {
+     "anchor": "ch93-02",
+     "title": "第二节  胰岛素瘤",
+     "level": 2
+    },
+    {
+     "anchor": "ch93-02-00-01",
+     "title": "（一） 定性诊断",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch94",
+   "title": "第十章血脂异常性疾病",
+   "sections": [
+    {
+     "anchor": "ch94-00-00-01",
+     "title": "（二） 病因分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch94-00-00-02",
+     "title": "（二） 继发性血脂异常",
+     "level": 4
+    },
+    {
+     "anchor": "ch94-00-00-03",
+     "title": "（一） 治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch94-00-01",
+     "title": "2.  增加运动",
+     "level": 3
+    },
+    {
+     "anchor": "ch94-00-01-01",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch94-00-02",
+     "title": "9.  其他调脂药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch94-00-03",
+     "title": "10.  中药",
+     "level": 3
+    },
+    {
+     "anchor": "ch94-00-03-01",
+     "title": "（四） 其他治疗措施",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch95",
+   "title": "第十一章肥胖症",
+   "sections": [
+    {
+     "anchor": "ch95-00-01",
+     "title": "2.  脂肪组织和脂肪细胞",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch96",
+   "title": "第十二章水、电解质代谢和酸碱平衡失常",
+   "sections": [
+    {
+     "anchor": "ch96-00-01",
+     "title": "2.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01",
+     "title": "第一节  水、钠代谢失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch96-01-01",
+     "title": "一、  失水",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-01-01",
+     "title": "（一） 高渗性失水",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-01-02",
+     "title": "2.  失水过多",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-02-01",
+     "title": "（二） 等渗性失水",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-01-02-02",
+     "title": "（三） 低渗性失水",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-01-02-03",
+     "title": "（一） 高渗性失水",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-01-03",
+     "title": "2.  中度失水",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-04",
+     "title": "3.  重度失水",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-04-01",
+     "title": "（三） 补液方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-01-05",
+     "title": "二、  水过多和水中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-06",
+     "title": "2.  慢性水过多和水中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-07",
+     "title": "三、  低钠血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-08",
+     "title": "4.  特发性低钠血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-01-09",
+     "title": "四、  高钠血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-02",
+     "title": "第二节  钾代谢失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch96-02-01",
+     "title": "一、  钾缺乏和低钾血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-02-01-01",
+     "title": "（一） 缺钾性低钾血症",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-02-01-02",
+     "title": "（二） 补钾种类",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-02-01-03",
+     "title": "（三） 补钾方法",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-02-02",
+     "title": "二、  高钾血症",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-02-03",
+     "title": "1.  心脏表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-02-03-01",
+     "title": "（一） 对抗钾的心脏抑制作用",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-02-03-02",
+     "title": "（二） 促进排钾",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-03",
+     "title": "第三节  酸碱平衡失常",
+     "level": 2
+    },
+    {
+     "anchor": "ch96-03-01",
+     "title": "2.  H",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-02",
+     "title": "一、  代谢性酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-03",
+     "title": "二、  代谢性碱中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-03-01",
+     "title": "（一） 近端肾小管碳酸氢盐最大吸收阈增大- 因未被",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-03-04",
+     "title": "三、  呼吸性酸中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-05",
+     "title": "四、  呼吸性碱中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-05-01",
+     "title": "（一） 中枢性换气过度",
+     "level": 4
+    },
+    {
+     "anchor": "ch96-03-06",
+     "title": "五、  混合型酸碱平衡障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-07",
+     "title": "1.  高HCO3∆∆）-＞高PaCO2或pH＜7.4呼酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-08",
+     "title": "2.  高HCO3低PaCO2代碱合并呼碱--呼碱合并代酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-09",
+     "title": "3.  低HCO3∆∆）低PaCO2或pH＜7.4代酸",
+     "level": 3
+    },
+    {
+     "anchor": "ch96-03-10",
+     "title": "4.  低HCO3代酸合并呼碱高PaCO2",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch97",
+   "title": "第十三章高尿酸血症",
+   "sections": [
+    {
+     "anchor": "ch97-00-00-01",
+     "title": "（一） 原发性HUA",
+     "level": 4
+    },
+    {
+     "anchor": "ch97-00-01",
+     "title": "2.  分型诊断",
+     "level": 3
+    },
+    {
+     "anchor": "ch97-00-02",
+     "title": "2.  促进尿酸排泄的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch97-00-03",
+     "title": "3.  抑制尿酸生成的药物",
+     "level": 3
+    },
+    {
+     "anchor": "ch97-00-04",
+     "title": "5.  辅助降低尿酸的药物",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch98",
+   "title": "第十四章骨质疏松症",
+   "sections": [
+    {
+     "anchor": "ch98-00-00-01",
+     "title": "（一） 骨吸收因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-01",
+     "title": "2.  炎症介质",
+     "level": 3
+    },
+    {
+     "anchor": "ch98-00-01-01",
+     "title": "（二） 骨形成因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-01-02",
+     "title": "（一） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-01-03",
+     "title": "（二） 辅助检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-01-04",
+     "title": "（一） 诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-02",
+     "title": "1.  常见疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch98-00-02-01",
+     "title": "（一） 基础治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch98-00-03",
+     "title": "2.  钙剂和维生素D",
+     "level": 3
+    },
+    {
+     "anchor": "ch98-00-04",
+     "title": "3.  其他机制类药物",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch99",
+   "title": "第十五章性发育异常疾病",
+   "sections": [
+    {
+     "anchor": "ch99-00-01",
+     "title": "一、  性染色体异常疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-00-02",
+     "title": "1.  性腺发育障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-00-03",
+     "title": "2.  雄激素过剩",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-00-04",
+     "title": "1.  睾丸发育障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-00-05",
+     "title": "2.  雄激素合成障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-00-06",
+     "title": "3.  雄激素抵抗或不敏感",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-01",
+     "title": "第一节  性染色体异常疾病",
+     "level": 2
+    },
+    {
+     "anchor": "ch99-01-00-01",
+     "title": "（一） 激素测定",
+     "level": 4
+    },
+    {
+     "anchor": "ch99-01-01",
+     "title": "一、  睾丸发育障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-01-02",
+     "title": "三、  雄激素合成异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-01-03",
+     "title": "四、  雄激素作用异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-01-04",
+     "title": "一、  卵巢发育异常",
+     "level": 3
+    },
+    {
+     "anchor": "ch99-01-05",
+     "title": "二、  雄激素过多",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch100",
+   "title": "第十六章多内分泌腺体疾病",
+   "sections": [
+    {
+     "anchor": "ch100-01",
+     "title": "第一节  多发性内分泌腺瘤病",
+     "level": 2
+    },
+    {
+     "anchor": "ch100-02",
+     "title": "第二节  自身免疫性多内分泌腺综合征",
+     "level": 2
+    },
+    {
+     "anchor": "ch100-02-01",
+     "title": "2.  原发性肾上腺皮质功能不全",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch101",
+   "title": "第十七章神经内分泌肿瘤",
+   "sections": [
+    {
+     "anchor": "ch101-00-01",
+     "title": "2.  胃泌素瘤",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch102",
+   "title": "第十八章异位激素分泌综合征",
+   "sections": [
+    {
+     "anchor": "ch102-00-01",
+     "title": "1.  实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-02",
+     "title": "1. 弥漫性结缔组织病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-03",
+     "title": "2. 血清阴性脊柱关节病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-04",
+     "title": "3. 骨关节病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-05",
+     "title": "4. 遗传、代谢和内分泌疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-06",
+     "title": "5. 与感染相关风湿性疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-07",
+     "title": "6. 骨肿瘤",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-08",
+     "title": "7. 神经血管疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-09",
+     "title": "8. 骨与软骨病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-10",
+     "title": "9. 关节附属器官相关病变",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-11",
+     "title": "10. 其他有关节症状的疾病",
+     "level": 3
+    },
+    {
+     "anchor": "ch102-00-11-01",
+     "title": "（二） 特异性检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch103",
+   "title": "第二章类风湿关节炎",
+   "sections": [
+    {
+     "anchor": "ch103-00-00-01",
+     "title": "（一） 关节表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch103-00-01",
+     "title": "5.  特殊关节",
+     "level": 3
+    },
+    {
+     "anchor": "ch103-00-01-01",
+     "title": "（二） 关节外表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch103-00-02",
+     "title": "1.  皮肤类风湿结节",
+     "level": 3
+    },
+    {
+     "anchor": "ch103-00-02-01",
+     "title": "（三） 自身抗体",
+     "level": 4
+    },
+    {
+     "anchor": "ch103-00-02-02",
+     "title": "（五） 影像学检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch104",
+   "title": "第三章系统性红斑狼疮",
+   "sections": [
+    {
+     "anchor": "ch104-00-00-01",
+     "title": "（一） 遗传",
+     "level": 4
+    },
+    {
+     "anchor": "ch104-00-00-02",
+     "title": "（二） 环境因素",
+     "level": 4
+    },
+    {
+     "anchor": "ch104-00-01",
+     "title": "1. 急性或亚急性皮肤狼疮",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-02",
+     "title": "2. 慢性皮肤狼疮",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-03",
+     "title": "3. 口腔或鼻咽部溃疡",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-04",
+     "title": "4. 非瘢痕形成引起的脱发",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-05",
+     "title": "6. 浆膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-06",
+     "title": "9. 溶血性贫血",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-07",
+     "title": "10. 白细胞减少（＜4×10",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-08",
+     "title": "11. 血小板减少（＜100×10免疫学标准",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-09",
+     "title": "5. 低补体：低C3、低C4、低CH50",
+     "level": 3
+    },
+    {
+     "anchor": "ch104-00-09-01",
+     "title": "（三） 药物治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch104-00-10",
+     "title": "5.  其他药物治疗",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch105",
+   "title": "第四章干燥综合征",
+   "sections": [
+    {
+     "anchor": "ch105-00-00-01",
+     "title": "（一） 干燥的表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch105-00-01",
+     "title": "3.  呼吸系统",
+     "level": 3
+    },
+    {
+     "anchor": "ch105-00-01-01",
+     "title": "（一） 血和尿液检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch105-00-01-02",
+     "title": "（二） 口腔科检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch105-00-01-03",
+     "title": "（三） 眼科检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch105-00-02",
+     "title": "2. 抗SSA（Ro）抗体阳性*",
+     "level": 3
+    },
+    {
+     "anchor": "ch105-00-03",
+     "title": "5. 未刺激的唾液流率≤0.1ml/min",
+     "level": 3
+    },
+    {
+     "anchor": "ch105-00-03-01",
+     "title": "（一） 口干、眼干的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch105-00-03-02",
+     "title": "（二） 腺外表现的治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch106",
+   "title": "第五章脊柱关节炎",
+   "sections": [
+    {
+     "anchor": "ch106-01",
+     "title": "第一节  总论",
+     "level": 2
+    },
+    {
+     "anchor": "ch106-01-01",
+     "title": "1.  葡萄膜炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-02",
+     "title": "2.  银屑病",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-03",
+     "title": "3.  克罗恩病 / 溃疡性结肠炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-04",
+     "title": "4.  前驱感染史",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-05",
+     "title": "6.  影像学提示骶髂关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-06",
+     "title": "1.  关节炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-07",
+     "title": "3.  指 / 趾炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-01-08",
+     "title": "4.  炎性腰背痛既往史",
+     "level": 3
+    },
+    {
+     "anchor": "ch106-02",
+     "title": "第二节  强直性脊柱炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch106-02-00-01",
+     "title": "（二） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch106-02-00-02",
+     "title": "（二） 药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch107",
+   "title": "第六章系统性血管炎",
+   "sections": [
+    {
+     "anchor": "ch107-01",
+     "title": "第一节  概论",
+     "level": 2
+    },
+    {
+     "anchor": "ch107-01-00-01",
+     "title": "（三） 特殊检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch107-02",
+     "title": "第二节  大动脉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch107-02-00-01",
+     "title": "（二） 影像学检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch107-02-01",
+     "title": "4.  PET、PET-MRA",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-02",
+     "title": "1.  大血管血管炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-03",
+     "title": "3.  血管炎的影像学证据评分项：临床表现+1",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-04",
+     "title": "1.  女性+2",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-05",
+     "title": "2.  血管炎引起的心绞痛或缺血性心脏疼痛+2",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-06",
+     "title": "3.  四肢间歇性跛行血管检查结果+2",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-07",
+     "title": "1.  动脉杂音+2",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-08",
+     "title": "2.  上肢动脉搏动减弱+2",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-09",
+     "title": "3.  颈动脉搏动减弱或压痛+1",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-10",
+     "title": "4.  双上肢收缩压差≥20mmHg",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-02-11",
+     "title": "2.  血管炎累及双侧对称的动脉分支+3",
+     "level": 3
+    },
+    {
+     "anchor": "ch107-03",
+     "title": "第三节  巨细胞动脉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch107-04",
+     "title": "第四节  结节性多动脉炎",
+     "level": 2
+    },
+    {
+     "anchor": "ch107-04-00-01",
+     "title": "（一） 系统性PAN",
+     "level": 4
+    },
+    {
+     "anchor": "ch107-05",
+     "title": "第六节  贝赫切特病",
+     "level": 2
+    },
+    {
+     "anchor": "ch107-05-00-01",
+     "title": "（一） 基本症状",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch108",
+   "title": "第七章特发性炎症性肌病",
+   "sections": [
+    {
+     "anchor": "ch108-00-01",
+     "title": "1.3",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-02",
+     "title": "1.5≥40 岁",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-03",
+     "title": "2.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-04",
+     "title": "2.2肌无力",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-05",
+     "title": "0.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-06",
+     "title": "0.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-07",
+     "title": "0.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-08",
+     "title": "0.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-09",
+     "title": "1.9",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-10",
+     "title": "1.6",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-11",
+     "title": "0.9",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-12",
+     "title": "1.2皮肤表现向阳疹",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-13",
+     "title": "3.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-14",
+     "title": "3.2",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-15",
+     "title": "2.1",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-16",
+     "title": "2.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-17",
+     "title": "3.3",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-18",
+     "title": "3.7其他临床表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-19",
+     "title": "0.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-20",
+     "title": "0.6实验室检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-21",
+     "title": "3.9",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-22",
+     "title": "3.8",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-23",
+     "title": "1.3",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-24",
+     "title": "1.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-25",
+     "title": "1.7",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-26",
+     "title": "1.2束周肌萎缩",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-27",
+     "title": "1.9镶边空泡",
+     "level": 3
+    },
+    {
+     "anchor": "ch108-00-28",
+     "title": "3.1",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch109",
+   "title": "第八章系统性硬化症",
+   "sections": [
+    {
+     "anchor": "ch109-00-01",
+     "title": "2.  抗纤维化药物",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch110",
+   "title": "第九章痛风",
+   "sections": [
+    {
+     "anchor": "ch110-00-01",
+     "title": "2.  其他共病",
+     "level": 3
+    },
+    {
+     "anchor": "ch110-00-01-01",
+     "title": "（二） 药物治疗",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch111",
+   "title": "第十章骨关节炎",
+   "sections": [
+    {
+     "anchor": "ch111-00-01",
+     "title": "2.  软骨下骨",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch112",
+   "title": "第十一章IgG4 相关性疾病",
+   "sections": [
+    {
+     "anchor": "ch112-00-01",
+     "title": "5.  泌尿系统",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch113",
+   "title": "第十二章抗磷脂综合征",
+   "sections": [
+    {
+     "anchor": "ch113-00-01",
+     "title": "2.  病理妊娠",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch114",
+   "title": "第十三章成人斯蒂尔病",
+   "sections": []
+  },
+  {
+   "anchor": "ch115",
+   "title": "第十四章复发性多软骨炎",
+   "sections": [
+    {
+     "anchor": "ch115-00-01",
+     "title": "1.  眼炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-02",
+     "title": "1.  明确的发作性耳软骨炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-03",
+     "title": "2.  听力下降",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-04",
+     "title": "2.  明确的发作性鼻软骨炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-05",
+     "title": "3.  前庭功能障碍",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-06",
+     "title": "3.  明确的发作性喉、气管软骨炎",
+     "level": 3
+    },
+    {
+     "anchor": "ch115-00-07",
+     "title": "4.  血清阴性多关节炎",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch116",
+   "title": "第十五章风湿热",
+   "sections": [
+    {
+     "anchor": "ch116-00-00-01",
+     "title": "（一） 实验室检查",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch117",
+   "title": "第十六章纤维肌痛综合征",
+   "sections": [
+    {
+     "anchor": "ch117-00-01",
+     "title": "2.  受损靶部位",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch118",
+   "title": "第二章中毒",
+   "sections": [
+    {
+     "anchor": "ch118-01",
+     "title": "第一节  概述",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-01-00-01",
+     "title": "（一） 病因",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-01-00-02",
+     "title": "（二） 中毒机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-01-01",
+     "title": "1.  体内毒物代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-02",
+     "title": "3.  影响毒物作用的因素",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-03",
+     "title": "1.  皮肤黏膜表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-04",
+     "title": "3.  神经系统表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-05",
+     "title": "4.  呼吸系统表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-06",
+     "title": "5.  循环系统表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-07",
+     "title": "6.  泌尿系统表现",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-07-01",
+     "title": "（二） 慢性中毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-01-07-02",
+     "title": "（二） 急性中毒治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-01-08",
+     "title": "4.  促进已吸收毒物排出",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-09",
+     "title": "5.  解毒药",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-01-09-01",
+     "title": "（三） 慢性中毒的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02",
+     "title": "第二节  农药中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-02-01",
+     "title": "一、  急性有机磷杀虫药中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-01-01",
+     "title": "（三） 急性中毒诊断分级",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-02",
+     "title": "0.4",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-03",
+     "title": "0.5",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-04",
+     "title": "二、  急性百草枯中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-04-01",
+     "title": "（二） 系统损伤",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-04-02",
+     "title": "（一） 复苏",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-05",
+     "title": "3.  器官功能支持",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-05-01",
+     "title": "（二） 减少毒物吸收",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-05-02",
+     "title": "（三） 增加毒物排出",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-05-03",
+     "title": "（四） 其他治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-06",
+     "title": "三、  氨基甲酸酯类杀虫剂中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-07",
+     "title": "四、  灭鼠药中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-07-01",
+     "title": "（一） 按灭鼠药起效急缓分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-07-02",
+     "title": "（二） 按灭鼠药的毒理作用分类",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-02-08",
+     "title": "1.  抗凝血类灭鼠药",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-09",
+     "title": "3.  其他类灭鼠药",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-10",
+     "title": "1.  薄层层析法和气相色谱分析，检",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-11",
+     "title": "2.  中毒性心肌炎致心律失常和ST",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-12",
+     "title": "1. 巯靛反应法在中毒患者检测标本",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-13",
+     "title": "1.  轻型：头痛、头晕、视力模糊、乏力、",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-14",
+     "title": "3.  血与尿中柠檬酸含量增高、血酮",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-15",
+     "title": "2.  中型：除上述，尚有分泌物多、烦",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-16",
+     "title": "3.  重型：昏迷、惊厥、严重心律失常、瞳孔缩小、肠麻痹、大小便失禁、心肺",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-17",
+     "title": "1.  出血时间延长，凝血时间和凝血溴鼠隆、溴敌隆同上",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-18",
+     "title": "1.  早期：恶心、呕吐、腹痛、低热、食欲",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-19",
+     "title": "2.  Ⅱ、Ⅶ、Ⅸ、Ⅹ凝血因子减少或活",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-20",
+     "title": "2.  中晚期：皮下广泛出血，血尿，鼻和",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-21",
+     "title": "1.  轻者表现：胸闷、咳嗽、口咽 / 鼻咽",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-22",
+     "title": "2.  重者表现：惊厥、抽搐、肌肉抽动、",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-23",
+     "title": "3.  严重者表现：肺水肿、脑水肿、心律",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-24",
+     "title": "4.  呼吸支持：常有窒息及呼吸衰竭风险，重",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-25",
+     "title": "3.  血液净化（血液灌流、血液透析、血浆置",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-02-26",
+     "title": "2.  吸入中毒：应立即转移患者，置于空气新",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03",
+     "title": "第三节  急性毒品中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-03-00-01",
+     "title": "（一） 麻醉（镇痛）药",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-01",
+     "title": "2.  可卡因类",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03-01-01",
+     "title": "（二） 精神药",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-01-02",
+     "title": "（一） 麻醉药",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-01-03",
+     "title": "（二） 精神药",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-01-04",
+     "title": "（二） 急性中毒临床表现",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-02",
+     "title": "1.  麻醉药",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03-03",
+     "title": "2.  精神药",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03-03-01",
+     "title": "（三） 实验室检查",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-04",
+     "title": "2.  其他检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03-04-01",
+     "title": "（二） 清除毒物",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-05",
+     "title": "2.  洗胃",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-03-05-01",
+     "title": "（三） 解毒药",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-03-05-02",
+     "title": "（四） 对症治疗措施",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-04",
+     "title": "第四节  急性乙醇中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-04-00-01",
+     "title": "（二） 中毒机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-04-01",
+     "title": "1.  急性毒害作用",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-04-02",
+     "title": "2.  耐受性、依赖性和戒断综合征",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-04-03",
+     "title": "3.  长期酗酒的危害",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-04-04",
+     "title": "1.  兴奋期",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-04-04-01",
+     "title": "（一） 急性中毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05",
+     "title": "第五节  镇静催眠药中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-05-00-01",
+     "title": "（一） 苯二氮䓬类",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-00-02",
+     "title": "（二） 巴比妥类",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-00-03",
+     "title": "（二） 中毒机制",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-00-04",
+     "title": "（一） 急性中毒",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-01",
+     "title": "1.  轻症",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-05-02",
+     "title": "3.  动脉血气分析",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-05-02-01",
+     "title": "（一） 诊断",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-02-02",
+     "title": "（一） 急性中毒的治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-05-03",
+     "title": "1.  维持昏迷患者重要器官功能",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-05-04",
+     "title": "2.  清除毒物",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-05-04-01",
+     "title": "（二） 慢性中毒的治疗原则",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-06",
+     "title": "第六节  急性一氧化碳中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-06-00-01",
+     "title": "（二） 氧疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-07",
+     "title": "第七节  急性亚硝酸盐中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-08",
+     "title": "第八节  有机溶剂中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-08-01",
+     "title": "1.  苯中毒机制",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-08-02",
+     "title": "2.  慢性中毒",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-08-02-01",
+     "title": "（四） 肾脏损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-08-02-02",
+     "title": "（五） 造血功能损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-08-02-03",
+     "title": "（六） 皮肤损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-08-02-04",
+     "title": "（八） 心血管损害",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-09",
+     "title": "第九节  毒蛇咬伤中毒",
+     "level": 2
+    },
+    {
+     "anchor": "ch118-09-01",
+     "title": "2.  血循毒2+参与下，",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-09-02",
+     "title": "1.  神经毒损害",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-09-02-01",
+     "title": "（一） 局部处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-09-02-02",
+     "title": "（二） 尽早足量使用抗蛇毒血清",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-09-02-03",
+     "title": "（五） 辅助治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch118-09-03",
+     "title": "2.  山莨菪碱",
+     "level": 3
+    },
+    {
+     "anchor": "ch118-09-04",
+     "title": "3.  防治感染",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch119",
+   "title": "第三章中暑",
+   "sections": [
+    {
+     "anchor": "ch119-00-00-01",
+     "title": "（一） 体温调节",
+     "level": 4
+    },
+    {
+     "anchor": "ch119-00-01",
+     "title": "1.  体温调节方式",
+     "level": 3
+    },
+    {
+     "anchor": "ch119-00-01-01",
+     "title": "（二） 高温环境对人体各系统的影响",
+     "level": 4
+    },
+    {
+     "anchor": "ch119-00-02",
+     "title": "4.  水和电解质代谢",
+     "level": 3
+    },
+    {
+     "anchor": "ch119-00-02-01",
+     "title": "（二） 并发症治疗",
+     "level": 4
+    },
+    {
+     "anchor": "ch119-00-02-02",
+     "title": "（三） 监测",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch120",
+   "title": "第四章冻僵",
+   "sections": [
+    {
+     "anchor": "ch120-00-00-01",
+     "title": "（二） 院内处理",
+     "level": 4
+    },
+    {
+     "anchor": "ch120-00-01",
+     "title": "3.  支持和监护措施",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "anchor": "ch121",
+   "title": "第五章高原病",
+   "sections": [
+    {
+     "anchor": "ch121-00-01",
+     "title": "2.  心电图检查",
+     "level": 3
+    },
+    {
+     "anchor": "ch121-00-02",
+     "title": "2.  高原肺水肿",
+     "level": 3
+    },
+    {
+     "anchor": "ch121-00-02-01",
+     "title": "（一） 急性高原反应",
+     "level": 4
+    },
+    {
+     "anchor": "ch121-00-02-02",
+     "title": "（二） 高原肺水肿",
+     "level": 4
+    },
+    {
+     "anchor": "ch121-00-03",
+     "title": "4.  药物治疗",
+     "level": 3
+    },
+    {
+     "anchor": "ch121-00-03-01",
+     "title": "（四） 慢性高原病",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch122",
+   "title": "第六章淹溺",
+   "sections": [
+    {
+     "anchor": "ch122-00-00-01",
+     "title": "（一） 院前急救",
+     "level": 4
+    },
+    {
+     "anchor": "ch122-00-00-02",
+     "title": "（二） 院内处理",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "anchor": "ch123",
+   "title": "第七章电击",
+   "sections": []
+  }
+ ]
+}

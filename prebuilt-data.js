@@ -1,0 +1,1 @@
+(function(){if(typeof DATA==="undefined"){window.__PREBUILT_PARTS=null;return;}var S=JSON.parse((window.__PREBUILT_PARTS||[]).join(""));window.__PREBUILT_PARTS=null;Object.keys(S).forEach(function(k){DATA[k]=S[k];});try{window.dispatchEvent(new Event("hashchange"));}catch(e){}})();
