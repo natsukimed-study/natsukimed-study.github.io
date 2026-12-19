@@ -6,19 +6,15 @@ on:
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
-  group: pages
+  group: pages-publish
   cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  publish:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Download site package
         run: |
           set -e
@@ -28,25 +24,18 @@ jobs:
           curl -L --fail --retry 5 --retry-delay 5 -o dl/part2 "https://litter.catbox.moe/gp3e68" &
           curl -L --fail --retry 5 --retry-delay 5 -o dl/part3 "https://litter.catbox.moe/nowkut" &
           wait
-          cat dl/part0 dl/part1 dl/part2 dl/part3 > site.zip
-          ls -lh site.zip dl/part*
-          unzip -q site.zip -d site
+          cat dl/part0 dl/part1 dl/part2 dl/part3 > /tmp/site.zip
+          rm -rf dl
+          unzip -q /tmp/site.zip -d site
           test -f site/index.html
           du -sh site
-      - name: Ensure Pages workflow mode
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Publish to main
         run: |
-          curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages" -d '{"build_type":"workflow"}' || true
-          curl -sS -X PUT -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages" -d '{"build_type":"workflow"}' || true
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          cp -a site/. .
+          rm -rf site /tmp/site.zip
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "publish site [skip ci]" || echo "no changes"
+          git push origin HEAD:main
