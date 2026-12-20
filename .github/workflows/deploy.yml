@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study)
+# delta publish (natsukimed-study) r2
 on:
   push:
     branches: [main]
