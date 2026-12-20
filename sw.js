@@ -13,7 +13,7 @@ self.addEventListener('fetch',e=>{
   const isNav=req.mode==='navigate'||p==='/'||p==='/index.html';
   const net=async()=>{ const res=await fetch(req); if(res&&res.ok){ try{ const c=await caches.open(VERSION); await c.put(req,res.clone()); }catch(err){} } return res; };
   if(isNav){
-    e.respondWith(net().catch(()=>caches.match(req).then(r=>r||fetch(req))));
+    e.respondWith(caches.match(req).then(r=>{ const f=net().catch(()=>null); return r||f.then(x=>x||new Response('',{status:504})); }));
     return;
   }
   if(IMMUTABLE.some(rx=>rx.test(p))){
