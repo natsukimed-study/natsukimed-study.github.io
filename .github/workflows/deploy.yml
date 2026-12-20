@@ -1,4 +1,5 @@
 name: Deploy Clinical Study Platform
+# cdn loader v3 (natsukimed-study)
 on:
   push:
     branches: [main]

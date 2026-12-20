@@ -6,8 +6,8 @@ let html=fs.readFileSync(idxPath,'utf8');
 if(html.indexOf('id="bootLoader"')>=0){ console.log('[loader] already loader, skip'); process.exit(0); }
 const m=html.match(/[?&]v=([0-9a-f]{10})/);
 const hash=m?m[1]:crypto.createHash('md5').update(html).digest('hex').slice(0,10);
-const CDN='https://gcore.jsdelivr.net/gh/15289528473/15289528473.github.io@main/';
-const CDNS=[CDN,'https://testingcf.jsdelivr.net/gh/15289528473/15289528473.github.io@main/','https://cdn.jsdmirror.com/gh/15289528473/15289528473.github.io@main/'];
+const CDN='https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/';
+const CDNS=[CDN,'https://testingcf.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/','https://cdn.jsdmirror.com/gh/natsukimed-study/natsukimed-study.github.io@main/'];
 let appHtml=html.replace(/((?:src|href)=")\/(?!\/)((?:__pub\/c\/\d+\.js|prebuilt-data(?:-\d+)?\.js)(?:\?v=[0-9a-f]+)?)"/g, '$1'+CDN+'$2"');
 const appName='app-'+hash+'.html';
 fs.writeFileSync(path.join(site,appName),appHtml);
