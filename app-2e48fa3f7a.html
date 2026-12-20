@@ -1973,16 +1973,53 @@ html[data-ambient="off"] #ambient{display:none!important}
 }
 /* ===== 四季氛围层：春樱 / 夏萤 / 秋叶 / 冬雪（与「氛围」开关联动） ===== */
 #seasonFx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;transition:background .9s ease}
-#seasonCanvas{display:block;width:100%;height:100%;opacity:.96}
-html[data-season="spring"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 86% 4%,rgba(255,176,205,.22),transparent 72%),radial-gradient(ellipse 52% 44% at 4% 96%,rgba(158,224,178,.16),transparent 72%)}
-html[data-season="summer"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 82% 8%,rgba(255,218,120,.18),transparent 70%),radial-gradient(ellipse 52% 48% at 8% 92%,rgba(56,196,160,.16),transparent 72%)}
-html[data-season="autumn"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 10% 6%,rgba(255,196,110,.20),transparent 70%),radial-gradient(ellipse 50% 42% at 90% 94%,rgba(238,132,76,.14),transparent 72%)}
-html[data-season="winter"] #seasonFx{background:radial-gradient(ellipse 58% 48% at 84% 6%,rgba(132,188,255,.20),transparent 72%),radial-gradient(ellipse 52% 46% at 6% 94%,rgba(198,228,255,.24),transparent 74%)}
-html[data-theme="dark"][data-season="spring"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 86% 4%,rgba(255,146,190,.14),transparent 72%),radial-gradient(ellipse 52% 44% at 4% 96%,rgba(110,210,150,.10),transparent 72%)}
-html[data-theme="dark"][data-season="summer"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 82% 8%,rgba(255,205,96,.13),transparent 70%),radial-gradient(ellipse 52% 48% at 8% 92%,rgba(44,184,150,.12),transparent 72%)}
-html[data-theme="dark"][data-season="autumn"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 10% 6%,rgba(244,172,88,.14),transparent 70%),radial-gradient(ellipse 50% 42% at 90% 94%,rgba(214,104,56,.11),transparent 72%)}
-html[data-theme="dark"][data-season="winter"] #seasonFx{background:radial-gradient(ellipse 58% 48% at 84% 6%,rgba(110,166,246,.16),transparent 72%),radial-gradient(ellipse 52% 46% at 6% 94%,rgba(166,208,255,.13),transparent 74%)}
+#seasonFx::before,#seasonFx::after{content:"";position:absolute;pointer-events:none;z-index:0}
+#seasonFx::before{width:155vmax;height:155vmax;right:-62vmax;top:-82vmax;border-radius:50%;filter:blur(38px);opacity:.6;transform-origin:50% 50%;animation:seasonSpin 96s linear infinite}
+#seasonFx::after{left:-18vmax;bottom:-22vmax;width:82vmax;height:82vmax;border-radius:50%;filter:blur(40px);opacity:.72;animation:seasonFloat 18s ease-in-out infinite alternate}
+#seasonCanvas{position:relative;z-index:1;display:block;width:100%;height:100%;opacity:.98}
+#seasonDeco{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#seasonDeco svg{position:absolute;inset:0;width:100%;height:100%}
+#seasonDeco .sd-group{display:none}
+html[data-season="spring"] #seasonDeco .sd-spring{display:block}
+html[data-season="summer"] #seasonDeco .sd-summer{display:block}
+html[data-season="autumn"] #seasonDeco .sd-autumn{display:block}
+html[data-season="winter"] #seasonDeco .sd-winter{display:block}
+html[data-season="off"] #seasonDeco{display:none}
+#seasonDeco .sd-sway{transform-box:view-box;transform-origin:1440px 0px;animation:seasonSway 9s ease-in-out infinite alternate}
+#seasonDeco .sd-sway-l{transform-box:view-box;transform-origin:260px 0px;animation:seasonSway 11s ease-in-out infinite alternate}
+#seasonDeco .sd-tw{animation:seasonTwinkle 3.6s ease-in-out infinite}
+@keyframes seasonSway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
+@keyframes seasonTwinkle{0%,100%{opacity:.25}50%{opacity:.9}}
+@media (max-width:760px){#seasonDeco{opacity:.65}}
+@media (prefers-reduced-motion: reduce){#seasonDeco .sd-sway,#seasonDeco .sd-sway-l,#seasonDeco .sd-tw{animation:none!important}}
+@keyframes seasonSpin{to{transform:rotate(360deg)}}
+@keyframes seasonFloat{from{transform:translate3d(-2vw,2vh,0) scale(1)}to{transform:translate3d(6vw,-4vh,0) scale(1.12)}}
+html[data-season="spring"] #seasonFx{background:radial-gradient(ellipse 62% 50% at 86% 0%,rgba(255,164,202,.26),transparent 70%),radial-gradient(ellipse 54% 44% at 2% 98%,rgba(142,222,170,.18),transparent 72%),radial-gradient(ellipse 42% 34% at 20% 22%,rgba(255,226,236,.20),transparent 72%)}
+html[data-season="spring"] #seasonFx::before{background:conic-gradient(from 20deg,rgba(255,188,216,.22),transparent 14%,rgba(255,234,242,.13) 30%,transparent 46%,rgba(176,235,194,.14) 64%,transparent 82%,rgba(255,188,216,.22))}
+html[data-season="spring"] #seasonFx::after{background:radial-gradient(circle at 40% 30%,rgba(255,170,205,.22),rgba(255,205,225,.10) 42%,transparent 70%)}
+html[data-season="summer"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 84% 4%,rgba(255,214,104,.22),transparent 70%),radial-gradient(ellipse 52% 48% at 4% 94%,rgba(48,196,156,.18),transparent 72%),radial-gradient(ellipse 40% 32% at 48% 12%,rgba(255,236,178,.14),transparent 72%)}
+html[data-season="summer"] #seasonFx::before{background:conic-gradient(from 30deg,rgba(255,224,130,.20),transparent 12%,rgba(255,245,205,.12) 26%,transparent 40%,rgba(96,228,186,.12) 60%,transparent 80%,rgba(255,224,130,.20))}
+html[data-season="summer"] #seasonFx::after{background:radial-gradient(circle at 45% 35%,rgba(255,216,120,.20),rgba(104,220,170,.08) 46%,transparent 70%)}
+html[data-season="autumn"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 8% 4%,rgba(255,196,110,.24),transparent 70%),radial-gradient(ellipse 50% 42% at 92% 94%,rgba(238,132,76,.16),transparent 72%),radial-gradient(ellipse 38% 32% at 72% 18%,rgba(255,226,164,.13),transparent 72%)}
+html[data-season="autumn"] #seasonFx::before{background:conic-gradient(from 15deg,rgba(255,184,96,.22),transparent 14%,rgba(255,224,152,.13) 30%,transparent 46%,rgba(226,112,64,.14) 64%,transparent 82%,rgba(255,184,96,.22))}
+html[data-season="autumn"] #seasonFx::after{background:radial-gradient(circle at 40% 35%,rgba(255,178,94,.20),rgba(236,120,68,.09) 44%,transparent 70%)}
+html[data-season="winter"] #seasonFx{background:radial-gradient(ellipse 60% 48% at 84% 4%,rgba(132,188,255,.24),transparent 72%),radial-gradient(ellipse 52% 46% at 6% 94%,rgba(198,228,255,.26),transparent 74%),radial-gradient(ellipse 38% 32% at 32% 14%,rgba(224,240,255,.16),transparent 72%)}
+html[data-season="winter"] #seasonFx::before{background:conic-gradient(from 0deg,rgba(164,206,255,.22),transparent 14%,rgba(236,246,255,.16) 28%,transparent 44%,rgba(122,186,255,.14) 62%,transparent 80%,rgba(164,206,255,.22))}
+html[data-season="winter"] #seasonFx::after{background:radial-gradient(circle at 45% 30%,rgba(190,222,255,.22),rgba(122,178,255,.09) 46%,transparent 72%)}
+html[data-theme="dark"][data-season="spring"] #seasonFx{background:radial-gradient(ellipse 62% 50% at 86% 0%,rgba(255,146,190,.18),transparent 70%),radial-gradient(ellipse 54% 44% at 2% 98%,rgba(110,210,150,.12),transparent 72%),radial-gradient(ellipse 42% 34% at 20% 22%,rgba(255,206,226,.10),transparent 72%)}
+html[data-theme="dark"][data-season="spring"] #seasonFx::before{background:conic-gradient(from 20deg,rgba(255,150,196,.18),transparent 14%,rgba(255,214,232,.09) 30%,transparent 46%,rgba(112,214,158,.10) 64%,transparent 82%,rgba(255,150,196,.18))}
+html[data-theme="dark"][data-season="spring"] #seasonFx::after{background:radial-gradient(circle at 40% 30%,rgba(255,142,190,.16),rgba(255,190,215,.06) 44%,transparent 70%)}
+html[data-theme="dark"][data-season="summer"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 84% 4%,rgba(255,205,96,.16),transparent 70%),radial-gradient(ellipse 52% 48% at 4% 94%,rgba(44,184,150,.14),transparent 72%),radial-gradient(ellipse 40% 32% at 48% 12%,rgba(255,224,140,.08),transparent 72%)}
+html[data-theme="dark"][data-season="summer"] #seasonFx::before{background:conic-gradient(from 30deg,rgba(255,204,104,.16),transparent 12%,rgba(255,236,176,.08) 26%,transparent 40%,rgba(70,206,170,.10) 60%,transparent 80%,rgba(255,204,104,.16))}
+html[data-theme="dark"][data-season="summer"] #seasonFx::after{background:radial-gradient(circle at 45% 35%,rgba(255,196,96,.14),rgba(74,200,154,.07) 46%,transparent 70%)}
+html[data-theme="dark"][data-season="autumn"] #seasonFx{background:radial-gradient(ellipse 58% 46% at 8% 4%,rgba(244,172,88,.18),transparent 70%),radial-gradient(ellipse 50% 42% at 92% 94%,rgba(214,104,56,.14),transparent 72%),radial-gradient(ellipse 38% 32% at 72% 18%,rgba(255,212,140,.08),transparent 72%)}
+html[data-theme="dark"][data-season="autumn"] #seasonFx::before{background:conic-gradient(from 15deg,rgba(244,168,82,.17),transparent 14%,rgba(255,208,134,.09) 30%,transparent 46%,rgba(206,96,54,.11) 64%,transparent 82%,rgba(244,168,82,.17))}
+html[data-theme="dark"][data-season="autumn"] #seasonFx::after{background:radial-gradient(circle at 40% 35%,rgba(244,160,80,.15),rgba(214,98,54,.07) 44%,transparent 70%)}
+html[data-theme="dark"][data-season="winter"] #seasonFx{background:radial-gradient(ellipse 60% 48% at 84% 4%,rgba(110,166,246,.20),transparent 72%),radial-gradient(ellipse 52% 46% at 6% 94%,rgba(166,208,255,.15),transparent 74%),radial-gradient(ellipse 38% 32% at 32% 14%,rgba(200,226,255,.09),transparent 72%)}
+html[data-theme="dark"][data-season="winter"] #seasonFx::before{background:conic-gradient(from 0deg,rgba(134,182,246,.18),transparent 14%,rgba(218,236,255,.11) 28%,transparent 44%,rgba(98,158,238,.11) 62%,transparent 80%,rgba(134,182,246,.18))}
+html[data-theme="dark"][data-season="winter"] #seasonFx::after{background:radial-gradient(circle at 45% 30%,rgba(156,198,250,.16),rgba(96,154,238,.07) 46%,transparent 72%)}
 html[data-season="off"] #seasonFx{display:none!important}
+@media (prefers-reduced-motion: reduce){#seasonFx::before,#seasonFx::after{animation:none!important}}
 .appearance .row:has([data-amb]) .mini-btn{padding:3px 7px!important}
 @media (max-width:899px){.appearance .row:has([data-amb]) .mini-btn{padding:3px 6px!important}}
 </style>
@@ -2033,27 +2070,27 @@ html[data-season="off"] #seasonFx{display:none!important}
 }
 </style>
 
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=87316f00e3">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=87316f00e3">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=2e48fa3f7a">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=2e48fa3f7a">
 </head>
 <body>
 <div class="splash" id="splash"><div class="splash-in"><img class="splash-logo" alt="" src="data:image/png;base64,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"><div class="splash-txt"><div class="splash-t">临床医学学习站</div><div class="splash-s">PERSONAL MEDICAL STUDY</div></div></div><div class="splash-p"><i></i></div></div><div class="boot-bar" id="bootBar" aria-hidden="true"><i></i></div>
@@ -2161,7 +2198,80 @@ html[data-season="off"] #seasonFx{display:none!important}
 
 </div>
 <div id="ambient" aria-hidden="true"><i class="amb amb1"></i><i class="amb amb2"></i><i class="amb amb3"></i></div>
-<div id="seasonFx" aria-hidden="true"><canvas id="seasonCanvas"></canvas></div>
+<div id="seasonFx" aria-hidden="true"><canvas id="seasonCanvas"></canvas><div id="seasonDeco"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="sd-moonglow"><stop offset="0" stop-color="#ffe6a0" stop-opacity=".34"/><stop offset=".5" stop-color="#ffd77a" stop-opacity=".14"/><stop offset="1" stop-color="#ffd77a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sd-frost"><stop offset="0" stop-color="#e8f4ff" stop-opacity=".26"/><stop offset=".6" stop-color="#a9d0ff" stop-opacity=".10"/><stop offset="1" stop-color="#a9d0ff" stop-opacity="0"/></radialGradient>
+    <mask id="sd-moonmask" maskUnits="userSpaceOnUse" x="-52" y="-52" width="104" height="104"><rect x="-52" y="-52" width="104" height="104" fill="#ffffff"/><circle cx="15" cy="-7" r="31" fill="#000000"/></mask>
+    <g id="sd-flower">
+      <ellipse cx="0" cy="-7.5" rx="5" ry="8" fill="#ffb2d0" fill-opacity=".88"/>
+      <ellipse cx="0" cy="-7.5" rx="5" ry="8" fill="#ffc0d8" fill-opacity=".88" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-7.5" rx="5" ry="8" fill="#ffb8d4" fill-opacity=".88" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-7.5" rx="5" ry="8" fill="#ffc4da" fill-opacity=".88" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-7.5" rx="5" ry="8" fill="#ffafcf" fill-opacity=".88" transform="rotate(288)"/>
+      <circle r="3.2" fill="#ffe49a"/>
+    </g>
+    <path id="sd-star" d="M0,-9 C1.6,-2.6 2.6,-1.6 9,0 C2.6,1.6 1.6,2.6 0,9 C-1.6,2.6 -2.6,1.6 -9,0 C-2.6,-1.6 -1.6,-2.6 0,-9 Z"/>
+    <g id="sd-ginkgo"><path d="M0,14 C-2,6 -8,3 -15,-3 C-10,-11 -4,-15 0,-15 C4,-15 10,-11 15,-3 C8,3 2,6 0,14 Z" fill="currentColor"/><path d="M0,14 L0,23" stroke="#b98536" stroke-width="2.2" stroke-linecap="round" fill="none"/></g>
+    <g id="sd-maple"><path d="M0,-17 L4.5,-6 L15,-9 L9,1 L15,10 L4.5,8 L0,18 L-4.5,8 L-15,10 L-9,1 L-15,-9 L-4.5,-6 Z" fill="currentColor"/><path d="M0,16 L0,26" stroke="#9b4d2f" stroke-width="2.2" stroke-linecap="round" fill="none"/></g>
+    <g id="sd-arm"><line x1="0" y1="0" x2="0" y2="-32"/><path d="M0,-10 L-7,-17 M0,-10 L7,-17 M0,-21 L-5,-26 M0,-21 L5,-26" fill="none"/></g>
+    <g id="sd-flake" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <use href="#sd-arm"/><use href="#sd-arm" transform="rotate(60)"/><use href="#sd-arm" transform="rotate(120)"/>
+      <use href="#sd-arm" transform="rotate(180)"/><use href="#sd-arm" transform="rotate(240)"/><use href="#sd-arm" transform="rotate(300)"/>
+    </g>
+  </defs>
+  <g class="sd-group sd-spring sd-sway">
+    <path d="M1470,4 C1385,18 1300,48 1215,84 C1150,108 1090,112 1018,136" fill="none" stroke="#9a6f84" stroke-width="6" stroke-linecap="round" opacity=".26"/>
+    <path d="M1342,38 C1308,74 1272,96 1222,120" fill="none" stroke="#9a6f84" stroke-width="3.6" stroke-linecap="round" opacity=".22"/>
+    <path d="M1215,84 C1178,60 1132,52 1088,50 M1152,110 C1120,140 1080,158 1036,166" fill="none" stroke="#9a6f84" stroke-width="3.2" stroke-linecap="round" opacity=".2"/>
+    <ellipse cx="1278" cy="82" rx="13" ry="5.5" fill="#8fcfa2" opacity=".42" transform="rotate(-28 1278 82)"/>
+    <ellipse cx="1148" cy="122" rx="12" ry="5" fill="#8fcfa2" opacity=".4" transform="rotate(22 1148 122)"/>
+    <ellipse cx="1074" cy="66" rx="11" ry="4.6" fill="#8fcfa2" opacity=".38" transform="rotate(-12 1074 66)"/>
+    <use href="#sd-flower" transform="translate(1368 42) scale(1.25)"/>
+    <use href="#sd-flower" transform="translate(1262 74) scale(1.05) rotate(18)"/>
+    <use href="#sd-flower" transform="translate(1172 62) scale(.88) rotate(-12)"/>
+    <use href="#sd-flower" transform="translate(1112 112) scale(1.15) rotate(30)"/>
+    <use href="#sd-flower" transform="translate(1042 140) scale(.92)"/>
+    <use href="#sd-flower" transform="translate(1205 124) scale(.72) rotate(40)"/>
+    <use href="#sd-flower" transform="translate(1040 56) scale(.66) rotate(12)"/>
+    <use href="#sd-flower" transform="translate(1420 84) scale(.58) rotate(-18)"/>
+  </g>
+  <g class="sd-group sd-summer">
+    <circle cx="1024" cy="42" r="98" fill="url(#sd-moonglow)"/>
+    <g transform="translate(1024 42) scale(.86)"><circle r="38" fill="#ffcf62" opacity=".85" mask="url(#sd-moonmask)"/></g>
+    <path d="M620,44 L700,28 L842,34 L902,66 M648,66 L700,28" fill="none" stroke="#ffe7a6" stroke-width="1.4" stroke-linecap="round" opacity=".18"/>
+    <use href="#sd-star" class="sd-tw" transform="translate(648 46) scale(.8)" fill="#fff2c2" opacity=".72"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-1.3s" transform="translate(708 30) scale(.55)" fill="#fff6d8" opacity=".65"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-2.4s" transform="translate(850 38) scale(.9)" fill="#fff2c2" opacity=".78"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-.7s" transform="translate(910 66) scale(.6)" fill="#fff6d8" opacity=".6"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-1.9s" transform="translate(430 42) scale(.7)" fill="#fff2c2" opacity=".68"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-2.9s" transform="translate(1140 34) scale(.55)" fill="#fff6d8" opacity=".62"/>
+    <use href="#sd-star" class="sd-tw" style="animation-delay:-.4s" transform="translate(1320 52) scale(.62)" fill="#fff2c2" opacity=".6"/>
+    <circle cx="566" cy="56" r="1.8" fill="#fff4c8" opacity=".55"/><circle cx="762" cy="52" r="1.6" fill="#fff4c8" opacity=".5"/>
+    <circle cx="958" cy="28" r="1.7" fill="#fff4c8" opacity=".5"/><circle cx="1258" cy="34" r="1.5" fill="#fff4c8" opacity=".45"/>
+  </g>
+  <g class="sd-group sd-autumn sd-sway-l">
+    <path d="M250,2 C330,28 405,54 486,76 C548,93 606,96 668,122" fill="none" stroke="#7b5a48" stroke-width="6" stroke-linecap="round" opacity=".28"/>
+    <path d="M392,50 C438,34 486,30 534,32 M520,84 C554,112 590,132 632,146" fill="none" stroke="#7b5a48" stroke-width="3.4" stroke-linecap="round" opacity=".23"/>
+    <use href="#sd-ginkgo" transform="translate(352 42) rotate(-24) scale(.95)" color="#f2b544" opacity=".72"/>
+    <use href="#sd-maple" transform="translate(438 42) rotate(18) scale(.8)" color="#e07a3e" opacity=".7"/>
+    <use href="#sd-ginkgo" transform="translate(506 30) rotate(28) scale(.7)" color="#f6c560" opacity=".68"/>
+    <use href="#sd-maple" transform="translate(574 92) rotate(-8) scale(.92)" color="#d95f3a" opacity=".72"/>
+    <use href="#sd-ginkgo" transform="translate(652 116) rotate(38) scale(.82)" color="#f0a93c" opacity=".7"/>
+    <use href="#sd-maple" transform="translate(468 82) rotate(44) scale(.62)" color="#e89a3c" opacity=".62"/>
+    <use href="#sd-ginkgo" transform="translate(618 142) rotate(-16) scale(.58)" color="#f2b544" opacity=".58"/>
+    <use href="#sd-maple" transform="translate(1382 112) rotate(22) scale(.78)" color="#e27b3e" opacity=".62"/>
+    <use href="#sd-ginkgo" transform="translate(1324 150) rotate(-30) scale(.66)" color="#f2b544" opacity=".58"/>
+  </g>
+  <g class="sd-group sd-winter">
+    <circle cx="1040" cy="38" r="120" fill="url(#sd-frost)"/>
+    <use href="#sd-flake" transform="translate(1040 38) scale(1.18)" color="#d9ecff" opacity=".34"/>
+    <use href="#sd-flake" transform="translate(1214 42) scale(.82)" color="#d9ecff" opacity=".27"/>
+    <use href="#sd-flake" transform="translate(628 42) scale(.74)" color="#d9ecff" opacity=".26"/>
+    <use href="#sd-flake" transform="translate(402 48) scale(.56)" color="#d9ecff" opacity=".23"/>
+    <use href="#sd-flake" transform="translate(846 30) scale(.5)" color="#d9ecff" opacity=".22"/>
+  </g>
+</svg></div></div>
 <div id="toast"></div>
 <!-- 静态资源注册：生化代谢总图（难点突破中由 JS 动态渲染引用，保持与教材页一致的相对路径） -->
 <img src="教材/生化代谢图.jpg" alt="生化代谢通路总图" style="display:none" aria-hidden="true">
@@ -111344,7 +111454,7 @@ init();
 
 </script>
 <!-- 批次 b01：2 篇 mechanism 医学纪实，各 10 章，macro 全空 -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=2e48fa3f7a"></script>
 
 
 
@@ -112477,7 +112587,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 </script>
 
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=2e48fa3f7a"></script>
 
 
 
@@ -113149,7 +113259,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=2e48fa3f7a"></script>
 
 
 
@@ -113841,15 +113951,15 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   } catch (e) { /* 首次渲染尚未完成时忽略 */ }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=2e48fa3f7a"></script>
 
 
 
@@ -115139,7 +115249,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   setTimeout(kill, 15000);
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=2e48fa3f7a"></script>
 
 
 
@@ -115154,7 +115264,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 <script>
 (function(){ if(/^#\/diseases/.test(location.hash)){ try{ window.dispatchEvent(new Event("hashchange")); }catch(e){} } })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=2e48fa3f7a"></script>
 
 
 
@@ -115427,7 +115537,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 
 
 <!-- 预防医学课程：框架导图 / 第一章知识点 / 第一章题库（人卫第8版教材） -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=2e48fa3f7a"></script>
 
 
 
@@ -115639,6 +115749,40 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   }
   var fireWarm=makeGlow('rgba(255,246,170,.95)','rgba(255,208,90,.44)','rgba(255,175,40,.14)');
   var fireLime=makeGlow('rgba(228,255,170,.95)','rgba(140,235,120,.42)','rgba(70,200,120,.13)');
+  var glint=sprite(48,48,function(g){
+    g.translate(24,24);
+    var grd=g.createRadialGradient(0,0,0,0,0,22);
+    grd.addColorStop(0,'rgba(255,255,255,.95)');grd.addColorStop(.28,'rgba(255,255,255,.34)');
+    grd.addColorStop(.6,'rgba(255,250,220,.12)');grd.addColorStop(1,'rgba(255,250,220,0)');
+    g.fillStyle=grd;g.beginPath();g.arc(0,0,22,0,TAU);g.fill();
+    g.fillStyle='rgba(255,255,255,.95)';
+    g.beginPath();g.moveTo(0,-17);g.quadraticCurveTo(2.3,-2.3,17,0);g.quadraticCurveTo(2.3,2.3,0,17);
+    g.quadraticCurveTo(-2.3,2.3,-17,0);g.quadraticCurveTo(-2.3,-2.3,0,-17);g.fill();
+  });
+  function makeBokeh(c1,c2){
+    return sprite(64,64,function(g){
+      var grd=g.createRadialGradient(32,32,0,32,32,32);
+      grd.addColorStop(0,c1);grd.addColorStop(.55,c2);grd.addColorStop(1,'rgba(0,0,0,0)');
+      g.fillStyle=grd;g.beginPath();g.arc(32,32,32,0,TAU);g.fill();
+    });
+  }
+  var bokehPink=makeBokeh('rgba(255,216,232,.65)','rgba(255,166,204,.17)');
+  var bokehGreen=makeBokeh('rgba(196,240,208,.52)','rgba(142,220,174,.14)');
+  var bokehGold=makeBokeh('rgba(255,230,154,.60)','rgba(255,194,86,.15)');
+  var bokehTeal=makeBokeh('rgba(164,236,214,.48)','rgba(58,196,162,.13)');
+  var bokehIcy=makeBokeh('rgba(220,238,255,.62)','rgba(136,188,255,.16)');
+  var blossom=sprite(56,56,function(g){
+    g.translate(28,28);
+    for(var k=0;k<5;k++){
+      g.save();g.rotate(k*TAU/5);
+      var pgr=g.createRadialGradient(0,-10,0,0,-10,14);
+      pgr.addColorStop(0,'rgba(255,246,250,.98)');pgr.addColorStop(.55,'rgba(255,188,216,.95)');pgr.addColorStop(1,'rgba(255,150,192,.32)');
+      g.fillStyle=pgr;g.beginPath();g.ellipse(0,-13,7.4,12,0,0,TAU);g.fill();g.restore();
+    }
+    var cgr=g.createRadialGradient(0,0,0,0,0,5);
+    cgr.addColorStop(0,'rgba(255,238,176,1)');cgr.addColorStop(1,'rgba(242,168,88,.85)');
+    g.fillStyle=cgr;g.beginPath();g.arc(0,0,4.4,0,TAU);g.fill();
+  });
 
   /* ---------- 状态与粒子 ---------- */
   var W=Math.max(1,window.innerWidth), H=Math.max(1,window.innerHeight), DPR=1;
@@ -115655,99 +115799,199 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
     parts=[];time=0;
     var k=W<760?.55:1, n=0, i=0, d=0;
     if(m==='winter'){
-      n=Math.round(54*k);
+      n=Math.round(94*k);
       for(i=0;i<n;i++){
         d=Math.random();
-        parts.push({x:rand(-20,W+20),y:rand(-H,H),r:1.0+d*2.2,vy:.38+d*.85,vx:rand(-.22,.22),
-          sway:rand(7,24),sp:rand(.008,.017),ph:rand(0,TAU),rot:rand(0,TAU),vr:rand(-.014,.014),
-          a:rand(.42,.9),flake:d>.72});
+        parts.push({kind:'snow',x:rand(-20,W+20),y:rand(-H,H),r:.8+d*2.8,vy:.3+d*1.08,vx:rand(-.3,.3),
+          sway:rand(8,28),sp:rand(.007,.017),ph:rand(0,TAU),rot:rand(0,TAU),vr:rand(-.018,.018),
+          a:rand(.42,.96),flake:d>.62});
       }
+      n=Math.round(24*k);
+      for(i=0;i<n;i++) parts.push({kind:'glint',x:rand(0,W),y:rand(0,H),size:rand(5,13),vx:rand(-.12,.12),vy:rand(.06,.18),ph:rand(0,TAU),ps:rand(.015,.04),a:rand(.5,.95)});
+      n=Math.round(9*k);
+      for(i=0;i<n;i++) parts.push({kind:'bokeh',x:rand(-60,W+60),y:rand(-60,H+60),size:rand(56,136),vy:rand(.10,.22),vx:rand(-.12,.12),ph:rand(0,TAU),a:rand(.09,.20),spr:bokehIcy});
     }else if(m==='spring'){
-      n=Math.round(44*k);var ps=[petalPink,petalPale,petalDeep];
+      n=Math.round(72*k);var ps=[petalPink,petalPale,petalDeep];
       for(i=0;i<n;i++){
         d=Math.random();
-        parts.push({x:rand(-W*.15,W*1.05),y:rand(-H,H),size:rand(12,21)+d*3,vy:.42+d*.55,
-          vx:rand(.18,.5),sway:rand(10,28),sp:rand(.008,.016),ph:rand(0,TAU),rot:rand(0,TAU),
-          vr:rand(-.022,.022),flip:rand(0,TAU),fs:rand(.008,.016),a:rand(.55,.92),
+        parts.push({kind:'petal',x:rand(-W*.15,W*1.05),y:rand(-H,H),size:rand(10,23)+d*4,vy:.4+d*.62,
+          vx:rand(.14,.52),sway:rand(10,30),sp:rand(.007,.016),ph:rand(0,TAU),rot:rand(0,TAU),
+          vr:rand(-.024,.024),flip:rand(0,TAU),fs:rand(.008,.017),a:rand(.55,.96),
           spr:ps[(Math.random()*ps.length)|0]});
       }
-    }else if(m==='autumn'){
-      n=Math.round(30*k);var ls=[leafGinkgo,mapleGold,mapleRed];
+      n=Math.round(24*k);
       for(i=0;i<n;i++){
         d=Math.random();
-        parts.push({x:rand(-W*.2,W*1.1),y:rand(-H,H),size:rand(18,32)+d*6,vy:.52+d*.62,
-          vx:rand(-.34,.32),sway:rand(16,40),sp:rand(.006,.013),ph:rand(0,TAU),rot:rand(0,TAU),
-          vr:rand(-.018,.018),flip:rand(0,TAU),fs:rand(.008,.015),a:rand(.62,.95),
+        parts.push({kind:'blossom',x:rand(-W*.1,W*1.05),y:rand(-H,H),size:rand(15,25)+d*6,vy:.3+d*.38,
+          vx:rand(.08,.32),sway:rand(12,30),sp:rand(.006,.013),ph:rand(0,TAU),rot:rand(0,TAU),
+          vr:rand(-.012,.012),a:rand(.62,.95)});
+      }
+      n=Math.round(14*k);
+      for(i=0;i<n;i++) parts.push({kind:'bokeh',x:rand(-60,W+60),y:rand(-60,H+60),size:rand(46,122),vy:rand(.12,.28),vx:rand(-.08,.22),ph:rand(0,TAU),a:rand(.09,.20),spr:Math.random()<.68?bokehPink:bokehGreen});
+      n=Math.round(16*k);
+      for(i=0;i<n;i++) parts.push({kind:'glint',x:rand(0,W),y:rand(0,H),size:rand(4,10),vx:rand(-.1,.16),vy:rand(.04,.16),ph:rand(0,TAU),ps:rand(.018,.045),a:rand(.45,.9)});
+    }else if(m==='autumn'){
+      n=Math.round(54*k);var ls=[leafGinkgo,mapleGold,mapleRed];
+      for(i=0;i<n;i++){
+        d=Math.random();
+        parts.push({kind:'leaf',x:rand(-W*.2,W*1.1),y:rand(-H,H),size:rand(16,33)+d*10,vy:.48+d*.66,
+          vx:rand(-.36,.34),sway:rand(16,42),sp:rand(.006,.013),ph:rand(0,TAU),rot:rand(0,TAU),
+          vr:rand(-.02,.02),flip:rand(0,TAU),fs:rand(.008,.016),a:rand(.62,.98),
           spr:ls[(Math.random()*ls.length)|0]});
       }
+      n=Math.round(28*k);
+      for(i=0;i<n;i++) parts.push({kind:'glint',x:rand(0,W),y:rand(0,H),size:rand(4,11),vx:rand(-.14,.24),vy:rand(.04,.18),ph:rand(0,TAU),ps:rand(.016,.04),a:rand(.4,.88)});
+      n=Math.round(10*k);
+      for(i=0;i<n;i++) parts.push({kind:'bokeh',x:rand(-60,W+60),y:rand(-60,H+60),size:rand(48,128),vy:rand(.1,.22),vx:rand(-.16,.14),ph:rand(0,TAU),a:rand(.09,.20),spr:bokehGold});
+      n=Math.round(9*k);
+      for(i=0;i<n;i++) parts.push({kind:'streak',x:rand(-W*.2,W),y:rand(H*.12,H*.9),len:rand(90,210),vx:rand(1.2,2.4),amp:rand(5,15),sp:rand(.004,.009),ph:rand(0,TAU),a:rand(.07,.16)});
     }else if(m==='summer'){
-      n=Math.round(38*k);
+      n=Math.round(66*k);
       for(i=0;i<n;i++){
         d=Math.random();
-        parts.push({x:rand(0,W),y:rand(0,H),ang:rand(0,TAU),speed:rand(.12,.4)+d*.18,turn:rand(-.012,.012),
-          wob:rand(.0006,.0018),ph:rand(0,TAU),pulse:rand(0,TAU),ps:rand(.012,.032),
-          size:rand(16,30)+d*10,a:rand(.55,.95),spr:Math.random()<.7?fireWarm:fireLime});
+        parts.push({kind:'fire',x:rand(0,W),y:rand(0,H),ang:rand(0,TAU),speed:rand(.1,.42)+d*.2,turn:rand(-.014,.014),
+          wob:rand(.0006,.0018),ph:rand(0,TAU),pulse:rand(0,TAU),ps:rand(.012,.034),
+          size:rand(16,32)+d*12,a:rand(.58,.98),spr:Math.random()<.68?fireWarm:fireLime});
       }
+      n=Math.round(52*k);
+      for(i=0;i<n;i++) parts.push({kind:'glint',x:rand(0,W),y:rand(0,H),size:rand(4,11),vx:rand(-.07,.07),vy:rand(-.06,.06),ph:rand(0,TAU),ps:rand(.02,.055),a:rand(.4,.9)});
+      n=Math.round(12*k);
+      for(i=0;i<n;i++) parts.push({kind:'bokeh',x:rand(-60,W+60),y:rand(-60,H+60),size:rand(60,160),vy:rand(-.07,.04),vx:rand(-.1,.12),ph:rand(0,TAU),a:rand(.08,.18),spr:Math.random()<.62?bokehGold:bokehTeal});
     }
   }
   function updateDraw(dt,dark){
     var c=ctx;
     c.clearRect(0,0,W,H);
-    var i=0,p,s=0,fx=0,glow=0,sx=0;
+    var i=0,p,s=0,fx=0,glow=0,yy=0,tl=0;
     if(mode==='winter'){
       for(i=0;i<parts.length;i++){
         p=parts[i];
-        if(dt){
-          p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.25)*dt;p.rot+=p.vr*dt;
-          if(p.y>H+18){p.y=-18;p.x=rand(-20,W+20);}
-          if(p.x<-30)p.x=W+20;else if(p.x>W+30)p.x=-20;
-        }
-        c.globalAlpha=p.a;
-        if(p.flake){
-          s=p.r*13;c.save();c.translate(p.x,p.y);c.rotate(p.rot);c.drawImage(snowFlake,-s/2,-s/2,s,s);c.restore();
-        }else{
-          s=p.r*6;c.drawImage(snowDot,p.x-s/2,p.y-s/2,s,s);
+        if(p.kind==='snow'){
+          if(dt){
+            p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.28)*dt;p.rot+=p.vr*dt;
+            if(p.y>H+20){p.y=-20;p.x=rand(-20,W+20);}
+            if(p.x<-32)p.x=W+22;else if(p.x>W+32)p.x=-22;
+          }
+          c.globalAlpha=p.a;
+          if(p.flake){
+            s=p.r*13;c.save();c.translate(p.x,p.y);c.rotate(p.rot);c.drawImage(snowFlake,-s/2,-s/2,s,s);c.restore();
+          }else{
+            s=p.r*6;c.drawImage(snowDot,p.x-s/2,p.y-s/2,s,s);
+          }
+        }else if(p.kind==='glint'){
+          if(dt){p.ph+=p.ps*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.y>H+18)p.y=-18;if(p.x<-18)p.x=W+18;else if(p.x>W+18)p.x=-18;}
+          glow=Math.pow(Math.max(0,Math.sin(p.ph)),3);
+          c.globalAlpha=p.a*glow;s=p.size*(.8+glow*.5);c.drawImage(glint,p.x-s/2,p.y-s/2,s,s);
+        }else if(p.kind==='bokeh'){
+          if(dt){
+            p.x+=(p.vx+Math.sin(time*.003+p.ph)*.06)*dt;p.y+=p.vy*dt;
+            if(p.y>H+p.size){p.y=-p.size;p.x=rand(-60,W+60);}
+            if(p.x>W+p.size+40)p.x=-p.size;else if(p.x<-p.size-40)p.x=W+p.size;
+          }
+          c.globalAlpha=p.a;c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
         }
       }
     }else if(mode==='spring'){
       for(i=0;i<parts.length;i++){
         p=parts[i];
-        if(dt){
-          p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.26)*dt;p.rot+=p.vr*dt;p.flip+=p.fs*dt;
-          if(p.y>H+28){p.y=-28;p.x=rand(-W*.2,W*.95);}
-          if(p.x>W+35)p.x=-35;
+        if(p.kind==='petal'){
+          if(dt){
+            p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.3)*dt;p.rot+=p.vr*dt;p.flip+=p.fs*dt;
+            if(p.y>H+28){p.y=-28;p.x=rand(-W*.2,W*.95);}
+            if(p.x>W+40)p.x=-40;
+          }
+          c.globalAlpha=p.a;c.save();c.translate(p.x,p.y);c.rotate(p.rot);
+          fx=Math.cos(p.flip);if(Math.abs(fx)<.22)fx=fx<0?-.22:.22;
+          c.scale(fx,1);c.drawImage(p.spr,-p.size/2,-p.size/2,p.size,p.size);c.restore();
+        }else if(p.kind==='blossom'){
+          if(dt){
+            p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.34)*dt;p.rot+=p.vr*dt;
+            if(p.y>H+32){p.y=-32;p.x=rand(-W*.15,W*1.02);}
+            if(p.x>W+38)p.x=-38;
+          }
+          c.globalAlpha=p.a;c.save();c.translate(p.x,p.y);c.rotate(p.rot);
+          c.drawImage(blossom,-p.size/2,-p.size/2,p.size,p.size);c.restore();
+        }else if(p.kind==='glint'){
+          if(dt){p.ph+=p.ps*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.y>H+15)p.y=-15;if(p.x<-15)p.x=W+15;else if(p.x>W+15)p.x=-15;}
+          glow=Math.pow(Math.max(0,Math.sin(p.ph)),2.8);
+          c.globalAlpha=p.a*glow;s=p.size*(.8+glow*.45);c.drawImage(glint,p.x-s/2,p.y-s/2,s,s);
+        }else if(p.kind==='bokeh'){
+          if(dt){
+            p.x+=(p.vx+Math.sin(time*.003+p.ph)*.07)*dt;p.y+=p.vy*dt;
+            if(p.y>H+p.size){p.y=-p.size;p.x=rand(-60,W+60);}
+            if(p.x>W+p.size+40)p.x=-p.size;else if(p.x<-p.size-40)p.x=W+p.size;
+          }
+          c.globalAlpha=p.a;c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
         }
-        c.globalAlpha=p.a;c.save();c.translate(p.x,p.y);c.rotate(p.rot);
-        fx=Math.cos(p.flip);if(Math.abs(fx)<.22)fx=fx<0?-.22:.22;
-        c.scale(fx,1);c.drawImage(p.spr,-p.size/2,-p.size/2,p.size,p.size);c.restore();
       }
     }else if(mode==='autumn'){
       for(i=0;i<parts.length;i++){
         p=parts[i];
-        if(dt){
-          p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.36)*dt;p.rot+=p.vr*dt;p.flip+=p.fs*dt;
-          if(p.y>H+38){p.y=-38;p.x=rand(-W*.2,W*1.05);}
-          if(p.x>W+45)p.x=-45;else if(p.x<-45)p.x=W+45;
+        if(p.kind==='leaf'){
+          if(dt){
+            p.y+=p.vy*dt;p.x+=(p.vx+Math.sin(time*p.sp+p.ph)*.38)*dt;p.rot+=p.vr*dt;p.flip+=p.fs*dt;
+            if(p.y>H+38){p.y=-38;p.x=rand(-W*.2,W*1.05);}
+            if(p.x>W+45)p.x=-45;else if(p.x<-45)p.x=W+45;
+          }
+          c.globalAlpha=p.a;c.save();c.translate(p.x,p.y);c.rotate(p.rot);
+          fx=Math.cos(p.flip);if(Math.abs(fx)<.22)fx=fx<0?-.22:.22;
+          c.scale(fx,1);c.drawImage(p.spr,-p.size/2,-p.size/2,p.size,p.size);c.restore();
+        }else if(p.kind==='glint'){
+          if(dt){p.ph+=p.ps*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.y>H+15)p.y=-15;if(p.x>W+20)p.x=-20;else if(p.x<-20)p.x=W+20;}
+          glow=Math.pow(Math.max(0,Math.sin(p.ph)),2.6);
+          c.globalAlpha=p.a*glow;s=p.size*(.8+glow*.5);c.drawImage(glint,p.x-s/2,p.y-s/2,s,s);
+        }else if(p.kind==='bokeh'){
+          if(dt){
+            p.x+=(p.vx+Math.sin(time*.003+p.ph)*.06)*dt;p.y+=p.vy*dt;
+            if(p.y>H+p.size){p.y=-p.size;p.x=rand(-60,W+60);}
+            if(p.x>W+p.size+40)p.x=-p.size;else if(p.x<-p.size-40)p.x=W+p.size;
+          }
+          c.globalAlpha=p.a;c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
+        }else if(p.kind==='streak'){
+          if(dt){p.x+=p.vx*dt;if(p.x>W+p.len+40){p.x=-p.len-40;p.y=rand(H*.12,H*.9);}}
+          yy=p.y+Math.sin(time*p.sp+p.ph)*p.amp;
+          c.globalAlpha=p.a;c.strokeStyle=dark?'rgba(255,224,156,1)':'rgba(204,140,56,1)';
+          c.lineWidth=1.4;c.lineCap='round';
+          c.beginPath();c.moveTo(p.x,yy);c.quadraticCurveTo(p.x+p.len*.5,yy-7,p.x+p.len,yy+2);c.stroke();
         }
-        c.globalAlpha=p.a;c.save();c.translate(p.x,p.y);c.rotate(p.rot);
-        fx=Math.cos(p.flip);if(Math.abs(fx)<.22)fx=fx<0?-.22:.22;
-        c.scale(fx,1);c.drawImage(p.spr,-p.size/2,-p.size/2,p.size,p.size);c.restore();
       }
     }else if(mode==='summer'){
       for(i=0;i<parts.length;i++){
         p=parts[i];
-        if(dt){
-          p.ang+=(p.turn+Math.sin(time*p.wob+p.ph)*.004)*dt;
-          p.x+=Math.cos(p.ang)*p.speed*dt;p.y+=Math.sin(p.ang)*p.speed*dt;p.pulse+=p.ps*dt;
-          if(p.x<-45)p.x=W+45;else if(p.x>W+45)p.x=-45;
-          if(p.y<-45)p.y=H+45;else if(p.y>H+45)p.y=-45;
+        if(p.kind==='fire'){
+          if(dt){
+            p.ang+=(p.turn+Math.sin(time*p.wob+p.ph)*.004)*dt;
+            p.x+=Math.cos(p.ang)*p.speed*dt;p.y+=Math.sin(p.ang)*p.speed*dt;p.pulse+=p.ps*dt;
+            if(p.x<-45)p.x=W+45;else if(p.x>W+45)p.x=-45;
+            if(p.y<-45)p.y=H+45;else if(p.y>H+45)p.y=-45;
+          }
+          glow=.2+.8*Math.pow(Math.max(0,Math.sin(p.pulse)),2.4);
+          tl=p.size*1.15;
+          c.save();
+          c.globalAlpha=p.a*glow*.32;c.strokeStyle=dark?'rgba(255,240,170,.9)':'rgba(132,132,40,.55)';
+          c.lineWidth=Math.max(1,p.size*.07);c.lineCap='round';
+          c.beginPath();c.moveTo(p.x,p.y);c.lineTo(p.x-Math.cos(p.ang)*tl,p.y-Math.sin(p.ang)*tl);c.stroke();
+          c.restore();
+          c.globalAlpha=p.a*glow;c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
+          c.globalAlpha=Math.min(1,p.a*glow*.95);
+          c.fillStyle=dark?'rgba(255,250,210,.95)':'rgba(122,128,38,.55)';
+          c.beginPath();c.arc(p.x,p.y,Math.max(1.1,p.size*.045),0,TAU);c.fill();
+        }else if(p.kind==='glint'){
+          if(dt){
+            p.ph+=p.ps*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;
+            if(p.y>H+15)p.y=-15;else if(p.y<-15)p.y=H+15;
+            if(p.x>W+15)p.x=-15;else if(p.x<-15)p.x=W+15;
+          }
+          glow=Math.pow(Math.max(0,Math.sin(p.ph)),2.6);
+          c.globalAlpha=p.a*glow;s=p.size*(.8+glow*.4);c.drawImage(glint,p.x-s/2,p.y-s/2,s,s);
+        }else if(p.kind==='bokeh'){
+          if(dt){
+            p.x+=(p.vx+Math.sin(time*.0025+p.ph)*.05)*dt;p.y+=p.vy*dt;
+            if(p.y>H+p.size){p.y=-p.size;p.x=rand(-60,W+60);}else if(p.y<-p.size){p.y=H+p.size;}
+            if(p.x>W+p.size+50)p.x=-p.size;else if(p.x<-p.size-50)p.x=W+p.size;
+          }
+          c.globalAlpha=p.a;c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
         }
-        glow=.2+.8*Math.pow(Math.max(0,Math.sin(p.pulse)),2.4);
-        c.globalAlpha=p.a*glow;
-        c.drawImage(p.spr,p.x-p.size/2,p.y-p.size/2,p.size,p.size);
-        c.globalAlpha=Math.min(1,p.a*glow*.95);
-        c.fillStyle=dark?'rgba(255,250,210,.95)':'rgba(122,128,38,.55)';
-        c.beginPath();c.arc(p.x,p.y,Math.max(1.1,p.size*.045),0,TAU);c.fill();
       }
     }
     c.globalAlpha=1;
@@ -115792,13 +116036,13 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   window.__seasonFx.set(root.dataset.season||'off');
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=2e48fa3f7a"></script>
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=87316f00e3"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=87316f00e3"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=2e48fa3f7a"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=2e48fa3f7a"></script>
 </body>
 <!-- ==== PATCH MANIFEST ====
 kp-anatomy-ch1.js   解剖第一章 kp（10）
