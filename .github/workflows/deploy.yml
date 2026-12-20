@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r3
+# delta publish (natsukimed-study) r4
 on:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-ebdb2d4114/delta.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-724d262c05/delta.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -28,6 +28,8 @@ jobs:
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
+          find . -maxdepth 1 -name 'prebuilt-data-*.js' ! -name 'prebuilt-data.js' -delete
+          find __pub/c -maxdepth 1 -name '*.js' -delete
           cp -a delta/. .
           rm -rf delta /tmp/delta.zip
           touch .nojekyll
