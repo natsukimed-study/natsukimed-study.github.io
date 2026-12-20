@@ -995,3 +995,396 @@
   /* 首屏初始化已延后到全部补丁执行完毕之后，无需再额外 nav() 重渲染 */
 })();
 ;
+/* ===== points-explain-v1.js
+   难点突破 · 机制推导式精讲（样板：胃肠穿孔所致急性腹膜炎为何腹式呼吸消失）
+   - 只在 DATA.points 中新增 1 条结构化精讲样板，不改动旧难点条目
+   - 精讲卡片支持：逐步推导 / 全篇阅读 / 合上书自测 / 已掌握标记
+   - 样式只走平台现有主题变量，浅色/深色/移动端通用
+*/
+(function(){
+  if (typeof window === 'undefined' || typeof DATA === 'undefined') return;
+  if (window.__ptExplainLoaded) return;
+  window.__ptExplainLoaded = true;
+
+  /* ---------- 1. 样式 ---------- */
+  var CSS = `
+.pt-exp-card{position:relative;overflow:hidden;padding:0;background:var(--panel);border:1px solid var(--line2);border-radius:16px;box-shadow:0 10px 28px rgba(15,23,42,.07)}
+:root[data-theme="dark"] .pt-exp-card{box-shadow:0 14px 34px rgba(0,0,0,.30)}
+.pt-exp-card::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--primary),var(--cyan) 52%,var(--orange));opacity:.92}
+.pt-exp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:16px 20px 0}
+.pt-exp-badge{display:inline-flex;align-items:center;gap:7px;font-size:calc(12.5px * var(--fs-k));font-weight:800;letter-spacing:.04em;color:var(--primary2);background:var(--primaryBg);border:1px solid var(--line2);border-radius:999px;padding:4px 11px;line-height:1.4}
+.pt-exp-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 3px var(--cyanBg)}
+.pt-exp-lv{color:var(--orange);font-size:calc(13px * var(--fs-k));letter-spacing:1px;font-weight:700}
+.pt-exp-mastered-tag{display:none;align-items:center;gap:4px;font-size:calc(12.5px * var(--fs-k));font-weight:700;color:var(--green);background:var(--greenBg);border:1px solid var(--green);border-radius:999px;padding:3px 10px;line-height:1.4}
+.pt-exp-card.is-mastered .pt-exp-mastered-tag{display:inline-flex}
+.pt-exp-head{padding:11px 20px 0}
+.pt-exp-eyebrow{font-size:calc(12.5px * var(--fs-k));font-weight:700;letter-spacing:.10em;color:var(--text3);margin-bottom:6px}
+.pt-exp-title{margin:0 0 10px;font-size:calc(22px * var(--fs-k));line-height:1.45;font-weight:800;color:var(--text);letter-spacing:.01em}
+.pt-exp-card .pt-crumb{margin:0}
+.pt-exp-core{position:relative;margin:14px 20px 0;padding:13px 16px 13px 18px;border-radius:12px;background:linear-gradient(135deg,var(--primaryBg),transparent 72%),var(--panel2);border:1px solid var(--line)}
+.pt-exp-core::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--primary),var(--cyan))}
+.pt-exp-core-tag{display:inline-block;margin-bottom:5px;font-size:calc(12.5px * var(--fs-k));font-weight:800;letter-spacing:.06em;color:var(--primary2)}
+.pt-exp-core-txt{font-size:calc(16.5px * var(--fs-k));line-height:1.75;color:var(--text)}
+.pt-exp-core-txt b{color:var(--primary2);font-weight:800}
+.pt-exp-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 20px 0}
+.pt-exp-seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.pt-exp-seg button{font-family:inherit;border:0;background:transparent;color:var(--text2);font-size:calc(13.5px * var(--fs-k));font-weight:700;padding:5px 13px;border-radius:999px;cursor:pointer;transition:all .18s;line-height:1.5}
+.pt-exp-seg button.active{background:var(--panel);color:var(--primary2);box-shadow:0 2px 8px rgba(15,23,42,.10)}
+:root[data-theme="dark"] .pt-exp-seg button.active{box-shadow:0 2px 8px rgba(0,0,0,.30)}
+.pt-exp-progress{display:flex;align-items:center;gap:9px;font-size:calc(13px * var(--fs-k));font-weight:700;color:var(--text3)}
+.pt-exp-dots{display:flex;align-items:center;gap:5px}
+.pt-exp-dot{width:7px;height:7px;border-radius:50%;background:var(--line2);transition:all .22s}
+.pt-exp-dot.done{background:var(--primary2)}
+.pt-exp-dot.cur{background:var(--cyan);box-shadow:0 0 0 3px var(--cyanBg)}
+.pt-exp-body{padding:14px 20px 2px}
+.pt-exp-step{position:relative;padding:0 0 13px 42px}
+.pt-exp-step::before{content:'';position:absolute;left:15px;top:31px;bottom:-1px;width:1px;background:linear-gradient(var(--line2),transparent)}
+.pt-exp-step:last-child::before{display:none}
+.pt-exp-step.is-hidden{display:none}
+.pt-exp-stepnum{position:absolute;left:0;top:0;width:31px;height:31px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:calc(12px * var(--fs-k));font-weight:800;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,var(--primary),var(--cyan));box-shadow:0 4px 12px var(--primaryBg)}
+.pt-exp-step.is-hidden + .pt-exp-step .pt-exp-stepnum{opacity:.72}
+.pt-exp-step-inner{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pt-exp-step-kicker{font-size:calc(12.5px * var(--fs-k));font-weight:800;letter-spacing:.05em;color:var(--primary2);margin-bottom:3px}
+.pt-exp-step h4{margin:0 0 10px;font-size:calc(17.5px * var(--fs-k));line-height:1.45;font-weight:800;color:var(--text)}
+.pt-exp-step-bd{font-size:calc(15.5px * var(--fs-k));line-height:1.78;color:var(--text2)}
+.pt-exp-step-bd p{margin:0 0 8px}
+.pt-exp-step-bd p:last-child{margin-bottom:0}
+.pt-exp-step-bd b{color:var(--text);font-weight:800}
+.pt-exp-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 9px}
+.pt-exp-mini{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+.pt-exp-mini-t{font-size:calc(13px * var(--fs-k));font-weight:800;letter-spacing:.03em;color:var(--cyan);margin-bottom:5px}
+.pt-exp-mini p{margin:0;font-size:calc(14.5px * var(--fs-k));line-height:1.7}
+.pt-exp-chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
+.pt-exp-node{display:inline-flex;align-items:center;padding:5px 10px;border-radius:8px;border:1px solid var(--line2);background:var(--panel);color:var(--text);font-size:calc(13.8px * var(--fs-k));font-weight:700;line-height:1.45}
+.pt-exp-node.hot{border-color:var(--primary);background:var(--primaryBg);color:var(--primary2)}
+.pt-exp-node.warn{border-color:var(--orange);background:var(--orangeBg);color:var(--orange)}
+.pt-exp-arrow{font-weight:800;font-size:calc(14px * var(--fs-k));color:var(--text3);opacity:.75}
+.pt-exp-layers{display:flex;flex-direction:column;gap:9px;margin:2px 0 9px}
+.pt-exp-layer{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:11px 12px 11px 52px}
+.pt-exp-layer-n{position:absolute;left:11px;top:11px;width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:calc(13px * var(--fs-k));font-weight:800;color:var(--primary2);background:var(--primaryBg)}
+.pt-exp-layer:nth-child(2) .pt-exp-layer-n{color:var(--cyan);background:var(--cyanBg)}
+.pt-exp-layer:nth-child(3) .pt-exp-layer-n{color:var(--orange);background:var(--orangeBg)}
+.pt-exp-layer-t{font-size:calc(15.5px * var(--fs-k));font-weight:800;color:var(--text);margin-bottom:3px;line-height:1.5}
+.pt-exp-layer-t .tagline{display:inline-block;margin-left:6px;font-size:calc(12.5px * var(--fs-k));font-weight:700;color:var(--text3)}
+.pt-exp-layer p{margin:0;font-size:calc(14.6px * var(--fs-k));line-height:1.7}
+.pt-exp-tip{margin-top:9px;padding:9px 12px;border-radius:9px;background:var(--primaryBg);border-left:3px solid var(--primary);font-size:calc(14px * var(--fs-k));line-height:1.7;color:var(--text2)}
+.pt-exp-tip b{color:var(--primary2);font-weight:800}
+.pt-exp-final{background:linear-gradient(135deg,var(--primaryBg),var(--cyanBg));border:1px solid var(--line2);border-radius:12px;padding:13px 14px}
+.pt-exp-final .pt-exp-chain{margin-top:0;margin-bottom:0}
+.pt-exp-final-line{margin-top:11px;padding-top:10px;border-top:1px dashed var(--line2);font-size:calc(16px * var(--fs-k));font-weight:800;line-height:1.7;color:var(--text)}
+.pt-exp-final-line em{font-style:normal;color:var(--primary2)}
+.pt-exp-mnemonic{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.pt-exp-mnemonic span{padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line2);font-size:calc(13.3px * var(--fs-k));font-weight:800;color:var(--orange)}
+.pt-exp-pits{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pt-exp-pits li{position:relative;padding-left:23px;font-size:calc(14.6px * var(--fs-k));line-height:1.72;color:var(--text2)}
+.pt-exp-pits li::before{content:'!';position:absolute;left:0;top:3px;width:15px;height:15px;border-radius:50%;background:var(--orangeBg);color:var(--orange);font-size:11px;line-height:15px;text-align:center;font-weight:800}
+.pt-exp-pits b{color:var(--text);font-weight:800}
+.pt-exp-quiz{margin-top:12px;padding:12px 13px;border-radius:11px;background:var(--panel);border:1px dashed var(--line2)}
+.pt-exp-quiz-q{font-size:calc(15px * var(--fs-k));font-weight:800;color:var(--text);line-height:1.65}
+.pt-exp-quiz-btn{margin-top:9px;font-family:inherit;cursor:pointer;border:1px solid var(--primary);background:var(--primaryBg);color:var(--primary2);border-radius:8px;padding:6px 12px;font-size:calc(13.5px * var(--fs-k));font-weight:700;line-height:1.5;transition:all .16s}
+.pt-exp-quiz-btn:hover{background:var(--primary);color:#fff}
+.pt-exp-quiz-a{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line2);font-size:calc(14.5px * var(--fs-k));line-height:1.75;color:var(--text2)}
+.pt-exp-quiz-a p{margin:0 0 5px}
+.pt-exp-quiz-a p:last-child{margin-bottom:0}
+.pt-exp-quiz.is-open .pt-exp-quiz-a{display:block}
+.pt-exp-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 20px 16px}
+.pt-exp-btn{font-family:inherit;cursor:pointer;border-radius:10px;padding:9px 15px;font-size:calc(14.2px * var(--fs-k));font-weight:700;line-height:1.5;transition:all .16s}
+.pt-exp-btn.primary{border:0;color:#fff;background:linear-gradient(135deg,var(--primary),var(--cyan));box-shadow:0 6px 16px var(--primaryBg)}
+.pt-exp-btn.primary:hover{transform:translateY(-1px);box-shadow:0 9px 22px var(--primaryBg)}
+.pt-exp-btn.ghost{border:1px solid var(--line2);background:var(--panel2);color:var(--text2)}
+.pt-exp-btn.ghost:hover{border-color:var(--primary);color:var(--primary2)}
+.pt-exp-btn.master{margin-left:auto;border:1px solid var(--line2);background:transparent;color:var(--text3);font-weight:600}
+.pt-exp-btn.master:hover{border-color:var(--green);color:var(--green)}
+.pt-exp-btn.master.on{color:var(--green);border-color:var(--green);background:var(--greenBg)}
+.pt-exp-btn[hidden]{display:none}
+.pt-exp-foot{padding:0 20px 18px}
+.pt-exp-src{font-size:calc(13px * var(--fs-k));line-height:1.65;color:var(--text3);margin-bottom:10px}
+.pt-exp-foot .fb-row{margin-bottom:0}
+.pt-exp-foot .pt-rel-row{margin-top:12px;padding-top:11px}
+@media (max-width:720px){
+  .pt-exp-top,.pt-exp-head,.pt-exp-tools,.pt-exp-actions,.pt-exp-foot{padding-left:14px;padding-right:14px}
+  .pt-exp-core{margin-left:14px;margin-right:14px;padding:12px 13px 12px 15px}
+  .pt-exp-body{padding:12px 10px 0}
+  .pt-exp-title{font-size:calc(19px * var(--fs-k))}
+  .pt-exp-step{padding:0 0 11px 0}
+  .pt-exp-step::before{display:none}
+  .pt-exp-stepnum{position:static;width:25px;height:25px;border-radius:8px;font-size:calc(11px * var(--fs-k));margin:0 0 6px 2px}
+  .pt-exp-step-inner{padding:11px 12px}
+  .pt-exp-step h4{font-size:calc(16px * var(--fs-k))}
+  .pt-exp-two{grid-template-columns:1fr}
+  .pt-exp-layer{padding:10px 10px 10px 48px}
+  .pt-exp-layer-n{left:9px;top:10px;width:28px;height:28px}
+  .pt-exp-actions{gap:6px}
+  .pt-exp-btn{padding:8px 12px;font-size:calc(13.5px * var(--fs-k))}
+  .pt-exp-btn.master{margin-left:0;width:100%;text-align:center}
+}
+`;
+  var styleEl = document.createElement('style');
+  styleEl.id = 'pt-exp-style';
+  styleEl.textContent = CSS;
+  (document.head || document.documentElement).appendChild(styleEl);
+
+  /* ---------- 2. 样板数据 ---------- */
+  var SAMPLE = {
+    id: 'pp-peritonitis-abdominal-breathing',
+    course: 'diagnostics',
+    title: '为什么胃肠穿孔所致急性腹膜炎，会让腹式呼吸“消失”？',
+    chapter: '第六章 腹部检查',
+    section: '第二节 视诊 · 呼吸运动',
+    tb: '教材/教材-enhanced/诊断学-第10版.html',
+    anchor: 'ch10-02-02',
+    kw: '腹式呼吸',
+    lv: 3,
+    tags: ['急性腹膜炎', '腹式呼吸', '腹膜刺激征', '胃肠穿孔', '机制推导'],
+    body: '<p>胃肠穿孔后消化液进入腹腔引起急性腹膜炎，壁层腹膜受刺激产生剧痛，机体出现保护性制动、腹肌强直和腹胀，使膈肌下降受限、腹壁不能外鼓，因此腹式呼吸减弱或消失，代之以浅快的胸式呼吸。</p>',
+    exp: {
+      core: '本质不是膈肌或呼吸肌“坏了”，而是腹膜受刺激后，机体为了“少动就不痛”触发的<b>保护性制动</b>：<b>痛到不敢用膈肌深呼吸</b>，再加上<b>腹肌绷成“板状腹”</b>和<b>腹胀顶住膈肌</b>，腹式呼吸就被“锁”没了。',
+      steps: [
+        {
+          kicker: '第 1 步 · 先回到正常',
+          short: '正常腹式呼吸怎么完成',
+          title: '肚子是怎么“呼吸”的？先看两个前提',
+          html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">① 动力：膈肌升降</div>
+                <p>吸气时<b>膈肌收缩、向下移动</b>，把腹腔脏器向下推，腹壁向外鼓；呼气时膈肌舒张上升，腹壁回缩。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">② 条件：腹壁柔软</div>
+                <p>腹膜、腹壁有弹性，腹腔内压力正常，脏器才能跟着膈肌一起动，肚子才会一起一伏。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">所以：<b>腹式呼吸 ＝ 膈肌在动 ＋ 腹壁能跟着动</b>。正常成年男性、儿童以腹式呼吸为主，女性以胸式呼吸为主。</div>`
+        },
+        {
+          kicker: '第 2 步 · 病变起点',
+          short: '穿孔后腹膜发生什么',
+          title: '胃肠穿孔后，腹膜里发生了什么？',
+          html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">胃肠穿孔</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">胃酸、胆汁、消化酶漏入腹腔</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">化学性腹膜炎</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">数小时后细菌繁殖</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">细菌性腹膜炎</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">壁层腹膜受刺激</span>
+            </div>
+            <div class="pt-exp-tip"><b>壁层腹膜由躯体神经支配</b>，对痛觉敏锐、定位较准；深呼吸、咳嗽、翻身时牵拉发炎腹膜，疼痛会明显加重。内脏腹膜对牵拉、缺血敏感但定位差，壁层腹膜才是剧痛和腹膜刺激征的主要来源。</div>`
+        },
+        {
+          kicker: '第 3 步 · 核心机制',
+          short: '三层机制叠加',
+          title: '三层机制叠加：痛 → 不敢动，肌紧 → 锁住，腹胀 → 顶住',
+          html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer">
+                <div class="pt-exp-layer-n">1</div>
+                <div class="pt-exp-layer-t">疼痛 → 保护性制动<span class="tagline">“不敢呼吸”</span></div>
+                <p>深呼吸时膈肌下降，牵拉发炎的腹膜，疼痛立刻加重。机体反射性抑制膈肌活动，患者<b>呼吸变浅、变快</b>，主动改用胸式呼吸。</p>
+              </div>
+              <div class="pt-exp-layer">
+                <div class="pt-exp-layer-n">2</div>
+                <div class="pt-exp-layer-t">腹肌强直 → 腹壁被“锁住”<span class="tagline">“动不了”</span></div>
+                <p>壁层腹膜受刺激后，腹肌反射性持续收缩，出现<b>腹肌紧张甚至板状腹</b>。腹壁顺应性下降，腹腔脏器不能随膈肌下降向外推腹壁，肚子自然不再起伏。</p>
+              </div>
+              <div class="pt-exp-layer">
+                <div class="pt-exp-layer-n">3</div>
+                <div class="pt-exp-layer-t">膈下刺激 + 腹胀 → 膈肌“下不去”<span class="tagline">“被顶住”</span></div>
+                <p>膈下腹膜受累、膈下积液，或炎症引起麻痹性肠梗阻导致积气积液，都会让<b>腹压升高、膈肌上抬</b>，下降空间变小；膈神经（C3～C5）受刺激还可出现肩部牵涉痛。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">三层不是“三选一”，而是同时叠加：<b>痛 → 制动、肌紧 → 锁腹、腹胀 → 顶膈</b>，最后表现为腹式呼吸减弱或消失。</div>`
+        },
+        {
+          kicker: '第 4 步 · 收成一条线',
+          short: '推导链与一句话总结',
+          title: '把整条机制压缩成一条推导链',
+          html: `
+            <div class="pt-exp-final">
+              <div class="pt-exp-chain">
+                <span class="pt-exp-node">胃肠穿孔</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node">消化液入腹腔</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node hot">急性腹膜炎</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node hot">壁层腹膜受刺激</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node warn">疼痛制动 + 腹肌强直 + 膈下刺激/腹胀</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node warn">膈肌下移受限、腹壁不能外鼓</span><span class="pt-exp-arrow">→</span>
+                <span class="pt-exp-node hot">腹式呼吸消失 → 浅快胸式呼吸</span>
+              </div>
+              <div class="pt-exp-final-line">一句话：<em>不是膈肌坏了，是机体不敢让它动，腹壁也不让它动。</em></div>
+              <div class="pt-exp-mnemonic"><span>痛 → 制动</span><span>肌紧 → 锁腹</span><span>腹胀 → 顶膈</span></div>
+            </div>`
+        },
+        {
+          kicker: '第 5 步 · 易错点与自测',
+          short: '易错点 + 合上书自测',
+          title: '别混了：腹式呼吸消失 ≠ 膈肌瘫痪',
+          html: `
+            <ul class="pt-exp-pits">
+              <li><b>腹式呼吸消失不等于膈肌瘫痪</b>：这里主要是疼痛引起的保护性制动和腹肌强直；真性膈肌麻痹常有膈神经病变史，并可见矛盾呼吸。</li>
+              <li><b>其他原因也会让腹式呼吸减弱</b>：大量腹水、巨大腹部肿块、晚期妊娠、肥胖等可因机械性压迫使腹式呼吸减弱或消失，但通常没有突发剧痛和腹膜刺激征，可结合移动性浊音等鉴别。</li>
+              <li><b>板状腹不是患者故意用力</b>：是壁层腹膜受刺激后的反射性腹肌痉挛；<b>压痛、反跳痛、肌紧张</b>是腹膜刺激三联征。</li>
+              <li><b>晚期要警惕危险信号</b>：若出现呼吸浅快、发绀、血压下降，提示病情向感染性休克或呼吸衰竭进展，不只是“肚子痛”。</li>
+            </ul>
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：不看书，用 3 句话说清“为什么胃肠穿孔后腹式呼吸会消失”？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>①</b> 穿孔后消化液进入腹腔，引起急性腹膜炎，刺激壁层腹膜产生剧痛；</p>
+                <p><b>②</b> 疼痛让膈肌反射性制动，腹肌反射性紧张把腹壁“锁住”；</p>
+                <p><b>③</b> 再加上膈下刺激和腹胀顶住膈肌，膈肌下不去、腹壁鼓不起，腹式呼吸就消失了。</p>
+                <p style="color:var(--text3);font-size:calc(13.5px * var(--fs-k));margin-top:7px">只答“腹膜炎导致腹肌紧张”只对了一半，别漏掉疼痛制动和膈下刺激/腹胀。</p>
+              </div>
+            </div>`
+        }
+      ],
+      source: '人卫《诊断学》第10版 · 第六章 腹部检查（第二节 视诊·呼吸运动；第六节 急性腹膜炎）'
+    }
+  };
+  if (!DATA.points.some(function(p){ return p.id === SAMPLE.id; })) DATA.points.unshift(SAMPLE);
+
+  /* ---------- 3. 状态与卡片渲染 ---------- */
+  var LSKEY = (typeof LS !== 'undefined' ? LS : 'medstudy.v1.') + 'ptExpMastered';
+  var mastered = (function(){ try { return JSON.parse(localStorage.getItem(LSKEY) || '{}') || {}; } catch(e){ return {}; } })();
+  var mem = {};
+  function getSt(id){ if(!mem[id]) mem[id] = { mode:'step', revealed:1 }; return mem[id]; }
+  function saveMastered(){ try { localStorage.setItem(LSKEY, JSON.stringify(mastered)); } catch(e){} }
+  function E(s){ return (typeof esc === 'function') ? esc(s) : String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+  function A(s){ return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function cardHtml(p){
+    var ex = p.exp || {};
+    var steps = ex.steps || [];
+    var st = getSt(p.id);
+    var n = steps.length;
+    var rev = Math.max(1, Math.min(st.revealed || 1, n));
+    var stepMode = st.mode !== 'all';
+    var allDone = rev >= n;
+    var crumb = (typeof pointCrumb === 'function') ? pointCrumb(p) : '';
+    var tbBtn = (typeof pointTb === 'function') ? pointTb(p) : '';
+    var rel = (typeof ptRelRow === 'function') ? ptRelRow(p) : '';
+    var dots = steps.map(function(_, i){
+      var done = !stepMode || i < rev;
+      var cur = stepMode && i === rev - 1;
+      return '<span class="pt-exp-dot' + (done ? ' done' : '') + (cur ? ' cur' : '') + '" data-dot="' + i + '"></span>';
+    }).join('');
+    var stepHtml = steps.map(function(s, i){
+      var hidden = stepMode && i >= rev;
+      return '<section class="pt-exp-step' + (hidden ? ' is-hidden' : '') + '" data-step="' + i + '" data-short="' + A(s.short || '') + '">' +
+        '<div class="pt-exp-stepnum">' + (i + 1 < 10 ? '0' : '') + (i + 1) + '</div>' +
+        '<div class="pt-exp-step-inner">' +
+          '<div class="pt-exp-step-kicker">' + E(s.kicker || '') + '</div>' +
+          '<h4>' + E(s.title || '') + '</h4>' +
+          '<div class="pt-exp-step-bd">' + (s.html || '') + '</div>' +
+        '</div>' +
+      '</section>';
+    }).join('');
+    var nextShort = steps[rev] ? (steps[rev].short || '继续推导') : '';
+    var countTxt = stepMode ? ('第 ' + rev + ' / ' + n + ' 步') : ('全篇 · 共 ' + n + ' 步');
+    var nextHidden = (!stepMode || allDone) ? ' hidden' : '';
+    var replayHidden = (!(stepMode && allDone)) ? ' hidden' : '';
+    var isMastered = !!mastered[p.id];
+    return '<div class="point-card pt-exp-card' + (isMastered ? ' is-mastered' : '') + '" id="focus-' + A(p.id) + '" data-pt="' + A(p.id) + '">' +
+      '<div class="pt-exp-top">' +
+        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">' +
+          '<span class="pt-exp-badge">难点精讲 · 样板</span>' +
+          '<span class="pt-exp-mastered-tag">✓ 已掌握</span>' +
+        '</div>' +
+        '<span class="pt-exp-lv">' + '★'.repeat(p.lv || 0) + '☆'.repeat(Math.max(0, 3 - (p.lv || 0))) + '</span>' +
+      '</div>' +
+      '<div class="pt-exp-head">' +
+        '<div class="pt-exp-eyebrow">一问到底 · 机制推导</div>' +
+        '<h3 class="pt-exp-title">' + E(p.title || '') + '</h3>' +
+        '<div class="pt-crumb">' + crumb + tbBtn + '</div>' +
+      '</div>' +
+      '<div class="pt-exp-core">' +
+        '<div class="pt-exp-core-tag">一句话先给结论</div>' +
+        '<div class="pt-exp-core-txt">' + (ex.core || '') + '</div>' +
+      '</div>' +
+      '<div class="pt-exp-tools">' +
+        '<div class="pt-exp-seg" role="tablist">' +
+          '<button type="button" class="' + (stepMode ? 'active' : '') + '" data-pt-tab="step">逐步推导</button>' +
+          '<button type="button" class="' + (!stepMode ? 'active' : '') + '" data-pt-tab="all">全篇阅读</button>' +
+        '</div>' +
+        '<div class="pt-exp-progress"><span class="pt-exp-dots">' + dots + '</span><span data-pt-count>' + countTxt + '</span></div>' +
+      '</div>' +
+      '<div class="pt-exp-body">' + stepHtml + '</div>' +
+      '<div class="pt-exp-actions">' +
+        '<button type="button" class="pt-exp-btn primary" data-pt-act="next"' + nextHidden + '><span class="pt-exp-next-txt">下一步：' + E(nextShort) + '</span> <span>→</span></button>' +
+        '<button type="button" class="pt-exp-btn ghost" data-pt-act="replay"' + replayHidden + '>从头再看</button>' +
+        '<button type="button" class="pt-exp-btn master' + (isMastered ? ' on' : '') + '" data-pt-act="master">' + (isMastered ? '✓ 已掌握' : '标记已掌握') + '</button>' +
+      '</div>' +
+      '<div class="pt-exp-foot">' +
+        '<div class="pt-exp-src">依据：' + E(ex.source || '') + '</div>' +
+        '<div class="fb-row">' + (p.tags || []).map(function(t){ return '<span class="tag">' + E(t) + '</span>'; }).join('') + '</div>' +
+        rel +
+      '</div>' +
+    '</div>';
+  }
+  window.__ptExpCard = cardHtml;
+
+  /* ---------- 4. 交互（事件委托） ---------- */
+  function sync(card){
+    if(!card) return;
+    var id = card.getAttribute('data-pt');
+    var st = getSt(id);
+    var steps = card.querySelectorAll('.pt-exp-step');
+    var n = steps.length;
+    var stepMode = st.mode !== 'all';
+    var rev = Math.max(1, Math.min(st.revealed || 1, n));
+    var allDone = rev >= n;
+    steps.forEach(function(el, i){ el.classList.toggle('is-hidden', stepMode && i >= rev); });
+    card.querySelectorAll('[data-pt-tab]').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-pt-tab') === (stepMode ? 'step' : 'all')); });
+    card.querySelectorAll('.pt-exp-dot').forEach(function(d, i){
+      d.classList.toggle('done', !stepMode || i < rev);
+      d.classList.toggle('cur', stepMode && i === rev - 1);
+    });
+    var count = card.querySelector('[data-pt-count]');
+    if(count) count.textContent = stepMode ? ('第 ' + rev + ' / ' + n + ' 步') : ('全篇 · 共 ' + n + ' 步');
+    var next = card.querySelector('[data-pt-act="next"]');
+    var replay = card.querySelector('[data-pt-act="replay"]');
+    if(next){
+      next.hidden = !stepMode || allDone;
+      var nt = next.querySelector('.pt-exp-next-txt');
+      if(nt && steps[rev]) nt.textContent = '下一步：' + (steps[rev].getAttribute('data-short') || '继续推导');
+    }
+    if(replay) replay.hidden = !(stepMode && allDone);
+    var masterBtn = card.querySelector('[data-pt-act="master"]');
+    var on = !!mastered[id];
+    if(masterBtn){ masterBtn.classList.toggle('on', on); masterBtn.textContent = on ? '✓ 已掌握' : '标记已掌握'; }
+    card.classList.toggle('is-mastered', on);
+  }
+  document.addEventListener('click', function(e){
+    var el = e.target && e.target.closest ? e.target.closest('[data-pt-act],[data-pt-tab],[data-pt-quiz-toggle]') : null;
+    if(!el) return;
+    if(el.hasAttribute('data-pt-quiz-toggle')){
+      var q = el.closest('.pt-exp-quiz');
+      if(q){ var open = q.classList.toggle('is-open'); el.textContent = open ? '收起答案' : '查看参考答案'; }
+      return;
+    }
+    var card = el.closest('.pt-exp-card');
+    if(!card) return;
+    var id = card.getAttribute('data-pt');
+    var st = getSt(id);
+    var n = card.querySelectorAll('.pt-exp-step').length;
+    if(el.hasAttribute('data-pt-tab')){
+      st.mode = el.getAttribute('data-pt-tab') === 'all' ? 'all' : 'step';
+      sync(card);
+      return;
+    }
+    var act = el.getAttribute('data-pt-act');
+    if(act === 'next'){
+      if(st.revealed < n){ st.revealed++; sync(card); var newStep = card.querySelector('.pt-exp-step[data-step="' + (st.revealed - 1) + '"]'); if(newStep && newStep.scrollIntoView) setTimeout(function(){ newStep.scrollIntoView({behavior:'smooth', block:'nearest'}); }, 30); }
+    } else if(act === 'replay'){
+      st.revealed = 1;
+      sync(card);
+      if(card.scrollIntoView) card.scrollIntoView({behavior:'smooth', block:'start'});
+    } else if(act === 'master'){
+      mastered[id] = !mastered[id];
+      saveMastered();
+      sync(card);
+      if(typeof toast === 'function') toast(mastered[id] ? '已标记为掌握' : '已取消掌握标记');
+    }
+  });
+})();
+;
