@@ -1388,6 +1388,14 @@
   }
 
   /* ---------- 记忆筛选 ---------- */
+  /* 供主平台在跳转知识点前抓取当前筛选，返回时同步恢复（避免异步重渲染冲掉定位） */
+  window.__qzfGet = function(){
+    if (!qa(".qz-filters")) return null;
+    return {
+      course: curCourse(), chapter: curChapter(), st: curStatus(),
+      type: curFilter("type"), diff: curFilter("diff"), lv: curFilter("lv")
+    };
+  };
   function save(){
     try{
       localStorage.setItem(LS_KEY, JSON.stringify({
@@ -1402,21 +1410,22 @@
   function restore(){
     if (/\b(course=|chapter=)/.test(decodeURIComponent(location.hash || ""))) return;
     var s = load(); if (!s) return;
-    if (s.course && s.course !== "all" && s.course !== "undefined" && s.course !== "null"){
+    if (s.course && s.course !== "all" && s.course !== "undefined" && s.course !== "null" && s.course !== curCourse()){
       var a = anchorById(qall(".course-tab a"), "f", s.course);
       if (a && !a.classList.contains("active")) a.click();
     }
     setTimeout(function(){
-      if (s.chapter && s.chapter !== "all"){
+      /* 主平台返回时可能已按 quizReturn 同步恢复过筛选，这里只对仍未生效的条件补点，避免无谓重渲染 */
+      if (s.chapter && s.chapter !== "all" && s.chapter !== curChapter()){
         var c = anchorById(qall("#qzChTabs a"), "ch", s.chapter);
         if (c) c.click();
       }
-      if (s.st && s.st !== "all"){
+      if (s.st && s.st !== "all" && s.st !== curStatus()){
         var st = anchorById(qall(".qz-state-row [data-st]"), "st", s.st);
         if (st) st.click();
       }
       [["type", s.type], ["diff", s.diff], ["lv", s.lv]].forEach(function(p){
-        if (p[1] && p[1] !== "all"){
+        if (p[1] && p[1] !== "all" && p[1] !== curFilter(p[0])){
           var el = anchorById(qall('.qz-filters a[data-k="' + p[0] + '"]'), "v", p[1]);
           if (el) el.click();
         }
