@@ -992,16 +992,6 @@
     }
   };
 
-  if (!location.hash || location.hash === '#/home' || location.hash.indexOf('#/daily') === 0){
-    var bootDailyTheme = function(){
-      window.__DT_POOL_CACHE = {};
-      try { nav(); } catch(e){}
-    };
-    if (document.readyState === 'loading'){
-      document.addEventListener('DOMContentLoaded', function(){ setTimeout(bootDailyTheme, 0); });
-    } else {
-      setTimeout(bootDailyTheme, 0);
-    }
-  }
+  /* 首屏初始化已延后到全部补丁执行完毕之后，无需再额外 nav() 重渲染 */
 })();
 ;

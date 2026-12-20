@@ -1657,7 +1657,7 @@
   }
   function refresh() {
     try {
-      if (/^#\/course\/internal/.test(location.hash) || location.hash === '' || location.hash === '#/home') {
+      if (window.__bootDone && /^#\/course\/internal/.test(location.hash)) {
         setTimeout(function () { window.dispatchEvent(new Event('hashchange')); }, 0);
       }
     } catch (e) {}
@@ -1726,7 +1726,7 @@
   }
   function refresh() {
     try {
-      if (/^#\/course\/internal/.test(location.hash) || location.hash === '' || location.hash === '#/home') {
+      if (window.__bootDone && /^#\/course\/internal/.test(location.hash)) {
         setTimeout(function () { window.dispatchEvent(new Event('hashchange')); }, 0);
       }
     } catch (e) {}
