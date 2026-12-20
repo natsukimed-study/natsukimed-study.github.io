@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -X POST -o /tmp/delta.zip "https://temp.sh/rOJSU/delta.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -X POST -o /tmp/delta.zip "https://temp.sh/pKfcr/delta.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -34,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "fix compare bar hidden by page animation [skip ci]" || echo "no changes"
+          git commit -m "upgrade drug/microbe/parasite library cards [skip ci]" || echo "no changes"
           git push origin HEAD:main
