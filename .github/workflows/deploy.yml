@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# cdn loader v3 (natsukimed-study)
+# delta publish (natsukimed-study)
 on:
   push:
     branches: [main]
@@ -16,30 +16,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download site package
+      - name: Download UI delta
         run: |
           set -e
-          mkdir -p dl
-          curl -L --fail --retry 5 --retry-delay 5 -o dl/part0 "https://litter.catbox.moe/nactrp" &
-          curl -L --fail --retry 5 --retry-delay 5 -o dl/part1 "https://litter.catbox.moe/3xsvob" &
-          curl -L --fail --retry 5 --retry-delay 5 -o dl/part2 "https://litter.catbox.moe/gp3e68" &
-          curl -L --fail --retry 5 --retry-delay 5 -o dl/part3 "https://litter.catbox.moe/nowkut" &
-          wait
-          cat dl/part0 dl/part1 dl/part2 dl/part3 > /tmp/site.zip
-          rm -rf dl
-          unzip -q /tmp/site.zip -d site
-          test -f site/index.html
-          du -sh site
-      - name: Prepare CDN loader
-        run: node .github/scripts/make_loader.js site
-      - name: Publish to main
+          curl -L --fail --retry 5 --retry-delay 5 -o /tmp/delta.zip "https://temp.sh/bQPbX/delta.zip"
+          unzip -q /tmp/delta.zip -d delta
+          ls -lh delta
+          test -f delta/index.html
+          test -f delta/sw.js
+          ls delta/app-*.html >/dev/null
+      - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
-          cp -a site/. .
-          rm -rf site /tmp/site.zip
+          cp -a delta/. .
+          rm -rf delta /tmp/delta.zip
           touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish site [skip ci]" || echo "no changes"
+          git commit -m "publish disease-card UI [skip ci]" || echo "no changes"
           git push origin HEAD:main
