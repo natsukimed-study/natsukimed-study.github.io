@@ -1,5 +1,5 @@
 /* 临床医学学习平台 Pages 版 Service Worker：版本化资源 Cache First，页面 Stale-While-Revalidate */
-const VERSION='medstudy-pages-32f17d2fb0';
+const VERSION='medstudy-pages-fcf498e64f';
 self.addEventListener('install',()=>{self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION&&k.indexOf('medstudy-')===0).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 const IMMUTABLE=[/^\/prebuilt-data(-\d+)?\.js$/,/^\/__pub\/c\/\d+\.js$/];
