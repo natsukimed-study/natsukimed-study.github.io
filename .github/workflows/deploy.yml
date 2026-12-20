@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r2
+# delta publish (natsukimed-study) r3
 on:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-0ff4d0b991/delta.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-ebdb2d4114/delta.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -34,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "fix sidebar search for microbes and parasites [skip ci]" || echo "no changes"
+          git commit -m "fix first-load flash by deferring initial render [skip ci]" || echo "no changes"
           git push origin HEAD:main
