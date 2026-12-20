@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -X POST -o /tmp/delta.zip "https://temp.sh/UBXlD/delta.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -X POST -o /tmp/delta.zip "https://temp.sh/iGmYX/delta.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -34,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish seasonal ambient [skip ci]" || echo "no changes"
+          git commit -m "remove cursor-follow ambient glow [skip ci]" || echo "no changes"
           git push origin HEAD:main
