@@ -29,8 +29,11 @@ jobs:
           unzip -q /tmp/site.zip -d site
           test -f site/index.html
           du -sh site
+      - name: Prepare CDN loader
+        run: node .github/scripts/make_loader.js site
       - name: Publish to main
         run: |
+          find . -maxdepth 1 -name 'app-*.html' -delete
           cp -a site/. .
           rm -rf site /tmp/site.zip
           touch .nojekyll
