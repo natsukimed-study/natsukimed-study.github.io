@@ -1514,6 +1514,112 @@ html[data-theme="dark"] .splash-p{background:rgba(96,140,255,.18)}
   .dm-xnode.dm-lv1{margin:6px 0 2px}
   .dm-xnode.dm-root,.dm-xnode.dm-lv1{align-self:flex-start}
 }
+/* ============ 药物 / 微生物 / 寄生虫库卡片 v2 ============ */
+.drx-grid,.mbx-grid,.psx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.drx-card,.mbx-card,.psx-card{position:relative;display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:15px;background:var(--panel);cursor:pointer;overflow:hidden;isolation:isolate;outline:none;box-shadow:0 3px 12px rgba(15,23,42,.03);transition:transform .2s cubic-bezier(.2,.7,.2,1),border-color .2s,box-shadow .2s}
+.drx-card:hover,.mbx-card:hover,.psx-card:hover{transform:translateY(-3px)}
+:root[data-theme="dark"] .drx-card,:root[data-theme="dark"] .mbx-card,:root[data-theme="dark"] .psx-card{box-shadow:0 6px 18px rgba(0,0,0,.16)}
+.mbx-t-b{--mc:#d97706;--mc-rgb:217,119,6}
+.mbx-t-v{--mc:#7c5cff;--mc-rgb:124,92,255}
+.mbx-t-f{--mc:#149c7d;--mc-rgb:20,156,125}
+.mbx-t-o{--mc:#4b7fa8;--mc-rgb:75,127,168}
+.psx-t-y{--pc:#2f7fd8;--pc-rgb:47,127,216}
+.psx-t-x{--pc:#d97706;--pc-rgb:217,119,6}
+.psx-t-t{--pc:#8b5cf6;--pc-rgb:139,92,246}
+.psx-t-l{--pc:#149c7d;--pc-rgb:20,156,125}
+.psx-t-j{--pc:#c0653a;--pc-rgb:192,101,58}
+.mbx-grp,.psx-grp{display:flex;align-items:center;gap:8px;font-size:calc(17px * var(--fs-k));font-weight:800;margin:22px 0 12px;letter-spacing:.2px;color:var(--text)}
+.mbx-grp:first-child,.psx-grp:first-child{margin-top:2px}
+.mbx-grp-ic,.psx-grp-ic{width:25px;height:25px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:calc(12.5px * var(--fs-k));font-weight:800;color:var(--mc,var(--pc));background:rgba(var(--mc-rgb,var(--pc-rgb)),.11);border:1px solid rgba(var(--mc-rgb,var(--pc-rgb)),.28);box-shadow:inset 0 0 0 2px rgba(var(--mc-rgb,var(--pc-rgb)),.06);flex-shrink:0}
+.mbx-grp .n,.psx-grp .n{font-size:calc(12px * var(--fs-k));font-weight:600;color:var(--text3);background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:1px 8px;line-height:1.6}
+.mbx-grp::after,.psx-grp::after{content:'';flex:1;height:1px;margin-left:4px;background:linear-gradient(90deg,var(--line2),transparent)}
+/* 药物速查：处方卡 */
+.drx-card{padding:15px 16px 12px;background:linear-gradient(135deg,rgba(79,70,229,.055),transparent 42%),var(--panel)}
+:root[data-theme="dark"] .drx-card{background:linear-gradient(135deg,rgba(124,92,255,.11),transparent 44%),var(--panel)}
+.drx-card::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#4f46e5,#8b5cf6 55%,rgba(139,92,246,.05));opacity:.8;pointer-events:none}
+.drx-card:hover{border-color:rgba(79,70,229,.48);box-shadow:0 14px 26px rgba(79,70,229,.12),0 3px 8px rgba(15,23,42,.04)}
+:root[data-theme="dark"] .drx-card:hover{box-shadow:0 16px 30px rgba(0,0,0,.34),0 0 0 1px rgba(124,92,255,.18)}
+.drx-top{display:flex;align-items:flex-start;gap:10px}
+.drx-ck,.mbx-ck,.psx-ck{margin-top:6px;flex-shrink:0;display:inline-flex;cursor:pointer}
+.drx-rx{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#4f46e5,#7c5cff);color:#fff;font-size:calc(15px * var(--fs-k));font-weight:800;letter-spacing:.3px;box-shadow:0 5px 12px rgba(79,70,229,.25);flex-shrink:0}
+.drx-title{flex:1;min-width:0}
+.drx-name{font-size:calc(18.2px * var(--fs-k));font-weight:800;line-height:1.35;color:var(--text);display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.drx-name .hrisk,.drx-name .tdm{margin-left:2px;vertical-align:0}
+.drx-en{font-size:calc(12.3px * var(--fs-k));color:var(--text3);margin-top:3px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drx-meta{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
+.drx-cat{font-size:calc(11.8px * var(--fs-k));font-weight:600;color:#4f46e5;background:rgba(79,70,229,.09);border:1px solid rgba(79,70,229,.18);border-radius:99px;padding:2px 8px;white-space:nowrap;line-height:1.5}
+:root[data-theme="dark"] .drx-cat{color:#b4bdff;background:rgba(124,92,255,.16);border-color:rgba(124,92,255,.32)}
+.drx-atc{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:calc(10.8px * var(--fs-k));color:var(--text3);letter-spacing:.2px}
+.drx-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:11px 0 10px}
+.drx-fact{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:7px 9px;min-width:0}
+.drx-fact>span{display:block;font-size:calc(11px * var(--fs-k));font-weight:600;color:var(--text3);margin-bottom:3px;letter-spacing:.2px}
+.drx-fact>b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(13.2px * var(--fs-k));font-weight:500;line-height:1.55;color:var(--text2);word-break:break-word}
+.drx-fact.dose b{color:var(--text);font-weight:700}
+.drx-fact.dose small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(11.4px * var(--fs-k));color:var(--text3);line-height:1.45;margin-top:2px;word-break:break-word}
+.drx-foot,.mbx-foot,.psx-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:9px;border-top:1px dashed var(--line)}
+.drx-tags,.mbx-tags,.psx-tags{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.drx-tag,.mbx-tag,.psx-tag{display:inline-flex;align-items:center;height:22px;padding:0 7px;border-radius:6px;font-size:calc(11.7px * var(--fs-k));line-height:1;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.drx-tag{background:rgba(79,70,229,.06);border:1px solid rgba(79,70,229,.14);color:var(--text2)}
+:root[data-theme="dark"] .drx-tag{background:rgba(124,92,255,.10);border-color:rgba(124,92,255,.22)}
+.drx-go,.mbx-go,.psx-go{font-size:calc(12px * var(--fs-k));font-weight:700;color:var(--text3);white-space:nowrap;transition:color .2s}
+.drx-card:hover .drx-go{color:#4f46e5}
+:root[data-theme="dark"] .drx-card:hover .drx-go{color:#b4bdff}
+/* 微生物库：标本卡 */
+.mbx-card{padding:14px 15px 11px;background:radial-gradient(120% 75% at 100% 0%,rgba(var(--mc-rgb),.085),transparent 55%),var(--panel)}
+:root[data-theme="dark"] .mbx-card{background:radial-gradient(120% 75% at 100% 0%,rgba(var(--mc-rgb),.14),transparent 56%),var(--panel)}
+.mbx-card::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--mc),rgba(var(--mc-rgb),.15) 60%,transparent);opacity:.8;pointer-events:none}
+.mbx-card:hover{border-color:rgba(var(--mc-rgb),.5);box-shadow:0 14px 26px rgba(var(--mc-rgb),.13),0 3px 8px rgba(15,23,42,.04)}
+:root[data-theme="dark"] .mbx-card:hover{box-shadow:0 16px 30px rgba(0,0,0,.34),0 0 0 1px rgba(var(--mc-rgb),.22)}
+.mbx-head,.psx-head{display:flex;align-items:flex-start;gap:9px}
+.mbx-badge{width:38px;height:38px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:calc(15px * var(--fs-k));font-weight:800;color:var(--mc);background:radial-gradient(circle,rgba(var(--mc-rgb),.17),rgba(var(--mc-rgb),.04));border:1px solid rgba(var(--mc-rgb),.3);box-shadow:inset 0 0 0 3px rgba(var(--mc-rgb),.06)}
+.mbx-titles,.psx-titles{flex:1;min-width:0}
+.mbx-name,.psx-name{font-size:calc(18px * var(--fs-k));font-weight:800;line-height:1.35;color:var(--text);display:flex;align-items:baseline;gap:5px 7px;flex-wrap:wrap}
+.mbx-en{font-size:calc(12px * var(--fs-k));font-weight:500;font-style:italic;color:var(--text3);line-height:1.3}
+.mbx-sub,.psx-sub{font-size:calc(12.2px * var(--fs-k));color:var(--text3);margin-top:3px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbx-badges,.psx-badges{display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex-shrink:0}
+.mbx-bsl,.psx-bsl{font-size:calc(11px * var(--fs-k));font-weight:800;letter-spacing:.2px;color:var(--mc,var(--pc));background:rgba(var(--mc-rgb,var(--pc-rgb)),.09);border:1px solid rgba(var(--mc-rgb,var(--pc-rgb)),.32);border-radius:4px;padding:1px 6px;line-height:1.45;white-space:nowrap}
+.mbx-stain{display:flex;align-items:center;gap:7px;margin:10px 0 9px;padding:6px 9px;border-radius:8px;border:1px dashed rgba(var(--mc-rgb),.28);background:rgba(var(--mc-rgb),.045);font-size:calc(12.8px * var(--fs-k));line-height:1.5}
+.mbx-stain>span{color:var(--text3);font-size:calc(11px * var(--fs-k));font-weight:600;flex-shrink:0}
+.mbx-stain>b{color:var(--text2);font-weight:500;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;min-width:0}
+.mbx-rows{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-bottom:10px}
+.mbx-row{min-width:0}
+.mbx-row>span{display:block;font-size:calc(11px * var(--fs-k));font-weight:600;color:var(--text3);margin-bottom:2px}
+.mbx-row>b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(13.1px * var(--fs-k));font-weight:500;line-height:1.55;color:var(--text2);word-break:break-word}
+.mbx-tag{background:rgba(var(--mc-rgb),.07);border:1px solid rgba(var(--mc-rgb),.17);color:var(--text2)}
+.mbx-card:hover .mbx-go{color:var(--mc)}
+.mbx-card .mb-cmp-chk,.psx-card .mb-cmp-chk{accent-color:var(--mc,var(--pc))}
+/* 寄生虫库：生活史档案卡 */
+.psx-card{padding:14px 15px 11px;background:linear-gradient(135deg,rgba(var(--pc-rgb),.06),transparent 40%),var(--panel)}
+:root[data-theme="dark"] .psx-card{background:linear-gradient(135deg,rgba(var(--pc-rgb),.11),transparent 42%),var(--panel)}
+.psx-card::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--pc),rgba(var(--pc-rgb),.15) 60%,transparent);opacity:.85;pointer-events:none}
+.psx-card:hover{border-color:rgba(var(--pc-rgb),.5);box-shadow:0 14px 26px rgba(var(--pc-rgb),.13),0 3px 8px rgba(15,23,42,.04)}
+:root[data-theme="dark"] .psx-card:hover{box-shadow:0 16px 30px rgba(0,0,0,.34),0 0 0 1px rgba(var(--pc-rgb),.22)}
+.psx-mark{width:38px;height:38px;border-radius:11px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:calc(15px * var(--fs-k));font-weight:800;color:var(--pc);background:linear-gradient(145deg,rgba(var(--pc-rgb),.16),rgba(var(--pc-rgb),.04));border:1px solid rgba(var(--pc-rgb),.27);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.psx-common{font-size:calc(12px * var(--fs-k));font-weight:600;color:var(--pc);background:rgba(var(--pc-rgb),.08);border:1px solid rgba(var(--pc-rgb),.16);border-radius:5px;padding:1px 6px;line-height:1.45}
+.psx-en{font-size:calc(12px * var(--fs-k));font-weight:500;font-style:italic;color:var(--text3);line-height:1.3}
+.psx-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.18fr) auto minmax(0,.95fr);align-items:stretch;gap:5px;margin:10px 0 9px;padding:8px 9px;border-radius:10px;background:rgba(var(--pc-rgb),.045);border:1px dashed rgba(var(--pc-rgb),.27)}
+.psx-node{min-width:0}
+.psx-node>span{display:block;font-size:calc(10.7px * var(--fs-k));font-weight:600;color:var(--text3);margin-bottom:2px}
+.psx-node>b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:calc(12.4px * var(--fs-k));font-weight:600;line-height:1.42;color:var(--text2);word-break:break-word}
+.psx-arrow{align-self:center;color:var(--pc);font-style:normal;font-weight:700;font-size:calc(13px * var(--fs-k));opacity:.72}
+.psx-morph{font-size:calc(13.1px * var(--fs-k));color:var(--text2);line-height:1.6;margin-bottom:9px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.psx-morph>span{font-size:calc(11px * var(--fs-k));font-weight:600;color:var(--text3);margin-right:5px}
+.psx-tag{background:rgba(var(--pc-rgb),.07);border:1px solid rgba(var(--pc-rgb),.17);color:var(--text2)}
+.psx-card:hover .psx-go{color:var(--pc)}
+@media (max-width:980px){.drx-grid,.mbx-grid,.psx-grid{grid-template-columns:1fr;gap:12px}}
+@media (max-width:640px){
+  .drx-card,.mbx-card,.psx-card{padding:12px 13px 10px;border-radius:13px}
+  .drx-name,.mbx-name,.psx-name{font-size:calc(16.5px * var(--fs-k))}
+  .drx-facts,.mbx-rows{gap:6px}
+  .drx-fact{padding:6px 7px}
+  .mbx-grp,.psx-grp{font-size:calc(16px * var(--fs-k));margin:18px 0 10px}
+  .psx-flow{gap:4px;padding:7px 8px}
+}
+@media (max-width:480px){
+  .psx-flow{grid-template-columns:1fr;gap:5px}
+  .psx-arrow{display:none}
+  .psx-node{padding-left:8px;border-left:2px solid rgba(var(--pc-rgb),.28)}
+}
 </style>
 <script>
 try{var __t=JSON.parse(localStorage.getItem('medstudy.v1.theme')||'null');if(__t==='dark'||__t==='light')document.documentElement.dataset.theme=__t;}catch(e){}
@@ -1927,27 +2033,27 @@ html[data-season="off"] #seasonFx{display:none!important}
 }
 </style>
 
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=622669e2d9">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=622669e2d9">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=ff29677953">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=ff29677953">
 </head>
 <body>
 <div class="splash" id="splash"><div class="splash-in"><img class="splash-logo" alt="" src="data:image/png;base64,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"><div class="splash-txt"><div class="splash-t">临床医学学习站</div><div class="splash-s">PERSONAL MEDICAL STUDY</div></div></div><div class="splash-p"><i></i></div></div><div class="boot-bar" id="bootBar" aria-hidden="true"><i></i></div>
@@ -103520,16 +103626,37 @@ function renderDrugs(root){
           <td>${(d.tags||[]).slice(0,3).map(t=>`<span class="tag" style="margin:2px 0;display:inline-flex">${esc(t)}</span>`).join('')}</td></tr>`).join('')}</tbody></table></div>
         <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:8px">共 ${list.length} 种药物 · 勾选左侧方框可加入对比</div>`;
     }else{
-      body.innerHTML=`<div class="grid g2">${list.map(d=>`
-        <div class="drug-card" onclick="location.hash='#/drug/${d.key}'"><h3><label class="cmp-lbl" onclick="event.stopPropagation()"><input type="checkbox" class="cmp-chk" data-key="${d.key}" ${DrugUI.cmp.includes(d.key)?'checked':''}></label>${hl(d.name,DrugUI.q)}${drugBadges(d)}</h3>
-          <div class="cls">${hl(d.cls,DrugUI.q)}${d.subcat?' · '+hl(d.subcat,DrugUI.q):''}${d.atc?' · ATC '+esc(d.atc):''}</div>
-          <div class="row"><b>机制：</b>${hl(d.mech,DrugUI.q)}</div>
-          <div class="row"><b>适应证：</b>${hl(d.use,DrugUI.q)}</div>
-          <div class="row"><b>不良反应：</b>${hl(adr(d),DrugUI.q)}</div>
-          <div class="row"><b>剂量：</b>${hl(d.dose||'待补充',DrugUI.q)}${d.freq?('（'+hl(d.freq,DrugUI.q)+'）'):''}</div>
-          <div style="margin-top:10px">${(d.tags||[]).map(t=>`<span class="tag" style="margin-right:6px">${esc(t)}</span>`).join('')}</div>
-        </div>`).join('')}</div>
-        <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:10px">共 ${list.length} 种药物 · 勾选左上角方框可加入对比</div>`;
+      body.innerHTML=`<div class="drx-grid">${list.map(d=>{
+        const adrTxt=adr(d);
+        const tags=(d.tags||[]).slice(0,4);
+        const sub=[[d.cls,d.subcat&&d.subcat!==d.cls?d.subcat:''].filter(Boolean).join(' · '),d.en||''].filter(Boolean).join(' · ');
+        const doseSub=[d.route,d.freq].filter(Boolean).join(' · ');
+        return `<div class="drx-card" onclick="location.hash='#/drug/${d.key}'">
+          <div class="drx-top">
+            <label class="drx-ck" onclick="event.stopPropagation()"><input type="checkbox" class="cmp-chk" data-key="${d.key}" ${DrugUI.cmp.includes(d.key)?'checked':''} title="勾选后对比"></label>
+            <div class="drx-rx">Rx</div>
+            <div class="drx-title">
+              <div class="drx-name">${hl(d.name,DrugUI.q)}${drugBadges(d)}</div>
+              <div class="drx-en">${hl(sub,DrugUI.q)}</div>
+            </div>
+            <div class="drx-meta">
+              <span class="drx-cat">${esc(d.cat||'')}</span>
+              ${d.atc?`<span class="drx-atc">ATC ${esc(d.atc)}</span>`:''}
+            </div>
+          </div>
+          <div class="drx-facts">
+            <div class="drx-fact"><span>作用机制</span><b>${hl(d.mech||'待补充',DrugUI.q)}</b></div>
+            <div class="drx-fact"><span>适应证</span><b>${hl(d.use||'待补充',DrugUI.q)}</b></div>
+            <div class="drx-fact"><span>主要不良反应</span><b>${hl(adrTxt,DrugUI.q)}</b></div>
+            <div class="drx-fact dose"><span>常用剂量</span><b>${hl(d.dose||'待补充',DrugUI.q)}</b>${doseSub?`<small>${hl(doseSub,DrugUI.q)}</small>`:''}</div>
+          </div>
+          <div class="drx-foot">
+            <div class="drx-tags">${tags.map(t=>`<span class="drx-tag">${hl(t,DrugUI.q)}</span>`).join('')}</div>
+            <span class="drx-go">详读 →</span>
+          </div>
+        </div>`;
+      }).join('')}</div>
+      <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:10px">共 ${list.length} 种药物 · 勾选左侧方框可加入对比</div>`;
     }
     body.querySelectorAll('.cmp-chk').forEach(cb=>cb.onchange=()=>{
       const k=cb.dataset.key;
@@ -103715,16 +103842,33 @@ function renderMicrobes(root){
     else arr.sort((a,b)=>{const ca=MB_CATS.indexOf(a.category),cb=MB_CATS.indexOf(b.category);return (ca-cb)||a.name.localeCompare(b.name,'zh');});
     return arr;
   };
+  const mbxCatCls=c=>c==='细菌'?'b':c==='病毒'?'v':c==='真菌'?'f':'o';
+  const mbxGlyph=c=>c==='细菌'?'细':c==='病毒'?'毒':c==='真菌'?'真':'他';
   const cardHtml=m=>{
     const lv=mbLv(m);
     const rel=(m.diseases||[]).map(id=>{const dd=DATA.diseases[id];return dd?dd.name:'';}).filter(Boolean);
     const morph=((m.gram&&m.gram!=='—'?m.gram+'':'')+(m.shape&&m.shape!=='—'?m.shape:'')+(m.arrangement&&m.arrangement!=='—'?('（'+m.arrangement+'）'):''));
-    return `<div class="mb-card" onclick="location.hash='#/microbe/${m.id}'" id="focus-mb-${m.id}">
-      <h3><span class="dot" style="width:8px;height:8px;border-radius:50%;background:#F77234"></span>${hl(m.name,MicroUI.q)}<input type="checkbox" class="mb-cmp-chk" data-cmp="${m.id}" ${MicroUI.cmp.includes(m.id)?'checked':''} onclick="event.stopPropagation()" title="勾选后对比"><span class="chip s${lv}">${LV_NAMES[lv]}</span><span class="mb-bsl">BSL-${m.bsl}</span></h3>
-      <div class="meta">${esc(m.en||'')}${(m.aliases||[]).length?(' · '+m.aliases.map(esc).join('/')):''} · ${esc(m.category)} / ${esc(m.subcategory)}</div>
-      <div class="morph">${esc(morph)}</div>
-      <div class="sm">${rel.length?('所致疾病：'+rel.map(x=>hl(x,MicroUI.q)).join('、')):esc((m.pathogenesis||'').slice(0,42))+'…'}</div>
-      ${(m.tags||[]).length?`<div class="tgs">${m.tags.slice(0,2).map(x=>`<span class="tag">${hl(x,MicroUI.q)}</span>`).join('')}</div>`:''}
+    return `<div class="mbx-card mbx-t-${mbxCatCls(m.category)}" onclick="location.hash='#/microbe/${m.id}'" id="focus-mb-${m.id}">
+      <div class="mbx-head">
+        <label class="mbx-ck" onclick="event.stopPropagation()"><input type="checkbox" class="mb-cmp-chk" data-cmp="${m.id}" ${MicroUI.cmp.includes(m.id)?'checked':''} title="勾选后对比"></label>
+        <div class="mbx-badge">${mbxGlyph(m.category)}</div>
+        <div class="mbx-titles">
+          <div class="mbx-name">${hl(m.name,MicroUI.q)}<span class="mbx-en">${hl(m.en||'',MicroUI.q)}</span></div>
+          <div class="mbx-sub">${esc(m.category)} / ${esc(m.subcategory||'')}${(m.aliases||[]).length?' · 别名 '+m.aliases.map(x=>hl(x,MicroUI.q)).join('/'):''}</div>
+        </div>
+        <div class="mbx-badges"><span class="chip s${lv}">${LV_NAMES[lv]}</span><span class="mbx-bsl">BSL-${m.bsl}</span></div>
+      </div>
+      <div class="mbx-stain"><span>染色形态</span><b>${morph?hl(morph,MicroUI.q):'待补充'}</b></div>
+      <div class="mbx-rows">
+        <div class="mbx-row"><span>${rel.length?'所致疾病':'致病机制'}</span><b>${rel.length?rel.map(x=>hl(x,MicroUI.q)).join('、'):(m.pathogenesis?hl(m.pathogenesis,MicroUI.q):'—')}</b></div>
+        <div class="mbx-row"><span>传播途径</span><b>${m.transmission?hl(m.transmission,MicroUI.q):'—'}</b></div>
+        <div class="mbx-row"><span>培养鉴定</span><b>${m.culture?hl(m.culture,MicroUI.q):'—'}</b></div>
+        <div class="mbx-row"><span>关键毒力</span><b>${(m.virulence||[])[0]?hl((m.virulence||[])[0],MicroUI.q):'—'}</b></div>
+      </div>
+      <div class="mbx-foot">
+        <div class="mbx-tags">${(m.tags||[]).slice(0,3).map(x=>`<span class="mbx-tag">${hl(x,MicroUI.q)}</span>`).join('')}</div>
+        <span class="mbx-go">标本详情 →</span>
+      </div>
     </div>`;
   };
   const tblHtml=list=>`<div class="tbl-wrap"><table class="tbl"><colgroup><col style="width:4%"><col style="width:12%"><col style="width:14%"><col style="width:13%"><col style="width:18%"><col style="width:16%"><col style="width:13%"><col style="width:10%"></colgroup>
@@ -103762,7 +103906,7 @@ function renderMicrobes(root){
   const render=()=>{
     const list=sorted(filtered());
     const bd=$('#mbBody'); if(!bd) return;
-    bd.innerHTML=!list.length?`<div class="empty">暂无微生物条目${MicroUI.q?'，试试调整搜索':''}<div style="margin-top:12px">${MicroUI.q?'<button class="btn sm ghost" id="btnClearMb">清除搜索</button>':''}</div></div>`:(MicroUI.view==='tbl'?tblHtml(list):MB_CATS.filter(c=>list.some(m=>m.category===c)).map(c=>{const items=list.filter(m=>m.category===c);return `<div class="dis-grp">${c}<span class="n">${items.length} 种</span></div>`+items.map(cardHtml).join('');}).join(''));
+    bd.innerHTML=!list.length?`<div class="empty">暂无微生物条目${MicroUI.q?'，试试调整搜索':''}<div style="margin-top:12px">${MicroUI.q?'<button class="btn sm ghost" id="btnClearMb">清除搜索</button>':''}</div></div>`:(MicroUI.view==='tbl'?tblHtml(list):MB_CATS.filter(c=>list.some(m=>m.category===c)).map(c=>{const items=list.filter(m=>m.category===c);return `<div class="mbx-grp mbx-t-${mbxCatCls(c)}"><span class="mbx-grp-ic">${mbxGlyph(c)}</span>${c}<span class="n">${items.length} 种</span></div><div class="mbx-grid">${items.map(cardHtml).join('')}</div>`;}).join(''));
     const ct=$('#mbCount'); if(ct) ct.textContent=list.length+' / '+all.length;
     const clr=$('#btnClearMb'); if(clr) clr.onclick=()=>{ MicroUI.q=''; const i=$('#mbQ'); if(i) i.value=''; setUrl(); render(); };
     root.querySelectorAll('.mb-cmp-chk').forEach(c=>c.onchange=()=>{ if(c.checked&&MicroUI.cmp.length>=4){ toast('最多选 4 个微生物'); c.checked=false; return; } mbToggleCmp(c.dataset.cmp,c.checked); });
@@ -103928,16 +104072,35 @@ function renderParasites(root){
     else arr.sort((a,b)=>{const ca=PS_CATS.indexOf(a.category),cb=PS_CATS.indexOf(b.category);return (ca-cb)||a.name.localeCompare(b.name,'zh');});
     return arr;
   };
+  const psxCatCls=c=>c==='原虫'?'y':c==='吸虫'?'x':c==='绦虫'?'t':c==='线虫'?'l':'j';
+  const psxGlyph=c=>String(c||'虫').slice(0,1);
   const cardHtml=p=>{
     const lv=psLv(p);
-    const morph=(p.morphology||'').slice(0,72);
-    const hosts=(p.intermediateHost||[]).length?'中间宿主：'+p.intermediateHost.join('、'):'中间宿主：无';
-    return `<div class="mb-card" onclick="location.hash='#/parasite/${p.id}'" id="focus-ps-${p.id}">
-      <h3><span class="dot" style="width:8px;height:8px;border-radius:50%;background:#F77234"></span>${hl(p.name,ParaUI.q)}<input type="checkbox" class="mb-cmp-chk" data-cmp="${p.id}" ${ParaUI.cmp.includes(p.id)?'checked':''} onclick="event.stopPropagation()" title="勾选后对比"><span class="chip s${lv}">${LV_NAMES[lv]}</span><span class="mb-bsl">BSL-${p.bsl}</span></h3>
-      <div class="meta">${esc(p.en||'')}${p.commonName?(' · '+esc(p.commonName)):''} · ${esc(p.category)} / ${esc(p.subcategory)}</div>
-      <div class="morph">${esc(morph)}${morph.length>=72?'…':''}</div>
-      <div class="sm">感染期：${hl(p.infectiveStage||'—',ParaUI.q)} · 寄生部位：${hl(p.site||'—',ParaUI.q)}<br>${esc(hosts)}</div>
-      ${(p.tags||[]).length?`<div class="tgs">${p.tags.slice(0,3).map(x=>`<span class="tag">${hl(x,ParaUI.q)}</span>`).join('')}</div>`:''}
+    const morph=(p.morphology||'').slice(0,88);
+    const hosts=(p.intermediateHost||[]).join('、')||'无';
+    const sub=[esc(p.category)+' / '+esc(p.subcategory||''),p.hostType?esc(p.hostType):'',(p.aliases||[]).length?'别名 '+p.aliases.slice(0,2).map(x=>hl(x,ParaUI.q)).join('/'):''].filter(Boolean).join(' · ');
+    return `<div class="psx-card psx-t-${psxCatCls(p.category)}" onclick="location.hash='#/parasite/${p.id}'" id="focus-ps-${p.id}">
+      <div class="psx-head">
+        <label class="psx-ck" onclick="event.stopPropagation()"><input type="checkbox" class="mb-cmp-chk" data-cmp="${p.id}" ${ParaUI.cmp.includes(p.id)?'checked':''} title="勾选后对比"></label>
+        <div class="psx-mark">${psxGlyph(p.category)}</div>
+        <div class="psx-titles">
+          <div class="psx-name">${hl(p.name,ParaUI.q)}${p.commonName?`<span class="psx-common">${hl(p.commonName,ParaUI.q)}</span>`:''}<span class="psx-en">${hl(p.en||'',ParaUI.q)}</span></div>
+          <div class="psx-sub">${sub}</div>
+        </div>
+        <div class="psx-badges"><span class="chip s${lv}">${LV_NAMES[lv]}</span><span class="psx-bsl">BSL-${p.bsl}</span></div>
+      </div>
+      <div class="psx-flow">
+        <div class="psx-node"><span>感染期</span><b>${p.infectiveStage?hl(p.infectiveStage,ParaUI.q):'—'}</b></div>
+        <i class="psx-arrow">→</i>
+        <div class="psx-node"><span>寄生部位</span><b>${p.site?hl(p.site,ParaUI.q):'—'}</b></div>
+        <i class="psx-arrow">→</i>
+        <div class="psx-node"><span>中间宿主</span><b>${hosts!=='无'?hl(hosts,ParaUI.q):'无'}</b></div>
+      </div>
+      <div class="psx-morph"><span>形态</span>${morph?hl(morph,ParaUI.q)+(morph.length>=88?'…':''):'待补充'}</div>
+      <div class="psx-foot">
+        <div class="psx-tags">${(p.tags||[]).slice(0,3).map(x=>`<span class="psx-tag">${hl(x,ParaUI.q)}</span>`).join('')}</div>
+        <span class="psx-go">生活史 →</span>
+      </div>
     </div>`;
   };
   const tblHtml=list=>`<div class="tbl-wrap"><table class="tbl"><colgroup><col style="width:4%"><col style="width:13%"><col style="width:13%"><col style="width:11%"><col style="width:12%"><col style="width:17%"><col style="width:15%"><col style="width:15%"></colgroup>
@@ -103971,7 +104134,7 @@ function renderParasites(root){
   const render=()=>{
     const list=sorted(filtered());
     const bd=$('#psBody'); if(!bd) return;
-    bd.innerHTML=!list.length?`<div class="empty">暂无寄生虫条目${ParaUI.q?'，试试调整搜索':''}<div style="margin-top:12px">${ParaUI.q?'<button class="btn sm ghost" id="btnClearPs">清除搜索</button>':''}</div></div>`:(ParaUI.view==='tbl'?tblHtml(list):PS_CATS.filter(c=>list.some(p=>p.category===c)).map(c=>{const items=list.filter(p=>p.category===c);return `<div class="dis-grp">${c}<span class="n">${items.length} 种</span></div>`+items.map(cardHtml).join('');}).join(''));
+    bd.innerHTML=!list.length?`<div class="empty">暂无寄生虫条目${ParaUI.q?'，试试调整搜索':''}<div style="margin-top:12px">${ParaUI.q?'<button class="btn sm ghost" id="btnClearPs">清除搜索</button>':''}</div></div>`:(ParaUI.view==='tbl'?tblHtml(list):PS_CATS.filter(c=>list.some(p=>p.category===c)).map(c=>{const items=list.filter(p=>p.category===c);return `<div class="psx-grp psx-t-${psxCatCls(c)}"><span class="psx-grp-ic">${psxGlyph(c)}</span>${c}<span class="n">${items.length} 种</span></div><div class="psx-grid">${items.map(cardHtml).join('')}</div>`;}).join(''));
     const ct=$('#psCount'); if(ct) ct.textContent=list.length+' / '+all.length;
     const clr=$('#btnClearPs'); if(clr) clr.onclick=()=>{ ParaUI.q=''; const i=$('#psQ'); if(i) i.value=''; setUrl(); render(); };
     root.querySelectorAll('.mb-cmp-chk').forEach(c=>c.onchange=()=>{ if(c.checked&&ParaUI.cmp.length>=4){ toast('最多选 4 个虫种'); c.checked=false; return; } psToggleCmp(c.dataset.cmp,c.checked); });
@@ -111181,7 +111344,7 @@ init();
 
 </script>
 <!-- 批次 b01：2 篇 mechanism 医学纪实，各 10 章，macro 全空 -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.js?v=ff29677953"></script>
 
 
 
@@ -112314,7 +112477,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 </script>
 
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.js?v=ff29677953"></script>
 
 
 
@@ -112986,7 +113149,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.js?v=ff29677953"></script>
 
 
 
@@ -113678,15 +113841,15 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   } catch (e) { /* 首次渲染尚未完成时忽略 */ }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.js?v=ff29677953"></script>
 
 
 
@@ -114976,7 +115139,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   setTimeout(kill, 15000);
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.js?v=ff29677953"></script>
 
 
 
@@ -114991,7 +115154,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 <script>
 (function(){ if(/^#\/diseases/.test(location.hash)){ try{ window.dispatchEvent(new Event("hashchange")); }catch(e){} } })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.js?v=ff29677953"></script>
 
 
 
@@ -115264,7 +115427,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 
 
 <!-- 预防医学课程：框架导图 / 第一章知识点 / 第一章题库（人卫第8版教材） -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.js?v=ff29677953"></script>
 
 
 
@@ -115629,13 +115792,13 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   window.__seasonFx.set(root.dataset.season||'off');
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.js?v=ff29677953"></script>
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=622669e2d9"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=622669e2d9"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.js?v=ff29677953"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=ff29677953"></script>
 </body>
 <!-- ==== PATCH MANIFEST ====
 kp-anatomy-ch1.js   解剖第一章 kp（10）
