@@ -1751,16 +1751,17 @@
     if (stopped) return;
     t++;
     try { apply(); } catch (e) {}
+    /* 所有同步补丁脚本加载完毕、平台启动完成后，数据已稳定，立即停止轮询 */
+    if (window.__bootDone) { stop(); return; }
     var n = 0;
     try { n = nInternal(); } catch (e) {}
     if (n === lastN) stable++; else { stable = 0; lastN = n; }
     var b = 0;
     try { b = nBound(); } catch (e) {}
-    /* 早期 n 只是部分 kp 已加载，stable>=12 会误判为「加载完」；改为 15 秒后才允许提前结束 */
-    if ((t >= 120 && stable >= 20 && n > 0 && b >= n - 10) || t >= 620) stop();
+    if ((t >= 20 && stable >= 6 && n > 0 && b >= n - 10) || t >= 100) stop();
   }
   tick();
-  iv = setInterval(tick, 150);
+  iv = setInterval(tick, 200);
 })();
 
 ;

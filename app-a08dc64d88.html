@@ -1620,6 +1620,12 @@ html[data-theme="dark"] .splash-p{background:rgba(96,140,255,.18)}
   .psx-arrow{display:none}
   .psx-node{padding-left:8px;border-left:2px solid rgba(var(--pc-rgb),.28)}
 }
+/* perf-nav-v1: 长列表离屏卡片延迟布局，减少切换页面时整页布局卡顿 */
+.map-card,.drx-card,.dis-card,.point-card{content-visibility:auto;contain-intrinsic-size:auto 240px}
+.map-card{contain-intrinsic-size:auto 150px}
+.drx-card{contain-intrinsic-size:auto 230px}
+.dis-card{contain-intrinsic-size:auto 260px}
+.point-card{contain-intrinsic-size:auto 220px}
 </style>
 <script>
 try{var __t=JSON.parse(localStorage.getItem('medstudy.v1.theme')||'null');if(__t==='dark'||__t==='light')document.documentElement.dataset.theme=__t;}catch(e){}
@@ -2070,27 +2076,27 @@ html[data-season="off"] #seasonFx{display:none!important}
 }
 </style>
 
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=84e9dda48b">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.84e9dda48b.js">
-<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.84e9dda48b.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=a08dc64d88">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.a08dc64d88.js">
+<link rel="preload" as="script" href="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.a08dc64d88.js">
 </head>
 <body>
 <div class="splash" id="splash"><div class="splash-in"><img class="splash-logo" alt="" src="data:image/png;base64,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"><div class="splash-txt"><div class="splash-t">临床医学学习站</div><div class="splash-s">PERSONAL MEDICAL STUDY</div></div></div><div class="splash-p"><i></i></div></div><div class="boot-bar" id="bootBar" aria-hidden="true"><i></i></div>
@@ -98037,9 +98043,20 @@ DATA.auscultation = {
 
 /* 知识点辅助：按课程+章节取 kp 列表（按 order 排序） */
 DATA.kpListFor = function(courseId, chapterName){
-  const out=[];
-  for(const k in DATA.kp){ const v=DATA.kp[k]; if(v.course===courseId && v.chapter===chapterName) out.push(v); }
-  return out.sort((a,b)=>a.order-b.order);
+  /* 缓存挂在 window 上，不放进 DATA：DATA 会被序列化为公网快照，Map 会被 JSON 变成 {} */
+  if(!(window.__kpByCh instanceof Map)){
+    const map=new Map();
+    for(const k in DATA.kp){
+      const v=DATA.kp[k];
+      const key=v.course+'\u0001'+v.chapter;
+      let arr=map.get(key);
+      if(!arr){ arr=[]; map.set(key,arr); }
+      arr.push(v);
+    }
+    for(const arr of map.values()) arr.sort((a,b)=>a.order-b.order);
+    window.__kpByCh=map;
+  }
+  return window.__kpByCh.get(courseId+'\u0001'+chapterName)||[];
 };
 /* 检验项目反向索引：rowId → 项目名 / 相关 kp */
 function labByRowId(id){
@@ -102226,6 +102243,8 @@ function renderDiseases(root){
     <div class="ds-filters" id="disFilters"></div>
     <div id="disBody"></div>
     </div>`;
+  let __disGen=0;
+  const scheduleDisChunk=fn=>{ if(window.requestIdleCallback) requestIdleCallback(fn,{timeout:120}); else setTimeout(fn,16); };
   const render=()=>{
     const list=sorted(filtered());
     const grpNames=SYS_ORDER.filter(s=>list.some(d=>disSys(d)===s));
@@ -102239,21 +102258,59 @@ function renderDiseases(root){
       ${axisHtml('掌握度', [{v:0,l:'未学'},{v:1,l:'学习中'},{v:2,l:'已掌握'}], [0,1,2].filter(l=>all.some(d=>disLv(d)===l)).map(String), 'lv', 'num')}
       ${axisHtml('完整度', [{v:'low',l:'待补'},{v:'mid',l:'部分'},{v:'high',l:'较全'}], [...new Set(all.map(d=>disCompBand(disCompleteness(d))))], 'comp')}`;
     const ct=$('#disCount'); if(ct) ct.textContent=list.length+' / '+all.length;
-    const bd=$('#disBody'); if(!bd) return;
-    let bodyHtml='';
+const bd=$('#disBody'); if(!bd) return;
+    const gen=++__disGen;
+    const CHUNK=18;
     if(!list.length){
-      bodyHtml=`<div class="empty">暂无疾病条目${hasFilter?'，试试调整筛选或搜索':''}${hasFilter?'<div style="margin-top:12px"><button class="btn sm ghost" id="btnClearDis">清除筛选</button></div>':''}</div>`;
+      bd.innerHTML=`<div class="empty">暂无疾病条目${hasFilter?'，试试调整筛选或搜索':''}${hasFilter?'<div style="margin-top:12px"><button class="btn sm ghost" id="btnClearDis">清除筛选</button></div>':''}</div>`;
     } else if(DisUI.view==='tbl'){
-      bodyHtml=tblHtml(list);
-    } else if(DisUI.syn.length){
-      bodyHtml=`<div class="dis-grp"><span class="dis-grp-ic">综</span>综合征<span class="n">${list.length} 种</span></div><div class="dis-grid">${list.map(cardHtml).join('')}</div>`;
+      const mkRow=d=>{const c=courseOf(d.course);
+        return `<tr style="cursor:pointer" onclick="location.hash='#/disease/${d.id}'"><td><b>${hl(d.name,DisUI.q)}</b><br><span style="font-size:calc(14px * var(--fs-k));color:var(--text3)">${c?esc(c.name):''}${d.chapter?(' · '+esc(d.chapter)):''}</span></td>
+          <td>${esc(disSys(d))}</td><td>${esc(disEtio(d))}</td><td>${esc(disOnset(d))}</td><td>${disPops(d).map(esc).join('、')}</td>
+          <td><span class="chip s${disLv(d)}">${LV_NAMES[disLv(d)]}</span></td>
+          <td>${(d.tags||[]).slice(0,3).map(x=>`<span class="tag">${hl(x,DisUI.q)}</span>`).join('')}</td></tr>`;};
+      const first=list.slice(0,CHUNK);
+      bd.innerHTML=`<div class="tbl-wrap"><table class="tbl"><colgroup><col style="width:22%"><col style="width:10%"><col style="width:9%"><col style="width:8%"><col style="width:13%"><col style="width:9%"><col style="width:29%"></colgroup>
+        <thead><tr><th>疾病</th><th>系统</th><th>病因</th><th>病程</th><th>人群</th><th>掌握度</th><th>标签</th></tr></thead>
+        <tbody id="disTbody">${first.map(mkRow).join('')}</tbody></table></div>`;
+      let i=first.length;
+      const more=()=>{
+        if(gen!==__disGen||!document.body.contains(bd)) return;
+        const tb=bd.querySelector('#disTbody'); if(!tb) return;
+        const end=Math.min(list.length,i+CHUNK); let h='';
+        for(;i<end;i++) h+=mkRow(list[i]);
+        tb.insertAdjacentHTML('beforeend',h);
+        if(i<list.length) scheduleDisChunk(more);
+      };
+      if(i<list.length) scheduleDisChunk(more);
     } else {
-      bodyHtml=grpNames.map(s=>{
-        const items=list.filter(d=>disSys(d)===s);
-        return `<div class="dis-grp"><span class="dis-grp-ic">${esc(s.slice(0,1))}</span>${esc(s)}<span class="n">${items.length} 种</span></div><div class="dis-grid">${items.map(cardHtml).join('')}</div>`;
-      }).join('');
+      const groups=DisUI.syn.length
+        ? [{head:`<div class="dis-grp"><span class="dis-grp-ic">综</span>综合征<span class="n">${list.length} 种</span></div>`,items:list}]
+        : grpNames.map(s=>{ const items=list.filter(d=>disSys(d)===s); return {head:`<div class="dis-grp"><span class="dis-grp-ic">${esc(s.slice(0,1))}</span>${esc(s)}<span class="n">${items.length} 种</span></div>`,items}; });
+      bd.innerHTML='';
+      let gi=0, idx=0;
+      const appendChunk=budget=>{
+        let n=0;
+        while(gi<groups.length && n<budget){
+          const g=groups[gi];
+          let grid=bd.querySelector('#disGrid'+gi);
+          if(!grid){ bd.insertAdjacentHTML('beforeend',g.head+`<div class="dis-grid" id="disGrid${gi}"></div>`); grid=bd.querySelector('#disGrid'+gi); }
+          const end=Math.min(g.items.length,idx+Math.max(1,budget-n));
+          let h='';
+          for(let k=idx;k<end;k++){ h+=cardHtml(g.items[k]); n++; }
+          if(h) grid.insertAdjacentHTML('beforeend',h);
+          idx=end;
+          if(idx>=g.items.length){ gi++; idx=0; }
+        }
+      };
+      appendChunk(CHUNK);
+      const more=()=>{
+        if(gen!==__disGen||!document.body.contains(bd)) return;
+        appendChunk(CHUNK);
+        if(gi<groups.length) scheduleDisChunk(more);
+      };
+      if(gi<groups.length) scheduleDisChunk(more);
     }
-    bd.innerHTML=bodyHtml;
     fq&&fq.querySelectorAll('.ds-chip').forEach(a=>a.onclick=()=>{
       const k=a.dataset.k, v=a.dataset.v, arr=DisUI[k];
       if(!v){ DisUI[k]=[]; }
@@ -102402,56 +102459,63 @@ function renderCourse(root,r){
   let partSeen=false;
   const partCnt={}; let partCur='';
   c.chapters.forEach(ch=>{ if(ch.group){ partCur=ch.name; partCnt[partCur]=0; } else if(partCur){ partCnt[partCur]=(partCnt[partCur]||0)+1; } });
+const __lazyBodies={};
   const chapters=c.chapters.map((ch,ci)=>{
     if(ch.group){ if(!partSeen){ if(!wantCh){ pendDefault=true; } partSeen=true; } return `<div class="ch-part" id="ch-${esc(ch.name)}"><span class="ch-part-nm">${esc(ch.name)}</span><span style="font-size:12px;font-weight:400;color:var(--tx3);letter-spacing:0">${partCnt[ch.name]||0} 章</span></div>`; }
-    /* 进入课程默认全折叠，只在“回到上次所在章节”时才展开 */
+    /* 进入课程默认全折叠，只在“回到上次所在章节”时才展开；折叠章节正文改为展开时再生成 */
     let defOpen=wantCh&&ch.name===wantCh?'open':'';
     pendDefault=false;
     const indent=hasPart?' style="margin-left:14px"':'';
-    const items=ch.items.map(id=>{
-      const d=DATA.diseases[id]; if(!d) return '';
-      const lv=STATE.mastery[id]||0;
-      const cls=['s0','s2','s1'][lv];
-      return `<div class="disease-item" onclick="rememberReturn();location.hash='#/disease/${id}'">
-        <span class="chip ${cls}">${lv===0?'未学':lv===1?'学习中':'已掌握'}</span>
-        <div style="flex:1;min-width:0"><div class="nm">${esc(d.name)}</div><div class="meta">${d.chapter||''}</div></div>
-        <div class="tgs">${(d.tags||[]).slice(0,2).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
-      </div>`;
-    }).join('');
     const cnt=ch.items.length;
     const mindId=mindOfChapter(c,ch);
     const ck=chKeyOf(c,ch);
     const kps=DATA.kpListFor(c.id,ch.name);
     if(r.query.kp && kps.some(x=>x.id===r.query.kp)) defOpen='open';
-    const kpRow=k=>{ const lv2=KP_LV[k.examLevel]||['','#86909c']; return `<a class="kp-row" href="#/kp/${esc(k.id)}" data-order="${k.order}"><span class="kp-no">${String(k.order).padStart(2,'0')}</span><span class="kp-t">${esc(k.title)}</span><span class="kp-lv" style="--lv:${lv2[1]}">${lv2[0]}</span><span class="kp-one">${esc((k.oneLine||'').slice(0,56))}</span></a>`; };
-    const kpBox=kps.length?`<div class="kp-list-hd">共 ${kps.length} 个知识点 · 点击进入详情</div><div class="kp-list">${kps.map(kpRow).join('')}</div>`:'';
-    const kpInner=(ck||kps.length)?`<div class="ch-kp-view" data-view="kp" style="${mindId?'display:none':''}">
-      <div class="ch-key-hd"><b>核心重点</b>${ck?`<a class="btn sm ghost" href="${esc(ck.tb)}#${esc(ck.tbSec)}" target="_blank" rel="noopener">到教材原文 →</a>`:''}</div>
-      ${kpBox}
-      ${ck?`<details class="ch-key-src"><summary><b>教材原文（溯源）</b><span class="sp"></span><span class="cnt">${kps.length?'展开查看本章教材原文段落':'本章核心重点原文'}</span></summary><div class="ch-key-bd">${chBodySections(ck,c,ci,mindId)}</div><div class="ch-img">${ck.img?`<img src="${esc(ck.img)}" alt="本章配图" style="max-width:100%;border-radius:8px;border:1px solid var(--bd)">`:`<div class="ch-img-ph">本章配图位：把相关图片资料发给我，我会解析后放在这里。</div>`}</div></details>`:''}
-    </div>`:'';
-    const mindBox=mindId?`<div class="ch-mind">
-      <div class="ch-mind-hd"><b>本章知识框架</b><span class="sp"></span>
-        <span class="seg sm"><button class="active" data-view="chart" type="button">框架图</button><button data-view="kp" type="button">核心重点</button></span>
-        <button class="btn sm ghost" data-act="recall" type="button">只看一级</button>
-        <button class="btn sm ghost" data-act="export" type="button" title="打印当前视图">打印</button>
-        <a class="btn sm ghost" href="#/mind/${mindId}">放大查看 ›</a>
-        <span class="recall-tools" style="display:none">
-          <button class="btn sm ghost" data-act="expand" type="button">全部展开</button>
-          <button class="btn sm ghost" data-act="collapse" type="button">全部收起</button>
-        </span>
-      </div>
-      <div class="map-box embed" data-mid="${mindId}" data-dom="1" style="position:relative"></div>
-      ${kpInner}
-    </div>`:kpInner;
-    const chDrugs=c.id==='pharmacology'?DATA.drugs.filter(x=>(x.chapters||[]).some(ref=>{ const rs=resolveRef(ref); return rs&&rs.type==='chapter'&&rs.id==='pharmacology:'+ch.name; })):[];
-    const drugBox=c.id==='pharmacology'?`<div class="ch-drugs"><b>本章药物（${chDrugs.length}）：</b>${chDrugs.map(x=>`<a class="tag" href="#/drug/${x.key}">${esc(x.name)}</a>`).join('')||'<span style="color:var(--text3)">暂无</span>'}</div>`:'';
-    const miss=mindId?'':'本章框架导图待整理：把教材资料发给我，我来补上导图框架与核心重点。';
-    const emptyHint=(!items&&!mindBox&&!kpInner&&!drugBox)?`<div style="font-size:calc(15px * var(--fs-k));color:var(--text3);padding:8px 2px 12px">${miss||'疾病条目待补充——把你的教材资料发给我，我来整理入库。'}</div>`:'';
-    const body=`${mindBox}${drugBox}${items||emptyHint}`;
+    const bodyKey=c.id+'|'+ch.name;
+    const buildBody=()=>{
+      const items=ch.items.map(id=>{
+        const d=DATA.diseases[id]; if(!d) return '';
+        const lv=STATE.mastery[id]||0;
+        const cls=['s0','s2','s1'][lv];
+        return `<div class="disease-item" onclick="rememberReturn();location.hash='#/disease/${id}'">
+          <span class="chip ${cls}">${lv===0?'未学':lv===1?'学习中':'已掌握'}</span>
+          <div style="flex:1;min-width:0"><div class="nm">${esc(d.name)}</div><div class="meta">${d.chapter||''}</div></div>
+          <div class="tgs">${(d.tags||[]).slice(0,2).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+        </div>`;
+      }).join('');
+      const kpRow=k=>{ const lv2=KP_LV[k.examLevel]||['','#86909c']; return `<a class="kp-row" href="#/kp/${esc(k.id)}" data-order="${k.order}"><span class="kp-no">${String(k.order).padStart(2,'0')}</span><span class="kp-t">${esc(k.title)}</span><span class="kp-lv" style="--lv:${lv2[1]}">${lv2[0]}</span><span class="kp-one">${esc((k.oneLine||'').slice(0,56))}</span></a>`; };
+      const kpBox=kps.length?`<div class="kp-list-hd">共 ${kps.length} 个知识点 · 点击进入详情</div><div class="kp-list">${kps.map(kpRow).join('')}</div>`:'';
+      const kpInner=(ck||kps.length)?`<div class="ch-kp-view" data-view="kp" style="${mindId?'display:none':''}">
+        <div class="ch-key-hd"><b>核心重点</b>${ck?`<a class="btn sm ghost" href="${esc(ck.tb)}#${esc(ck.tbSec)}" target="_blank" rel="noopener">到教材原文 →</a>`:''}</div>
+        ${kpBox}
+        ${ck?`<details class="ch-key-src"><summary><b>教材原文（溯源）</b><span class="sp"></span><span class="cnt">${kps.length?'展开查看本章教材原文段落':'本章核心重点原文'}</span></summary><div class="ch-key-bd">${chBodySections(ck,c,ci,mindId)}</div><div class="ch-img">${ck.img?`<img src="${esc(ck.img)}" alt="本章配图" style="max-width:100%;border-radius:8px;border:1px solid var(--bd)">`:`<div class="ch-img-ph">本章配图位：把相关图片资料发给我，我会解析后放在这里。</div>`}</div></details>`:''}
+      </div>`:'';
+      const mindBox=mindId?`<div class="ch-mind">
+        <div class="ch-mind-hd"><b>本章知识框架</b><span class="sp"></span>
+          <span class="seg sm"><button class="active" data-view="chart" type="button">框架图</button><button data-view="kp" type="button">核心重点</button></span>
+          <button class="btn sm ghost" data-act="recall" type="button">只看一级</button>
+          <button class="btn sm ghost" data-act="export" type="button" title="打印当前视图">打印</button>
+          <a class="btn sm ghost" href="#/mind/${mindId}">放大查看 ›</a>
+          <span class="recall-tools" style="display:none">
+            <button class="btn sm ghost" data-act="expand" type="button">全部展开</button>
+            <button class="btn sm ghost" data-act="collapse" type="button">全部收起</button>
+          </span>
+        </div>
+        <div class="map-box embed" data-mid="${mindId}" data-dom="1" style="position:relative"></div>
+        ${kpInner}
+      </div>`:kpInner;
+      const chDrugs=c.id==='pharmacology'?DATA.drugs.filter(x=>(x.chapters||[]).some(ref=>{ const rs=resolveRef(ref); return rs&&rs.type==='chapter'&&rs.id==='pharmacology:'+ch.name; })):[];
+      const drugBox=c.id==='pharmacology'?`<div class="ch-drugs"><b>本章药物（${chDrugs.length}）：</b>${chDrugs.map(x=>`<a class="tag" href="#/drug/${x.key}">${esc(x.name)}</a>`).join('')||'<span style="color:var(--text3)">暂无</span>'}</div>`:'';
+      const miss=mindId?'':'本章框架导图待整理：把教材资料发给我，我来补上导图框架与核心重点。';
+      const emptyHint=(!items&&!mindBox&&!kpInner&&!drugBox)?`<div style="font-size:calc(15px * var(--fs-k));color:var(--text3);padding:8px 2px 12px">${miss||'疾病条目待补充——把你的教材资料发给我，我来整理入库。'}</div>`:'';
+      return `${mindBox}${drugBox}${items||emptyHint}`;
+    };
+    __lazyBodies[bodyKey]=buildBody;
+    const body=defOpen?buildBody():'';
+    const lazyAttr=defOpen?'':` data-lazy-key="${esc(bodyKey)}"`;
     const ptN=DATA.points.filter(p=>p.course===c.id&&ptChapter(p)===ch.name).length;
     const ptEnt=ptN?`<a class="ch-points" href="#/points" onclick="event.preventDefault();sessionStorage.setItem('ptFocus','${c.id}|'+encodeURIComponent('${ch.name}'));location.hash='#/points'">本章难点（${ptN}）</a>`:'';
-    return `<details class="ch-fold" id="ch-${esc(ch.name)}" ${defOpen}${indent}><summary><span class="ch-fold-nm">${esc(ch.name)}</span><span class="cnt">${cnt} 条</span>${ptEnt}</summary><div class="ch-body">${body}</div></details>`;
+    return `<details class="ch-fold" id="ch-${esc(ch.name)}" ${defOpen}${indent}><summary><span class="ch-fold-nm">${esc(ch.name)}</span><span class="cnt">${cnt} 条</span>${ptEnt}</summary><div class="ch-body"${lazyAttr}>${body}</div></details>`;
   }).join('');
   root.innerHTML=`
     <div class="page-head">
@@ -102471,8 +102535,21 @@ function renderCourse(root,r){
   }else if(rtBack){ consumeReturn(); }
   disposeCharts(); /* 先清理上一视图的图表实例，再初始化本页章节导图（避免误杀刚创建的图表） */
   root.querySelectorAll('.ch-mind').forEach(w=>initChMind(w));
+  const initChapterBody=dt=>{
+    const b=dt.querySelector('.ch-body');
+    if(b && b.dataset.lazyKey){
+      const builder=__lazyBodies[b.dataset.lazyKey];
+      if(builder){ b.innerHTML=builder(); delete b.dataset.lazyKey; }
+      dt.querySelectorAll('.ch-mind').forEach(w=>initChMind(w));
+      dt.querySelectorAll('.ch-sec-mind').forEach(btn=>btn.onclick=()=>gotoMindFromSec(btn.dataset.mid,btn.dataset.sec));
+      dt.querySelectorAll('.mind-legend [data-legend]').forEach(btn=>btn.onclick=()=>{ const body=btn.parentElement.querySelector('.mind-legend-body'); if(body) body.hidden=!body.hidden; });
+    }
+    initLazyMaps(dt);
+  };
   root.querySelectorAll('details.ch-fold').forEach(dt=>{
-    dt.addEventListener('toggle',()=>{ if(dt.open){ initLazyMaps(dt); } });
+    dt.addEventListener('toggle',()=>{ if(dt.open){ initChapterBody(dt); } });
+    const sm=dt.querySelector(':scope > summary');
+    if(sm) sm.addEventListener('click',()=>{ if(!dt.open) initChapterBody(dt); });
   });
   root.querySelectorAll('.ch-sec-mind').forEach(b=>b.onclick=()=>gotoMindFromSec(b.dataset.mid,b.dataset.sec));
   root.querySelectorAll('.mind-legend [data-legend]').forEach(b=>b.onclick=()=>{
@@ -103471,22 +103548,53 @@ function pointTb(p){
 }
 /* 难点卡片"相关资源"：优先显式 p.refs，为空则按 course+chapter+tags 自动匹配，每类最多 3 条 */
 function ptRelated(p){
+  const memo=window.__ptRelMemo||(window.__ptRelMemo=new WeakMap());
+  if(memo.has(p)) return memo.get(p);
   const cap=(refs)=>{ const seen=new Set(),out=[]; (refs||[]).forEach(r=>{ const s=resolveRef(r); if(s&&!seen.has(s.href+'|'+s.label)){ seen.add(s.href+'|'+s.label); out.push(s); } }); return out.slice(0,3); };
   const ex=p.refs||{};
   const kws=[(p.title||'').split(/[——:：]/)[0],...(p.tags||[])].filter(Boolean).slice(0,5).map(w=>String(w).toLowerCase());
-  const hit=(s)=>{ s=(s||'').toLowerCase(); return kws.length===0||kws.some(w=>s.includes(w)); };
+  const idx=window.__ptRelIdx||(window.__ptRelIdx={});
+  const lowerIndex=(key,src,idFn,courseFn,textFn)=>{
+    let arr=idx[key];
+    if(!arr){ arr=idx[key]=src.map(x=>({id:idFn(x),course:courseFn(x),_t:textFn(x).toLowerCase()})); }
+    return arr;
+  };
   const auto=(arr,idOf)=>{
-    const hitL=[]; arr.forEach(x=>{ if(hit((x.name||'')+(x.title||'')+(x.q||'')+(x.summary||'')+(x.tags||[]).join(' '))&&hitL.length<3) hitL.push(idOf(x)); });
+    const hitL=[];
+    for(let i=0;i<arr.length;i++){
+      const x=arr[i];
+      if(kws.length===0||kws.some(w=>x._t.includes(w))){
+        hitL.push(idOf(x));
+        if(hitL.length===3) break;
+      }
+    }
     if(hitL.length) return cap(hitL);
-    const courseL=[]; arr.forEach(x=>{ if(x.course===p.course&&courseL.length<3) courseL.push(idOf(x)); });
+    const courseL=[];
+    for(let i=0;i<arr.length;i++){
+      const x=arr[i];
+      if(x.course===p.course){
+        courseL.push(idOf(x));
+        if(courseL.length===3) break;
+      }
+    }
     return cap(courseL);
   };
-  return {
-    diseases: ex.diseases?cap(ex.diseases):auto(Object.keys(DATA.diseases||{}).map(k=>({key:k,course:DATA.diseases[k].course,name:DATA.diseases[k].name,summary:DATA.diseases[k].summary,tags:DATA.diseases[k].tags})),x=>'disease:'+x.key),
-    quizzes:  ex.quizzes ?cap(ex.quizzes ):auto(DATA.quiz,x=>'quiz:'+x.id),
-    minds:    ex.minds   ?cap(ex.minds   ):auto(DATA.minds,x=>'mind:'+x.id),
-    mnemonics:ex.mnemonics?cap(ex.mnemonics):auto(DATA.mnemonics,x=>'mnemonic:'+x.id)
+  const res={
+    diseases: ex.diseases?cap(ex.diseases):auto(
+      lowerIndex('dis',Object.keys(DATA.diseases||{}),k=>k,k=>DATA.diseases[k].course,k=>{const d=DATA.diseases[k];return (d.name||'')+(d.summary||'')+(d.tags||[]).join(' ');}),
+      x=>'disease:'+x.id),
+    quizzes: ex.quizzes?cap(ex.quizzes):auto(
+      lowerIndex('quiz',DATA.quiz||[],x=>x.id,x=>x.course,x=>(x.name||'')+(x.title||'')+(x.q||'')+(x.summary||'')+(x.tags||[]).join(' ')),
+      x=>'quiz:'+x.id),
+    minds: ex.minds?cap(ex.minds):auto(
+      lowerIndex('mind',DATA.minds||[],x=>x.id,x=>x.course,x=>(x.name||'')+(x.title||'')+(x.summary||'')+(x.tags||[]).join(' ')),
+      x=>'mind:'+x.id),
+    mnemonics: ex.mnemonics?cap(ex.mnemonics):auto(
+      lowerIndex('mnemonic',DATA.mnemonics||[],x=>x.id,x=>x.course,x=>(x.name||'')+(x.title||'')+(x.summary||'')+(x.tags||[]).join(' ')),
+      x=>'mnemonic:'+x.id)
   };
+  memo.set(p,res);
+  return res;
 }
 function ptRelRow(p){
   const r=ptRelated(p);
@@ -103724,8 +103832,11 @@ function renderDrugs(root){
     <div id="drugBody"></div>
     <div class="cmp-bar" id="cmpBar" style="display:none"></div>
     <div class="disc">免责说明：本页药物信息仅用于医学生学习与复习，剂量为常用成人参考值（教材口径）；临床用药请以最新版药品说明书、指南及本院处方集为准。</div>`;
+let __drugGen=0;
+  const scheduleDrugChunk=fn=>{ if(window.requestIdleCallback) requestIdleCallback(fn,{timeout:120}); else setTimeout(fn,16); };
   const render=()=>{
-    const body=$('#drugBody');
+    const gen=++__drugGen;
+    const body=$('#drugBody'); if(!body) return;
     if(DrugUI.cmpView && DrugUI.cmp.length>=2){
       body.innerHTML=`<div class="page-head" style="margin-bottom:12px"><div><h1 style="font-size:calc(21.5px * var(--fs-k))">多药对比</h1><div class="sub">${DrugUI.cmp.length} 个药物 · 横向比较主要差异</div></div></div>
         ${cmpTableHtml(DrugUI.cmp)}
@@ -103742,17 +103853,49 @@ function renderDrugs(root){
       body.querySelectorAll('[data-near]').forEach(a=>a.onclick=()=>{ DrugUI.q=a.dataset.near; $('#drugQ').value=a.dataset.near; renderDrugs(root); });
       return;
     }
+    const bindCmp=()=>{
+      body.querySelectorAll('.cmp-chk').forEach(cb=>{
+        if(cb.__cmpBound) return; cb.__cmpBound=1;
+        cb.onchange=()=>{
+          const k=cb.dataset.key;
+          if(cb.checked){
+            if(DrugUI.cmp.length>=4){ cb.checked=false; toast('最多同时对比 4 个药物'); return; }
+            if(!DrugUI.cmp.includes(k)) DrugUI.cmp.push(k);
+          }else{
+            const i=DrugUI.cmp.indexOf(k); if(i>=0) DrugUI.cmp.splice(i,1);
+          }
+          updateCmpBar();
+        };
+      });
+    };
+    const CHUNK=24;
+    const scheduleMore=fn=>{
+      const run=()=>{ if(gen!==__drugGen||!document.body.contains(body)) return; fn(); };
+      if(window.requestIdleCallback) requestIdleCallback(()=>run(),{timeout:120}); else setTimeout(run,16);
+    };
     if(DrugUI.view==='tbl'){
+      const mkRow=d=>`<tr><td><label class="cmp-lbl"><input type="checkbox" class="cmp-chk" data-key="${d.key}" ${DrugUI.cmp.includes(d.key)?'checked':''}></label><b><a href="#/drug/${d.key}" style="color:var(--primary2);text-decoration:none">${hl(d.name,DrugUI.q)}</a></b>${drugBadges(d)}<br><span style="font-size:calc(14px * var(--fs-k));color:var(--text3)">${hl(d.cls||'',DrugUI.q)}</span></td>
+        <td>${hl(d.cat||'',DrugUI.q)}</td><td>${hl(d.mech||'',DrugUI.q)}</td><td>${hl(d.use||'',DrugUI.q)}</td><td>${hl(adr(d),DrugUI.q)}</td>
+        <td>${hl(d.dose||'',DrugUI.q)}${d.freq?('<br><span style="font-size:calc(14px * var(--fs-k));color:var(--text3)">'+hl(d.freq,DrugUI.q)+'</span>'):''}</td>
+        <td>${(d.tags||[]).slice(0,3).map(t=>`<span class="tag" style="margin:2px 0;display:inline-flex">${esc(t)}</span>`).join('')}</td></tr>`;
+      const first=list.slice(0,CHUNK);
       body.innerHTML=`<div class="tbl-wrap"><table class="tbl"><colgroup><col style="width:13%"><col style="width:11%"><col style="width:17%"><col style="width:19%"><col style="width:17%"><col style="width:13%"><col style="width:10%"></colgroup>
         <thead><tr><th>药物</th><th>类别</th><th>作用机制</th><th>适应证</th><th>主要不良反应</th><th>常用剂量</th><th>标签</th></tr></thead>
-        <tbody>${list.map(d=>`
-          <tr><td><label class="cmp-lbl"><input type="checkbox" class="cmp-chk" data-key="${d.key}" ${DrugUI.cmp.includes(d.key)?'checked':''}></label><b><a href="#/drug/${d.key}" style="color:var(--primary2);text-decoration:none">${hl(d.name,DrugUI.q)}</a></b>${drugBadges(d)}<br><span style="font-size:calc(14px * var(--fs-k));color:var(--text3)">${hl(d.cls,DrugUI.q)}${d.subcat?' · '+hl(d.subcat,DrugUI.q):''}</span></td>
-          <td>${hl(d.cat,DrugUI.q)}</td><td>${hl(d.mech,DrugUI.q)}</td><td>${hl(d.use,DrugUI.q)}</td><td>${hl(adr(d),DrugUI.q)}</td>
-          <td>${hl(d.dose||'',DrugUI.q)}${d.freq?('<br><span style="font-size:calc(14px * var(--fs-k));color:var(--text3)">'+hl(d.freq,DrugUI.q)+'</span>'):''}</td>
-          <td>${(d.tags||[]).slice(0,3).map(t=>`<span class="tag" style="margin:2px 0;display:inline-flex">${esc(t)}</span>`).join('')}</td></tr>`).join('')}</tbody></table></div>
+        <tbody id="drugTbody">${first.map(mkRow).join('')}</tbody></table></div>
         <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:8px">共 ${list.length} 种药物 · 勾选左侧方框可加入对比</div>`;
+      let i=first.length;
+      const more=()=>{
+        const tb=body.querySelector('#drugTbody'); if(!tb) return;
+        const end=Math.min(list.length,i+CHUNK); let h='';
+        for(;i<end;i++) h+=mkRow(list[i]);
+        tb.insertAdjacentHTML('beforeend',h);
+        bindCmp();
+        if(i<list.length) scheduleMore(more);
+      };
+      bindCmp();
+      if(i<list.length) scheduleMore(more);
     }else{
-      body.innerHTML=`<div class="drx-grid">${list.map(d=>{
+      const mkCard=d=>{
         const adrTxt=adr(d);
         const tags=(d.tags||[]).slice(0,4);
         const sub=[[d.cls,d.subcat&&d.subcat!==d.cls?d.subcat:''].filter(Boolean).join(' · '),d.en||''].filter(Boolean).join(' · ');
@@ -103781,19 +103924,22 @@ function renderDrugs(root){
             <span class="drx-go">详读 →</span>
           </div>
         </div>`;
-      }).join('')}</div>
-      <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:10px">共 ${list.length} 种药物 · 勾选左侧方框可加入对比</div>`;
+      };
+      const first=list.slice(0,CHUNK);
+      body.innerHTML=`<div class="drx-grid" id="drugGrid">${first.map(mkCard).join('')}</div>
+        <div style="font-size:calc(14px * var(--fs-k));color:var(--text3);margin-top:10px">共 ${list.length} 种药物 · 勾选左侧方框可加入对比</div>`;
+      let i=first.length;
+      const more=()=>{
+        const grid=body.querySelector('#drugGrid'); if(!grid) return;
+        const end=Math.min(list.length,i+CHUNK); let h='';
+        for(;i<end;i++) h+=mkCard(list[i]);
+        grid.insertAdjacentHTML('beforeend',h);
+        bindCmp();
+        if(i<list.length) scheduleMore(more);
+      };
+      bindCmp();
+      if(i<list.length) scheduleMore(more);
     }
-    body.querySelectorAll('.cmp-chk').forEach(cb=>cb.onchange=()=>{
-      const k=cb.dataset.key;
-      if(cb.checked){
-        if(DrugUI.cmp.length>=4){ cb.checked=false; toast('最多同时对比 4 个药物'); return; }
-        if(!DrugUI.cmp.includes(k)) DrugUI.cmp.push(k);
-      }else{
-        const i=DrugUI.cmp.indexOf(k); if(i>=0) DrugUI.cmp.splice(i,1);
-      }
-      updateCmpBar();
-    });
   };
   render();
   updateCmpBar();
@@ -111546,7 +111692,7 @@ function init(){
 
 </script>
 <!-- 批次 b01：2 篇 mechanism 医学纪实，各 10 章，macro 全空 -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/0.a08dc64d88.js"></script>
 
 
 
@@ -112679,7 +112825,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 </script>
 
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/1.a08dc64d88.js"></script>
 
 
 
@@ -113353,7 +113499,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/2.a08dc64d88.js"></script>
 
 
 
@@ -114045,15 +114191,15 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   } catch (e) { /* 首次渲染尚未完成时忽略 */ }
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/3.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/4.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/5.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/6.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/7.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/8.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/9.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/10.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/11.a08dc64d88.js"></script>
 
 
 
@@ -115343,7 +115489,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   setTimeout(kill, 15000);
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/12.a08dc64d88.js"></script>
 
 
 
@@ -115358,7 +115504,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 <script>
 (function(){ if(/^#\/diseases/.test(location.hash)){ try{ window.dispatchEvent(new Event("hashchange")); }catch(e){} } })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/13.a08dc64d88.js"></script>
 
 
 
@@ -115631,7 +115777,7 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
 
 
 <!-- 预防医学课程：框架导图 / 第一章知识点 / 第一章题库（人卫第8版教材） -->
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/14.a08dc64d88.js"></script>
 
 
 
@@ -115676,8 +115822,17 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   }
   window.__p1Motion=function(root){
     if(!root) return;
-    root.classList.remove('p1-view'); void root.offsetWidth; root.classList.add('p1-view');
-    countUp(root);
+    root.classList.remove('p1-view');
+    if(!reduce){
+      try{
+        if(root.__p1Anim) root.__p1Anim.cancel();
+        root.__p1Anim=root.animate(
+          [{opacity:0.35,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],
+          {duration:260,easing:'cubic-bezier(.22,1,.36,1)'}
+        );
+      }catch(e){ root.classList.add('p1-view'); }
+      countUp(root);
+    }
   };
 })();
 </script>
@@ -116116,17 +116271,17 @@ if (!Q_SHOW_REL_FIGS){ toast('题目相关图已暂时关闭'); return; }
   window.__seasonFx.set(root.dataset.season||'off');
 })();
 </script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.84e9dda48b.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/__pub/c/15.a08dc64d88.js"></script>
 
 
 
 
 
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.84e9dda48b.js"></script>
-<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=84e9dda48b"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-0.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-1.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-2.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data-3.a08dc64d88.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/natsukimed-study/natsukimed-study.github.io@main/prebuilt-data.js?v=a08dc64d88"></script>
 </body>
 <!-- ==== PATCH MANIFEST ====
 kp-anatomy-ch1.js   解剖第一章 kp（10）

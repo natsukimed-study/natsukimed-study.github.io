@@ -87,9 +87,8 @@
     } catch (e) {}
   }
 
-  [0, 200, 600, 1200, 2400, 4000, 6000, 9000].forEach(function (d) { setTimeout(fix, d); });
-  window.addEventListener('hashchange', function () { setTimeout(fix, 60); setTimeout(fix, 400); });
-  document.addEventListener('DOMContentLoaded', function () { setTimeout(fix, 0); });
+  document.addEventListener('DOMContentLoaded', function () { setTimeout(fix, 0); setTimeout(fix, 300); });
+  window.addEventListener('load', function () { setTimeout(fix, 0); });
 })();
 
 ;
