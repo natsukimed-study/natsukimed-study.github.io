@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r16
+# delta publish (natsukimed-study) r17
 on:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -o /tmp/delta.zip "https://litter.catbox.moe/985ad9.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -o /tmp/delta.zip "https://litter.catbox.moe/2861fe.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -36,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "polish daily result page and cache-bust runtime scripts" || echo "no changes"
+          git commit -m "complete all 232 disease profiles" || echo "no changes"
           git push origin HEAD:main
