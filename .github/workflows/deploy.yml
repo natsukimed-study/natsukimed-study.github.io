@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r12
+# delta publish (natsukimed-study) r13
 on:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
       - name: Download UI delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-61c72578dc/delta.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -H "Accept: application/octet-stream" -o /tmp/delta.zip "https://filebin.net/medstudy-84e9dda48b/delta.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
@@ -36,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "rewrite pharmacology explanations v3" || echo "no changes"
+          git commit -m "deepen pharmacology knowledge points v1" || echo "no changes"
           git push origin HEAD:main
