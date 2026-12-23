@@ -1868,6 +1868,1067 @@ var FORMAT = 'daily-v2';
 })();
 
 ;
+/* ===== points-internal-v5.js
+   难点突破·内科学核心难点与生物化学代谢总图（2026-12-23）
+   - 升级 4 条原有内科学要点卡 + 1 条生化要点卡为 6 步逐步精讲
+   - 新增 8 条内科学难点精讲：COPD/哮喘、Ⅰ/Ⅱ型呼衰、胸腔积液 Light 标准、ACS 三分法、肝硬化门脉高压、急性胰腺炎、AKI/CKD、DKA/HHS
+   - 不改动原 point id / 课程 / 章节，只补充 exp；不修改原 quiz / kp 路由
+*/
+(function(){
+  if (typeof DATA === 'undefined' || !Array.isArray(DATA.points)) return;
+
+  var UP = {
+    'heart-fail-grade': {
+      lv: 3,
+      tags: ['心衰', 'NYHA', 'Killip', '心功能分级'],
+      body: '<p>NYHA 是按“日常活动受不受限”分的慢性心衰功能分级；Killip 是按“肺部啰音范围 + 有无心源性休克”分的急性心梗泵功能分级。两者都是 I～IV 级，但适用场景、判断依据完全不同。</p>',
+      exp: {
+        core: '两个分级都是 1～4 级，但 <b>NYHA 问“日常活动受不受限”</b>，用于慢性心衰；<b>Killip 听“肺里啰音 + S₃ + 休克”</b>，用于急性心肌梗死。先看场景，再选分级，混着背最容易在病例题里丢分。',
+        source: '人卫《内科学》第10版 · 第三篇 第二章 心力衰竭；第三章 急性心肌梗死泵功能分级',
+        steps: [
+          { kicker: '第 1 步 · 先分场景', short: '慢性问活动，急性听肺', title: '为什么心功能会有两套分级？因为它们回答的不是同一个问题',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">NYHA 心功能分级</div>
+                <p><b>用于：</b>慢性心力衰竭（稳定期、慢性瓣膜病等）。<br><b>依据：</b>问病史——日常活动量到多少会出现气促、乏力。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">Killip 分级</div>
+                <p><b>用于：</b>急性心肌梗死（尤其是 STEMI）急性期。<br><b>依据：</b>床旁查体——肺部啰音范围、有无 S₃、有无心源性休克。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">还有一个 <b>ACC/AHA A～D 分期</b>：A 有心衰高危因素、B 有结构病但无症状、C 有结构病且有心衰症状、D 难治性心衰。它描述“病走到了哪一步”，不能和 NYHA 的 I～IV 级混用。</div>` },
+          { kicker: '第 2 步 · NYHA 四级', short: '日常活动是尺子', title: 'NYHA I～IV 级：用“日常活动”这把尺子量症状',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">I</div><div class="pt-exp-layer-t">活动不受限<span class="tagline">日常活动无症状</span></div><p>平常走路、上楼、做家务都不气促。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">II</div><div class="pt-exp-layer-t">日常活动轻度受限<span class="tagline">休息没事，活动就喘</span></div><p>休息时无症状，但走路、上楼等日常活动出现气促、乏力、心悸。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">III</div><div class="pt-exp-layer-t">日常活动明显受限<span class="tagline">低于日常活动就喘</span></div><p>走平路、穿衣等低于日常活动量即可出现症状，休息后可缓解。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">IV</div><div class="pt-exp-layer-t">不能从事任何体力活动<span class="tagline">静息也有症状</span></div><p>休息时即有心衰症状，活动后加重。</p></div>
+            </div>
+            <div class="pt-exp-tip"><b>记忆：</b>I 级“没感觉”，II 级“日常就喘”，III 级“走两步就喘”，IV 级“躺着也喘”。</div>` },
+          { kicker: '第 3 步 · Killip 四级', short: '听啰音 + 看血压', title: 'Killip I～IV 级：从“肺里干不干”到“有没有休克”',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">I</div><div class="pt-exp-layer-t">无明显心衰体征<span class="tagline">肺野清晰</span></div><p>肺部无湿啰音，无 S₃ 奔马律，血压正常。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">II</div><div class="pt-exp-layer-t">轻中度心衰<span class="tagline">啰音＜1/2 肺野</span></div><p>肺部湿啰音范围小于 1/2 肺野，或出现 S₃ 奔马律，可有轻度呼吸困难。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">III</div><div class="pt-exp-layer-t">急性肺水肿<span class="tagline">啰音＞1/2 肺野</span></div><p>双肺湿啰音超过 1/2 肺野，常伴端坐呼吸、咳粉红色泡沫痰。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">IV</div><div class="pt-exp-layer-t">心源性休克<span class="tagline">血压塌 + 低灌注</span></div><p>收缩压＜90 mmHg，伴少尿、意识改变、皮肤湿冷等周围循环衰竭表现。</p></div>
+            </div>
+            <div class="pt-exp-tip"><b>记忆：</b>I 级“没啰音”，II 级“啰音不到一半”，III 级“啰音过半（肺水肿）”，IV 级“休克”。</div>` },
+          { kicker: '第 4 步 · 并排对比', short: '一张表看清', title: '把两套分级放在同一张表里，考场不再串',
+            html: `
+            <table class="tbl"><thead><tr><th>级别</th><th>NYHA（慢性心衰）</th><th>Killip（急性心梗）</th></tr></thead><tbody>
+            <tr><td>I</td><td>日常活动不受限，平常活动无症状</td><td>无肺部啰音、无 S₃，无休克</td></tr>
+            <tr><td>II</td><td>休息无症状，日常活动即出现症状</td><td>湿啰音＜1/2 肺野，或 S₃ 奔马律</td></tr>
+            <tr><td>III</td><td>低于日常活动即出现症状</td><td>湿啰音＞1/2 肺野（急性肺水肿）</td></tr>
+            <tr><td>IV</td><td>静息时即有症状</td><td>心源性休克</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip">看到题干里出现 <b>“急性心肌梗死”</b>，问心功能就找 Killip；看到 <b>“慢性心衰复诊 / 活动耐量”</b>，就找 NYHA。</div>` },
+          { kicker: '第 5 步 · 易错点', short: '别数错半肺野', title: '四个最容易丢分的细节',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>Killip II 与 III 的分界是 1/2 肺野：</b>啰音不到一半是 II 级，超过一半是 III 级，不是“有没有啰音”。</li>
+              <li><b>Killip IV 必须有心源性休克：</b>低血压不等于休克，要看有无低灌注（少尿、肢体湿冷、意识障碍）。</li>
+              <li><b>NYHA IV 不要求“永远卧床”：</b>只要静息时存在症状，就属 IV 级；轻微活动后加重也符合。</li>
+              <li><b>NYHA 分级会随治疗变化：</b>它是症状分级，治疗后可以从 III 级降为 II 级，不能当成永久残疾等级。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '实战判断', title: '自测：急性前壁心梗，双肺啰音超过一半肺野，血压尚稳，属于几级？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：男，62 岁，急性前壁心肌梗死。查体：双肺中下野可闻及湿啰音，范围超过 1/2 肺野，血压 108/68 mmHg，四肢温暖，尿量正常。其 Killip 分级为？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：Killip III 级。</b>患者有急性心梗，双肺湿啰音＞1/2 肺野，符合急性肺水肿表现；但血压尚稳、无低灌注，不满足心源性休克，所以不是 IV 级。</p>
+                <p><b>易错：</b>若同时出现收缩压＜90 mmHg、少尿、皮肤湿冷，则升级为 Killip IV 级。</p>
+                <p style="color:var(--text3);font-size:calc(13.5px * var(--fs-k));margin-top:7px">先看“是不是急性心梗”，再数“啰音占几成肺野”，最后看“有没有休克”。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    'lf-rf': {
+      lv: 3,
+      tags: ['心力衰竭', '左心衰', '右心衰', '体循环淤血', '肺淤血'],
+      body: '<p>左心衰的主战场在<b>肺循环</b>：肺淤血 → 劳力性呼吸困难、端坐呼吸、夜间阵发性呼吸困难、双肺底湿啰音；右心衰的主战场在<b>体循环</b>：颈静脉怒张、肝大、肝颈静脉回流征阳性、下肢水肿。记“左喘右肿”。</p>',
+      exp: {
+        core: '<b>左心衰＝肺淤血</b>：喘、端坐呼吸、夜间阵发性呼吸困难、肺底湿啰音；<b>右心衰＝体循环淤血</b>：颈静脉怒张、肝大、肝颈静脉回流征阳性、下肢凹陷性水肿。一句话：<b>左喘右肿</b>。',
+        source: '人卫《内科学》第10版 · 第三篇 第二章 心力衰竭（左心衰竭、右心衰竭、全心衰竭）',
+        steps: [
+          { kicker: '第 1 步 · 先懂血流', short: '前面堵 vs 后面淤', title: '左心衰和右心衰，本质是“血堵在哪一侧”',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">左心衰：血堵在肺</div>
+                <p>左室泵血能力下降 → 左室舒张末压↑ → 左房压↑ → 肺静脉和肺毛细血管压↑ → <b>肺淤血、肺水肿</b>。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">右心衰：血堵在体循环</div>
+                <p>右室排血受阻 → 右房压↑ → 上、下腔静脉压↑ → <b>体循环静脉淤血</b>，肝、胃肠、下肢、浆膜腔受累。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">肺毛细血管压升高先引起呼吸困难；体循环静脉压升高先引起颈静脉怒张和水肿。后面所有症状都从这两条路径推出来。</div>` },
+          { kicker: '第 2 步 · 左心衰', short: '喘、端坐、夜憋醒', title: '左心衰：肺淤血的“呼吸困难全家桶”',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>劳力性呼吸困难：</b>最早出现的症状，活动时回心血量增加、肺淤血加重。</li>
+              <li><b>端坐呼吸：</b>平卧时回心血量↑、膈肌上抬，患者被迫坐起才能减轻。</li>
+              <li><b>夜间阵发性呼吸困难：</b>入睡后迷走张力↑、回心血量↑，夜间憋醒，坐起后缓解，重者咳粉红色泡沫痰（急性肺水肿）。</li>
+              <li><b>体征：</b>双肺底湿啰音、心尖区舒张期奔马律（S₃）、P₂ 亢进、心脏扩大，重者可有交替脉。</li>
+            </ul>
+            <div class="pt-exp-tip"><b>记忆：</b>左心衰“先喘”；从“走路喘”到“躺着喘”再到“半夜憋醒”，就是肺淤血逐渐加重。</div>` },
+          { kicker: '第 3 步 · 右心衰', short: '颈静脉、肝大、水肿', title: '右心衰：体循环淤血的“水肿三联”',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">颈静脉怒张 + 肝颈静脉回流征阳性<span class="tagline">最容易考</span></div><p>按压右上腹肝区时颈静脉更加充盈，是右心衰和缩窄性心包炎的重要体征。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">肝大、压痛、腹水</div><p>肝脏淤血肿大，胃肠道淤血导致纳差、腹胀、恶心；浆膜腔漏出液可形成腹水、胸水。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">下肢凹陷性水肿<span class="tagline">对称、下垂部位先出现</span></div><p>从足踝开始、下午或久站后加重，休息后减轻；可伴体重增加、尿少。</p></div>
+            </div>
+            <div class="pt-exp-tip">右心衰时<b>肺野往往清晰</b>，因为问题在右心，不在肺循环。</div>` },
+          { kicker: '第 4 步 · 全心衰', short: '为什么喘反而轻了', title: '全心衰：左心衰之后加上右心衰，呼吸困难反而可能减轻',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">左心衰</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">肺淤血：喘</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node warn">右心衰加入</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">右室排血↓，肺淤血减轻</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">呼吸困难可减轻，但水肿加重</span>
+            </div>
+            <p>全心衰时右心排血减少，肺循环淤血反而相对减轻，患者主观上“没那么喘了”，但颈静脉怒张、肝大、下肢水肿、腹水更明显。不要误以为病情好转。</p>
+            <div class="pt-exp-tip"><b>另一种情况：</b>右室心肌梗死或肺源性心脏病，以右心衰表现为主，肺野清晰，治疗上要补液而不是盲目利尿。</div>` },
+          { kicker: '第 5 步 · 检查与鉴别', short: 'BNP + 超声', title: '怎么确认心衰、又怎么排除其他喘病',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>BNP / NT-proBNP：</b>心衰时升高；正常值阴性预测价值高，可帮助排除心衰，但房颤、肾衰、高龄也可升高。</li>
+              <li><b>超声心动图：</b>看心脏结构、瓣膜和左室射血分数（LVEF），区分射血分数降低（HFrEF）与保留（HFpEF）的心衰。</li>
+              <li><b>胸片：</b>肺门血管影增大、肺淤血、Kerley B 线、胸腔积液；右心衰可见心影增大。</li>
+              <li><b>鉴别：</b>支气管哮喘有哮鸣音、呼气相延长；COPD 有长期吸烟史和持续气流受限；肺炎有发热、局部湿啰音和实变影。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '左还是右', title: '自测：夜间憋醒、端坐呼吸、双肺底湿啰音，是左心衰还是右心衰？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：男，68 岁，陈旧性前壁心梗。近 1 周夜间入睡后反复憋醒，需坐起 10 余分钟才缓解，双肺底可闻及湿啰音，双下肢轻度水肿。他的气促主要属于左心衰还是右心衰？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：左心衰（肺淤血）为主。</b>夜间阵发性呼吸困难、端坐呼吸、双肺底湿啰音是左心衰的典型表现。双下肢轻度水肿提示可能已合并右心衰。</p>
+                <p><b>思路：</b>先抓“喘+肺底湿啰音”定位左心衰，再看“下肢水肿/颈静脉”判断是否合并右心衰。若无肺淤血表现、以颈静脉怒张和肝大为主，则考虑右心衰。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    'mi-ecg': {
+      lv: 3,
+      tags: ['心肌梗死', '心电图', '导联定位', '冠脉'],
+      body: '<p>急性心肌梗死的心电图定位就是“看哪组导联亮灯”：V1～V3 前间壁、V1～V5 广泛前壁、Ⅱ/Ⅲ/aVF 下壁、Ⅰ/aVL/V5～V6 侧壁、V7～V9 后壁、V3R～V5R 右室。相邻两个导联 ST 段抬高是核心证据。</p>',
+      exp: {
+        core: '看 ST 段抬高出现在哪组导联，就是看“哪面心肌缺血”：<b>V1～V4 前壁/前间壁（LAD）</b>、<b>Ⅱ/Ⅲ/aVF 下壁（多为 RCA）</b>、<b>Ⅰ/aVL/V5～V6 侧壁（LCX/LAD）</b>、<b>V7～V9 后壁（V1～V3 镜像压低）</b>、<b>V3R～V5R 右室</b>。',
+        source: '人卫《内科学》第10版 · 第三篇 第四章 动脉粥样硬化和冠状动脉粥样硬化性心脏病；《诊断学》第10版 · 心电图',
+        steps: [
+          { kicker: '第 1 步 · 先认导联', short: '每个导联看哪面', title: '心电图定位的本质：每个导联都是从某个角度看左心室',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">前壁：V1～V4</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">侧壁：Ⅰ、aVL、V5～V6</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">下壁：Ⅱ、Ⅲ、aVF</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node warn">后壁：V7～V9</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node warn">右室：V3R～V5R</span>
+            </div>
+            <ul class="pt-exp-pits">
+              <li><b>相邻两个导联</b>出现 ST 段抬高才有定位意义；单看一个导联容易把早期复极、心包炎等误判为心梗。</li>
+              <li><b>V2～V3 的抬高阈值更高</b>（按年龄、性别有差异），其余导联通常 ≥0.1 mV；不要用一个固定数值套所有导联。</li>
+              <li>标准 12 导联看不到后壁和右室，怀疑时加做 <b>V7～V9、V3R～V5R</b>。</li>
+            </ul>` },
+          { kicker: '第 2 步 · 前壁', short: 'V1～V4，LAD', title: '前间壁 / 前壁 / 广泛前壁：看 V1 到 V6 抬高到哪一列',
+            html: `
+            <table class="tbl"><thead><tr><th>定位</th><th>ST 抬高导联</th><th>常见罪犯血管</th></tr></thead><tbody>
+            <tr><td>前间壁</td><td>V1～V3</td><td>左前降支（LAD）间隔支</td></tr>
+            <tr><td>局限前壁</td><td>V3～V5（或 V1～V4）</td><td>LAD</td></tr>
+            <tr><td>广泛前壁</td><td>V1～V5（甚至 V6）、Ⅰ、aVL</td><td>LAD 近端</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip">若 <b>aVR 导联 ST 抬高</b>，同时多个导联广泛 ST 压低，要警惕<b>左主干或严重三支病变</b>，属于高危心电图。</div>` },
+          { kicker: '第 3 步 · 下壁', short: 'Ⅱ、Ⅲ、aVF，RCA', title: '下壁心梗：Ⅱ、Ⅲ、aVF 抬高，常伴迷走症状和传导阻滞',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">看导联</div>
+                <p><b>Ⅱ、Ⅲ、aVF</b> 三个下壁导联 ST 段抬高。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">找罪犯血管</div>
+                <p>约 80%～90% 为<b>右冠状动脉（RCA）</b>，少数为左回旋支（LCX）。</p>
+              </div>
+            </div>
+            <ul class="pt-exp-pits">
+              <li>下壁心梗常出现<b>窦性心动过缓、房室传导阻滞</b>（房室结缺血 + 迷走张力增高）。</li>
+              <li>Ⅱ、Ⅲ、aVF 在下壁，V1～V3 可能出现<b>镜像 ST 压低</b>，不要误认为前壁也缺血。</li>
+              <li>下壁心梗要想到<b>右室心梗</b>，加做 V3R～V5R；右室心梗禁用硝酸酯，补液扩容量。</li>
+            </ul>` },
+          { kicker: '第 4 步 · 侧壁', short: 'Ⅰ、aVL、V5～V6', title: '侧壁 / 高侧壁：Ⅰ、aVL 与 V5～V6',
+            html: `
+            <table class="tbl"><thead><tr><th>定位</th><th>ST 抬高导联</th><th>常见罪犯血管</th></tr></thead><tbody>
+            <tr><td>高侧壁</td><td>Ⅰ、aVL</td><td>LCX 或 LAD 对角支</td></tr>
+            <tr><td>侧壁</td><td>V5、V6</td><td>LCX 或 LAD 对角支</td></tr>
+            <tr><td>广泛侧壁</td><td>Ⅰ、aVL、V5、V6</td><td>LCX / LAD 近端</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip">高侧壁导联（Ⅰ、aVL）的异常有时比较细微，要结合 Ⅱ、Ⅲ、aVF 是否有镜像 ST 压低来对照看。</div>` },
+          { kicker: '第 5 步 · 后壁与右室', short: '隐藏的梗死区', title: '后壁心梗看“镜像”，右室心梗要加做右胸导联',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">后壁心梗</div>
+                <p>直接看 <b>V7～V9 ST 抬高</b>；标准 12 导联上表现为 <b>V1～V3 ST 压低、R 波增高、T 波高耸</b>（镜像改变）。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">右室心梗</div>
+                <p>看 <b>V3R～V5R ST 抬高</b>，其中 <b>V4R</b> 最敏感；常与下壁心梗并存，表现为低血压、颈静脉怒张而肺野清晰。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>记忆：</b>V1～V3 在常规导联“掉下去”（ST 压低），别只想到前壁缺血，要回头加做 V7～V9 看后壁是不是“抬起来”。</div>` },
+          { kicker: '第 6 步 · 演变与自测', short: '记住时间线', title: '心梗心电图还会“变脸”：超急性期 → 急性期 → 亚急性期 → 陈旧期',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node warn">超急性期：高尖 T 波</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">急性期：ST 弓背抬高</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">病理性 Q 波形成，ST 回落</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">亚急性/陈旧期：T 倒置、Q 波留存</span>
+            </div>
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：患者胸痛 2 小时，心电图示 Ⅱ、Ⅲ、aVF 导联 ST 段抬高，V1～V3 导联 ST 段压低。最可能的心梗部位和罪犯血管是？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：急性下壁心肌梗死，罪犯血管多为右冠状动脉（RCA）。</b>Ⅱ、Ⅲ、aVF 是下壁导联；V1～V3 的 ST 压低是下壁梗死的镜像改变，不是前壁心梗。</p>
+                <p><b>下一步：</b>加做 V3R～V5R 排除右室心梗；监护心率、血压和房室传导；尽快开通梗死相关血管。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    'anemia-class': {
+      lv: 2,
+      tags: ['贫血', 'MCV', '缺铁性贫血', '巨幼细胞贫血', '网织红细胞'],
+      body: '<p>贫血的形态学分类只做三件事：①确认 Hb 低于标准；②看 MCV 分成小细胞、正细胞、大细胞；③看网织红细胞判断骨髓造血反应。小细胞最常见缺铁，正细胞想到急性失血/溶血/再障，大细胞想到巨幼和 MDS。</p>',
+      exp: {
+        core: '贫血先做三步：<b>确认 Hb 低</b> → <b>按 MCV 分小/正/大细胞</b> → <b>看网织红细胞判断骨髓是否在生血</b>。形态学分类只是入口，最终病因还要结合铁代谢、叶酸/B₁₂、溶血指标和骨髓检查。',
+        source: '人卫《内科学》第10版 · 第六篇 第一章 总论、第二章 贫血概述、第三章 缺铁性贫血、第四章 巨幼细胞贫血',
+        steps: [
+          { kicker: '第 1 步 · 先确认贫血', short: 'Hb 低于多少', title: '第一步：用 Hb 确认贫血，并顺便记住严重程度',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">贫血诊断标准（国内）</div>
+                <p>成年男性 Hb＜<b>120 g/L</b>；成年女性 Hb＜<b>110 g/L</b>；孕妇 Hb＜<b>100 g/L</b>。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">按 Hb 分度</div>
+                <p>轻度＞90 g/L；中度 60～90 g/L；重度 30～59 g/L；极重度＜30 g/L。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">先看“是不是贫血”，再看“是不是小细胞”。如果 MCV 还没看就急着下“缺铁”的诊断，很容易漏掉地贫、慢性病贫血或 MDS。</div>` },
+          { kicker: '第 2 步 · MCV 分类', short: '小、正、大三分法', title: '第二步：MCV 是形态学分类的第一把刀',
+            html: `
+            <table class="tbl"><thead><tr><th>类型</th><th>MCV</th><th>常见病因</th></tr></thead><tbody>
+            <tr><td><b>小细胞</b></td><td>＜80 fL</td><td>缺铁性贫血、地中海贫血、慢性病贫血、铁粒幼细胞贫血</td></tr>
+            <tr><td><b>正细胞</b></td><td>80～100 fL</td><td>急性失血、溶血性贫血、再生障碍性贫血、肾性贫血</td></tr>
+            <tr><td><b>大细胞</b></td><td>＞100 fL</td><td>巨幼细胞贫血、骨髓增生异常综合征（MDS）、肝病、甲减、酒精</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip">小细胞低色素的标准是 <b>MCV＜80 fL、MCH＜27 pg、MCHC＜32%</b>。三项同向下降，首先考虑缺铁。</div>` },
+          { kicker: '第 3 步 · 小细胞', short: '缺铁 vs 地贫 vs 慢病', title: '小细胞贫血三兄弟：铁蛋白和 TIBC 是分水岭',
+            html: `
+            <table class="tbl"><thead><tr><th>指标</th><th>缺铁性贫血</th><th>地中海贫血</th><th>慢性病贫血</th></tr></thead><tbody>
+            <tr><td>血清铁蛋白</td><td><b>↓</b>（＜30 μg/L 提示缺铁）</td><td>正常或↑</td><td>正常或↑</td></tr>
+            <tr><td>血清铁</td><td>↓</td><td>正常或↑</td><td>↓</td></tr>
+            <tr><td>总铁结合力 TIBC</td><td><b>↑</b></td><td>正常</td><td>↓ 或正常</td></tr>
+            <tr><td>转铁蛋白饱和度</td><td>↓（＜15%）</td><td>正常或↑</td><td>正常或↓</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>一句话：</b>缺铁是“铁库空了”（铁蛋白↓、TIBC 反而↑）；慢病贫血是“铁被锁在库里”（铁蛋白正常/↑、血清铁↓、TIBC↓）。</div>` },
+          { kicker: '第 4 步 · 正细胞', short: '急性失血、溶血、再障', title: '正细胞性贫血：先看网织红细胞，再看骨髓',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">正细胞贫血</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">看网织红细胞 Ret</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">Ret↑：失血 / 溶血 / 治疗后恢复</span>
+              <span class="pt-exp-arrow">或</span>
+              <span class="pt-exp-node warn">Ret↓：再障 / 骨髓抑制 / 肾性贫血</span>
+            </div>
+            <ul class="pt-exp-pits">
+              <li><b>急性失血：</b>早期 Hb 可能正常（血液浓缩），补液后 Hb 才下降；网织红细胞随后升高。</li>
+              <li><b>溶血：</b>Ret↑、间接胆红素↑、LDH↑、结合珠蛋白↓，尿胆原↑；血管内溶血可有血红蛋白尿。</li>
+              <li><b>再生障碍性贫血：</b>三系减少、Ret↓、骨髓增生低下、脂肪化，无肝脾肿大。</li>
+            </ul>` },
+          { kicker: '第 5 步 · 大细胞', short: '巨幼 vs MDS', title: '大细胞性贫血：巨幼贫看“核幼浆老”，MDS 看病态造血',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">巨幼细胞贫血</div>
+                <p>叶酸或维生素 B₁₂ 缺乏 → DNA 合成障碍 → 核幼浆老、骨髓巨幼变；外周血 MCV 常明显升高，中性粒分叶过多（≥5 叶）。B₁₂ 缺乏还可有<b>神经系统症状</b>（后索、侧索、周围神经）。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">MDS / 肝病 / 甲减</div>
+                <p>MDS 有病态造血、原始细胞增多，常全血细胞减少；肝病、甲减、酒精多为非巨幼样大细胞，B₁₂/叶酸水平正常。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>陷阱：</b>B₁₂ 缺乏不能单用叶酸治疗——叶酸可以改善血象，却会掩盖并加重神经系统损害。</div>` },
+          { kicker: '第 6 步 · 网织红与自测', short: '骨髓有没有在努力', title: '第三步：网织红细胞——判断“原料不够”还是“工厂停工”',
+            html: `
+            <p>网织红细胞（Ret）反映骨髓红系造血的活跃程度：<b>Ret↑</b> 说明骨髓在努力代偿（溶血、失血、缺铁/巨幼治疗后恢复期）；<b>Ret↓</b> 说明骨髓本身造血受抑或原料严重缺乏（再障、未治疗的缺铁/巨幼）。</p>
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：女，32 岁，月经量多。Hb 78 g/L，MCV 72 fL，MCH 22 pg，血清铁蛋白 8 μg/L。最可能的贫血类型是？若只补叶酸会有效吗？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：缺铁性贫血。</b>小细胞低色素（MCV＜80、MCH＜27）＋铁蛋白＜30 μg/L＋月经过多病史，诊断明确。治疗应口服铁剂，Hb 恢复正常后继续补铁 3～6 个月以补足储存铁。</p>
+                <p><b>为什么叶酸无效：</b>叶酸参与 DNA 合成，缺乏时引起<b>大细胞</b>巨幼贫；缺铁是血红素原料不足，补叶酸不能补铁，也不能纠正小细胞低色素。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    'biochem-map': {
+      lv: 3,
+      tags: ['生物化学', '代谢整合', '乙酰CoA', '糖异生', '尿素循环'],
+      body: '<p>三大营养物质通过共同的代谢枢纽连成一张网：糖、脂肪酸、生酮氨基酸都汇入<b>乙酰 CoA</b>，进入三羧酸循环供能；合成代谢用<b>NADPH</b> 和<b>核糖-5-磷酸</b>；氨基酸脱下的氨经<b>尿素循环</b>排出；一碳单位把氨基酸代谢与核苷酸合成连在一起。</p>',
+      exp: {
+        core: '糖、脂、蛋白质不是三本独立的账，而是一张网：<b>乙酰 CoA、丙酮酸、草酰乙酸</b>是共同枢纽；<b>NADPH + 核糖-5-磷酸</b>供应合成原料，<b>尿素循环</b>负责排氨，<b>一碳单位</b>连接氨基酸与核苷酸代谢。抓住枢纽，就能判断“能不能转、往哪转、什么时候转”。',
+        source: '人卫《生物化学与分子生物学》第10版 · 第十二章 代谢的整合与调节；糖代谢、脂类代谢、氨基酸代谢相关章节',
+        steps: [
+          { kicker: '第 1 步 · 三大枢纽', short: '都汇到乙酰CoA', title: '三大营养物质在哪里汇合？——乙酰 CoA、丙酮酸、草酰乙酸',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">葡萄糖</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">丙酮酸</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">乙酰 CoA</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">三羧酸循环 → CO₂ + 能量</span>
+            </div>
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">脂肪酸 / 甘油三酯</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">β 氧化 → 乙酰 CoA</span>
+              <span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">生糖/生酮氨基酸</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">乙酰 CoA 或乙酰乙酸</span>
+            </div>
+            <div class="pt-exp-tip">三羧酸循环既是“燃料焚烧炉”，也是“中间产物仓库”：<b>草酰乙酸</b>可以接收乙酰 CoA，也可以走糖异生生成葡萄糖；<b>α-酮戊二酸</b>可与谷氨酸互相转换。</div>` },
+          { kicker: '第 2 步 · 糖变脂', short: '能量多余就囤油', title: '糖吃多了怎么变脂肪？——柠檬酸-丙酮酸循环 + NADPH',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">乙酰 CoA 出线粒体</div><p>糖分解产生的乙酰 CoA 不能直接穿过线粒体膜，先与草酰乙酸合成<b>柠檬酸</b>出线粒体，在胞质由 ATP-柠檬酸裂解酶重新裂解为乙酰 CoA 和草酰乙酸。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">丙二酰 CoA → 脂肪酸</div><p>乙酰 CoA 羧化酶催化乙酰 CoA → 丙二酰 CoA（限速步骤），再由脂肪酸合酶反复缩合成长链脂肪酸。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">NADPH 从哪里来</div><p>主要由<b>磷酸戊糖途径</b>（葡萄糖-6-磷酸脱氢酶 G6PD 是限速酶）和苹果酸酶提供，供脂肪酸、胆固醇合成及维持谷胱甘肽还原态。</p></div>
+            </div>` },
+          { kicker: '第 3 步 · 脂变糖？', short: '脂肪酸为什么不能净合成糖', title: '脂肪酸能大量变糖吗？——不能净转，但甘油可以',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">偶数碳脂肪酸：不能净生糖</div>
+                <p>β 氧化生成乙酰 CoA；丙酮酸脱氢酶复合体反应<b>不可逆</b>，乙酰 CoA 不能直接变成丙酮酸，所以偶数碳脂肪酸不能净合成葡萄糖。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">甘油：可以生糖</div>
+                <p>脂肪分解出的甘油 → 3-磷酸甘油 → 磷酸二羟丙酮 → 进入糖异生，可以净生成葡萄糖。奇数碳脂肪酸还可产生少量丙酰 CoA（生糖）。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>一句话：</b>“糖能变脂肪，脂肪不能大量净变糖”。这也是饥饿时为什么必须靠糖异生（乳酸、甘油、生糖氨基酸）维持血糖。</div>` },
+          { kicker: '第 4 步 · 糖异生', short: '饥饿时的保命通道', title: '糖异生：肝脏把“非糖”变成葡萄糖，绕过三个不可逆步骤',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">乳酸（肌肉→肝，Cori 循环）</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">甘油</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node warn">生糖氨基酸（丙氨酸等）</span>
+            </div>
+            <p>糖异生并非糖酵解的简单逆过程，需要四个关键酶绕过三个不可逆反应：</p>
+            <ul class="pt-exp-pits">
+              <li><b>丙酮酸羧化酶</b>：丙酮酸 → 草酰乙酸（线粒体，需生物素）。</li>
+              <li><b>磷酸烯醇式丙酮酸羧激酶（PEPCK）</b>：草酰乙酸 → PEP。</li>
+              <li><b>果糖-1,6-二磷酸酶</b>：果糖-1,6-二磷酸 → 果糖-6-磷酸。</li>
+              <li><b>葡萄糖-6-磷酸酶</b>：葡萄糖-6-磷酸 → 葡萄糖（主要存在于肝脏和肾脏）。</li>
+            </ul>` },
+          { kicker: '第 5 步 · 戊糖与氮', short: 'NADPH、核糖与尿素', title: '两位“幕后供货商”：磷酸戊糖途径与尿素循环',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">磷酸戊糖途径</div>
+                <p>不产生 ATP，产生<b>核糖-5-磷酸</b>（嘌呤、嘧啶合成原料）和<b>NADPH</b>（脂肪酸、胆固醇合成；还原型谷胱甘肽维持红细胞膜稳定）。G6PD 缺乏 → 溶血性贫血。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">氨基酸脱氨与尿素循环</div>
+                <p>氨基酸脱下的氨有毒，经<b>丙氨酸-葡萄糖循环</b>运送，在肝脏通过<b>尿素循环</b>合成无毒的尿素由肾排出。肝功能严重受损或尿素循环酶缺陷 → 高氨血症、肝性脑病。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>一碳单位：</b>来自丝氨酸、甘氨酸、组氨酸、色氨酸，由四氢叶酸携带，参与嘌呤、嘧啶和 dTMP 合成；维生素 B₁₂ 是蛋氨酸循环和叶酸循环的“连接扣”。</div>` },
+          { kicker: '第 6 步 · 进食-饥饿与自测', short: '激素如何切换模式', title: '整合调节：同一张代谢网，在“饱食”和“饥饿”时走不同方向',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">进食 / 胰岛素占优</div>
+                <p>糖原合成↑、脂肪合成↑、蛋白质合成↑；糖酵解↑、糖异生↓、脂肪动员↓。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">空腹 / 胰高血糖素占优</div>
+                <p>肝糖原分解↑、糖异生↑、脂肪动员↑、酮体生成↑；糖原合成↓、脂肪合成↓。</p>
+              </div>
+            </div>
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：为什么“糖可以变成脂肪”，但饥饿时“脂肪不能大量净变成糖”？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：</b>糖分解产生丙酮酸，丙酮酸氧化脱羧生成乙酰 CoA，这是<b>不可逆反应</b>（丙酮酸脱氢酶复合体催化），所以乙酰 CoA 不能直接变回丙酮酸。偶数碳脂肪酸 β 氧化只产生乙酰 CoA，因此不能净合成葡萄糖。</p>
+                <p>脂肪分解产生的<b>甘油</b>可以生成糖异生中间产物，能净生成少量葡萄糖；饥饿时血糖主要靠肝脏糖异生（乳酸、甘油、生糖氨基酸）维持。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    }
+  };
+
+  Object.keys(UP).forEach(function(id){
+    var p = DATA.points.find(function(x){ return x.id === id; });
+    if (!p) return;
+    var u = UP[id];
+    p.lv = u.lv; p.tags = u.tags; p.body = u.body; p.exp = u.exp;
+  });
+var NEW1 = [
+    {
+      id: 'im-copd-asthma', course: 'internal', title: 'COPD vs 支气管哮喘：都是气流受限，怎么一眼分清？',
+      chapter: '第三章慢性阻塞性肺疾病', section: '第三章 慢性阻塞性肺疾病 / 第四章 支气管哮喘',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '慢性阻塞性肺疾病 支气管哮喘 鉴别',
+      lv: 3, tags: ['COPD', '支气管哮喘', '肺功能', '气流受限'],
+      body: '<p>COPD 与哮喘都表现为气流受限，但哮喘是<b>可逆性</b>气道炎症，COPD 是<b>持续、不完全可逆</b>的气流受限。鉴别靠肺功能和病史；治疗基石分别是吸入激素（哮喘）与支气管扩张剂（COPD）。</p>',
+      exp: {
+        core: '都是“气流受限”，但<b>哮喘可逆</b>：发作性喘息、夜间清晨重、支气管舒张试验阳性，治疗以<b>ICS（吸入糖皮质激素）</b>为基石；<b>COPD 持续且不完全可逆</b>：中老年吸烟者、慢性咳痰喘，吸入支气管扩张剂后 FEV₁/FVC＜0.70，治疗以<b>支气管扩张剂</b>为核心。',
+        source: '人卫《内科学》第10版 · 第二篇 第三章 慢性阻塞性肺疾病、第四章 支气管哮喘；GOLD 2024 / GINA 2024 要点',
+        steps: [
+          { kicker: '第 1 步 · 本质区别', short: '可逆 vs 持续', title: '先分清：哮喘是“可逆的气道炎症”，COPD 是“持续的气流受限”',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">支气管哮喘</div>
+                <p>慢性气道炎症 + 气道高反应性 → 支气管平滑肌痉挛、黏膜水肿、黏液栓；气流受限<b>可逆</b>（可自行或用支气管舒张剂缓解）。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">COPD</div>
+                <p>慢性支气管炎 + 肺气肿 → 小气道重塑、肺弹性回缩力下降；吸入支气管扩张剂后 <b>FEV₁/FVC＜0.70</b>，气流受限<b>持续、不完全可逆</b>。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">哮喘长期控制不佳也可以出现不完全可逆气流受限；COPD 患者也可能有哮喘样可逆成分，两者重叠称为 <b>ACO（哮喘-COPD 重叠）</b>。</div>` },
+          { kicker: '第 2 步 · 肺功能', short: 'FEV₁/FVC 与舒张试验', title: '肺功能是“裁判”：COPD 看舒张后 FEV₁/FVC，哮喘看可逆性',
+            html: `
+            <table class="tbl"><thead><tr><th>检查</th><th>COPD</th><th>支气管哮喘</th></tr></thead><tbody>
+            <tr><td>诊断切点</td><td>吸入支气管扩张剂后 <b>FEV₁/FVC＜0.70</b></td><td>反复发作症状 + 可逆性气流受限证据</td></tr>
+            <tr><td>支气管舒张试验</td><td>气流受限不完全可逆</td><td>FEV₁ 增加≥<b>12%</b> 且绝对值增加≥<b>200 mL</b> 为阳性</td></tr>
+            <tr><td>其他证据</td><td>FEV₁ 占预计值百分比用于严重程度分级</td><td>支气管激发试验阳性，或 PEF 昼夜变异率增大</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>COPD 气流受限严重度（GOLD 1～4 级，按 FEV₁ 占预计值%）：</b>≥80% 为 1 级，50%～79% 为 2 级，30%～49% 为 3 级，＜30% 为 4 级。注意这是“气流受限严重度”，不是症状评分（mMRC、CAT）。</div>` },
+          { kicker: '第 3 步 · 病史与体征', short: '谁在喘、什么时候喘', title: '临床线索：年龄、吸烟史、症状波动性、过敏史',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">更像 COPD</div>
+                <p>中老年、长期吸烟或生物燃料接触；慢性咳嗽、咳痰、进行性气短，冬春季加重；桶状胸、呼吸音减弱、呼气延长。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">更像哮喘</div>
+                <p>儿童/青少年起病，过敏性鼻炎、湿疹或家族过敏史；发作性喘息、胸闷、夜间或凌晨加重，可自行或用药后缓解；发作时双肺弥漫哮鸣音。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>注意：</b>“老慢支”不等于 COPD，必须有肺功能持续气流受限；哮喘也不一定都有过敏史，运动、冷空气、阿司匹林都可诱发。</div>` },
+          { kicker: '第 4 步 · 稳定期治疗', short: 'ICS vs 支扩剂', title: '治疗基石不同：哮喘离不了 ICS，COPD 以支气管扩张剂为核心',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">哮喘：ICS 是基石</div><p>所有哮喘患者都应含吸入糖皮质激素（ICS）治疗；按需使用低剂量 ICS+福莫特罗可作为轻度哮喘方案。不要长期单用短效 β₂ 激动剂（SABA）。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">COPD：长效支气管扩张剂</div><p>稳定期以 LAMA（长效抗胆碱能药）和/或 LABA（长效 β₂ 激动剂）为主；合并哮喘特征或血嗜酸粒细胞高时才常加 ICS，不主张单独用 ICS。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">氧疗与康复</div><p>COPD 长期家庭氧疗指征：PaO₂≤55 mmHg 或 SaO₂≤88%；或 PaO₂ 56～59 mmHg 合并肺动脉高压、红细胞增多、右心衰。戒烟、疫苗接种、肺康复同样重要。</p></div>
+            </div>` },
+          { kicker: '第 5 步 · 急性发作', short: '氧疗目标不一样', title: '急性加重期：COPD 要控制氧浓度，哮喘可给较高浓度氧',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>COPD 急性加重：</b>氧疗目标 <b>SpO₂ 88%～92%</b>，用鼻导管 1～2 L/min，避免高浓度吸氧解除低氧驱动而导致 CO₂ 潴留；配合短效支气管扩张剂、全身糖皮质激素、必要时抗生素。</li>
+              <li><b>哮喘急性发作：</b>可给予较高浓度氧，目标 SpO₂ 93%～95%（成人/青少年通常 93%～95%）；核心是反复吸入 SABA、早期全身糖皮质激素，重者硫酸镁、无创/有创通气。</li>
+              <li><b>共同点：</b>都要评估呼吸频率、心率、说话能否成句、SpO₂ 和血气；出现意识改变、沉默肺、PaCO₂ 升高提示危重。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '一老一少', title: '自测：两位喘息患者，谁是 COPD、谁是哮喘？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：① 男，62 岁，吸烟 35 包年，慢性咳嗽咳痰 10 年，活动后气短 2 年；吸入支气管扩张剂后 FEV₁/FVC＝0.62。② 女，16 岁，过敏性鼻炎，反复发作性喘息 3 年，夜间加重，支气管舒张试验 FEV₁ 增加 18% 且＞200 mL。分别诊断什么？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>① COPD：</b>中老年、重度吸烟、慢性咳痰喘，舒张后 FEV₁/FVC＜0.70 提示持续气流受限；还需看 FEV₁ 占预计值% 做严重度分级。</p>
+                <p><b>② 支气管哮喘：</b>青少年起病、过敏史、发作性夜间喘息，支气管舒张试验阳性（FEV₁ 增加≥12% 且≥200 mL），提示可逆性气流受限。</p>
+                <p style="color:var(--text3);font-size:calc(13.5px * var(--fs-k));margin-top:7px">关键分叉：先看肺功能是否“持续不可逆”，再看治疗是“支扩剂为主”还是“ICS 为基石”。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-resp-failure', course: 'internal', title: 'Ⅰ型 vs Ⅱ型呼吸衰竭：缺氧和二氧化碳潴留，氧疗为什么完全相反？',
+      chapter: '第十六章呼吸衰竭与呼吸支持技术', section: '第十六章 呼吸衰竭与呼吸支持技术',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '呼吸衰竭 Ⅰ型 Ⅱ型 氧疗',
+      lv: 3, tags: ['呼吸衰竭', '血气分析', '氧疗', 'Ⅱ型呼衰'],
+      body: '<p>呼吸衰竭在海平面静息吸空气时 PaO₂＜60 mmHg。只有缺氧、PaCO₂ 正常或降低是Ⅰ型（换气障碍）；缺氧同时 PaCO₂＞50 mmHg 是Ⅱ型（肺泡通气不足）。Ⅱ型要持续低流量吸氧，防止解除低氧驱动后加重 CO₂ 潴留。</p>',
+      exp: {
+        core: '呼吸衰竭看两条线：<b>PaO₂＜60 mmHg 是“缺氧”</b>，<b>PaCO₂＞50 mmHg 是“二氧化碳排不出去”</b>。只有缺氧＝<b>Ⅰ型</b>（换气障碍，可较高浓度氧）；缺氧＋CO₂ 潴留＝<b>Ⅱ型</b>（通气不足，持续低流量氧，目标 SpO₂ 88%～92%）。',
+        source: '人卫《内科学》第10版 · 第二篇 第十六章 呼吸衰竭与呼吸支持技术',
+        steps: [
+          { kicker: '第 1 步 · 诊断标准', short: 'PaO₂ 60，PaCO₂ 50', title: '先背两条线：PaO₂＜60 是呼衰，PaCO₂＞50 定Ⅱ型',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">呼吸衰竭定义</div>
+                <p>海平面、静息、吸空气条件下：<b>PaO₂＜60 mmHg</b>，伴或不伴 PaCO₂ 升高。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">分型</div>
+                <p><b>Ⅰ型：</b>PaO₂＜60 mmHg，PaCO₂ 正常或降低。<br><b>Ⅱ型：</b>PaO₂＜60 mmHg，同时 PaCO₂＞50 mmHg。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip">注意前提是“海平面、静息、吸空气”。如果患者正在吸氧，PaO₂ 可能被“托”到 60 mmHg 以上，不能凭一次吸氧后的血气排除呼吸衰竭。</div>` },
+          { kicker: '第 2 步 · 发生机制', short: '换气 vs 通气', title: '为什么一个只有缺氧，一个还排不出 CO₂？',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">Ⅰ型：换气障碍</div>
+                <p><b>V/Q 失调、弥散障碍、肺内分流</b>：肺泡有通气但气体交换不好，CO₂ 弥散能力强反而容易排出，所以 PaCO₂ 不高甚至因代偿性过度通气而降低。常见：肺炎、ARDS、肺水肿、肺栓塞。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">Ⅱ型：肺泡通气不足</div>
+                <p>肺泡通气量整体下降，O₂ 进不来、CO₂ 也出不去，所以<b>缺氧与 CO₂ 潴留并存</b>。常见：COPD 急性加重、呼吸肌无力、中枢抑制、胸廓畸形。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>记忆：</b>CO₂ 的弥散能力约是 O₂ 的 20 倍，所以“弥散/换气”出问题先缺氧；“通气泵”出问题才把 CO₂ 一起憋住。</div>` },
+          { kicker: '第 3 步 · 氧疗策略', short: 'Ⅰ型可高，Ⅱ型要低', title: '氧疗是分型最大的临床意义：Ⅱ型为什么不能给高浓度氧？',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">Ⅰ型呼衰</div>
+                <p>可给予较高浓度氧，目标 SpO₂ 94%～98%（或按病情 94%～98%）；ARDS 需 PEEP、小潮气量通气。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">Ⅱ型呼衰（尤其 COPD）</div>
+                <p><b>持续低流量吸氧：</b>鼻导管 1～2 L/min，FiO₂ 约 28%～32%，目标 <b>SpO₂ 88%～92%</b>。</p>
+              </div>
+            </div>
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node warn">高浓度吸氧</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">解除低氧对外周化学感受器的驱动</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">通气进一步下降</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">CO₂ 潴留加重、肺性脑病</span>
+            </div>
+            <div class="pt-exp-tip">这里的“低氧驱动”主要指低氧刺激颈动脉体/主动脉体外周化学感受器维持呼吸。慢性高碳酸血症患者不能随意把氧流量开大。</div>` },
+          { kicker: '第 4 步 · 血气判读', short: '先看氧，再看碳，最后看 pH', title: '拿到一张血气：按“氧合 → 通气 → 酸碱”顺序读',
+            html: `
+            <ol style="margin:0;padding-left:20px;line-height:1.8">
+              <li><b>看 PaO₂：</b>是否＜60 mmHg？吸氧条件下要结合 FiO₂ 判断，不能单看数字正常就放心。</li>
+              <li><b>看 PaCO₂：</b>＞50 mmHg 为Ⅱ型；急性升高时 pH 下降（急性失代偿），慢性升高时肾脏代偿 HCO₃⁻ 升高，pH 可接近正常。</li>
+              <li><b>看 pH：</b>pH＜7.35 为酸血症；Ⅱ型呼衰急性加重常为<b>呼吸性酸中毒</b>，慢性者可为代偿性呼吸性酸中毒。</li>
+              <li><b>看乳酸/代谢指标：</b>组织缺氧可合并代谢性酸中毒。</li>
+            </ol>
+            <div class="pt-exp-tip"><b>陷阱：</b>慢性 CO₂ 潴留患者的“正常 pH”不代表没问题；一旦 pH 明显下降，提示急性失代偿，需要警惕肺性脑病。</div>` },
+          { kicker: '第 5 步 · 治疗与通气', short: '什么时候上无创', title: '治疗不止给氧：保持气道、改善通气、必要时机械通气',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>一般治疗：</b>保持气道通畅、吸痰、控制感染、支气管扩张剂、糖皮质激素（哮喘/COPD 急性加重）、纠正电解质紊乱。</li>
+              <li><b>无创正压通气（NIPPV）：</b>COPD 急性加重合并Ⅱ型呼衰，pH 7.25～7.35、PaCO₂＞45 mmHg 时优先考虑；意识清楚、能配合者适用。</li>
+              <li><b>有创通气：</b>意识障碍、误吸风险高、呼吸抑制、无创通气失败或病情持续恶化时，尽早气管插管机械通气。</li>
+              <li><b>ARDS：</b>小潮气量 6 mL/kg 理想体重、PEEP、限制平台压，俯卧位通气用于中重度。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: 'Ⅱ型怎么吸氧', title: '自测：PaO₂ 52、PaCO₂ 68、pH 7.30，属于哪型呼衰？氧疗怎么给？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：慢阻肺急性加重患者，吸空气时血气：PaO₂ 52 mmHg，PaCO₂ 68 mmHg，pH 7.30，HCO₃⁻ 28 mmol/L。属于哪型呼吸衰竭？应如何氧疗？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：Ⅱ型呼吸衰竭，急性失代偿性呼吸性酸中毒。</b>PaO₂＜60 mmHg 且 PaCO₂＞50 mmHg；pH 7.30＜7.35 提示急性失代偿。</p>
+                <p><b>氧疗：</b>持续低流量吸氧（1～2 L/min，FiO₂ 28%～32%），目标 SpO₂ 88%～92%；同时给予支气管扩张剂、控制感染、必要时无创正压通气，并复查血气。</p>
+                <p><b>禁忌：</b>不要因为“缺氧”就开高浓度面罩吸氧，可能导致 CO₂ 潴留加重和肺性脑病。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-pleural-light', course: 'internal', title: '胸腔积液：漏出液还是渗出液？Light 标准三条线',
+      chapter: '第十三章胸膜疾病', section: '第十三章 胸膜疾病 · 胸腔积液',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '胸腔积液 Light 标准 漏出液 渗出液',
+      lv: 3, tags: ['胸腔积液', 'Light标准', '漏出液', '渗出液'],
+      body: '<p>判断胸水性质首选 Light 标准：①胸水蛋白/血清蛋白＞0.5；②胸水 LDH/血清 LDH＞0.6；③胸水 LDH＞血清正常上限的 2/3。符合任意一条为渗出液，三条均不符合为漏出液。漏出液多见于心衰、肝硬化、肾病综合征；渗出液多见于感染、结核、肿瘤。</p>',
+      exp: {
+        core: '判断胸水是漏出还是渗出，<b>不靠颜色，靠 Light 标准三条线</b>：胸水/血清蛋白＞0.5、胸水/血清 LDH＞0.6、胸水 LDH＞血清正常上限 2/3。<b>符合任一条就是渗出液</b>，三条都不符合才是漏出液。',
+        source: '人卫《内科学》第10版 · 第二篇 第十三章 胸膜疾病（胸腔积液）；《诊断学》第10版 · 胸部检查',
+        steps: [
+          { kicker: '第 1 步 · 机制', short: '压力还是通透性', title: '先懂形成机制：漏出液是“压力失衡”，渗出液是“血管漏了”',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">漏出液</div>
+                <p>毛细血管静水压升高或血浆胶体渗透压降低，胸膜本身没坏：<b>心衰、肝硬化、肾病综合征、低蛋白血症</b>。常见双侧，心衰多为右侧或以右为主。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">渗出液</div>
+                <p>胸膜毛细血管通透性升高或淋巴回流受阻：<b>肺炎旁积液、结核、肿瘤、肺栓塞、结缔组织病</b>。常为单侧，伴胸痛、发热或消瘦。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>不是所有“清亮”都是漏出液，也不是所有“浑浊”都是渗出液。</b>乳糜胸像牛奶，血胸是血性，脓胸是脓性——外观只能提示，定性靠 Light 标准。</div>` },
+          { kicker: '第 2 步 · Light 标准', short: '三条线，任一即渗出', title: 'Light 标准：记住“0.5、0.6、2/3”',
+            html: `
+            <table class="tbl"><thead><tr><th>标准</th><th>公式</th><th>判读</th></tr></thead><tbody>
+            <tr><td>蛋白</td><td>胸水蛋白 / 血清蛋白</td><td>＞<b>0.5</b> 为阳性</td></tr>
+            <tr><td>LDH 比值</td><td>胸水 LDH / 血清 LDH</td><td>＞<b>0.6</b> 为阳性</td></tr>
+            <tr><td>LDH 绝对值</td><td>胸水 LDH</td><td>＞血清正常上限的 <b>2/3</b> 为阳性</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>判读：</b>三条中<b>任意一条阳性</b>→渗出液；三条均阴性→漏出液。计算时注意胸水和血清要同一天、同一单位。</div>` },
+          { kicker: '第 3 步 · 特殊情况', short: '心衰利尿后会变样', title: 'Light 标准也会“误判”：这些情况要特别小心',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>心衰患者已用利尿剂：</b>胸水被浓缩，蛋白比例可能＞0.5，Light 标准会把漏出液误判为渗出液；要结合心衰病史、BNP、超声心动图和利尿后复查。</li>
+              <li><b>肺栓塞：</b>常为渗出液，但也可为漏出液或血性胸水；需结合 D-二聚体、CTPA 和下肢静脉超声。</li>
+              <li><b>类肺炎旁积液：</b>渗出液；若 pH＜7.2、葡萄糖＜3.3 mmol/L、LDH＞1000 U/L，提示复杂性肺炎旁积液或脓胸，需要胸腔引流。</li>
+              <li><b>结核性胸膜炎：</b>多为渗出液，淋巴细胞为主，ADA 常升高（如＞45 U/L 支持结核），但需结合影像和病原学。</li>
+            </ul>` },
+          { kicker: '第 4 步 · 胸水检查', short: '常规、生化、细胞学', title: '抽到胸水后送什么？按“常规 + 生化 + 细胞学 + 病原”打包',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">胸水常规（细胞计数、分类）</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">蛋白、LDH、葡萄糖、pH</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node hot">细胞学找肿瘤细胞</span><span class="pt-exp-arrow">·</span>
+              <span class="pt-exp-node">涂片/培养、ADA</span>
+            </div>
+            <ul class="pt-exp-pits">
+              <li><b>漏出液：</b>草黄色、清亮，蛋白＜30 g/L，细胞数常＜100×10⁶/L，以间皮细胞/淋巴细胞为主。</li>
+              <li><b>渗出液：</b>可浑浊，蛋白≥30 g/L，细胞数常＞500×10⁶/L；中性粒增多偏向细菌感染/脓胸，淋巴细胞增多偏向结核或肿瘤。</li>
+              <li><b>恶性胸水：</b>细胞学阳性、胸膜结节、纵隔胸膜受累；一次阴性不能完全排除，必要时重复抽液或胸膜活检。</li>
+            </ul>` },
+          { kicker: '第 5 步 · 胸腔穿刺', short: '定位与安全', title: '胸腔穿刺：在哪进针、抽多少、沿哪进？',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">穿刺定位</div>
+                <p>常用<b>腋中线第 6～7 肋间</b>或<b>肩胛线/腋后线第 7～8 肋间</b>；包裹性积液需超声定位。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">进针与抽液</div>
+                <p>沿<b>下位肋骨上缘</b>进针（避开肋间血管神经束）；诊断性抽液 50～100 mL；治疗性抽液首次不超过 600～700 mL，以后每次不超过 1000 mL，避免复张性肺水肿。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>并发症：</b>气胸、出血、胸膜反应（头晕、冷汗、心悸）、复张性肺水肿、感染。术后听诊呼吸音并复查胸片。</div>` },
+          { kicker: '第 6 步 · 病例自测', short: '算一算', title: '自测：胸水蛋白 35 g/L、血清蛋白 65 g/L，是漏出液还是渗出液？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：患者右侧胸腔积液，胸水蛋白 35 g/L，同日血清蛋白 65 g/L；胸水 LDH 180 U/L，血清 LDH 200 U/L；血清 LDH 正常上限 250 U/L。按 Light 标准判断为？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：渗出液。</b>①胸水/血清蛋白＝35/65≈0.54＞0.5，已满足一条；②胸水/血清 LDH＝180/200＝0.90＞0.6；③胸水 LDH 180＞250×2/3≈166.7。三条均符合。</p>
+                <p><b>临床思路：</b>渗出液要重点排查肺炎旁积液、结核和恶性肿瘤；结合胸水细胞分类、ADA、细胞学、胸部 CT 及临床表现进一步明确病因。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-acs-spectrum', course: 'internal', title: '急性冠脉综合征三分法：UA、NSTEMI、STEMI 到底怎么分？',
+      chapter: '第四章动脉粥样硬化和冠状动脉粥样硬化性心脏病', section: '第四章 急性冠脉综合征',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '急性冠脉综合征 不稳定型心绞痛 非ST段抬高型心肌梗死 STEMI',
+      lv: 3, tags: ['ACS', 'STEMI', 'NSTEMI', '不稳定型心绞痛', '再灌注'],
+      body: '<p>急性冠脉综合征（ACS）包括不稳定型心绞痛（UA）、非 ST 段抬高型心肌梗死（NSTEMI）和 ST 段抬高型心肌梗死（STEMI）。先看心电图 ST 段：抬高→STEMI；不抬高→NSTE-ACS，再看肌钙蛋白：升高→NSTEMI，正常→UA。</p>',
+      exp: {
+        core: '胸痛患者<b>先看心电图 ST 段</b>：ST 段抬高→<b>STEMI</b>（要抢时间开通血管）；ST 段不抬高→<b>NSTE-ACS</b>，再看<b>肌钙蛋白 cTn</b>：升高是 <b>NSTEMI</b>，正常且临床表现符合是 <b>UA</b>。三者是同一疾病谱的不同阶段。',
+        source: '人卫《内科学》第10版 · 第三篇 第四章 动脉粥样硬化和冠状动脉粥样硬化性心脏病（ACS 章节）；2023 ESC ACS 指南要点',
+        steps: [
+          { kicker: '第 1 步 · 病理连续谱', short: '斑块破裂→血栓', title: 'ACS 是一个连续谱：从斑块不稳定到完全闭塞',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">易损斑块破裂/糜烂</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">血小板聚集 + 凝血激活</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node warn">完全闭塞：透壁缺血</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">STEMI</span>
+            </div>
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">非完全闭塞/微血栓</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">心内膜下缺血</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node warn">NSTE-ACS（NSTEMI / UA）</span>
+            </div>
+            <div class="pt-exp-tip"><b>关键：</b>STEMI 与 NSTEMI 的区别不只是“ST 段高不高”，而是梗死是否透壁、是否需要立即再灌注治疗。</div>` },
+          { kicker: '第 2 步 · 三分法', short: 'ST 段 + 肌钙蛋白', title: '一张表分清 UA、NSTEMI、STEMI',
+            html: `
+            <table class="tbl"><thead><tr><th>类型</th><th>心电图 ST 段</th><th>肌钙蛋白 cTn</th><th>核心处理</th></tr></thead><tbody>
+            <tr><td><b>UA</b></td><td>ST 压低或 T 波倒置，或无变化</td><td>正常（动态复查仍阴性）</td><td>抗缺血、抗血小板、抗凝、危险分层</td></tr>
+            <tr><td><b>NSTEMI</b></td><td>ST 压低或 T 波倒置，或无 ST 抬高</td><td><b>升高/动态变化</b></td><td>抗栓 + 根据危险分层 24～72h 内冠脉造影/PCI</td></tr>
+            <tr><td><b>STEMI</b></td><td>相邻两导联 ST 抬高（或新发左束支阻滞）</td><td>常升高，超早期可正常</td><td><b>立即再灌注</b>：首选急诊 PCI，不能及时 PCI 则溶栓</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>记忆：</b>“ST 抬高是 STEMI；ST 不抬高时，肌钙蛋白高是 NSTEMI，不高是 UA”。</div>` },
+          { kicker: '第 3 步 · STEMI 判读', short: '相邻导联 + 定位', title: 'STEMI 心电图：相邻两个导联 ST 抬高，别忘加做后壁/右室导联',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>相邻导联：</b>至少两个相邻导联 ST 段抬高；V2～V3 的抬高阈值按年龄/性别更高，其余导联通常 ≥0.1 mV。</li>
+              <li><b>新发左束支传导阻滞（LBBB）</b>伴典型缺血症状，按 STEMI 同等处理（需临床判断）。</li>
+              <li><b>定位：</b>V1～V4 前壁/前间壁；Ⅱ、Ⅲ、aVF 下壁；Ⅰ、aVL、V5～V6 侧壁；V7～V9 后壁；V3R～V5R 右室。</li>
+              <li><b>下壁心梗</b>要加做 V3R～V5R 排除右室心梗；右室心梗禁用硝酸酯类，补液为主。</li>
+            </ul>` },
+          { kicker: '第 4 步 · 再灌注时间', short: '时间就是心肌', title: 'STEMI 的再灌注时间窗：PCI 首选，不能及时就溶栓',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">首选急诊 PCI</div>
+                <p>有 PCI 条件的医院：从首次医疗接触到导丝通过（FMC-to-wire）目标 <b>≤90 分钟</b>；越早越好。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">不能及时 PCI → 溶栓</div>
+                <p>预计从确诊到 PCI 超过 120 分钟且无溶栓禁忌：入院后 <b>30 分钟内</b>静脉溶栓；溶栓后 2～24 小时转冠脉造影。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>溶栓禁忌（速记）：</b>既往出血性卒中、6 个月内缺血性卒中、活动性出血、主动脉夹层、近期大手术/创伤、严重高血压未控制等。拿不准时宁可转 PCI，不要盲目溶栓。</div>` },
+          { kicker: '第 5 步 · 药物与禁忌', short: '双抗、抗凝、他汀、硝酸酯', title: 'ACS 药物治疗：抗血小板是主线，硝酸酯不是人人都能用',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>抗血小板：</b>阿司匹林 + P2Y12 受体抑制剂（如替格瑞洛/氯吡格雷）双联抗血小板；STEMI 直接 PCI 术前尽早负荷。</li>
+              <li><b>抗凝：</b>低分子肝素/普通肝素/磺达肝癸钠等，按指南和出血风险选择。</li>
+              <li><b>他汀：</b>无论基线 LDL-C 多少，尽早启动高强度他汀；β 受体阻滞剂用于无禁忌者（心衰、低血压、休克、严重心动过缓/房室阻滞时慎用）。</li>
+              <li><b>硝酸酯：</b>可缓解胸痛，但禁用于<b>右室心梗、收缩压＜90 mmHg、严重心动过缓、24～48 小时内使用 PDE5 抑制剂</b>者。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '先看 ST 段', title: '自测：胸痛 2 小时，V1～V4 ST 抬高，首选什么治疗？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：男，55 岁，持续性胸痛 2 小时，心电图示 V1～V4 导联 ST 段抬高 0.3 mV，血压 125/75 mmHg，cTn 尚未出结果。最可能的诊断和首选处理是？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：急性广泛前壁 STEMI（罪犯血管多为左前降支 LAD）。</b>胸痛 + V1～V4 相邻导联 ST 抬高即可诊断，不必等肌钙蛋白结果。</p>
+                <p><b>首选处理：</b>立即双联抗血小板/抗凝、他汀，并尽快<b>急诊 PCI</b>（FMC-to-wire≤90 分钟）；若不能及时 PCI 且无禁忌，30 分钟内溶栓。</p>
+                <p style="color:var(--text3);font-size:calc(13.5px * var(--fs-k));margin-top:7px">先看 ST 段，再决定是“马上再灌注”还是“按 NSTE-ACS 危险分层”。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    }
+  ];
+var NEW2 = [
+    {
+      id: 'im-portal-htn', course: 'internal', title: '肝硬化门静脉高压：脾大、侧支循环、腹水，为什么最怕食管静脉破裂？',
+      chapter: '第十五章肝硬化', section: '第十五章 肝硬化 · 门静脉高压症',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '肝硬化 门静脉高压 侧支循环 食管胃底静脉曲张',
+      lv: 3, tags: ['肝硬化', '门静脉高压', '腹水', '食管胃底静脉曲张'],
+      body: '<p>肝硬化门静脉高压的三大表现是<b>脾大（脾功能亢进）、侧支循环建立、腹水</b>。侧支循环中最危险的是食管胃底静脉曲张，破裂可致致命性上消化道出血；腹水形成与门脉高压、低白蛋白血症、有效循环血量不足和淋巴液生成过多有关。</p>',
+      exp: {
+        core: '肝硬化门脉高压＝<b>门静脉阻力↑ + 内脏血流量↑</b>，三条主线：<b>脾大脾亢、侧支循环（食管胃底静脉曲张最危险）、腹水</b>；治疗核心是<b>降门脉压、防出血、处理腹水和并发症</b>。',
+        source: '人卫《内科学》第10版 · 第四篇 第十五章 肝硬化；《外科学》第10版 · 门静脉高压症',
+        steps: [
+          { kicker: '第 1 步 · 压力怎么高', short: '阻力↑ + 血流↑', title: '门静脉高压的两个源头：前面阻力高，后面血流多',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">肝星状细胞活化、窦周纤维化</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node warn">肝窦阻力↑</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">门静脉压↑（HVPG≥10 mmHg 为临床显著）</span>
+            </div>
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">内脏血管扩张（NO 等）</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">门静脉血流量↑</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node">压力进一步升高</span>
+            </div>
+            <div class="pt-exp-tip"><b>肝静脉压力梯度 HVPG：</b>正常 1～5 mmHg；≥10 mmHg 为临床显著门脉高压；≥12 mmHg 是食管静脉曲张出血的重要阈值。HVPG 越高，出血和腹水风险越大。</div>` },
+          { kicker: '第 2 步 · 三大表现', short: '脾大、侧支、腹水', title: '门静脉高压“三件套”：脾大、侧支循环、腹水',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">脾大 + 脾功能亢进</div><p>脾静脉回流受阻 → 脾淤血肿大 → 血细胞在脾内滞留破坏 → 三系减少（贫血、白细胞减少、血小板减少）。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">侧支循环建立<span class="tagline">最危险的是食管胃底静脉</span></div><p>门静脉血经侧支回流：<b>食管胃底静脉曲张</b>（最危险）、<b>腹壁静脉曲张</b>（水母头）、<b>痔静脉扩张</b>、腹膜后静脉丛。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">腹水</div><p>最常见并发症，也是失代偿期最突出的表现；可由大量腹水引起腹胀、脐疝、呼吸困难。</p></div>
+            </div>
+            <div class="pt-exp-tip"><b>为什么食管胃底静脉最危险？</b>该处曲张静脉壁薄、受胃酸和食物摩擦、门脉压力高，破裂后出血量大且猛，易致失血性休克和肝性脑病。</div>` },
+          { kicker: '第 3 步 · 腹水机制', short: '四股力量一起推', title: '腹水不是“水多了”，而是四股力量把它挤进腹腔',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">门脉高压 + 低蛋白</div>
+                <p>肝窦压力升高，液体从肝窦和肠系膜毛细血管渗入腹腔；白蛋白合成↓ → 血浆胶体渗透压↓，水更容易外渗。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">有效循环血量不足</div>
+                <p>内脏血管扩张 → 有效循环血量↓ → RAAS、交感神经、ADH 激活 → 肾水钠潴留，腹水越积越多。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>还有一条：</b>肝淋巴液生成过多（可超过胸导管引流能力），从肝包膜渗入腹腔。<br><b>治疗对应：</b>限钠 + 螺内酯（联合呋塞米）+ 白蛋白；顽固性腹水可放腹水补白蛋白、TIPS。</div>` },
+          { kicker: '第 4 步 · 并发症', short: '出血、脑病、感染', title: '肝硬化失代偿期的四个“危险出口”',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>食管胃底静脉曲张破裂出血：</b>突发大量呕血、黑便、休克；是肝硬化最凶险的并发症。</li>
+              <li><b>肝性脑病：</b>氨等毒性物质绕过肝脏进入脑，出现性格改变、扑翼样震颤、意识障碍甚至昏迷；消化道出血、感染、低钾、便秘常是诱因。</li>
+              <li><b>自发性细菌性腹膜炎（SBP）：</b>腹水患者出现发热、腹痛、腹水增多，腹水多形核白细胞≥250×10⁶/L 即可诊断，需经验性抗生素。</li>
+              <li><b>肝肾综合征（HRS）：</b>严重门脉高压导致肾血管收缩，出现少尿、肌酐升高、尿钠低，而肾脏本身无显著器质病变。</li>
+            </ul>` },
+          { kicker: '第 5 步 · 防治', short: '一级预防与急救', title: '从预防到急救：降门脉压、止血、防感染',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">一级预防</div>
+                <p>中重度食管静脉曲张：<b>非选择性 β 受体阻滞剂</b>（普萘洛尔、卡维地洛）或<b>内镜下套扎（EVL）</b>，目的降低门脉压力和曲张静脉破裂风险。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">急性出血</div>
+                <p>限制性输血（Hb 70～80 g/L）避免过度扩容；<b>生长抑素/奥曲肽</b>降门脉压；预防性抗生素；<b>EVL 或组织胶注射</b>；失败时三腔二囊管过渡、TIPS 或外科。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>为什么急性出血要用抗生素？</b>感染（尤其 SBP）会加重门脉高压和凝血障碍，是再出血和死亡的诱因；预防性抗生素能降低再出血率和病死率。</div>` },
+          { kicker: '第 6 步 · 病例自测', short: '止血三联', title: '自测：肝硬化患者突发大量呕血，急救处理除了止血还缺什么？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：男，58 岁，肝硬化病史。突发大量呕血约 800 mL，血压 88/56 mmHg，心率 118 次/分。除限制性输血、生长抑素和内镜止血外，还应立即注意哪两项？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：预防性抗生素 + 预防肝性脑病。</b></p>
+                <p>① 肝硬化消化道出血极易合并细菌感染，应尽早给予预防性抗生素（如头孢曲松等，按当地指南）；② 清除肠道积血（乳果糖/灌肠）减少氨吸收，警惕肝性脑病；同时监测血红蛋白、凝血、肾功能和电解质。</p>
+                <p><b>输血原则：</b>限制性输血，目标 Hb 70～80 g/L；过度扩容会升高门静脉压力，反而诱发再出血。禁用大量生理盐水扩容。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-acute-pancreatitis', course: 'internal', title: '急性胰腺炎：诊断“三选二”，轻重看器官衰竭撑不撑得过 48 小时',
+      chapter: '第二十章胰腺炎', section: '第二十章 胰腺炎 · 急性胰腺炎',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '急性胰腺炎 诊断 分型 治疗',
+      lv: 3, tags: ['急性胰腺炎', '胰酶', '器官衰竭', '高甘油三酯'],
+      body: '<p>急性胰腺炎诊断三条中满足两条：①典型持续性上腹痛；②血淀粉酶或脂肪酶≥正常上限 3 倍；③影像学符合。分型看器官衰竭持续时间：轻症无器官衰竭和局部并发症；中重症为一过性器官衰竭或局部并发症；重症为持续性器官衰竭超过 48 小时。</p>',
+      exp: {
+        core: '诊断<b>“三选二”</b>：典型上腹痛、血淀粉酶/脂肪酶≥正常上限 3 倍、影像学符合；<b>分轻重看持续性器官衰竭（＞48 小时）</b>。治疗记住：早期适度液体复苏、镇痛、尽早肠内营养、不常规预防性用抗生素。',
+        source: '人卫《内科学》第10版 · 第四篇 第二十章 胰腺炎；2012 Atlanta 分类及中国急性胰腺炎诊治指南',
+        steps: [
+          { kicker: '第 1 步 · 诊断三选二', short: '痛、酶、影像', title: '急性胰腺炎诊断：三条里满足两条就能下诊断',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">① 典型上腹痛</span><span class="pt-exp-arrow">+</span>
+              <span class="pt-exp-node">② 淀粉酶/脂肪酶≥3×ULN</span><span class="pt-exp-arrow">+</span>
+              <span class="pt-exp-node">③ 影像学符合</span><span class="pt-exp-arrow">→</span>
+              <span class="pt-exp-node hot">满足任意 2 条即可诊断</span>
+            </div>
+            <ul class="pt-exp-pits">
+              <li><b>腹痛特点：</b>持续性剧烈上腹痛（左上腹/中上腹），常向腰背部放射，弯腰抱膝可稍缓解；伴恶心、呕吐，吐后腹痛不减轻。</li>
+              <li><b>酶学：</b>血淀粉酶或脂肪酶≥<b>正常上限 3 倍</b>；不是“高一点就能诊断”。</li>
+              <li><b>影像：</b>增强 CT 是评估胰腺坏死和局部并发症的最佳手段，但早期（48～72 小时内）坏死不明显，病情需要时再复查。</li>
+            </ul>` },
+          { kicker: '第 2 步 · 酶学陷阱', short: '酶正常≠没胰腺炎', title: '淀粉酶正常就能排除急性胰腺炎吗？不能',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">淀粉酶</div>
+                <p>起病后 6～12 小时开始升高，48 小时左右达峰，3～5 天恢复正常。就诊太晚可已经正常；高甘油三酯血症性胰腺炎淀粉酶可不高。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">脂肪酶</div>
+                <p>升高更早、持续更久（8～14 天），特异性优于淀粉酶；<b>酶的高低不能用来判断病情轻重</b>。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>陷阱：</b>“酶不高”不等于“没病”，也不等于“病轻”。诊断看三条标准，严重程度看器官衰竭和局部并发症。</div>` },
+          { kicker: '第 3 步 · 严重程度分型', short: '48 小时是分水岭', title: '轻症、中重症、重症：关键看“器官衰竭持续多久”',
+            html: `
+            <table class="tbl"><thead><tr><th>分型</th><th>器官衰竭</th><th>局部并发症</th></tr></thead><tbody>
+            <tr><td><b>轻症（MAP）</b></td><td>无</td><td>无</td></tr>
+            <tr><td><b>中重症（MSAP）</b></td><td>一过性（≤48 小时）</td><td>可有（胰周液体积聚、假性囊肿等）</td></tr>
+            <tr><td><b>重症（SAP）</b></td><td><b>持续性（＞48 小时）</b></td><td>可有</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>器官衰竭怎么判断？</b>常用改良 Marshall 评分评估呼吸、循环、肾脏；出现 PaO₂/FiO₂ 下降、低血压需升压药、肌酐升高等要警惕重症。</div>` },
+          { kicker: '第 4 步 · 常见病因', short: '胆石、酒精、高甘油三酯', title: '中国最常见的三个病因：胆石、酒精、高甘油三酯',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">胆道疾病<span class="tagline">我国最常见</span></div><p>胆结石嵌顿/排石通过十二指肠乳头 → 胰管梗阻、胆汁反流 → 胰酶激活。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">酒精</div><p>长期大量饮酒 → 胰液蛋白栓、氧化应激、括约肌痉挛；常并发慢性胰腺炎。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">高甘油三酯血症</div><p>血清甘油三酯≥<b>11.3 mmol/L</b> 是急性胰腺炎高危；淀粉酶可不升高，治疗需降脂（胰岛素、肝素、血浆置换等）。</p></div>
+            </div>
+            <div class="pt-exp-tip">其他：高钙血症、ERCP 术后、药物（如噻嗪类、糖皮质激素、硫唑嘌呤）、自身免疫性胰腺炎、创伤。</div>` },
+          { kicker: '第 5 步 · 治疗原则', short: '补液、镇痛、肠内营养', title: '急性胰腺炎治疗：补液不是越多越快，抗生素不是预防性用',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>早期液体复苏：</b>诊断后尽早（24～48 小时内）以乳酸林格液等晶体液适度复苏，动态评估心率、尿量、血压、红细胞压积；避免无限制大量快速补液导致肺水肿。</li>
+              <li><b>镇痛：</b>静脉阿片类或非甾体药（按疼痛程度），控制疼痛有助于改善预后。</li>
+              <li><b>营养：</b>能进食者早期经口低脂饮食；不能进食者 48～72 小时内启动肠内营养（鼻空肠/鼻胃管），不常规全肠外营养。</li>
+              <li><b>抗生素：</b>不常规预防性使用；仅用于确诊或高度怀疑感染性胰腺坏死、合并胆管炎等。</li>
+              <li><b>胆源性：</b>合并胆管炎或胆道梗阻者 24～48 小时内 ERCP；轻症胆源性胰腺炎同次住院行胆囊切除，预防复发。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '分型与处理', title: '自测：饱餐后上腹痛，脂肪酶 5 倍，CT 胰腺肿胀，无器官衰竭，属于哪型？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：男，45 岁，高脂饮食后持续上腹痛 12 小时，血脂肪酶为正常上限 5 倍，增强 CT 示胰腺肿大、胰周少量渗出，无呼吸、循环、肾脏衰竭。诊断和分型是？最关键的治疗是什么？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：急性胰腺炎（轻症 MAP）。</b>典型腹痛 + 脂肪酶≥3×ULN 两条即可诊断；本例无器官衰竭、无明确的局部并发症（如假性囊肿、包裹性坏死等），按轻症处理。若 CT 证实存在急性胰周液体积聚等局部并发症，则应归为中重症（MSAP）。</p>
+                <p><b>最关键治疗：</b>尽早适度液体复苏（乳酸林格液）、镇痛、禁食后尽早恢复低脂饮食或肠内营养；不常规使用抗生素。</p>
+                <p><b>别忘病因：</b>追问饮酒史、查血脂和胆道超声，明确是否为高甘油三酯或胆源性，防止复发。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-aki-ckd', course: 'internal', title: '急性肾损伤 vs 慢性肾衰竭：同样是肌酐高，时间轴和贫血/钙磷决定方向',
+      chapter: '第九章急性肾损伤', section: '第九章 急性肾损伤 / 第十章 慢性肾衰竭',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '急性肾损伤 慢性肾衰竭 CKD 鉴别',
+      lv: 3, tags: ['AKI', 'CKD', '肌酐', '肾性贫血', 'eGFR'],
+      body: '<p>急性肾损伤（AKI）是数小时至数天内肾功能急剧下降，分肾前性、肾性、肾后性；慢性肾脏病（CKD）是肾脏结构或功能异常持续≥3 个月。CKD 常伴贫血、低钙高磷、PTH 升高、肾脏缩小；AKI 多有明确诱因，时间短，肾脏大小可正常。</p>',
+      exp: {
+        core: '<b>AKI 是“几天内肾小球滤过骤降”</b>：48 小时肌酐升高≥26.5 μmol/L，或 7 天内升至基线 1.5 倍，或尿量＜0.5 mL/kg/h 持续 6 小时；<b>CKD 是“≥3 个月的结构或功能异常”</b>。鉴别看时间轴、既往肌酐、贫血/钙磷/PTH 和肾脏超声大小。',
+        source: '人卫《内科学》第10版 · 第五篇 第九章 急性肾损伤、第十章 慢性肾衰竭；KDIGO AKI / CKD 指南',
+        steps: [
+          { kicker: '第 1 步 · AKI 标准', short: '48 小时 / 7 天 / 6 小时', title: 'AKI 诊断：三个数字——26.5、1.5 倍、0.5×6',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">48 小时内血肌酐升高≥26.5 μmol/L（0.3 mg/dL）</div><p>即使没有基线肌酐，只要 48 小时内升高达到这个幅度即可诊断。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">7 天内血肌酐升至基线值的 1.5 倍以上</div><p>需要知道既往基线肌酐；这是最常用的诊断标准。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">尿量＜0.5 mL/kg/h，持续 6 小时以上</div><p>即使肌酐还没升高，少尿也可诊断 AKI。</p></div>
+            </div>
+            <div class="pt-exp-tip"><b>AKI 分期（KDIGO）：</b>1 期 Scr 1.5～1.9 倍或升高≥26.5 μmol/L；2 期 2.0～2.9 倍；3 期≥3 倍，或 Scr≥353.6 μmol/L，或开始肾脏替代治疗。</div>` },
+          { kicker: '第 2 步 · 病因三分', short: '前、肾、后', title: 'AKI 找病因：先排除肾后梗阻，再分肾前性和肾性',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">肾前性（灌注不足）</div>
+                <p>低血容量（呕吐、腹泻、出血）、心衰、肝硬化、NSAIDs/ACEI/ARB 使用；肾脏本身没坏，补液/改善灌注后可恢复。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">肾后性（梗阻）</div>
+                <p>结石、前列腺增生、肿瘤压迫、导尿管堵塞；<b>双肾超声</b>看有无肾盂积水，导尿/解除梗阻是关键。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>肾性：</b>急性肾小管坏死（ATN，最常见，缺血或肾毒药物）、急性间质性肾炎（药物过敏）、急进性肾小球肾炎、血管炎等。ATN 常由肾前性未及时纠正发展而来。</div>` },
+          { kicker: '第 3 步 · CKD 定义与分期', short: '3 个月 + eGFR', title: 'CKD 诊断：肾脏损害持续≥3 个月，按 eGFR 和白蛋白尿分期',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">CKD 定义</div>
+                <p>肾小球滤过率＜60 mL/min/1.73m²，或白蛋白尿（UACR≥30 mg/g）等肾损害的标志，持续<b>≥3 个月</b>。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">eGFR 分期（G1～G5）</div>
+                <p>G1≥90；G2 60～89；G3a 45～59；G3b 30～44；G4 15～29；G5＜15（肾衰竭）。白蛋白尿：A1＜30、A2 30～300、A3＞300 mg/g。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>为什么强调 3 个月？</b>AKI 也可以肌酐很高，但时间短、可逆；只有持续≥3 个月才叫 CKD。CKD 3 期以后常出现肾性贫血、钙磷代谢紊乱和 PTH 升高。</div>` },
+          { kicker: '第 4 步 · 鉴别线索', short: '贫血、钙磷、肾脏大小', title: '同样是肌酐 300，怎么一眼看出急还是慢？',
+            html: `
+            <table class="tbl"><thead><tr><th>线索</th><th>AKI</th><th>CKD</th></tr></thead><tbody>
+            <tr><td>时间</td><td>数小时～数天，有明确诱因</td><td>数月～数年，缓慢进展</td></tr>
+            <tr><td>贫血</td><td>多无（除非合并出血/溶血）</td><td>常有肾性贫血（EPO 减少）</td></tr>
+            <tr><td>钙、磷、PTH</td><td>多正常</td><td>低钙、高磷、PTH 升高</td></tr>
+            <tr><td>肾脏 B 超</td><td>大小正常或偏大（水肿）</td><td>常缩小、皮质变薄（糖尿病肾病、多囊肾、淀粉样变可增大或正常）</td></tr>
+            </tbody></table>
+            <div class="pt-exp-tip"><b>肾前性 vs ATN：</b>肾前性 BUN/Scr＞20、尿钠＜20 mmol/L、FENa＜1%、尿比重＞1.020；ATN 尿钠＞40 mmol/L、FENa＞2%、可见棕色颗粒管型。</div>` },
+          { kicker: '第 5 步 · 治疗与透析指征', short: '停肾毒、纠因、透析', title: 'AKI 和 CKD 的治疗重点不同',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">AKI 治疗</div>
+                <p>去除病因：补液/改善灌注、解除梗阻、停肾毒药物（NSAIDs、氨基糖苷类、造影剂等）；纠正电解质和酸碱紊乱。<b>透析指征：</b>难治性高钾、严重代谢性酸中毒、容量过负荷肺水肿、尿毒症症状/脑病/心包炎。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">CKD 治疗</div>
+                <p>控制血压（ACEI/ARB 用于合并蛋白尿者）、SGLT2 抑制剂、控糖控脂；纠正贫血（铁剂、EPO）、钙磷代谢紊乱；避免肾毒药物；eGFR＜15 或尿毒症症状时考虑肾脏替代治疗。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>ACEI/ARB 的监测：</b>用药后肌酐上升超过基线 30% 需评估肾动脉狭窄/血容量不足并调整剂量；不能因为“护肾”就忽视监测血钾和肌酐。</div>` },
+          { kicker: '第 6 步 · 病例自测', short: '十年糖尿病', title: '自测：糖尿病 10 年，贫血 + 低钙高磷 + 双肾缩小，是 AKI 还是 CKD？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：女，62 岁，2 型糖尿病 10 年。Hb 92 g/L，血钙 2.02 mmol/L，血磷 1.78 mmol/L，PTH 180 pg/mL，血肌酐 318 μmol/L，双肾超声示双肾缩小。最可能是急性肾损伤还是慢性肾脏病？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>答案：慢性肾脏病（CKD），已到 G5 期（肾衰竭）。</b>长期糖尿病史 + 肾性贫血 + 低钙高磷 + PTH 升高 + 双肾缩小，均支持慢性病程；eGFR 明显下降（＜15 mL/min/1.73m²）。</p>
+                <p><b>与 AKI 区别：</b>AKI 起病急、常有明确诱因，通常无肾性贫血和明显钙磷紊乱，肾脏大小正常；本例应评估肾脏替代治疗时机、贫血和骨矿物质代谢。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    },
+
+    {
+      id: 'im-dka-hhs', course: 'internal', title: 'DKA vs 高渗高血糖状态：一个看酮体 pH，一个看血糖渗透压',
+      chapter: '第八章糖尿病', section: '第八章 糖尿病 · 急性并发症',
+      tb: '教材/教材-enhanced/内科学-第10版.html', kw: '糖尿病酮症酸中毒 高渗高血糖状态 鉴别',
+      lv: 3, tags: ['DKA', 'HHS', '糖尿病急症', '酮体', '渗透压'],
+      body: '<p>DKA 与高渗高血糖状态（HHS）都是糖尿病急性高血糖危象。DKA 以<b>酮症酸中毒</b>为核心：血糖＞13.9 mmol/L、血/尿酮阳性、pH＜7.3、HCO₃⁻＜15 mmol/L；HHS 以<b>严重高血糖和高渗</b>为核心：血糖＞33.3 mmol/L、血浆渗透压＞320 mOsm/L、无明显酮症酸中毒，脱水更重、意识障碍更常见。</p>',
+      exp: {
+        core: '两者都是高血糖危象，分水岭在<b>有没有明显酮症酸中毒</b>：<b>DKA 血糖＞13.9、pH＜7.3、HCO₃⁻＜15、酮体阳性</b>；<b>HHS 血糖＞33.3、渗透压＞320、pH＞7.3、酮体阴性/弱阳性</b>，老年人多见、脱水更重、意识障碍更突出。',
+        source: '人卫《内科学》第10版 · 第七篇 第八章 糖尿病（糖尿病酮症酸中毒、高渗高血糖综合征）',
+        steps: [
+          { kicker: '第 1 步 · DKA 诊断', short: '高血糖 + 酮体 + 代酸', title: 'DKA 三要素：高血糖、酮体阳性、代谢性酸中毒',
+            html: `
+            <div class="pt-exp-chain">
+              <span class="pt-exp-node">血糖＞13.9 mmol/L</span><span class="pt-exp-arrow">+</span>
+              <span class="pt-exp-node warn">血酮/尿酮阳性</span><span class="pt-exp-arrow">+</span>
+              <span class="pt-exp-node hot">pH＜7.3，HCO₃⁻＜15 mmol/L</span>
+            </div>
+            <ul class="pt-exp-pits">
+              <li><b>常见诱因：</b>感染、中断胰岛素治疗、新发 1 型糖尿病、急性心梗/脑卒中、糖皮质激素、酗酒。</li>
+              <li><b>临床表现：</b>多尿、烦渴、多饮加重，恶心呕吐、腹痛，呼吸深快（Kussmaul 呼吸），呼气烂苹果味，脱水、意识障碍。</li>
+              <li><b>严重度：</b>轻度 pH 7.25～7.30，中度 7.00～7.24，重度＜7.00。</li>
+            </ul>` },
+          { kicker: '第 2 步 · HHS 诊断', short: '更高血糖 + 更高渗透压', title: 'HHS：血糖更高、脱水更重、酮体反而不明显',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">HHS 诊断要点</div>
+                <p>血糖＞<b>33.3 mmol/L</b>；血浆渗透压＞<b>320 mOsm/L</b>；pH＞7.3、HCO₃⁻＞15 mmol/L；尿酮阴性或弱阳性；常有明显意识障碍。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">谁容易得</div>
+                <p>老年 2 型糖尿病患者；感染、腹泻/饮水少、使用利尿剂或糖皮质激素、严重卒中/心梗等诱因；常就诊时已严重脱水、意识模糊。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>血浆渗透压估算：</b>2×（Na⁺ + K⁺）＋血糖 + 尿素氮（均以 mmol/L 计，简化的有效渗透压常写作 2×Na⁺＋血糖）；血糖高本身也会把渗透压“顶”上去。</div>` },
+          { kicker: '第 3 步 · 病理生理对比', short: '为什么一个出酮，一个不出', title: '为什么 DKA 酮体多，HHS 胰岛素还能“压住”一点脂肪分解？',
+            html: `
+            <div class="pt-exp-two">
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">DKA：胰岛素几乎“归零”</div>
+                <p>胰岛素绝对缺乏 → 脂肪动员 → 游离脂肪酸进入肝 → β 氧化产生大量<b>乙酰乙酸、β-羟丁酸</b> → 酮症和代谢性酸中毒；高血糖导致渗透性利尿、脱水。</p>
+              </div>
+              <div class="pt-exp-mini">
+                <div class="pt-exp-mini-t">HHS：胰岛素“少但没完全没”</div>
+                <p>仍有少量胰岛素抑制脂肪分解和酮体生成，但不足以控制高血糖 → 血糖极高、严重渗透性利尿和脱水 → 血液浓缩、脑细胞脱水，出现意识障碍。</p>
+              </div>
+            </div>
+            <div class="pt-exp-tip"><b>易混：</b>HHS 也可合并轻度酮症，DKA 也可以血糖不极高（正常血糖 DKA，尤其使用 SGLT2 抑制剂者）。抓主要矛盾，别死背单一数字。</div>` },
+          { kicker: '第 4 步 · 补液与胰岛素', short: '先补液，再小剂量胰岛素', title: '治疗：补液是第一步，胰岛素要小剂量、持续静滴',
+            html: `
+            <div class="pt-exp-layers">
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">1</div><div class="pt-exp-layer-t">补液</div><p>首选生理盐水，根据脱水程度和心功能补液；DKA 失水可达体重 10%，HHS 可达 10%～15%。老年/心衰患者控制补液速度，避免肺水肿。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">2</div><div class="pt-exp-layer-t">胰岛素</div><p>DKA：小剂量常规胰岛素持续静滴 0.1 U/kg/h；血糖降至 13.9 mmol/L 时改用含 5% 葡萄糖溶液并继续胰岛素，直到酮体消失、酸中毒纠正。HHS 胰岛素剂量更小（0.05～0.1 U/kg/h），补液更关键。</p></div>
+              <div class="pt-exp-layer"><div class="pt-exp-layer-n">3</div><div class="pt-exp-layer-t">补钾</div><p>胰岛素和补液会把钾带入细胞，血钾会下降：<b>K⁺＜3.3 mmol/L 先补钾再用胰岛素</b>；K⁺ 3.3～5.2 且有尿时同时补钾；K⁺＞5.2 暂不补。</p></div>
+            </div>` },
+          { kicker: '第 5 步 · 监测陷阱', short: '尿酮假象与脑水肿', title: '治疗中的四个坑：尿酮、血糖、补液速度和脑水肿',
+            html: `
+            <ul class="pt-exp-pits">
+              <li><b>尿酮转阴慢：</b>治疗初期 β-羟丁酸逐渐氧化为乙酰乙酸，尿酮检测以乙酰乙酸为主，可能反而持续阳性；应结合血酮、阴离子间隙和碳酸氢根判断。</li>
+              <li><b>血糖正常不能排除 DKA：</b>SGLT2 抑制剂相关正常血糖 DKA、饥饿性酮症、妊娠等都可能血糖不高但酮症明显，别只盯血糖。</li>
+              <li><b>补液过快：</b>可诱发心衰/肺水肿，儿童和老年人还可能诱发脑水肿；需个体化、动态评估。</li>
+              <li><b>不要大剂量胰岛素冲击：</b>血糖下降过快会导致渗透压骤降和脑水肿，血糖下降速度一般控制在 3～4 mmol/L/h 左右。</li>
+            </ul>` },
+          { kicker: '第 6 步 · 病例自测', short: '看 pH 和酮体', title: '自测：血糖 32、pH 7.25、HCO₃⁻ 12、血酮阳性，是 DKA 还是 HHS？',
+            html: `
+            <div class="pt-exp-quiz">
+              <div class="pt-exp-quiz-q">自测：① 男，24 岁，1 型糖尿病，停胰岛素 2 天。血糖 32 mmol/L，pH 7.25，HCO₃⁻ 12 mmol/L，血酮 4.8 mmol/L。② 女，72 岁，2 型糖尿病。血糖 42 mmol/L，血浆渗透压 345 mOsm/L，pH 7.34，HCO₃⁻ 20 mmol/L，尿酮弱阳性。分别诊断什么？</div>
+              <button type="button" class="pt-exp-quiz-btn" data-pt-quiz-toggle>查看参考答案</button>
+              <div class="pt-exp-quiz-a">
+                <p><b>① 糖尿病酮症酸中毒（DKA）：</b>血糖＞13.9、酮体强阳性、pH＜7.3、HCO₃⁻＜15，典型。治疗重点：补液 + 小剂量胰岛素静滴 + 补钾 + 去除诱因。</p>
+                <p><b>② 高渗高血糖状态（HHS）：</b>血糖＞33.3、渗透压＞320、无明显酮症酸中毒（pH＞7.3、HCO₃⁻＞15、尿酮弱阳性）。治疗重点：积极补液、较小剂量胰岛素、纠正电解质和诱因。</p>
+                <p style="color:var(--text3);font-size:calc(13.5px * var(--fs-k));margin-top:7px">分水岭：DKA 看“酮体 + 酸中毒”，HHS 看“血糖 + 渗透压 + 脱水”。</p>
+              </div>
+            </div>` }
+        ]
+      }
+    }
+  ];
+
+  var ALL = NEW1.concat(NEW2);
+  ALL.forEach(function(p){
+    if (!DATA.points.some(function(x){ return x.id === p.id; })) DATA.points.push(p);
+  });
+})();
+
+;
 /* ===== points-page-v4.js
    难点突破：列表改为紧凑条目，点击进入独立详情页（#/points/<id>）
    - 样式对齐课程知识点详情页：顶部面包屑 + 正文大卡 + 右侧本课程难点目录 + 上下条导航
@@ -1915,6 +2976,11 @@ var FORMAT = 'daily-v2';
 .pt-dp .kp-toc-it{align-items:flex-start}
 .pt-dp .kp-toc-it .t{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.45}
 .pt-dp .kp-nav-btn .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:700px){
+  .pt-dp .kp-bc{flex-wrap:wrap;gap:4px 6px}
+  .pt-dp .kp-bc b{min-width:0;overflow-wrap:anywhere}
+  .pt-dp .kp-bc .pt-tb{flex:1 1 100%;width:100%;max-width:100%;margin-left:0;box-sizing:border-box;white-space:normal;word-break:break-word;height:auto;line-height:1.5;justify-content:flex-start;text-align:left}
+}
 `;
   var styleEl = document.createElement('style');
   styleEl.id = 'pt-page-v4-style';
