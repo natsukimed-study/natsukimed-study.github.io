@@ -1873,6 +1873,7 @@ var FORMAT = 'daily-v2';
    - 样式对齐课程知识点详情页：顶部面包屑 + 正文大卡 + 右侧本课程难点目录 + 上下条导航
    - 保留原 ptCard / __ptExpCard 的全部交互（逐步推导、全篇阅读、自测、标记已掌握、教材原文）
    - 不修改 DATA.points，不改动原有 quiz / kp 路由
+   - 2026-12-23：进入课程时章节默认全部收起（不再自动展开首个章节），只有用户点击章节/章节筛选或返回定位时才展开
 */
 (function(){
   if (window.__ptPageV4Loaded) return;
@@ -2042,8 +2043,7 @@ var FORMAT = 'daily-v2';
           '<summary><span>' + esc2(cname) + '</span><span class="pt-num">' + cps.length + ' 条</span></summary>' +
           chs.map(function(ch){
             var ps = cps.filter(function(p){ return pointChapter(p) === ch; });
-            var openFirst = (chs[0] === ch && st.chapter === 'all' && !st.focus);
-            return '<details class="pt-chapter" ' + ((openFirst || st.chapter === ch || st.focus === ch) ? 'open' : '') + '>' +
+            return '<details class="pt-chapter" ' + ((st.chapter === ch || st.focus === ch) ? 'open' : '') + '>' +
               '<summary><span>' + esc2(ch) + '</span><span class="pt-num">' + ps.length + ' 条</span></summary>' +
               '<div class="pt-bd">' + ps.map(ptRow).join('') + '</div>' +
             '</details>';
