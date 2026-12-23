@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r26
+# delta publish (natsukimed-study) r27
 on:
   push:
     branches: [main]
@@ -19,15 +19,18 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/RPevd" -o /tmp/delta.zip "https://qu.ax/x/RPevd.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/GuDKm" -o /tmp/delta.zip "https://qu.ax/x/GuDKm.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-8bbb6edb4e.html
+          test -f delta/app-30c1352093.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
+          test -d delta/assets/ptfigs
+          echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
+          test "$(ls delta/assets/ptfigs | wc -l)" -ge 26
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -39,5 +42,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "add kp note box 8bbb6edb4e" || echo "no changes"
+          git commit -m "publish point figures 30c1352093" || echo "no changes"
           git push origin HEAD:main
