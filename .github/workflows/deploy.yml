@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r28
+# delta publish (natsukimed-study) r29
 on:
   push:
     branches: [main]
@@ -19,15 +19,16 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/0FLv3" -o /tmp/delta.zip "https://qu.ax/x/0FLv3.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/gxXB5" -o /tmp/delta.zip "https://qu.ax/x/gxXB5.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-9c832b9237.html
+          test -f delta/app-62ac8dd6f2.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
+          grep -q 'ptFigLb' delta/__pub/c/*.js
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
           test "$(ls delta/assets/ptfigs | wc -l)" -ge 25
@@ -46,5 +47,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish point figures 9c832b9237 (real published images only)" || echo "no changes"
+          git commit -m "publish point figures 62ac8dd6f2 (lightbox zoom fix)" || echo "no changes"
           git push origin HEAD:main
