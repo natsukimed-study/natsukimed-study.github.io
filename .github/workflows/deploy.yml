@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r25
+# delta publish (natsukimed-study) r26
 on:
   push:
     branches: [main]
@@ -19,12 +19,12 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/lG64F" -o /tmp/delta.zip "https://qu.ax/x/lG64F.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/RPevd" -o /tmp/delta.zip "https://qu.ax/x/RPevd.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-53f71fea34.html
+          test -f delta/app-8bbb6edb4e.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
@@ -39,5 +39,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish diagnostics jj quiz 53f71fea34" || echo "no changes"
+          git commit -m "add kp note box 8bbb6edb4e" || echo "no changes"
           git push origin HEAD:main
