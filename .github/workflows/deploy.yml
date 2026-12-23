@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r22
+# delta publish (natsukimed-study) r23
 on:
   push:
     branches: [main]
@@ -19,12 +19,12 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/ErXM4" -o /tmp/delta.zip "https://qu.ax/x/ErXM4.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/nnrhY" -o /tmp/delta.zip "https://qu.ax/x/nnrhY.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-327c149c18.html
+          test -f delta/app-4a6ae2bb92.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
@@ -39,5 +39,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish points chapters collapsed 327c149c18" || echo "no changes"
+          git commit -m "publish points internal v5 4a6ae2bb92" || echo "no changes"
           git push origin HEAD:main
