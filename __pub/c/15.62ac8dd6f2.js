@@ -3664,12 +3664,24 @@ window.PT_FIGS = {
 :root[data-theme="dark"] .pt-fig-box{background:#fff;border-color:#cbd5e1}
 :root[data-theme="dark"] .pt-fig-box img{background:#fff}
 :root[data-theme="dark"] .pt-fig-box .pt-fig-zoom{background:rgba(15,23,42,.72)}
+.pt-fig-lb{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px 14px 14px;background:rgba(6,12,24,.9);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.pt-fig-lb[hidden]{display:none}
+.pt-fig-lb-img{display:block;max-width:94vw;max-height:80vh;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:8px;box-shadow:0 18px 60px rgba(0,0,0,.45);cursor:default}
+.pt-fig-lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:rgba(15,23,42,.72);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.pt-fig-lb-close:hover{background:rgba(37,99,235,.85);border-color:rgba(255,255,255,.7)}
+.pt-fig-lb-bar{max-width:94vw;max-height:18vh;overflow:auto;color:#e2e8f0;font-size:calc(13px * var(--fs-k));line-height:1.65;text-align:center}
+.pt-fig-lb-cap{margin-bottom:6px}
+.pt-fig-lb-open{color:#93c5fd;text-decoration:underline;overflow-wrap:anywhere}
+.pt-fig-lb-err{color:#fca5a5;margin-bottom:6px;word-break:break-all}
 @media(max-width:700px){
   .pt-fig{padding:6px;margin:12px -2px 4px;border-radius:10px}
   .pt-fig-box{padding:4px;border-radius:8px}
   .pt-fig-cap{margin-top:8px;font-size:calc(13px * var(--fs-k));line-height:1.65}
   .pt-fig-meta{font-size:calc(11.5px * var(--fs-k))}
   .pt-fig-box .pt-fig-zoom{display:none}
+  .pt-fig-lb{padding:54px 8px 10px}
+  .pt-fig-lb-img{max-width:96vw;max-height:74vh}
+  .pt-fig-lb-bar{max-width:96vw;max-height:22vh;font-size:calc(12.5px * var(--fs-k))}
 }
 @media print{
   .pt-fig{break-inside:avoid}
@@ -3690,12 +3702,19 @@ window.PT_FIGS = {
     if (t === '网络图' || t === '指南原图' || t === '综述原图' || t === '开放图库' || t === '期刊原图') return 'pt-fig-tag t-web';
     return 'pt-fig-tag';
   }
+  function figUrl(file){
+    // 统一把相对路径解析为绝对 URL：避免在 #/points/<id> 路由或子路径部署下解析错位；
+    // 缩略图 src、放大图 data-full、a href 三处共用同一个 URL。
+    try { return new URL(file, document.baseURI).href; }
+    catch(e){ return file; }
+  }
   function figHtml(f, n){
     var w = f.width ? ' width="' + Number(f.width) + '"' : '';
     var h = f.height ? ' height="' + Number(f.height) + '"' : '';
+    var full = figUrl(f.file);
     return '<figure class="pt-fig" data-pt-fig="' + n + '">' +
-      '<a class="pt-fig-box" href="' + esc(f.file) + '" target="_blank" rel="noopener" title="点击查看原图">' +
-        '<img src="' + esc(f.file) + '" alt="' + esc(f.alt || f.caption || '') + '"' + w + h + ' loading="lazy" decoding="async">' +
+      '<a class="pt-fig-box" href="' + esc(full) + '" data-full="' + esc(full) + '" target="_blank" rel="noopener" title="点击查看大图">' +
+        '<img src="' + esc(full) + '" alt="' + esc(f.alt || f.caption || '') + '"' + w + h + ' loading="lazy" decoding="async">' +
         '<span class="pt-fig-zoom">查看大图 ↗</span>' +
       '</a>' +
       '<figcaption class="pt-fig-cap">' +
@@ -3767,5 +3786,77 @@ window.PT_FIGS = {
       try { return inject(html, p, false); } catch(e){ return html; }
     };
   }
+// ===== 页内 lightbox：点击缩略图直接在页面内放大，不再依赖新标签页/相对路径跳转 =====
+  var lbEl = null, lbImg = null, lbCap = null, lbOpen = null, lbErr = null;
+  function ensureLb(){
+    if (lbEl) return lbEl;
+    lbEl = document.createElement('div');
+    lbEl.className = 'pt-fig-lb';
+    lbEl.id = 'ptFigLb';
+    lbEl.hidden = true;
+    lbEl.setAttribute('role', 'dialog');
+    lbEl.setAttribute('aria-modal', 'true');
+    lbEl.setAttribute('aria-label', '查看大图');
+    lbEl.innerHTML =
+      '<button type="button" class="pt-fig-lb-close" aria-label="关闭大图">×</button>' +
+      '<img class="pt-fig-lb-img" alt="">' +
+      '<div class="pt-fig-lb-bar"><div class="pt-fig-lb-err" hidden></div><div class="pt-fig-lb-cap"></div>' +
+      '<a class="pt-fig-lb-open" target="_blank" rel="noopener">在新窗口打开原图 ↗</a></div>';
+    document.body.appendChild(lbEl);
+    lbImg = lbEl.querySelector('.pt-fig-lb-img');
+    lbCap = lbEl.querySelector('.pt-fig-lb-cap');
+    lbOpen = lbEl.querySelector('.pt-fig-lb-open');
+    lbErr = lbEl.querySelector('.pt-fig-lb-err');
+    lbImg.addEventListener('error', function(){
+      if (!lbImg.getAttribute('src')) return;
+      lbErr.hidden = false;
+      lbErr.textContent = '图片加载失败：' + lbImg.getAttribute('src');
+    });
+    lbImg.addEventListener('load', function(){ lbErr.hidden = true; lbErr.textContent = ''; });
+    lbEl.addEventListener('click', function(e){
+      if (e.target === lbEl || (e.target.closest && e.target.closest('.pt-fig-lb-close'))) closeLb();
+    });
+    return lbEl;
+  }
+  function closeLb(){
+    if (!lbEl || lbEl.hidden) return;
+    lbEl.hidden = true;
+    document.documentElement.style.overflow = '';
+    document.body.style.overflow = '';
+    lbImg.removeAttribute('src');
+  }
+  function openLb(a){
+    ensureLb();
+    var url = a.getAttribute('data-full') || a.getAttribute('href') || '';
+    try { url = new URL(url, document.baseURI).href; } catch(e){}
+    var thumb = a.querySelector('img');
+    var fig = a.closest ? a.closest('.pt-fig') : null;
+    var cap = fig ? fig.querySelector('.pt-fig-cap') : null;
+    lbErr.hidden = true; lbErr.textContent = '';
+    lbImg.alt = (thumb && thumb.alt) || '';
+    lbImg.src = url;
+    lbOpen.href = url;
+    lbCap.textContent = cap ? cap.textContent.replace(/\s+/g, ' ').trim() : '';
+    lbEl.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a.pt-fig-box') : null;
+    if (!a) return;
+    if (e.defaultPrevented) return;
+    // 保留 Ctrl/⌘/Shift/中键“新标签页打开”的原生行为
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1) return;
+    e.preventDefault();
+    openLb(a);
+  });
+  document.addEventListener('keydown', function(e){
+    if ((e.key === 'Escape' || e.keyCode === 27) && lbEl && !lbEl.hidden) {
+      e.preventDefault();
+      e.stopPropagation();
+      closeLb();
+    }
+  }, true);
+  window.addEventListener('hashchange', closeLb);
 })();
 ;
