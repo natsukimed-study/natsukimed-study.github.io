@@ -1,6 +1,5 @@
 name: Deploy Clinical Study Platform
 # delta publish (natsukimed-study) r25
-aon: []
 on:
   push:
     branches: [main]
