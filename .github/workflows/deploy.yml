@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r27
+# delta publish (natsukimed-study) r28
 on:
   push:
     branches: [main]
@@ -19,28 +19,32 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/GuDKm" -o /tmp/delta.zip "https://qu.ax/x/GuDKm.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/0FLv3" -o /tmp/delta.zip "https://qu.ax/x/0FLv3.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-30c1352093.html
+          test -f delta/app-9c832b9237.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
-          test "$(ls delta/assets/ptfigs | wc -l)" -ge 26
+          test "$(ls delta/assets/ptfigs | wc -l)" -ge 25
+          test ! -e delta/assets/ptfigs/abx-pkpd.jpg
+          test ! -e delta/assets/ptfigs/abg-flow.png
+          test ! -e delta/assets/ptfigs/peritonitis-mechanism.png
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
           find . -maxdepth 1 -name 'prebuilt-data-*.js' ! -name 'prebuilt-data.js' -delete
           find __pub/c -maxdepth 1 -name '*.js' -delete
+          rm -rf assets/ptfigs
           cp -a delta/. .
           rm -rf delta /tmp/delta.zip
           touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish point figures 30c1352093" || echo "no changes"
+          git commit -m "publish point figures 9c832b9237 (real published images only)" || echo "no changes"
           git push origin HEAD:main
