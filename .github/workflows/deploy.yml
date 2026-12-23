@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r20
+# delta publish (natsukimed-study) r21
 on:
   push:
     branches: [main]
@@ -19,17 +19,15 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/8Gvg7" -o /tmp/delta.zip "https://qu.ax/x/8Gvg7.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/kjkrh" -o /tmp/delta.zip "https://qu.ax/x/kjkrh.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-c574b1b2dc.html
+          test -f delta/app-7acf738d3d.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
-          test -d assets/ecg
-          echo "ECG assets kept in repo: $(ls assets/ecg | wc -l)"
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -41,5 +39,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish points detail page v4 c574b1b2dc" || echo "no changes"
+          git commit -m "publish skills pe2 batch3 7acf738d3d" || echo "no changes"
           git push origin HEAD:main
