@@ -3257,3 +3257,385 @@ var NEW2 = [
   }
 })();
 ;
+/* ===== points-figs-data-v6.js
+   难点突破 · 配图数据（按难点 id 索引）
+   每条：{ figs: [{ file, step, placement, alt, caption, source, tag, width, height }] }
+   step 为 0 起始的步骤 index（对应点详情页“第 N 步”）；placement 默认 'end'。
+   图片位于 assets/ptfigs/；来源、原始路径、逐图核对记录见 _points_fig_work/manifest_*.json。
+*/
+window.PT_FIGS = {
+  "pp-hypokalemia-muscle-heart": {
+    figs: [{
+      file: "assets/ptfigs/hypokalemia-ecg.png", step: 3, placement: "end",
+      alt: "正常、低钾血症、高钾血症三种情况下心肌动作电位与心电图的对照图，低钾列可见明显 U 波、ST 段压低和 Q-U 间期延长",
+      caption: "细胞外液钾浓度对心肌动作电位和心电图的影响（原书图 7-5）：低钾时复极延缓、动作电位时程延长，心电图见 T 波低平、ST 段压低、U 波明显、Q-U 间期延长；高钾则复极加速、T 波高耸、Q-T 缩短。怎么看：先在低钾列找到 U 波，再把“复极变慢 → Q-U 延长”对应起来。",
+      source: "人卫《病理生理学》第10版 第七章 图7-5（PDF 第101页）",
+      tag: "教材原图", width: 1406, height: 798
+    }]
+  },
+  "acid-base": {
+    figs: [{
+      file: "assets/ptfigs/acid-base-ag.png", step: 4, placement: "end",
+      alt: "正常、高 AG 型代谢性酸中毒、正常 AG 型代谢性酸中毒三组阴阳离子柱图，显示高 AG 型 AG 色块增大，正常 AG 型 Cl− 色块升高而 AG 不变",
+      caption: "正常和代谢性酸中毒时阴离子间隙（原书图 8-5）：A 正常；B 中 HCO₃⁻ 减少、AG 块增大而 Cl⁻ 基本不变，对应高 AG 型代酸（乳酸、酮体、尿毒症等）；C 中 HCO₃⁻ 减少同时 Cl⁻ 升高、AG 不高，对应正常 AG（高氯性）代酸（腹泻、肾小管酸中毒等）。怎么看：HCO₃⁻ 下降后，缺口由 AG 增大还是 Cl⁻ 升高来补，就是分型依据。",
+      source: "人卫《病理生理学》第10版 第八章 图8-5（PDF 第121页）",
+      tag: "教材原图", width: 1182, height: 674
+    }]
+  },
+  "pp-hypoxia-cyanosis": {
+    figs: [{
+      file: "assets/ptfigs/hypoxia-odc.png", step: 3, placement: "end",
+      alt: "氧合血红蛋白解离曲线及影响因素图：H+、CO2、温度、2,3-DPG 升高时曲线右移、P50 升高，降低时左移",
+      caption: "氧合血红蛋白解离曲线及其影响因素（原书图 10-1）：横轴为氧分压，纵轴为氧饱和度，P₅₀ 是饱和度 50% 时的氧分压。H⁺↑（pH↓）、CO₂↑、温度↑、2,3-DPG↑ 时曲线右移、P₅₀↑，Hb 更容易释放氧；反之左移。怎么看：同一氧分压下，右移曲线的饱和度更低，说明组织更容易拿到氧。",
+      source: "人卫《病理生理学》第10版 第十章 图10-1（PDF 第148页）",
+      tag: "教材原图", width: 1072, height: 780
+    }]
+  },
+  "shock-stage": {
+    figs: [{
+      file: "assets/ptfigs/shock-microcirculation.jpg", step: 1, placement: "end",
+      alt: "休克各期微循环变化示意图：正常、缺血缺氧期、淤血缺氧期、衰竭期，显示前括约肌收缩或麻痹、血液淤滞、微血栓形成及各期 pH",
+      caption: "休克各期微循环变化（原书图 13-2）：A 正常；B 缺血缺氧期，前括约肌强烈收缩、真毛细血管关闭，少灌少流；C 淤血缺氧期，前括约肌因酸中毒扩张而微静脉仍收缩，灌大于流、血液淤滞；D 衰竭期，微血管麻痹扩张并出现广泛微血栓（DIC）。怎么看：盯住“前括约肌—微静脉”两端的收缩与麻痹，就能串起缺血 → 淤血 → 衰竭。",
+      source: "人卫《病理生理学》第10版 第十三章 图13-2（PDF 第184页）",
+      tag: "教材原图", width: 1281, height: 1522
+    }]
+  },
+  "pp-fever-setpoint": {
+    figs: [{
+      file: "assets/ptfigs/fever-setpoint.png", step: 1, placement: "end",
+      alt: "发热发病学示意图：发热激活物经 EP、血脑屏障 OVLT、POAH 使调定点上移，并引起皮肤血管收缩、散热减少和骨骼肌寒战、产热增加",
+      caption: "发热发病学示意图（原书图 11-2）：发热激活物 → 产 EP 细胞释放 EPs → 经血脑屏障 OVLT → 正调节中枢 POAH（PGE、cAMP 等）→ 调定点上移；随后皮肤血管收缩、散热↓，骨骼肌紧张寒战、产热↑，体温升高。怎么看：调定点上移后，原本 37℃ 的血液被误判成“太冷”，所以上升期会苍白、畏寒、寒战；负调节通路（AVP、α-MSH 等）负责限制体温过度升高。",
+      source: "人卫《病理生理学》第10版 第十一章 图11-2（PDF 第165页）",
+      tag: "教材原图", width: 1265, height: 834
+    }]
+  },
+  "biochem-map": {
+    figs: [{
+      file: "assets/ptfigs/biochem-map.png", step: 0, placement: "end",
+      alt: "糖、脂质、氨基酸代谢途径相互联系总图，蓝色方框标出葡萄糖-6-磷酸、丙酮酸、乙酰辅酶 A、草酰乙酸、α-酮戊二酸等枢纽中间物及其流向",
+      caption: "糖、脂质、氨基酸代谢途径的相互联系（原书图 12-1）：蓝框为枢纽中间物。先沿“葡萄糖 → 丙酮酸 → 乙酰 CoA → 三羧酸循环”走主线，再看旁路：甘油、乳酸和生糖氨基酸可经糖异生回到葡萄糖；脂肪酸 β-氧化生成乙酰 CoA，但乙酰 CoA 不能逆行变回丙酮酸，所以偶数碳脂肪酸不能净生成糖；磷酸戊糖途径提供核糖-5-磷酸，氨基酸经转氨、脱氨与三羧酸循环（α-酮戊二酸、草酰乙酸）相连。",
+      source: "人卫《生物化学与分子生物学》第10版 第十二章 图12-1（PDF 第260页）",
+      tag: "教材原图", width: 1382, height: 1307
+    }]
+  },
+  "ph-affinity-efficacy": {
+    figs: [
+      {
+        file: "assets/ptfigs/affinity-potency-efficacy.jpg", step: 2, placement: "end",
+        alt: "四种利尿药的量效曲线：环戊噻嗪、氢氯噻嗪、氯噻嗪曲线靠左、最大效应约 150 mmol；呋塞米曲线靠右但最高效应超过 200 mmol",
+        caption: "各种利尿药的效价强度及最大效应比较（原书图 3-2）：曲线越靠左，达到同等效应所需剂量越小、效价强度越高；曲线峰顶越高，最大效应（效能）越大。呋塞米剂量较大（效价较低），但最大效应高于噻嗪类。",
+        source: "人卫《药理学》第10版 第三章 图3-2（PDF 第55页）",
+        tag: "教材原图", width: 1560, height: 1015
+      },
+      {
+        file: "assets/ptfigs/affinity-antagonism.jpg", step: 3, placement: "end",
+        alt: "两幅拮抗药量效曲线：A 为竞争性拮抗，曲线平行右移、最大效应不变；B 为非竞争性拮抗，曲线右移同时最大效应下降",
+        caption: "竞争性拮抗药与非竞争性拮抗药的量效曲线比较（原书图 3-6；E 为效应，[D] 为激动药浓度）：A 竞争性拮抗——曲线平行右移、最大效应不变，增加激动药浓度可克服；B 非竞争性拮抗——曲线右移同时峰顶降低，增加激动药也不能恢复原最大效应。",
+        source: "人卫《药理学》第10版 第三章 图3-6（PDF 第59页）",
+        tag: "教材原图", width: 1560, height: 491
+      }
+    ]
+  },
+  "ph-pk-half-life": {
+    figs: [{
+      file: "assets/ptfigs/pk-half-life.jpg", step: 0, placement: "end",
+      alt: "血药浓度随半衰期变化的双曲线：蓝色虚线“排泄”从 100% 按半衰期下降；黑色实线“蓄积”从 0 上升，约 5 个半衰期接近 100%",
+      caption: "药物的体内蓄积和排泄与消除半衰期的关系（原书图 2-6）：蓝色下降线为单次给药后的排泄，1 个半衰期约剩 50%、2 个约 25%；黑色上升线为固定间隔多次给药的蓄积，约 4～5 个半衰期接近稳态。达稳态时间只取决于半衰期，与剂量、给药间隔无关。",
+      source: "人卫《药理学》第10版 第二章 图2-6（PDF 第49页）",
+      tag: "教材原图", width: 1560, height: 926
+    }]
+  },
+  "ph-atropine-organophosphate": {
+    figs: [{
+      file: "assets/ptfigs/atropine-receptors.jpg", step: 0, placement: "end",
+      alt: "传出神经分类模式图：副交感神经支配心肌、平滑肌、腺体；汗腺由交感胆碱能纤维支配；神经节、肾上腺髓质和骨骼肌终板为 N 型受体",
+      caption: "传出神经分类模式图（原书图 5-2，ACh 为乙酰胆碱）：副交感节后纤维及汗腺等释放 ACh、作用于 M 受体；神经节、肾上腺髓质和骨骼肌运动终板为 N 型受体。有机磷使 ACh 堆积，同时激动 M、N 受体；阿托品只竞争性阻断 M 受体，所以能缓解腺体分泌、平滑肌痉挛、瞳孔缩小等 M 样症状，但不能解决肌颤、呼吸肌麻痹等 N 样症状，也不能复活胆碱酯酶。",
+      source: "人卫《药理学》第10版 第五章 图5-2（PDF 第72页）",
+      tag: "教材原图", width: 1120, height: 986
+    }]
+  },
+  "ph-nitroglycerin-angina": {
+    figs: [
+      {
+        file: "assets/ptfigs/nitroglycerin-oxygen-demand.jpg", step: 0, placement: "end",
+        alt: "心肌耗氧与供氧因素框图：心肌收缩力、心率、心室壁张力决定耗氧；冠脉血流与动静脉氧分压差决定供氧；供需失衡导致心绞痛",
+        caption: "影响心肌耗氧量和供氧量的因素（原书图 27-1）：耗氧三要素是心肌收缩力、心率、心室壁张力（后者由左心室压力/后负荷和心室容积/前负荷决定）；供氧取决于冠脉血流与动静脉氧分压差。供需失衡即心绞痛。硝酸甘油主要靠扩静脉、降前负荷和室壁张力来减少耗氧，并扩张冠脉改善缺血区供血。",
+        source: "人卫《药理学》第10版 第二十七章 图27-1（PDF 第270页）",
+        tag: "教材原图", width: 1560, height: 687
+      },
+      {
+        file: "assets/ptfigs/nitroglycerin-no-cgmp.jpg", step: 1, placement: "end",
+        alt: "血管平滑肌舒缩调节及硝酸酯类作用机制图：硝酸酯类经谷胱甘肽转移酶生成 NO，激活鸟苷酸环化酶、升高 cGMP、减少细胞内钙，导致血管舒张",
+        caption: "血管平滑肌舒缩调节及硝酸酯类作用机制（原书图 27-3；* 为活性型，PDE 为磷酸二酯酶）：重点看右半——硝酸甘油释放 NO → 鸟苷酸环化酶活化 → cGMP↑ → 细胞内 Ca²⁺ 减少 → 血管平滑肌舒张；左半是与之对应的收缩通路，可一并对照钙通道阻滞药、β₂ 受体激动剂的作用环节。",
+        source: "人卫《药理学》第10版 第二十七章 图27-3（PDF 第273页）",
+        tag: "教材原图", width: 1560, height: 1164
+      }
+    ]
+  },
+  "ph-beta-lactam-aminoglycoside": {
+    figs: [{
+      file: "assets/ptfigs/abx-pkpd.jpg", step: 3, placement: "end",
+      alt: "左右对比的抗菌药药时曲线示意图：左为时间依赖型 β-内酰胺类，多次给药，绿色阴影为浓度高于 MIC 的时间 T＞MIC，PAE 短；右为浓度依赖型氨基糖苷类，日剂量一次给药形成高峰，Cmax/MIC 高，MIC 以下仍有较长 PAE",
+      caption: "抗菌药 PK/PD 两类曲线对比（教学示意，非真实药时数据）：左图 β-内酰胺类为时间依赖型，疗效看 T＞MIC，PAE 短，通常需 q6～8h 分次给药或延长输注；右图氨基糖苷类为浓度依赖型，疗效看 Cmax/MIC（常参考 ≥8～10），PAE 长，可日剂量一次给药，“高峰低谷”还有利于降低肾、耳毒性。",
+      source: "自制示意图；教材无对应原图。依据人卫《药理学》第10版 第39章 及 PK/PD 共识（MSD Manual、Goodman & Gilman）",
+      tag: "自制示意图", width: 1560, height: 948
+    }]
+  },
+  "lf-rf": {
+    figs: [{
+      file: "assets/ptfigs/hf-pulmonary-vs-systemic.png", step: 0, placement: "end",
+      alt: "左心衰肺淤血与右心衰体循环淤血的双面板对照示意图，含肺、心脏、肝脏、颈静脉和下肢等图标及压力传导链",
+      caption: "左心衰与右心衰的淤血部位对照（自制示意图）：左心衰——左室泵血↓ → 左房压、肺静脉及肺毛细血管压↑ → 肺淤血，表现为呼吸困难、双肺底湿啰音，可咳粉红色泡沫痰；右心衰——右室排血↓ → 右房压、上/下腔静脉压↑ → 体循环静脉淤血，表现为颈静脉怒张、肝大、腹水、下肢凹陷性水肿。",
+      source: "自制示意图；依据人卫《内科学》第10版 第三篇第二章 心力衰竭",
+      tag: "自制示意图", width: 1428, height: 946
+    }]
+  },
+  "mi-ecg": {
+    figs: [{
+      file: "assets/ptfigs/mi-leads-coronary.png", step: 0, placement: "end",
+      alt: "急性心梗导联定位总览：左侧为前面观心脏及 LAD、RCA、LCX 三支冠脉，右侧五行列出前壁、下壁、侧壁、后壁、右心室对应的导联与罪犯血管",
+      caption: "急性心梗心电图定位：导联—室壁—冠脉对应（自制示意图，前面观、画面左侧为患者右侧）：前壁/前间壁 V1～V4 多为 LAD；下壁 Ⅱ、Ⅲ、aVF 多为 RCA（少数 LCX）；侧壁/高侧壁 Ⅰ、aVL、V5～V6 为 LCX 或 LAD 对角支；后壁看 V7～V9（V1～V3 可呈镜像压低、R 波增高）；右心室看 V3R～V5R，V4R 最敏感。冠脉优势型存在个体差异。",
+      source: "自制示意图；依据人卫《内科学》第10版 第三篇第四章 及《诊断学》第10版 第五章 表5-1-1",
+      tag: "自制示意图", width: 1436, height: 883
+    }]
+  },
+  "im-copd-asthma": {
+    figs: [{
+      file: "assets/ptfigs/copd-asthma-curve.png", step: 1, placement: "end",
+      alt: "正常、慢阻肺（肺气肿）与肺纤维化三种情况的流量-容积曲线：慢阻肺呼气支凹陷、峰值降低、肺容量增大，肺纤维化曲线整体缩小",
+      caption: "正常人、慢阻肺（肺气肿）和肺纤维化患者的典型流量-容积曲线（原书图 2-1-2）：阻塞性通气障碍（慢阻肺）呼气峰流量降低、呼气支凹陷、肺容量增大；限制性障碍（肺纤维化）曲线整体缩小。哮喘同属阻塞性气流受限，其“可逆性”要靠支气管舒张试验（FEV₁ 增加 ≥12% 且绝对值 ≥200 mL）或激发试验判断，本图不单独区分哮喘。",
+      source: "人卫《内科学》第10版 第二篇第一章 图2-1-2（书页15，PDF 索引45）",
+      tag: "教材原图", width: 1113, height: 961
+    }]
+  },
+  "im-acs-spectrum": {
+    figs: [{
+      file: "assets/ptfigs/acs-plaque-evolution.png", step: 0, placement: "end",
+      alt: "动脉粥样硬化从正常动脉、脂质条纹、斑块前期、粥样斑块到稳定与不稳定纤维粥样斑块、再到复合病变的横切面演变示意图",
+      caption: "动脉粥样硬化的发生和发展（原书图 3-4-2B）：从正常动脉、脂质条纹、斑块前期、粥样斑块，到稳定/不稳定的纤维粥样斑块，再到斑块破裂、出血、血栓形成的复合病变。薄纤维帽、大脂质池的不稳定斑块最易破裂；血栓完全闭塞可致 STEMI，非完全闭塞或微血栓更多表现为 NSTE-ACS。UA/NSTEMI/STEMI 的鉴别仍以正文表格为准。",
+      source: "人卫《内科学》第10版 第三篇第四章 图3-4-2B（书页230，PDF 索引260）",
+      tag: "教材原图", width: 938, height: 416
+    }]
+  },
+  "im-portal-htn": {
+    figs: [{
+      file: "assets/ptfigs/portal-collateral.png", step: 1, placement: "end",
+      alt: "门静脉高压侧支循环开放的腹部血管解剖线描图，标注门静脉、脾静脉、胃冠状静脉、脐静脉、EGV、Retzius 静脉和脾肾分流",
+      caption: "门静脉高压侧支循环开放（原书图 4-15-1，编号 1～7 对应图下原书图例）：1 门静脉；2 脾静脉；3 胃冠状静脉；4 脐静脉；5 EGV（食管胃底静脉曲张）；6 Retzius 静脉；7 脾肾分流。其中食管胃底静脉曲张破裂出血最凶险。",
+      source: "人卫《内科学》第10版 第四篇第十五章 图4-15-1（书页419，PDF 索引449）",
+      tag: "教材原图", width: 913, height: 1404
+    }]
+  },
+  "dx-abo-interpretation": {
+    figs: [{
+      file: "assets/ptfigs/abg-flow.png", step: 4, placement: "end",
+      alt: "血气分析四步判读流程图：标本与吸氧、氧合、酸碱、AG 与乳酸，以及本例Ⅰ型呼衰合并高 AG 代酸的完整推导",
+      caption: "血气分析四步判读流程（自制示意图）：① 确认标本与吸氧（记录 FiO₂）；② 先看氧合（PaO₂ 与 P/F 指数，区分Ⅰ/Ⅱ型呼衰）；③ 再看酸碱（pH 定方向 → PaCO₂/HCO₃⁻ 找原发 → 代偿公式辨混合）；④ 算 AG、看乳酸。底部为第 4 步实战病例（PaO₂ 55、PaCO₂ 30、HCO₃⁻ 14、乳酸 6、AG 24）的完整推导。",
+      source: "自制示意图；数值与顺序依据人卫《诊断学》第10版 血气分析与酸碱平衡（PDF 第541–543页）及本讲正文",
+      tag: "自制示意图", width: 1480, height: 852
+    }]
+  },
+  "dx-heart-murmur": {
+    figs: [
+      {
+        file: "assets/ptfigs/murmur-mechanism.jpg", step: 0, placement: "end",
+        alt: "血流加速、器质性/相对性狭窄、器质性/相对性关闭不全、通道异常和漂浮物导致湍流漩涡的七幅机制示意图",
+        caption: "杂音的产生机制（原书图 3-5-32）：血流加速形成漩涡；瓣膜口器质性或相对性狭窄、器质性或相对性关闭不全、异常通道、心腔内漂浮物等，都可使层流变成湍流而产生杂音。",
+        source: "人卫《诊断学》第10版 图3-5-32（PDF 第177页）；本地图库 diagnostics/ch03/fig-06.jpg",
+        tag: "教材原图", width: 1090, height: 1005
+      },
+      {
+        file: "assets/ptfigs/murmur-timing.jpg", step: 1, placement: "end",
+        alt: "S1、S2 标记下 A 至 E 五种杂音波形：递增型、递减型、递增递减型（菱形）、连续型、一贯型",
+        caption: "心脏各类杂音示意图（原书图 3-5-33，S₁、S₂ 为心音时相）：A 递增型（如二尖瓣狭窄舒张中晚期隆隆样杂音）；B 递减型（如主动脉瓣关闭不全舒张早期叹气样杂音）；C 递增递减型/菱形（如主动脉瓣狭窄）；D 连续型（如动脉导管未闭，高峰在 S₂ 附近）；E 一贯型（如二尖瓣关闭不全全收缩期杂音）。",
+        source: "人卫《诊断学》第10版 图3-5-33（PDF 第178页）；本地图库 diagnostics/ch03/fig-83.jpg",
+        tag: "教材原图", width: 852, height: 932
+      }
+    ]
+  },
+  "dx-lung-sounds": {
+    figs: [
+      {
+        file: "assets/ptfigs/lung-dry-rales.jpg", step: 1, placement: "end",
+        alt: "低调干啰音（鼾音）与高调干啰音（哨笛音）的呼吸波形及发生机制文字",
+        caption: "干啰音示意图（原书图 3-5-22 的干啰音两行）：低调干啰音（鼾音）音响亮、音调低、粗糙，多因气管或大支气管的分泌物/狭窄；高调干啰音（哨笛音）呈乐性尖声，多来自小支气管，呼气时较响亮。干啰音吸气和呼气均可听到，性质和部位易变、咳嗽后可减轻。",
+        source: "人卫《诊断学》第10版 图3-5-22（PDF 第161页）；本地图库 diagnostics/ch03/fig-81.jpg",
+        tag: "教材原图", width: 1202, height: 753
+      },
+      {
+        file: "assets/ptfigs/lung-wet-rales.jpg", step: 2, placement: "end",
+        alt: "粗、中、细湿啰音分别出现在吸气早、中、晚期的呼吸波形与水泡点示意",
+        caption: "湿啰音示意图（原书图 3-5-19）：粗湿啰音发生在吸气早期，响亮如水疱音；中湿啰音在吸气中期；细湿啰音在吸气晚期（吸气末最明显），音调高、稀疏不连续。粗/中/细分别对应大、中、小支气管及肺泡内的稀薄分泌物。",
+        source: "人卫《诊断学》第10版 图3-5-19（PDF 第160页）；本地图库 diagnostics/ch03/fig-18.jpg",
+        tag: "教材原图", width: 1222, height: 863
+      }
+    ]
+  },
+  "dx-jaundice-bilirubin-pathway": {
+    figs: [{
+      file: "assets/ptfigs/bilirubin-pathway.jpg", step: 0, placement: "end",
+      alt: "红细胞破坏生成非结合胆红素，经肝结合为结合胆红素，排入肠道形成尿胆原、粪胆原，少量经肾排出的代谢通路图",
+      caption: "正常胆红素代谢过程（原书图 1-7）：红细胞 → 血红蛋白 → 非结合胆红素（脂溶性，不能经肾小球滤过）→ 入肝与葡萄糖醛酸结合成结合胆红素 → 随胆汁入肠，经细菌作用形成尿胆原，大部分氧化为粪胆原排出，少量经肠肝循环、极少量经肾排出。注意：结合胆红素为水溶性，血中升高时可经肾排出形成尿胆红素；图中肾脏旁标注的是尿胆原。",
+      source: "人卫《诊断学》第10版 图1-7（PDF 第62页）；本地图库 diagnostics/ch01/fig-07.jpg",
+      tag: "教材原图", width: 1154, height: 976
+    }]
+  },
+  "pp-peritonitis-abdominal-breathing": {
+    figs: [{
+      file: "assets/ptfigs/peritonitis-mechanism.png", step: 2, placement: "end",
+      alt: "左侧正常吸气时膈肌下降、腹壁外鼓；右侧腹膜炎时疼痛制动、腹肌强直、腹胀使膈肌上抬；下方为三层机制卡与结论",
+      caption: "急性腹膜炎时腹式呼吸“消失”的机制（自制示意图）：正常吸气时膈肌收缩下降、腹壁向外膨出；胃肠穿孔后消化液刺激壁层腹膜——① 疼痛反射性抑制膈肌活动（不敢动）；② 腹肌持续痉挛甚至板状腹（锁住腹壁）；③ 腹胀与膈下刺激使腹压升高、膈肌上抬（顶住膈肌）。三者叠加，腹式呼吸减弱或消失、转为浅快胸式呼吸。这不是膈肌本身瘫痪，真性膈麻痹可见矛盾呼吸。",
+      source: "自制示意图；依据人卫《诊断学》第10版 腹部检查（PDF 第192、199–200页）及《生理学》第10版 呼吸运动（PDF 第159–160页）",
+      tag: "自制示意图", width: 1280, height: 754
+    }]
+  },
+  "im-dka-hhs": {
+    figs: [{
+      file: "assets/ptfigs/dka-hhs-mechanism.png", step: 2, placement: "end",
+      alt: "DKA 与 HHS 发病机制对比流程图：左列为胰岛素近乎绝对缺乏引起的脂肪动员、酮体生成、代谢性酸中毒和渗透性利尿；右列为仍有少量胰岛素时酮症较轻，但血糖与渗透压极高、脱水和脑细胞脱水更突出",
+      caption: "DKA 与 HHS 的发病机制分水岭（自制示意图）：左列 DKA——胰岛素近乎绝对缺乏 → 脂肪动员、酮体生成增多 → 酮症与代谢性酸中毒，同时高血糖引起渗透性利尿、脱水与电解质丢失；右列 HHS——胰岛素相对不足、仍有少量分泌，脂肪分解与酮体生成受抑制，但血糖与血浆渗透压显著升高 → 渗透性利尿更重 → 血液浓缩、有效循环血量不足、脑细胞脱水更突出。底部提醒：两者可重叠（HHS 可并轻度酮症；DKA 血糖也可不高，如 SGLT2 抑制剂相关），诊断要抓主要矛盾。",
+      source: "自制示意图；依据人卫《内科学》第10版 第七篇第八章 糖尿病酮症酸中毒、高渗高血糖状态（书页743–748）及本讲第 3 步正文",
+      tag: "自制示意图", width: 1400, height: 794
+    }]
+  }
+};
+;
+/* ===== points-figs-v6.js
+   难点突破 · 配图渲染（2026-12-23）
+   - 依赖 points-explain-v1.js 提供的 __ptExpCard 与主页面 ptCard
+   - 数据来自 patch/points-figs-data-v6.js 的 window.PT_FIGS（按难点 id → 图列表）
+   - 只负责把图插进对应步骤的末尾（或开头），不改 DATA.points，不改原有交互（逐步推导/全篇阅读/自测/已掌握）
+   - 样式只走平台主题变量；图片置于白底相框内，浅色/深色都清晰；移动端自适应
+*/
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined') return;
+  if (window.__ptFigsV6Loaded) return;
+  window.__ptFigsV6Loaded = true;
+
+  var CSS = `
+.pt-fig{margin:14px 0 6px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+.pt-fig:first-child{margin-top:4px}
+.pt-fig-box{display:block;position:relative;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px;overflow:hidden;line-height:0;cursor:zoom-in;text-decoration:none}
+.pt-fig-box:hover{border-color:var(--primary)}
+.pt-fig-box img{display:block;width:auto;height:auto;max-width:100%;max-height:720px;margin:0 auto;border-radius:4px;background:#fff}
+.pt-fig-box .pt-fig-zoom{position:absolute;right:9px;top:9px;display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:999px;background:rgba(15,23,42,.62);color:#fff;font-size:calc(11.5px * var(--fs-k));line-height:1.6;font-weight:600;letter-spacing:.02em;opacity:0;transition:opacity .15s;pointer-events:none}
+.pt-fig-box:hover .pt-fig-zoom{opacity:1}
+.pt-fig-cap{display:block;margin-top:9px;font-size:calc(13.4px * var(--fs-k));line-height:1.7;color:var(--text2);text-align:left}
+.pt-fig-no{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:6px;background:var(--primaryBg);color:var(--primary2);font-weight:800;font-size:calc(12.5px * var(--fs-k));line-height:1.6;vertical-align:1px}
+.pt-fig-txt{color:var(--text2)}
+.pt-fig-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px;font-size:calc(11.8px * var(--fs-k));line-height:1.6;color:var(--text3)}
+.pt-fig-tag{display:inline-flex;align-items:center;padding:1px 8px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);color:var(--text3);font-weight:700;white-space:nowrap}
+.pt-fig-tag.t-teach{color:var(--primary2);background:var(--primaryBg)}
+.pt-fig-tag.t-web{color:var(--cyan);background:var(--cyanBg)}
+.pt-fig-tag.t-self{color:var(--orange);background:var(--panel)}
+.pt-fig-src{min-width:0;overflow-wrap:anywhere}
+.pt-fig-badge{display:inline-flex;align-items:center;gap:4px;font-size:calc(12px * var(--fs-k));font-weight:700;color:var(--primary2);background:var(--primaryBg);border:1px solid var(--line2);border-radius:999px;padding:2px 9px;line-height:1.5;white-space:nowrap}
+.pt-fig-badge::before{content:'▣';font-size:calc(11px * var(--fs-k));line-height:1}
+:root[data-theme="dark"] .pt-fig-box{background:#fff;border-color:#cbd5e1}
+:root[data-theme="dark"] .pt-fig-box img{background:#fff}
+:root[data-theme="dark"] .pt-fig-box .pt-fig-zoom{background:rgba(15,23,42,.72)}
+@media(max-width:700px){
+  .pt-fig{padding:6px;margin:12px -2px 4px;border-radius:10px}
+  .pt-fig-box{padding:4px;border-radius:8px}
+  .pt-fig-cap{margin-top:8px;font-size:calc(13px * var(--fs-k));line-height:1.65}
+  .pt-fig-meta{font-size:calc(11.5px * var(--fs-k))}
+  .pt-fig-box .pt-fig-zoom{display:none}
+}
+@media print{
+  .pt-fig{break-inside:avoid}
+}
+`;
+  var styleEl = document.createElement('style');
+  styleEl.id = 'pt-figs-v6-style';
+  styleEl.textContent = CSS;
+  (document.head || document.documentElement).appendChild(styleEl);
+
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function tagClass(t){
+    if (t === '教材原图' || t === '教材改绘') return 't-tag t-teach';
+    if (t === '网络图') return 't-tag t-web';
+    return 't-tag t-self';
+  }
+  function figHtml(f, n){
+    var w = f.width ? ' width="' + Number(f.width) + '"' : '';
+    var h = f.height ? ' height="' + Number(f.height) + '"' : '';
+    return '<figure class="pt-fig" data-pt-fig="' + n + '">' +
+      '<a class="pt-fig-box" href="' + esc(f.file) + '" target="_blank" rel="noopener" title="点击查看原图">' +
+        '<img src="' + esc(f.file) + '" alt="' + esc(f.alt || f.caption || '') + '"' + w + h + ' loading="lazy" decoding="async">' +
+        '<span class="pt-fig-zoom">查看大图 ↗</span>' +
+      '</a>' +
+      '<figcaption class="pt-fig-cap">' +
+        '<span class="pt-fig-no">图 ' + n + '</span><span class="pt-fig-txt">' + esc(f.caption || '') + '</span>' +
+        '<span class="pt-fig-meta">' +
+          '<span class="' + tagClass(f.tag) + '">' + esc(f.tag || '配图') + '</span>' +
+          (f.source ? '<span class="pt-fig-src">来源：' + esc(f.source) + '</span>' : '') +
+        '</span>' +
+      '</figcaption>' +
+    '</figure>';
+  }
+
+  function inject(html, p, isExp){
+    var cfg = window.PT_FIGS && window.PT_FIGS[p && p.id];
+    if (!cfg || !cfg.figs || !cfg.figs.length) return html;
+    var figs = cfg.figs;
+    var tpl = document.createElement('template');
+    tpl.innerHTML = html;
+    var root = tpl.content;
+    var host = null;
+    if (isExp) host = root.querySelector('.pt-exp-body');
+    if (!host) host = root.querySelector('.point-card .bd');
+    if (!host) return html;
+    var placed = 0;
+    for (var i = 0; i < figs.length; i++) {
+      var f = figs[i];
+      var node = document.createElement('div');
+      node.innerHTML = figHtml(f, placed + 1);
+      var figEl = node.firstElementChild;
+      var target = null;
+      if (isExp) {
+        var sec = root.querySelector('.pt-exp-step[data-step="' + Number(f.step || 0) + '"]');
+        if (sec) target = sec.querySelector('.pt-exp-step-bd') || sec;
+      } else {
+        target = host;
+      }
+      if (!target) target = host;
+      if (f.placement === 'start') target.insertBefore(figEl, target.firstChild);
+      else target.appendChild(figEl);
+      placed++;
+    }
+    if (!placed) return html;
+    if (isExp) {
+      var top = root.querySelector('.pt-exp-top > div');
+      if (top) {
+        var badge = document.createElement('span');
+        badge.className = 'pt-fig-badge';
+        badge.textContent = '本讲配图 ' + placed + ' 张';
+        top.appendChild(badge);
+      }
+    }
+    return tpl.innerHTML;
+  }
+
+  // 精讲卡（__ptExpCard）：在原有卡片 HTML 上插入图，保留全部 data-pt-* 交互标记
+  var origExp = window.__ptExpCard;
+  if (typeof origExp === 'function') {
+    window.__ptExpCard = function(p){
+      var html = origExp(p);
+      try { return inject(html, p, true); } catch(e){ return html; }
+    };
+  }
+  // 要点卡（ptCard）：只处理没有 exp 的要点卡；精讲卡在 ptCard → __ptExpCard 链路里已由上面注入，避免重复
+  var origPt = window.ptCard;
+  if (typeof origPt === 'function') {
+    window.ptCard = function(p){
+      var html = origPt(p);
+      if (p && p.exp) return html;
+      try { return inject(html, p, false); } catch(e){ return html; }
+    };
+  }
+})();
+;
