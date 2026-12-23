@@ -1868,3 +1868,326 @@ var FORMAT = 'daily-v2';
 })();
 
 ;
+/* ===== points-page-v4.js
+   难点突破：列表改为紧凑条目，点击进入独立详情页（#/points/<id>）
+   - 样式对齐课程知识点详情页：顶部面包屑 + 正文大卡 + 右侧本课程难点目录 + 上下条导航
+   - 保留原 ptCard / __ptExpCard 的全部交互（逐步推导、全篇阅读、自测、标记已掌握、教材原文）
+   - 不修改 DATA.points，不改动原有 quiz / kp 路由
+*/
+(function(){
+  if (window.__ptPageV4Loaded) return;
+  window.__ptPageV4Loaded = true;
+  var origRenderPoints = window.renderPoints;
+  var origPtCard = window.ptCard;
+  if (typeof origRenderPoints !== 'function' || typeof origPtCard !== 'function') return;
+
+  /* ---------- 0. 样式 ---------- */
+  var CSS = `
+.pt-bd{display:flex;flex-direction:column;gap:8px}
+.pt-bd .pt-row{margin-bottom:0}
+.pt-row{display:flex;align-items:center;gap:11px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;color:var(--text);transition:border-color .15s,background .15s,transform .15s}
+.pt-row:hover{border-color:var(--primary);background:var(--panel2);transform:translateX(2px)}
+.pt-row-no{flex:0 0 auto;min-width:27px;height:27px;padding:0 4px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:calc(12.5px * var(--fs-k));font-weight:800;color:var(--primary2);background:var(--primaryBg);border:1px solid var(--line)}
+.pt-row-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.pt-row-title{font-size:calc(15.4px * var(--fs-k));font-weight:700;line-height:1.55;color:var(--text)}
+.pt-row-one{font-size:calc(13.4px * var(--fs-k));line-height:1.55;color:var(--text3);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pt-row-side{flex:0 0 auto;display:flex;align-items:center;gap:8px}
+.pt-row-badge{font-size:calc(12px * var(--fs-k));font-weight:700;white-space:nowrap;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--text3);line-height:1.5}
+.pt-row-badge.exp{color:var(--primary2);background:var(--primaryBg);border-color:var(--line2)}
+.pt-row-stars{font-size:calc(12px * var(--fs-k));color:var(--orange);letter-spacing:.5px;white-space:nowrap}
+.pt-row-arrow{font-size:calc(20px * var(--fs-k));line-height:1;color:var(--text3);font-weight:700}
+@media(max-width:700px){
+  .pt-row{align-items:flex-start;flex-wrap:wrap}
+  .pt-row-side{width:100%;padding-left:38px;justify-content:flex-start}
+  .pt-row-arrow{margin-left:auto}
+  .pt-row-one{-webkit-line-clamp:2}
+}
+.pt-dp .kp-bc{margin-bottom:12px}
+.pt-dp .kp-bc .pt-tb{margin-left:auto}
+.pt-dp-card .pt-exp-card,.pt-dp-card .point-card{margin-bottom:0}
+.pt-dp-card .pt-exp-card .pt-crumb,.pt-dp-card .point-card .pt-crumb{display:none}
+.pt-dp-idx{display:inline-flex;align-items:center;white-space:nowrap;font-size:calc(12.5px * var(--fs-k));font-weight:700;color:var(--text3);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;line-height:1.4}
+.pt-dp-idx .kp-prog{color:var(--primary2)}
+.pt-dp-card .point-card .hd .pt-dp-idx{margin-left:auto;flex:0 0 auto}
+.pt-dp .kp-side{max-height:calc(100vh - 28px);overflow:auto}
+.pt-dp .kp-side .kp-toc-it{font-size:calc(14px * var(--fs-k))}
+.pt-dp .kp-toc-it{align-items:flex-start}
+.pt-dp .kp-toc-it .t{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.45}
+.pt-dp .kp-nav-btn .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+`;
+  var styleEl = document.createElement('style');
+  styleEl.id = 'pt-page-v4-style';
+  styleEl.textContent = CSS;
+  (document.head || document.documentElement).appendChild(styleEl);
+
+  function esc2(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function plainText(s){
+    return String(s == null ? '' : s)
+      .replace(/<br\s*\/?>/gi,' ')
+      .replace(/<[^>]+>/g,' ')
+      .replace(/&nbsp;/gi,' ')
+      .replace(/&amp;/gi,'&')
+      .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
+      .replace(/\s+/g,' ')
+      .trim();
+  }
+  function pad2(v){ return String(v).padStart(2,'0'); }
+  function pointChapter(p){ return (p && p.chapter && p.chapter !== '待核' && p.chapter !== '?') ? p.chapter : '未分类'; }
+  function pointHref(id){ return '#/points/' + encodeURIComponent(id); }
+  function readState(){
+    try { return JSON.parse(sessionStorage.getItem('ptStateV4') || '{}') || {}; } catch(e){ return {}; }
+  }
+  function saveState(st){
+    try { sessionStorage.setItem('ptStateV4', JSON.stringify({ course:st.course, chapter:st.chapter, view:st.view })); } catch(e){}
+  }
+  function plainStars(lv){
+    lv = Math.max(0, Math.min(3, Number(lv) || 0));
+    return '★'.repeat(lv) + '☆'.repeat(3 - lv);
+  }
+
+  /* ---------- 1. 列表条目（紧凑可点击） ---------- */
+  function ptRow(p){
+    var idx = DATA.points.filter(function(x){ return x.course === p.course; }).indexOf(p) + 1;
+    var hasExp = !!(p.exp && p.exp.steps && p.exp.steps.length);
+    var descSrc = hasExp ? ((p.exp && p.exp.core) || '') : (p.body || '');
+    var desc = plainText(descSrc);
+    if (desc.length > 92) desc = desc.slice(0, 92) + '…';
+    var expBadge = hasExp
+      ? '<span class="pt-row-badge exp">逐步精讲 · ' + p.exp.steps.length + ' 步</span>'
+      : '<span class="pt-row-badge">要点卡</span>';
+    return '<a class="pt-row" id="focus-' + esc2(p.id) + '" href="' + pointHref(p.id) + '" data-pt-open="' + esc2(p.id) + '">' +
+      '<span class="pt-row-no">' + pad2(idx) + '</span>' +
+      '<span class="pt-row-main">' +
+        '<span class="pt-row-title">' + esc2(p.title || '') + '</span>' +
+        (desc ? '<span class="pt-row-one">' + esc2(desc) + '</span>' : '') +
+      '</span>' +
+      '<span class="pt-row-side">' +
+        expBadge +
+        '<span class="pt-row-stars" aria-label="重要度">' + plainStars(p.lv) + '</span>' +
+        '<span class="pt-row-arrow" aria-hidden="true">›</span>' +
+      '</span>' +
+    '</a>';
+  }
+
+  /* ---------- 2. 难点突破列表页（替代原 renderPoints） ---------- */
+  window.renderPoints = function(root){
+    var r = (typeof parseHash === 'function') ? parseHash() : { query:{} };
+    var q = (r && r.query) || {};
+    var courses = [];
+    DATA.points.forEach(function(p){ if (courses.indexOf(p.course) < 0) courses.push(p.course); });
+    var saved = readState();
+    var st = {
+      course: q.course || saved.course || 'all',
+      chapter: (q.course ? (q.chapter || 'all') : (saved.chapter || 'all')),
+      view: q.view || saved.view || 'group',
+      focus: null
+    };
+    var restoreScroll = null;
+    var pf = null;
+    try { pf = sessionStorage.getItem('ptFocus'); } catch(e){}
+    if (pf) {
+      try { sessionStorage.removeItem('ptFocus'); } catch(e){}
+      var cut = pf.indexOf('|');
+      if (cut > 0) {
+        st.course = pf.slice(0, cut);
+        st.chapter = decodeURIComponent(pf.slice(cut + 1));
+        st.focus = st.chapter;
+        st.view = 'group';
+      }
+    } else if (!q.course) {
+      try {
+        var sy = sessionStorage.getItem('ptScrollV4');
+        if (sy != null) { restoreScroll = Number(sy) || 0; sessionStorage.removeItem('ptScrollV4'); }
+      } catch(e){}
+    }
+    var chsOf = function(course){
+      var set = [];
+      DATA.points.filter(function(p){ return p.course === course; }).forEach(function(p){ var c = pointChapter(p); if (set.indexOf(c) < 0) set.push(c); });
+      return set;
+    };
+    if (st.view !== 'group' && st.view !== 'browse') st.view = 'group';
+    if (st.course !== 'all' && courses.indexOf(st.course) < 0) st.course = 'all';
+    if (st.chapter !== 'all' && (st.course === 'all' || chsOf(st.course).indexOf(st.chapter) < 0)) st.chapter = 'all';
+
+    var filtered = function(){
+      return DATA.points.filter(function(p){
+        return (st.course === 'all' || p.course === st.course) && (st.chapter === 'all' || pointChapter(p) === st.chapter);
+      });
+    };
+    var overviewHtml = function(){
+      return '<div class="pt-ov-grid">' + courses.map(function(c){
+        var cps = DATA.points.filter(function(p){ return p.course === c; });
+        var expN = cps.filter(function(p){ return p.exp; }).length;
+        var chN = chsOf(c).length;
+        var cname = (typeof courseOf === 'function' && courseOf(c)) ? courseOf(c).name : c;
+        var preview = cps.slice(0,3).map(function(p){ return p.title; }).join(' · ');
+        return '<button type="button" class="pt-ov-card" data-ov-course="' + esc2(c) + '">' +
+          '<div class="pt-ov-top"><span class="pt-ov-name">' + esc2(cname) + '</span><span class="pt-ov-num">' + cps.length + ' 条难点' + (expN ? ' · <b>' + expN + ' 篇精讲</b>' : '') + '</span></div>' +
+          '<div class="pt-ov-pre">' + esc2(preview) + (cps.length > 3 ? ' …' : '') + '</div>' +
+          '<div class="pt-ov-ft"><span>' + chN + ' 个章节</span><span class="pt-ov-go">进入本课程' + (expN ? '精讲' : '') + ' →</span></div>' +
+        '</button>';
+      }).join('') + '</div>' +
+      '<div class="pt-ov-hint">共 ' + DATA.points.length + ' 条难点，其中 ' + DATA.points.filter(function(p){ return p.exp; }).length + ' 篇已升级为逐步精讲。点击课程卡片进入，再按章节展开；点任意条目进入独立页面。</div>';
+    };
+    var groupHtml = function(){
+      if (st.course === 'all') return overviewHtml();
+      var list = filtered();
+      return courses.filter(function(c){ return st.course === 'all' || c === st.course; }).map(function(c){
+        var cps = list.filter(function(p){ return p.course === c; });
+        var chs = chsOf(c).filter(function(ch){ return st.chapter === 'all' || ch === st.chapter; });
+        if (!chs.length) return '';
+        var hasExp = cps.some(function(p){ return p.exp; });
+        var cname = (typeof courseOf === 'function' && courseOf(c)) ? courseOf(c).name : c;
+        return '<details class="pt-course" ' + ((st.course === c || (st.course === 'all' && hasExp)) ? 'open' : '') + '>' +
+          '<summary><span>' + esc2(cname) + '</span><span class="pt-num">' + cps.length + ' 条</span></summary>' +
+          chs.map(function(ch){
+            var ps = cps.filter(function(p){ return pointChapter(p) === ch; });
+            var openFirst = (chs[0] === ch && st.chapter === 'all' && !st.focus);
+            return '<details class="pt-chapter" ' + ((openFirst || st.chapter === ch || st.focus === ch) ? 'open' : '') + '>' +
+              '<summary><span>' + esc2(ch) + '</span><span class="pt-num">' + ps.length + ' 条</span></summary>' +
+              '<div class="pt-bd">' + ps.map(ptRow).join('') + '</div>' +
+            '</details>';
+          }).join('') +
+        '</details>';
+      }).join('') || '<div class="empty">没有符合条件的难点条目</div>';
+    };
+    var browseHtml = function(){
+      return courses.map(function(c){
+        var cname = (typeof courseOf === 'function' && courseOf(c)) ? courseOf(c).name : c;
+        var cps = DATA.points.filter(function(p){ return p.course === c; });
+        var unc = cps.filter(function(p){ return pointChapter(p) === '未分类'; });
+        var ckAll = (DATA.chKeys || []).filter(function(k){ return k.course === c; });
+        var cobj = (DATA.courses || []).find(function(x){ return x.id === c; });
+        var chNames = ckAll.length ? ckAll.map(function(k){ return k.chapter; }) : ((cobj && cobj.chapters) || []).map(function(x){ return x.name; });
+        var rows = chNames.length ? chNames.map(function(ch){
+          var n = cps.filter(function(p){ return pointChapter(p) === ch; }).length;
+          if (!n) return '<div class="pt-bc-row dull"><span>' + esc2(ch) + '</span><span class="cnt">—</span></div>';
+          return '<div class="pt-bc-row"><span>' + esc2(ch) + '</span><span class="cnt">' + n + ' 条难点</span><a class="tb" href="#/points" onclick="event.preventDefault();sessionStorage.setItem(\'ptFocus\',\'' + c + '|\' + encodeURIComponent(\'' + ch.replace(/'/g, "\\'") + '\'));nav()">定位 ›</a></div>';
+        }).join('') : '<div class="pt-bc-row dull"><span>教材目录未收录，难点见分组视图</span></div>';
+        return '<div class="pt-bc"><div class="pt-bc-hd"><span>' + esc2(cname) + '</span><span class="pt-num">' + cps.length + ' 条</span></div>' + rows +
+          (unc.length ? '<div class="pt-bc-row"><span>未分类</span><span class="cnt">' + unc.length + ' 条难点</span><a class="tb" href="#/points" onclick="event.preventDefault();sessionStorage.setItem(\'ptFocus\',\'' + c + '|\' + encodeURIComponent(\'未分类\'));nav()">定位 ›</a></div>' : '') +
+        '</div>';
+      }).join('');
+    };
+    var render = function(){
+      var chChips = st.course === 'all' ? [] : chsOf(st.course);
+      root.innerHTML = '<div class="page-head"><div><h1>难点突破</h1><div class="sub">按课程 → 章节分组浏览，或按教材目录定位难点 · 点击条目进入独立页面</div></div></div>' +
+        '<div class="seg sm pt-view"><button class="' + (st.view === 'group' ? 'active' : '') + '" data-v="group">分组浏览</button><button class="' + (st.view === 'browse' ? 'active' : '') + '" data-v="browse">按教材章节</button></div>' +
+        '<div class="pt-cs-tab">' +
+          '<a class="' + (st.course === 'all' ? 'active' : '') + '" data-c="all">全部<span class="n">' + DATA.points.length + '</span></a>' +
+          courses.map(function(c){
+            var name = (typeof courseOf === 'function' && courseOf(c)) ? courseOf(c).name : c;
+            return '<a class="' + (st.course === c ? 'active' : '') + '" data-c="' + esc2(c) + '">' + esc2(name) + '<span class="n">' + DATA.points.filter(function(p){ return p.course === c; }).length + '</span></a>';
+          }).join('') +
+        '</div>' +
+        (chChips.length ? '<div class="pt-cs-tab">' +
+          '<a class="' + (st.chapter === 'all' ? 'active' : '') + '" data-ch="all">全部章节</a>' +
+          chChips.map(function(ch){
+            return '<a class="' + (st.chapter === ch ? 'active' : '') + '" data-ch="' + esc2(ch) + '">' + esc2(ch) + '<span class="n">' + DATA.points.filter(function(p){ return p.course === st.course && pointChapter(p) === ch; }).length + '</span></a>';
+          }).join('') +
+        '</div>' : '') +
+        '<div id="ptList">' + (st.view === 'group' ? groupHtml() : browseHtml()) + '</div>';
+      saveState(st);
+      root.querySelectorAll('.seg button').forEach(function(b){ b.onclick = function(){ st.view = b.dataset.v; render(); }; });
+      root.querySelectorAll('.pt-cs-tab a[data-c]').forEach(function(a){ a.onclick = function(){ st.course = a.dataset.c; st.chapter = 'all'; st.focus = null; render(); }; });
+      root.querySelectorAll('.pt-cs-tab a[data-ch]').forEach(function(a){ a.onclick = function(){ st.chapter = a.dataset.ch; st.focus = null; render(); }; });
+      root.querySelectorAll('[data-ov-course]').forEach(function(b){ b.onclick = function(){ st.course = b.dataset.ovCourse; st.chapter = 'all'; st.focus = null; render(); }; });
+      root.querySelectorAll('[data-pt-open]').forEach(function(a){
+        a.addEventListener('click', function(){
+          saveState(st);
+          try { sessionStorage.setItem('ptScrollV4', String(window.scrollY || 0)); } catch(e){}
+        });
+      });
+    };
+    render();
+    if (st.focus) {
+      var target = null;
+      var cur = st.course;
+      var fch = st.chapter;
+      target = DATA.points.find(function(p){ return p.course === cur && pointChapter(p) === fch; });
+      if (target) setTimeout(function(){ var el = document.getElementById('focus-' + target.id); if (el) el.scrollIntoView({ behavior:'smooth', block:'center' }); }, 150);
+    } else if (restoreScroll != null) {
+      setTimeout(function(){ window.scrollTo(0, restoreScroll); }, 60);
+    }
+  };
+
+  /* ---------- 3. 难点详情页（#/points/<id>） ---------- */
+  function renderPointDetail(root, id){
+    var p = DATA.points.find(function(x){ return x.id === id; });
+    if (!p) {
+      root.innerHTML = '<div class="page-head"><div><h1>难点条目不存在</h1><div class="sub">未找到难点 ' + esc2(id) + '</div></div></div>' +
+        '<div class="empty" style="padding:48px 20px;text-align:center"><p style="margin-bottom:18px;color:var(--text3)">该难点条目不存在或链接已失效。</p><a class="btn sm" href="#/points">← 返回难点突破</a></div>';
+      return;
+    }
+    var c = (typeof courseOf === 'function') ? courseOf(p.course) : null;
+    var cname = c ? c.name : (p.course || '');
+    var ch = pointChapter(p);
+    var list = DATA.points.filter(function(x){ return x.course === p.course; });
+    var idx = list.findIndex(function(x){ return x.id === p.id; });
+    var prev = idx > 0 ? list[idx - 1] : null;
+    var next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+    var tocLinks = list.map(function(x, i){
+      return '<a class="kp-toc-it' + (x.id === p.id ? ' cur' : '') + '" href="' + pointHref(x.id) + '" title="' + esc2(x.title || '') + '">' +
+        '<span class="no">' + pad2(i + 1) + '</span><span class="t">' + esc2(x.title || '') + '</span></a>';
+    }).join('');
+    var navBtn = function(x, dir){
+      if (x) {
+        return '<a class="kp-nav-btn" href="' + pointHref(x.id) + '"><span class="lbl">' + (dir === 'prev' ? '← 上一个难点' : '下一个难点 →') + '</span><span class="sub">' + esc2(x.title || '') + '</span></a>';
+      }
+      return '<span class="kp-nav-btn disabled"><span class="lbl">' + (dir === 'prev' ? '← 上一个难点' : '下一个难点 →') + '</span><span class="sub">已是' + (dir === 'prev' ? '第一个' : '最后一个') + '</span></span>';
+    };
+    var courseHref = '#/points?course=' + encodeURIComponent(p.course || '');
+    var chapterHref = '#/points?course=' + encodeURIComponent(p.course || '') + '&chapter=' + encodeURIComponent(ch);
+    var tbBtn = (typeof pointTb === 'function') ? pointTb(p) : '';
+    var card = origPtCard(p);
+    var metaLine = '<span class="kp-prog">第 ' + (idx + 1) + ' / ' + list.length + ' 个</span>';
+    root.innerHTML = '<div class="kp-page pt-dp">' +
+      '<div class="kp-main">' +
+        '<div class="kp-bc"><a href="#/points">难点突破</a><span>›</span><a href="' + courseHref + '">' + esc2(cname) + '</a><span>›</span><a href="' + chapterHref + '">' + esc2(ch) + '</a><span>›</span><b>' + esc2(p.title || '') + '</b>' + tbBtn + '</div>' +
+        '<details class="kp-toc pt-dp-toc"><summary>本课程难点目录（' + list.length + '）</summary><div class="kp-toc-links">' + tocLinks + '</div></details>' +
+        '<div class="pt-dp-card">' + card + '</div>' +
+        '<div class="kp-nav-bar">' + navBtn(prev, 'prev') + navBtn(next, 'next') + '</div>' +
+        '<a class="btn kp-back" href="#/points">← 返回难点突破</a>' +
+      '</div>' +
+      '<aside class="kp-side"><div class="kp-side-hd">本课程难点目录（' + list.length + '）</div><div class="kp-toc-links">' + tocLinks + '</div></aside>' +
+    '</div>';
+    // 在卡片头部补上“第 x / n 个”和定位信息（不改变原卡片结构）
+    var expTop = root.querySelector('.pt-dp-card .pt-exp-top > div');
+    if (expTop) {
+      expTop.insertAdjacentHTML('beforeend', '<span class="pt-dp-idx">' + metaLine + '</span>');
+    } else {
+      var hd = root.querySelector('.pt-dp-card .point-card .hd');
+      if (hd) hd.insertAdjacentHTML('beforeend', '<span class="pt-dp-idx">' + metaLine + '</span>');
+    }
+  }
+
+  /* ---------- 4. 详情页路由分发 + 键盘左右切换 ---------- */
+  window.renderPoints = (function(orig){
+    return function(root){
+      var r = (typeof parseHash === 'function') ? parseHash() : { a:'' };
+      if (r && r.a) { renderPointDetail(root, r.a); return; }
+      return orig.call(this, root);
+    };
+  })(window.renderPoints);
+
+  function ptKeyNav(e){
+    var r = (typeof parseHash === 'function') ? parseHash() : null;
+    if (!r || r.view !== 'points' || !r.a) return;
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+    var p = DATA.points.find(function(x){ return x.id === r.a; });
+    if (!p) return;
+    if (e.key === 'Escape') { location.hash = '#/points'; return; }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      var list = DATA.points.filter(function(x){ return x.course === p.course; });
+      var i = list.findIndex(function(x){ return x.id === p.id; });
+      var target = e.key === 'ArrowLeft' ? list[i - 1] : list[i + 1];
+      if (target) location.hash = pointHref(target.id);
+    }
+  }
+  if (!window.__ptKeyNavBound) {
+    window.__ptKeyNavBound = true;
+    document.addEventListener('keydown', ptKeyNav);
+  }
+})();
+;
