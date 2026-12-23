@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r19
+# delta publish (natsukimed-study) r20
 on:
   push:
     branches: [main]
@@ -19,15 +19,17 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/eLAgb" -o /tmp/delta.zip "https://qu.ax/x/eLAgb.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/8Gvg7" -o /tmp/delta.zip "https://qu.ax/x/8Gvg7.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          ls delta/app-*.html >/dev/null
-          test -d delta/assets/ecg
-          echo "ECG assets: $(ls delta/assets/ecg | wc -l)"
-          test "$(ls delta/assets/ecg | wc -l)" -ge 54
+          test -f delta/app-c574b1b2dc.html
+          test -d delta/__pub/c
+          echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
+          test "$(ls delta/__pub/c/*.js | wc -l)" -ge 16
+          test -d assets/ecg
+          echo "ECG assets kept in repo: $(ls assets/ecg | wc -l)"
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -39,5 +41,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish ECG deep-dive rebuild c4ebdbfc9e" || echo "no changes"
+          git commit -m "publish points detail page v4 c574b1b2dc" || echo "no changes"
           git push origin HEAD:main
