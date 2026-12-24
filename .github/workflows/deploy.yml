@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r32
+# delta publish (natsukimed-study) r33
 on:
   push:
     branches: [main]
@@ -19,12 +19,12 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/P7cZa" -o /tmp/delta.zip "https://qu.ax/x/P7cZa.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/HeQQP" -o /tmp/delta.zip "https://qu.ax/x/HeQQP.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-20bb0c9a3a.html
+          test -f delta/app-cbebc418bd.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 17
@@ -34,9 +34,13 @@ jobs:
           grep -q 'phy-action-potential' delta/__pub/c/*.js
           grep -q 'points-new-v6' delta/__pub/c/*.js
           grep -q 'points-physio-v7' delta/__pub/c/*.js
+          grep -q 'points-physio-v8' delta/__pub/c/*.js
           grep -q 'points-essence-v7' delta/__pub/c/*.js
           grep -q 'pt-exp-qa' delta/__pub/c/*.js
           grep -q '__ptPhysioV7Loaded' delta/__pub/c/*.js
+          grep -q '__ptPhysioV8Loaded' delta/__pub/c/*.js
+          grep -q 'phy-vestibular-balance' delta/__pub/c/*.js
+          grep -q 'phy-cell-signaling' delta/__pub/c/*.js
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
           test "$(ls delta/assets/ptfigs | wc -l)" -ge 25
@@ -61,5 +65,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish 24 physiology v2 points 20bb0c9a3a (points-physio-v7)" || echo "no changes"
+          git commit -m "publish 10 physiology mechanism points cbebc418bd (points-physio-v8)" || echo "no changes"
           git push origin HEAD:main
