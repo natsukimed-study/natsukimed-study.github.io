@@ -3455,12 +3455,12 @@ window.PT_FIGS = {
   "lf-rf": {
     "figs": [
       {
-        "file": "assets/ptfigs/hf-left-right-frontiers.jpg",
+        "file": "assets/ptfigs/hf-left-right-frontiers-zh.jpg",
         "step": 0,
         "placement": "end",
-        "alt": "左右心衰体征与淤血部位对照人体图：右侧心衰标注颈静脉怒张、肝大、腹水、水肿等，左侧心衰标注肺淤血、肺部异常呼吸音、呼吸困难和夜间阵发性呼吸困难等。",
-        "caption": "图1 左、右心衰的常见症状与体征（Swiderski等，Frontiers in Pharmacology，2026，CC BY 4.0）。右心衰以体循环静脉淤血为主，可见颈静脉怒张、肝大/腹水、胃肠淤血和下肢水肿；左心衰以肺循环淤血为主，可见肺淤血、肺部啰音、呼吸困难、端坐呼吸或夜间阵发性呼吸困难。压力传导链仍按正文理解：左室泵血下降使左房、肺静脉和肺毛细血管压升高；右室泵血下降使右房、上下腔静脉压升高。",
-        "source": "Swiderski M, et al. Front Pharmacol. 2026;17:1756039, Figure 1（CC BY 4.0）；https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1756039/full",
+        "alt": "左右心衰体征与淤血部位对照人体图（中文译制版）：右侧心衰标注颈静脉怒张、肝大、腹水、水肿等，左侧心衰标注肺淤血、肺部异常呼吸音、呼吸困难和夜间阵发性呼吸困难等。",
+        "caption": "图1 左、右心衰的常见症状与体征（Swiderski等，Frontiers in Pharmacology，2026，CC BY 4.0；中文译制版，基于原图译制）。右心衰以体循环静脉淤血为主，可见颈静脉怒张、肝大/腹水、胃肠淤血和下肢水肿；左心衰以肺循环淤血为主，可见肺淤血、肺部啰音、呼吸困难、端坐呼吸或夜间阵发性呼吸困难。压力传导链仍按正文理解：左室泵血下降使左房、肺静脉和肺毛细血管压升高；右室泵血下降使右房、上下腔静脉压升高。",
+        "source": "Swiderski M, et al. Front Pharmacol. 2026;17:1756039, Figure 1（CC BY 4.0）；https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1756039/full；中文版：基于原图译制（图内英文已替换为中文，图形/结构未改）",
         "tag": "网络图",
         "width": 1119,
         "height": 956
@@ -3530,12 +3530,12 @@ window.PT_FIGS = {
   "dx-abo-interpretation": {
     "figs": [
       {
-        "file": "assets/ptfigs/abg-five-step-clear-safp2025.jpg",
+        "file": "assets/ptfigs/abg-five-step-clear-safp2025-zh.jpg",
         "step": 4,
         "placement": "end",
-        "alt": "动脉血气五步判读流程图：先核对标本与临床信息并评估氧合，再看pH，随后判断PaCO₂和HCO₃⁻的原发紊乱与代偿，再计算AG及渗透压间隙、尿AG，最后用ΔGap排查混合性代谢性酸中毒。",
-        "caption": "图2 动脉血气五步判读流程（原文：A five-step approach to arterial blood gas interpretation）。读图顺序与本条目一致：先看氧合及FiO₂，再看pH和PaCO₂/HCO₃⁻，随后判断原发紊乱、呼吸/肾脏代偿，最后进入AG、渗透压间隙、尿AG和ΔGap分析。图中“High AG”对应高AG代谢性酸中毒，“Normal AG”对应正常AG（高氯性）代谢性酸中毒；乳酸虽未单独画成框，但第4步已说明乳酸升高提示低灌注。",
-        "source": "Habib T, et al. S Afr Fam Pract. 2025;67(1):a6058, Figure 2（CC BY 4.0）；https://pmc.ncbi.nlm.nih.gov/articles/PMC12067511/",
+        "alt": "动脉血气五步判读流程图（中文译制版）：先核对标本与临床信息并评估氧合，再看pH，随后判断PaCO₂和HCO₃⁻的原发紊乱与代偿，再计算AG及渗透压间隙、尿AG，最后用ΔGap排查混合性代谢性酸中毒。",
+        "caption": "图2 动脉血气五步判读流程（中文译制版，基于原图译制；原文：A five-step approach to arterial blood gas interpretation）。读图顺序与本条目一致：先看氧合及FiO₂，再看pH和PaCO₂/HCO₃⁻，随后判断原发紊乱、呼吸/肾脏代偿，最后进入AG、渗透压间隙、尿AG和ΔGap分析。图中“高 AG”对应高AG代谢性酸中毒，“正常 AG”对应正常AG（高氯性）代谢性酸中毒；乳酸虽未单独画成框，但第4步已说明乳酸升高提示低灌注。",
+        "source": "Habib T, et al. S Afr Fam Pract. 2025;67(1):a6058, Figure 2（CC BY 4.0）；https://pmc.ncbi.nlm.nih.gov/articles/PMC12067511/；中文版：基于原图译制（图内英文已替换为中文，流程结构/数值未改）",
         "tag": "网络图",
         "width": 1541,
         "height": 1944
@@ -3615,12 +3615,12 @@ window.PT_FIGS = {
   "im-dka-hhs": {
     "figs": [
       {
-        "file": "assets/ptfigs/dka-hhs-ada2006-fig1.jpg",
+        "file": "assets/ptfigs/dka-hhs-ada2006-fig1-zh.jpg",
         "step": 2,
         "placement": "end",
-        "alt": "ADA共识DKA与HHS发病机制图：左侧为绝对胰岛素缺乏引起脂解、游离脂肪酸入肝、酮生成和酮症酸中毒；右侧为相对胰岛素缺乏、酮生成极少，高血糖经渗透性利尿、脱水和肾功能下降导致高渗；底部以括号标示DKA与HHS。",
-        "caption": "图：DKA 与 HHS 的发病机制分水岭（ADA 2006 共识图1，原图标注为英文）。左路：胰岛素绝对缺乏、拮抗激素增多→脂解与游离脂肪酸入肝→酮体生成、碱储备下降和酮症酸中毒；右路：仅为相对胰岛素缺乏，仍可抑制脂解与酮生成（Absent or minimal ketogenesis），但高血糖引起糖尿、渗透性利尿、水和电解质丢失、脱水及肾功能下降，叠加饮水不足而形成高渗。底部括号说明 DKA 与 HHS 常是同一高血糖危象连续谱的两端，可混合存在。",
-        "source": "Kitabchi AE, et al. Diabetes Care. 2006;29(12):2739-2745, Figure 1；https://doi.org/10.2337/dc06-9916",
+        "alt": "ADA共识DKA与HHS发病机制图（中文译制版）：左侧为绝对胰岛素缺乏引起脂解、游离脂肪酸入肝、酮生成和酮症酸中毒；右侧为相对胰岛素缺乏、酮生成极少，高血糖经渗透性利尿、脱水和肾功能下降导致高渗；底部以括号标示DKA与HHS。",
+        "caption": "图：DKA 与 HHS 的发病机制分水岭（ADA 2006 共识图1；中文译制版，基于原图译制）。左路：胰岛素绝对缺乏、拮抗激素增多→脂解与游离脂肪酸入肝→酮体生成、碱储备下降和酮症酸中毒；右路：仅为相对胰岛素缺乏，仍可抑制脂解与酮生成（图中标注“无或仅有微量酮体生成”），但高血糖引起糖尿、渗透性利尿、水和电解质丢失、脱水及肾功能下降，叠加饮水不足而形成高渗。底部括号说明 DKA 与 HHS 常是同一高血糖危象连续谱的两端，可混合存在。",
+        "source": "Kitabchi AE, et al. Diabetes Care. 2006;29(12):2739-2745, Figure 1；https://doi.org/10.2337/dc06-9916；中文版：基于原图译制（图内英文已替换为中文，通路结构/符号未改）",
         "tag": "网络图",
         "width": 1502,
         "height": 1056
