@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r33
+# delta publish (natsukimed-study) r34
 on:
   push:
     branches: [main]
@@ -19,18 +19,17 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/HeQQP" -o /tmp/delta.zip "https://qu.ax/x/HeQQP.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/1OyNl" -o /tmp/delta.zip "https://qu.ax/x/1OyNl.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-cbebc418bd.html
+          test -f delta/app-17a861874e.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 17
           grep -q 'ptFigLb' delta/__pub/c/*.js
           grep -q 'abg-five-step-clear-safp2025-zh.jpg' delta/__pub/c/*.js
-          grep -q '基于原图译制' delta/__pub/c/*.js
           grep -q 'phy-action-potential' delta/__pub/c/*.js
           grep -q 'points-new-v6' delta/__pub/c/*.js
           grep -q 'points-physio-v7' delta/__pub/c/*.js
@@ -39,14 +38,29 @@ jobs:
           grep -q 'pt-exp-qa' delta/__pub/c/*.js
           grep -q '__ptPhysioV7Loaded' delta/__pub/c/*.js
           grep -q '__ptPhysioV8Loaded' delta/__pub/c/*.js
-          grep -q 'phy-vestibular-balance' delta/__pub/c/*.js
-          grep -q 'phy-cell-signaling' delta/__pub/c/*.js
+          grep -q 'points-anatomy-v9' delta/__pub/c/*.js
+          grep -q '__ptAnatomyV9Loaded' delta/__pub/c/*.js
+          grep -q 'points-figs-data-anatomy' delta/__pub/c/*.js
+          grep -q 'ana-internal-capsule' delta/__pub/c/*.js
+          grep -q 'ana-hand-nerve-injury' delta/__pub/c/*.js
+          grep -q 'ana-omental-bursa' delta/__pub/c/*.js
+          grep -q 'ana-rectouterine-pouch' delta/__pub/c/*.js
+          grep -q 'ana-internal-capsule.jpg' delta/__pub/c/*.js
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
-          test "$(ls delta/assets/ptfigs | wc -l)" -ge 25
+          test "$(ls delta/assets/ptfigs | wc -l)" -ge 51
           test -f delta/assets/ptfigs/abg-five-step-clear-safp2025-zh.jpg
           test -f delta/assets/ptfigs/hf-left-right-frontiers-zh.jpg
           test -f delta/assets/ptfigs/dka-hhs-ada2006-fig1-zh.jpg
+          test -f delta/assets/ptfigs/ana-internal-capsule.jpg
+          test -f delta/assets/ptfigs/ana-internal-capsule-2.jpg
+          test -f delta/assets/ptfigs/ana-skull-base-foramina.jpg
+          test -f delta/assets/ptfigs/ana-brainstem-crossed-paralysis-2.jpg
+          test -f delta/assets/ptfigs/ana-visual-pathway-field.jpg
+          test -f delta/assets/ptfigs/ana-omental-bursa.jpg
+          test -f delta/assets/ptfigs/ana-knee-ligaments-2.jpg
+          test -f delta/assets/ptfigs/ana-hand-nerve-injury.jpg
+          test -f delta/assets/ptfigs/ana-hand-nerve-injury-2.jpg
           test ! -e delta/assets/ptfigs/abg-five-step-clear-safp2025.jpg
           test ! -e delta/assets/ptfigs/hf-left-right-frontiers.jpg
           test ! -e delta/assets/ptfigs/dka-hhs-ada2006-fig1.jpg
@@ -65,5 +79,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish 10 physiology mechanism points cbebc418bd (points-physio-v8)" || echo "no changes"
+          git commit -m "publish 16 anatomy mechanism points 17a861874e (points-anatomy-v9)" || echo "no changes"
           git push origin HEAD:main
