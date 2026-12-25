@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r34
+# delta publish (natsukimed-study) r35
 on:
   push:
     branches: [main]
@@ -19,15 +19,15 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/1OyNl" -o /tmp/delta.zip "https://qu.ax/x/1OyNl.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/e4jNs" -o /tmp/delta.zip "https://qu.ax/x/e4jNs.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-17a861874e.html
+          test -f delta/app-550fbbc91a.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
-          test "$(ls delta/__pub/c/*.js | wc -l)" -ge 17
+          test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
           grep -q 'ptFigLb' delta/__pub/c/*.js
           grep -q 'abg-five-step-clear-safp2025-zh.jpg' delta/__pub/c/*.js
           grep -q 'phy-action-potential' delta/__pub/c/*.js
@@ -46,9 +46,15 @@ jobs:
           grep -q 'ana-omental-bursa' delta/__pub/c/*.js
           grep -q 'ana-rectouterine-pouch' delta/__pub/c/*.js
           grep -q 'ana-internal-capsule.jpg' delta/__pub/c/*.js
+          grep -q 'points-figs-data-physiology' delta/__pub/c/*.js
+          grep -q '__ptPhysioFigsV10Loaded' delta/__pub/c/*.js
+          grep -q 'phy-gfr-2.jpg' delta/__pub/c/*.js
+          grep -q 'phy-synaptic-plasticity' delta/__pub/c/*.js
+          grep -q 'phy-urine-concentration-regulation-2.jpg' delta/__pub/c/*.js
+          grep -q 'phy-reproductive-cycle.jpg' delta/__pub/c/*.js
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
-          test "$(ls delta/assets/ptfigs | wc -l)" -ge 51
+          test "$(ls delta/assets/ptfigs | wc -l)" -ge 110
           test -f delta/assets/ptfigs/abg-five-step-clear-safp2025-zh.jpg
           test -f delta/assets/ptfigs/hf-left-right-frontiers-zh.jpg
           test -f delta/assets/ptfigs/dka-hhs-ada2006-fig1-zh.jpg
@@ -61,6 +67,24 @@ jobs:
           test -f delta/assets/ptfigs/ana-knee-ligaments-2.jpg
           test -f delta/assets/ptfigs/ana-hand-nerve-injury.jpg
           test -f delta/assets/ptfigs/ana-hand-nerve-injury-2.jpg
+          test -f delta/assets/ptfigs/phy-action-potential.jpg
+          test -f delta/assets/ptfigs/phy-action-potential-2.jpg
+          test -f delta/assets/ptfigs/phy-gfr.jpg
+          test -f delta/assets/ptfigs/phy-gfr-2.jpg
+          test -f delta/assets/ptfigs/phy-reproductive-cycle.jpg
+          test -f delta/assets/ptfigs/phy-reproductive-cycle-2.jpg
+          test -f delta/assets/ptfigs/phy-synaptic-plasticity.jpg
+          test -f delta/assets/ptfigs/phy-urine-concentration-regulation.jpg
+          test -f delta/assets/ptfigs/phy-urine-concentration-regulation-2.jpg
+          test -f delta/assets/ptfigs/phy-urination-reflex.jpg
+          test -f delta/assets/ptfigs/phy-urination-reflex-2.jpg
+          test -f delta/assets/ptfigs/phy-cardiac-electrophysiology-ecg.jpg
+          test -f delta/assets/ptfigs/phy-cardiac-electrophysiology-ecg-2.jpg
+          test -f delta/assets/ptfigs/phy-respiratory-regulation-2.jpg
+          test -f delta/assets/ptfigs/phy-vestibular-balance.jpg
+          test -f delta/assets/ptfigs/phy-calcium-phosphate-parathyroid-2.jpg
+          test ! -e delta/assets/ptfigs/phy-erythrocyte-osmosis.jpg
+          test ! -e delta/assets/ptfigs/phy-clearance-kidney.jpg
           test ! -e delta/assets/ptfigs/abg-five-step-clear-safp2025.jpg
           test ! -e delta/assets/ptfigs/hf-left-right-frontiers.jpg
           test ! -e delta/assets/ptfigs/dka-hhs-ada2006-fig1.jpg
@@ -79,5 +103,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish 16 anatomy mechanism points 17a861874e (points-anatomy-v9)" || echo "no changes"
+          git commit -m "publish physiology figures 59 for 32 points 550fbbc91a (points-figs-data-physiology)" || echo "no changes"
           git push origin HEAD:main
