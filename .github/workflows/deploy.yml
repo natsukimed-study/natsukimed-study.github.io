@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r35
+# delta publish (natsukimed-study) r36
 on:
   push:
     branches: [main]
@@ -19,12 +19,15 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/e4jNs" -o /tmp/delta.zip "https://qu.ax/x/e4jNs.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/DmwSm" -o /tmp/delta.zip "https://qu.ax/x/DmwSm.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-550fbbc91a.html
+          test -f delta/app-9961849a6a.html
+          grep -q 'p0-ui-layer6g' delta/app-9961849a6a.html
+          grep -q '.checkin-dots .d>i' delta/app-9961849a6a.html
+          grep -q -- '--ckb:9px' delta/app-9961849a6a.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
@@ -103,5 +106,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "publish physiology figures 59 for 32 points 550fbbc91a (points-figs-data-physiology)" || echo "no changes"
+          git commit -m "fix home checkin-dots overflow: center date, badge check on bottom border 9961849a6a (p0-ui-layer6g)" || echo "no changes"
           git push origin HEAD:main
