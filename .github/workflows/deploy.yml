@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r37
+# delta publish (natsukimed-study) r38
 on:
   push:
     branches: [main]
@@ -19,15 +19,16 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/wcdug" -o /tmp/delta.zip "https://qu.ax/x/wcdug.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/Lxt7P" -o /tmp/delta.zip "https://qu.ax/x/Lxt7P.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-00bd90785f.html
-          grep -q 'p0-ui-layer6g' delta/app-00bd90785f.html
-          grep -q '.checkin-dots .d>i' delta/app-00bd90785f.html
-          grep -q -- '--ckb:9px' delta/app-00bd90785f.html
+          test -f delta/app-31507f873a.html
+          grep -q 'p0-ui-layer6g' delta/app-31507f873a.html
+          grep -q '.checkin-dots .d>i' delta/app-31507f873a.html
+          grep -q -- '--ckb:9px' delta/app-31507f873a.html
+          grep -q '听音频辨音' delta/app-31507f873a.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
@@ -108,5 +109,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "add internal medicine jingjiangjinglian quiz 1648 questions 00bd90785f" || echo "no changes"
+          git commit -m "auscultation training hide answer before reveal 31507f873a" || echo "no changes"
           git push origin HEAD:main
