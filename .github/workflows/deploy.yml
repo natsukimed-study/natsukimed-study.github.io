@@ -33,10 +33,10 @@ jobs:
           grep -q 'normalizeDrugKeys' delta/app-84a9852ac1.html
           ! grep -q "key:'drug-102', cat:'免疫抑制剂'" delta/app-84a9852ac1.html
           ! grep -q "key:'drug-104', cat:'免疫抑制剂'" delta/app-84a9852ac1.html
-          grep -q '\"key\":\"drug-167\"' delta/prebuilt-data-*.js
-          grep -q '\"key\":\"drug-169\"' delta/prebuilt-data-*.js
-          ! grep -q '\"key\":\"drug-102\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
-          ! grep -q '\"key\":\"drug-104\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
+          grep -q -F '\"key\":\"drug-167\"' delta/prebuilt-data-*.js
+          grep -q -F '\"key\":\"drug-169\"' delta/prebuilt-data-*.js
+          ! grep -q -F '\"key\":\"drug-102\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
+          ! grep -q -F '\"key\":\"drug-104\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
           grep -q 'p0-ui-layer6g' delta/app-84a9852ac1.html
           grep -q '.checkin-dots .d>i' delta/app-84a9852ac1.html
           grep -q -- '--ckb:9px' delta/app-84a9852ac1.html
