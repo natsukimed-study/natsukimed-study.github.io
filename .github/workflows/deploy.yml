@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r40
+# delta publish (natsukimed-study) r41
 on:
   push:
     branches: [main]
@@ -19,20 +19,32 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/hqP2O" -o /tmp/delta.zip "https://qu.ax/x/hqP2O.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/4nq8b" -o /tmp/delta.zip "https://qu.ax/x/4nq8b.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-5a30a3328d.html
-          grep -q 'p0-ui-layer6g' delta/app-5a30a3328d.html
-          grep -q '.checkin-dots .d>i' delta/app-5a30a3328d.html
-          grep -q -- '--ckb:9px' delta/app-5a30a3328d.html
-          grep -q '听音频辨音' delta/app-5a30a3328d.html
-          grep -q 'st.total>=10' delta/app-5a30a3328d.html
-          grep -q '听音频辨机制' delta/app-5a30a3328d.html
-          grep -q 'med_ausc_train_mode' delta/app-5a30a3328d.html
-          ! grep -q 'st.s && st.total>=10' delta/app-5a30a3328d.html
+          test -f delta/app-84a9852ac1.html
+          grep -q "key:'drug-165'" delta/app-84a9852ac1.html
+          grep -q "key:'drug-166'" delta/app-84a9852ac1.html
+          grep -q "key:'drug-167'" delta/app-84a9852ac1.html
+          grep -q "key:'drug-168'" delta/app-84a9852ac1.html
+          grep -q "key:'drug-169'" delta/app-84a9852ac1.html
+          grep -q 'normalizeDrugKeys' delta/app-84a9852ac1.html
+          ! grep -q "key:'drug-102', cat:'免疫抑制剂'" delta/app-84a9852ac1.html
+          ! grep -q "key:'drug-104', cat:'免疫抑制剂'" delta/app-84a9852ac1.html
+          grep -q '\"key\":\"drug-167\"' delta/prebuilt-data-*.js
+          grep -q '\"key\":\"drug-169\"' delta/prebuilt-data-*.js
+          ! grep -q '\"key\":\"drug-102\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
+          ! grep -q '\"key\":\"drug-104\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
+          grep -q 'p0-ui-layer6g' delta/app-84a9852ac1.html
+          grep -q '.checkin-dots .d>i' delta/app-84a9852ac1.html
+          grep -q -- '--ckb:9px' delta/app-84a9852ac1.html
+          grep -q '听音频辨音' delta/app-84a9852ac1.html
+          grep -q 'st.total>=10' delta/app-84a9852ac1.html
+          grep -q '听音频辨机制' delta/app-84a9852ac1.html
+          grep -q 'med_ausc_train_mode' delta/app-84a9852ac1.html
+          ! grep -q 'st.s && st.total>=10' delta/app-84a9852ac1.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
@@ -113,5 +125,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "add mechanism questions and difficulty modes to auscultation training (5a30a3328d)" || echo "no changes"
+          git commit -m "fix drug key collisions so cards open the correct detail page (84a9852ac1)" || echo "no changes"
           git push origin HEAD:main
