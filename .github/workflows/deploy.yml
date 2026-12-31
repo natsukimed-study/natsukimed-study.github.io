@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r43
+# delta publish (natsukimed-study) r44
 on:
   push:
     branches: [main]
@@ -19,40 +19,40 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/6EO62" -o /tmp/delta.zip "https://qu.ax/x/6EO62.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/JWRio" -o /tmp/delta.zip "https://qu.ax/x/JWRio.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-e7bf09aeaf.html
-          grep -q "key:'drug-165'" delta/app-e7bf09aeaf.html
-          grep -q "key:'drug-166'" delta/app-e7bf09aeaf.html
-          grep -q "key:'drug-167'" delta/app-e7bf09aeaf.html
-          grep -q "key:'drug-168'" delta/app-e7bf09aeaf.html
-          grep -q "key:'drug-169'" delta/app-e7bf09aeaf.html
-          grep -q 'normalizeDrugKeys' delta/app-e7bf09aeaf.html
-          ! grep -q "key:'drug-102', cat:'免疫抑制剂'" delta/app-e7bf09aeaf.html
-          ! grep -q "key:'drug-104', cat:'免疫抑制剂'" delta/app-e7bf09aeaf.html
+          test -f delta/app-9736962538.html
+          grep -q "key:'drug-165'" delta/app-9736962538.html
+          grep -q "key:'drug-166'" delta/app-9736962538.html
+          grep -q "key:'drug-167'" delta/app-9736962538.html
+          grep -q "key:'drug-168'" delta/app-9736962538.html
+          grep -q "key:'drug-169'" delta/app-9736962538.html
+          grep -q 'normalizeDrugKeys' delta/app-9736962538.html
+          ! grep -q "key:'drug-102', cat:'免疫抑制剂'" delta/app-9736962538.html
+          ! grep -q "key:'drug-104', cat:'免疫抑制剂'" delta/app-9736962538.html
           grep -q -F '\"key\":\"drug-167\"' delta/prebuilt-data-*.js
           grep -q -F '\"key\":\"drug-169\"' delta/prebuilt-data-*.js
           ! grep -q -F '\"key\":\"drug-102\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
           ! grep -q -F '\"key\":\"drug-104\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
-          grep -q 'p0-ui-layer6g' delta/app-e7bf09aeaf.html
-          grep -q '.checkin-dots .d>i' delta/app-e7bf09aeaf.html
-          grep -q -- '--ckb:9px' delta/app-e7bf09aeaf.html
-          grep -q '听音频辨音' delta/app-e7bf09aeaf.html
-          grep -q 'st.total>=10' delta/app-e7bf09aeaf.html
-          grep -q '听音频辨机制' delta/app-e7bf09aeaf.html
-          grep -q 'med_ausc_train_mode' delta/app-e7bf09aeaf.html
-          ! grep -q 'st.s && st.total>=10' delta/app-e7bf09aeaf.html
+          grep -q 'p0-ui-layer6g' delta/app-9736962538.html
+          grep -q '.checkin-dots .d>i' delta/app-9736962538.html
+          grep -q -- '--ckb:9px' delta/app-9736962538.html
+          grep -q '听音频辨音' delta/app-9736962538.html
+          grep -q 'st.total>=10' delta/app-9736962538.html
+          grep -q '听音频辨机制' delta/app-9736962538.html
+          grep -q 'med_ausc_train_mode' delta/app-9736962538.html
+          ! grep -q 'st.s && st.total>=10' delta/app-9736962538.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
           grep -q 'ptFigLb' delta/__pub/c/*.js
           grep -q 'q-internal-jj-sec000-001' delta/prebuilt-data-*.js
           grep -q 'q-internal-jj-sec106-049' delta/prebuilt-data-*.js
-          grep -q 'e7bf09aeaf' delta/index.html
-          grep -q 'e7bf09aeaf' delta/sw.js
+          grep -q '9736962538' delta/index.html
+          grep -q '9736962538' delta/sw.js
           grep -q 'dt-type-badge' delta/__pub/c/*.js
           grep -q '__diagChestBindFixStat' delta/__pub/c/*.js
           grep -q 'kp-diagnostics-chest-18' delta/__pub/c/*.js
@@ -60,6 +60,10 @@ jobs:
           grep -q -F '心音听诊：S1、S2、心率与心音改变' delta/__pub/c/*.js
           grep -q -F 'kp-diagnostics-chest-18' delta/prebuilt-data-*.js
           grep -q -F '心音听诊：S1、S2、心率与心音改变' delta/prebuilt-data-*.js
+          grep -q -F 'kp-diagnostics-lab-fluid-16' delta/__pub/c/*.js
+          grep -q -F '阴道分泌物与前列腺液检查' delta/__pub/c/*.js
+          grep -q -F 'kp-diagnostics-lab-fluid-16' delta/prebuilt-data-*.js
+          grep -q -F '阴道分泌物与前列腺液检查' delta/prebuilt-data-*.js
           grep -q 'qTypeInfo' delta/__pub/c/*.js
           grep -q 'dt-type-hint' delta/__pub/c/*.js
           grep -q '有多个正确答案，请选出全部正确选项' delta/__pub/c/*.js
@@ -137,5 +141,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "fix diagnostics quiz-knowledge bindings and add chest kps (e7bf09aeaf)" || echo "no changes"
+          git commit -m "fix more diagnostics bindings and add vaginal/prostate fluid kp (9736962538)" || echo "no changes"
           git push origin HEAD:main
