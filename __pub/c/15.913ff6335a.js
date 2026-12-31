@@ -850,6 +850,13 @@ var FORMAT = 'daily-v2';
     var key = item.role === 'review' ? 'review' : (item.pool || 'balanced');
     return '<span class="dt-badge pool dt-pool-' + key + '">' + (POOL_LABEL[key] || '题组') + '</span>';
   }
+  /* 题型标识：X=多选题；B1=配伍单选题；A1/A2=单选题 */
+  function qTypeInfo(q){
+    var t = (q && q.type) || 'A1';
+    if (t === 'X') return { cls:'multi', label:'多选题', hint:'有多个正确答案，请选出全部正确选项，再点「提交答案」' };
+    if (t === 'B1') return { cls:'match', label:'配伍单选题', hint:'为本题选出 1 个最合适的答案，点击选项后立即判分' };
+    return { cls:'single', label:'单选题', hint:'只有 1 个正确答案，点击选项后立即判分' };
+  }
 
   function renderQ(root, startIdx){
     var d = STATE.daily, pack = d.pack || [], t = todayStr();
@@ -873,6 +880,7 @@ var FORMAT = 'daily-v2';
     var L = isReview ? LAYERS.review : (LAYERS[item.layer] || LAYERS.mix);
     var rec = STATE.quiz[q.id];
     var reviewed = rec && rec.chosen !== undefined && rec.at === t;
+    var tinfo = qTypeInfo(q);
 
     var ansCount = 0;
     for (var ac = 0; ac < pack.length; ac++){
@@ -929,7 +937,9 @@ var FORMAT = 'daily-v2';
     root.innerHTML = '<div class="daily-page dt-page" style="--dt-c:' + theme.color + '">' + pageHeadHtml(sub) + session +
       '<div class="card daily-q"><div class="daily-q-hd"><span class="daily-prog">' + (i + 1) + ' / ' + total + '</span><span class="daily-done-n">已答 ' + ansCount + ' / ' + total + '</span><div class="dt-qmeta">' + qMeta + '</div></div>' +
       '<div class="daily-steps">' + steps + '</div>' + contextHtml +
-      '<div class="daily-q-t">' + esc(q.q) + '</div><div class="daily-opts">' + opts + '</div>' + (q.type === 'X' && !reviewed ? '<button class="btn primary" id="btnDailyX" type="button" style="margin-top:8px">提交答案</button>' : '') +
+      '<div class="daily-q-t"><span class="dt-type-badge ' + tinfo.cls + '">' + tinfo.label + '</span>' + esc(q.q) + '</div>' +
+      (reviewed ? '' : '<div class="dt-type-hint ' + tinfo.cls + '"><b>' + tinfo.label + '</b><span>' + tinfo.hint + '</span></div>') +
+      '<div class="daily-opts">' + opts + '</div>' + (q.type === 'X' && !reviewed ? '<button class="btn primary" id="btnDailyX" type="button" style="margin-top:8px">提交答案</button>' : '') +
       '<div class="daily-fb"></div><div class="ops" style="margin-top:12px">' + prevBtn + nextBtn + '</div></div></div>';
 
     var answered = reviewed;
@@ -975,6 +985,8 @@ var FORMAT = 'daily-v2';
     var xsel = [];
     var finishAnswer = function(chosenArr, correct){
       answered = true;
+      var xbtn = root.querySelector('#btnDailyX');
+      if (xbtn) xbtn.style.display = 'none';
       var curRight = STATE.daily.right || 0;
       var chosenStr;
       if (typeof chosenArr === 'string') chosenStr = chosenArr;
@@ -1264,6 +1276,16 @@ var FORMAT = 'daily-v2';
       '.dt-badge.layer{color:var(--lc,var(--primary2));background:color-mix(in srgb,var(--lc,var(--primary2)) 12%,transparent);border-color:color-mix(in srgb,var(--lc,var(--primary2)) 22%,transparent)}',
       '.dt-badge.review{color:#e66b6b;background:rgba(230,107,107,.12);border-color:rgba(230,107,107,.24)}',
       '.dt-badge.subject{color:var(--text2);background:var(--panel2);border-color:var(--line2)}',
+      '.dt-type-badge{display:inline-flex;align-items:center;height:24px;padding:0 9px;margin-right:8px;border-radius:7px;font-size:calc(13px * var(--fs-k));font-weight:800;line-height:1;vertical-align:2px;white-space:nowrap;border:1px solid transparent}',
+      '.dt-type-badge.single{color:var(--primary2);background:color-mix(in srgb,var(--primary2) 12%,transparent);border-color:color-mix(in srgb,var(--primary2) 30%,transparent)}',
+      '.dt-type-badge.multi{color:#e69a2c;background:rgba(230,154,44,.14);border-color:rgba(230,154,44,.38)}',
+      '.dt-type-badge.match{color:#9a6bff;background:rgba(154,107,255,.14);border-color:rgba(154,107,255,.34)}',
+      '.dt-type-hint{display:flex;align-items:flex-start;gap:8px;margin:-4px 0 12px;padding:7px 10px;border-radius:9px;font-size:calc(13.5px * var(--fs-k));line-height:1.55;border:1px solid var(--line2);background:var(--panel2);color:var(--text2)}',
+      '.dt-type-hint b{flex:0 0 auto;font-weight:800}',
+      '.dt-type-hint.single b{color:var(--primary2)}',
+      '.dt-type-hint.multi{border-color:rgba(230,154,44,.28);background:rgba(230,154,44,.08)}',
+      '.dt-type-hint.multi b{color:#e69a2c}',
+      '.dt-type-hint.match b{color:#9a6bff}',
       '.dt-qchapter{font-size:calc(12.5px * var(--fs-k));color:var(--text3);max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
       '.daily-page .daily-step.done{background:var(--st,var(--green))}',
       '.daily-page .daily-step.cur{background:var(--st,var(--primary2))}',
