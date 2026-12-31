@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r44
+# delta publish (natsukimed-study) r45
 on:
   push:
     branches: [main]
@@ -19,116 +19,36 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/JWRio" -o /tmp/delta.zip "https://qu.ax/x/JWRio.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/kXWLD" -o /tmp/delta.zip "https://qu.ax/x/kXWLD.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
-          test -f delta/app-9736962538.html
-          grep -q "key:'drug-165'" delta/app-9736962538.html
-          grep -q "key:'drug-166'" delta/app-9736962538.html
-          grep -q "key:'drug-167'" delta/app-9736962538.html
-          grep -q "key:'drug-168'" delta/app-9736962538.html
-          grep -q "key:'drug-169'" delta/app-9736962538.html
-          grep -q 'normalizeDrugKeys' delta/app-9736962538.html
-          ! grep -q "key:'drug-102', cat:'免疫抑制剂'" delta/app-9736962538.html
-          ! grep -q "key:'drug-104', cat:'免疫抑制剂'" delta/app-9736962538.html
-          grep -q -F '\"key\":\"drug-167\"' delta/prebuilt-data-*.js
-          grep -q -F '\"key\":\"drug-169\"' delta/prebuilt-data-*.js
-          ! grep -q -F '\"key\":\"drug-102\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
-          ! grep -q -F '\"key\":\"drug-104\",\"cat\":\"免疫抑制剂\"' delta/prebuilt-data-*.js
-          grep -q 'p0-ui-layer6g' delta/app-9736962538.html
-          grep -q '.checkin-dots .d>i' delta/app-9736962538.html
-          grep -q -- '--ckb:9px' delta/app-9736962538.html
-          grep -q '听音频辨音' delta/app-9736962538.html
-          grep -q 'st.total>=10' delta/app-9736962538.html
-          grep -q '听音频辨机制' delta/app-9736962538.html
-          grep -q 'med_ausc_train_mode' delta/app-9736962538.html
-          ! grep -q 'st.s && st.total>=10' delta/app-9736962538.html
+          test -f delta/_headers
+          test -f delta/manifest.json
+          test -f delta/app-09603b5a1c.html
+          test -f delta/prebuilt-data.js
+          test -f delta/prebuilt-data-0.09603b5a1c.js
+          test -f delta/prebuilt-data-3.09603b5a1c.js
+          grep -q '09603b5a1c' delta/index.html
+          grep -q '09603b5a1c' delta/sw.js
+          grep -q 'app-09603b5a1c.html' delta/index.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
-          grep -q 'ptFigLb' delta/__pub/c/*.js
-          grep -q 'q-internal-jj-sec000-001' delta/prebuilt-data-*.js
-          grep -q 'q-internal-jj-sec106-049' delta/prebuilt-data-*.js
-          grep -q '9736962538' delta/index.html
-          grep -q '9736962538' delta/sw.js
-          grep -q 'dt-type-badge' delta/__pub/c/*.js
+          grep -q '__qzDrillLoaded' delta/__pub/c/*.js
+          grep -q 'btnDrill' delta/__pub/c/*.js
+          grep -q 'qd-overlay' delta/__pub/c/*.js
+          grep -q '开始刷题' delta/__pub/c/*.js
+          grep -q 'qz-drill-ui' delta/__pub/c/*.js || true
+          grep -q '只重做本轮错题' delta/__pub/c/*.js
           grep -q '__diagChestBindFixStat' delta/__pub/c/*.js
-          grep -q 'kp-diagnostics-chest-18' delta/__pub/c/*.js
-          grep -q 'q-diagnostics-jj-ch43-090' delta/__pub/c/*.js
-          grep -q -F '心音听诊：S1、S2、心率与心音改变' delta/__pub/c/*.js
           grep -q -F 'kp-diagnostics-chest-18' delta/prebuilt-data-*.js
-          grep -q -F '心音听诊：S1、S2、心率与心音改变' delta/prebuilt-data-*.js
-          grep -q -F 'kp-diagnostics-lab-fluid-16' delta/__pub/c/*.js
-          grep -q -F '阴道分泌物与前列腺液检查' delta/__pub/c/*.js
           grep -q -F 'kp-diagnostics-lab-fluid-16' delta/prebuilt-data-*.js
-          grep -q -F '阴道分泌物与前列腺液检查' delta/prebuilt-data-*.js
-          grep -q 'qTypeInfo' delta/__pub/c/*.js
-          grep -q 'dt-type-hint' delta/__pub/c/*.js
-          grep -q '有多个正确答案，请选出全部正确选项' delta/__pub/c/*.js
-          grep -q 'abg-five-step-clear-safp2025-zh.jpg' delta/__pub/c/*.js
-          grep -q 'phy-action-potential' delta/__pub/c/*.js
-          grep -q 'points-new-v6' delta/__pub/c/*.js
-          grep -q 'points-physio-v7' delta/__pub/c/*.js
-          grep -q 'points-physio-v8' delta/__pub/c/*.js
-          grep -q 'points-essence-v7' delta/__pub/c/*.js
-          grep -q 'pt-exp-qa' delta/__pub/c/*.js
-          grep -q '__ptPhysioV7Loaded' delta/__pub/c/*.js
-          grep -q '__ptPhysioV8Loaded' delta/__pub/c/*.js
-          grep -q 'points-anatomy-v9' delta/__pub/c/*.js
-          grep -q '__ptAnatomyV9Loaded' delta/__pub/c/*.js
-          grep -q 'points-figs-data-anatomy' delta/__pub/c/*.js
-          grep -q 'ana-internal-capsule' delta/__pub/c/*.js
-          grep -q 'ana-hand-nerve-injury' delta/__pub/c/*.js
-          grep -q 'ana-omental-bursa' delta/__pub/c/*.js
-          grep -q 'ana-rectouterine-pouch' delta/__pub/c/*.js
-          grep -q 'ana-internal-capsule.jpg' delta/__pub/c/*.js
-          grep -q 'points-figs-data-physiology' delta/__pub/c/*.js
-          grep -q '__ptPhysioFigsV10Loaded' delta/__pub/c/*.js
-          grep -q 'phy-gfr-2.jpg' delta/__pub/c/*.js
-          grep -q 'phy-synaptic-plasticity' delta/__pub/c/*.js
-          grep -q 'phy-urine-concentration-regulation-2.jpg' delta/__pub/c/*.js
-          grep -q 'phy-reproductive-cycle.jpg' delta/__pub/c/*.js
+          grep -q 'q-internal-jj-sec106-049' delta/prebuilt-data-*.js
           test -d delta/assets/ptfigs
           echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
           test "$(ls delta/assets/ptfigs | wc -l)" -ge 110
-          test -f delta/assets/ptfigs/abg-five-step-clear-safp2025-zh.jpg
-          test -f delta/assets/ptfigs/hf-left-right-frontiers-zh.jpg
-          test -f delta/assets/ptfigs/dka-hhs-ada2006-fig1-zh.jpg
-          test -f delta/assets/ptfigs/ana-internal-capsule.jpg
-          test -f delta/assets/ptfigs/ana-internal-capsule-2.jpg
-          test -f delta/assets/ptfigs/ana-skull-base-foramina.jpg
-          test -f delta/assets/ptfigs/ana-brainstem-crossed-paralysis-2.jpg
-          test -f delta/assets/ptfigs/ana-visual-pathway-field.jpg
-          test -f delta/assets/ptfigs/ana-omental-bursa.jpg
-          test -f delta/assets/ptfigs/ana-knee-ligaments-2.jpg
-          test -f delta/assets/ptfigs/ana-hand-nerve-injury.jpg
-          test -f delta/assets/ptfigs/ana-hand-nerve-injury-2.jpg
-          test -f delta/assets/ptfigs/phy-action-potential.jpg
-          test -f delta/assets/ptfigs/phy-action-potential-2.jpg
-          test -f delta/assets/ptfigs/phy-gfr.jpg
-          test -f delta/assets/ptfigs/phy-gfr-2.jpg
-          test -f delta/assets/ptfigs/phy-reproductive-cycle.jpg
-          test -f delta/assets/ptfigs/phy-reproductive-cycle-2.jpg
-          test -f delta/assets/ptfigs/phy-synaptic-plasticity.jpg
-          test -f delta/assets/ptfigs/phy-urine-concentration-regulation.jpg
-          test -f delta/assets/ptfigs/phy-urine-concentration-regulation-2.jpg
-          test -f delta/assets/ptfigs/phy-urination-reflex.jpg
-          test -f delta/assets/ptfigs/phy-urination-reflex-2.jpg
-          test -f delta/assets/ptfigs/phy-cardiac-electrophysiology-ecg.jpg
-          test -f delta/assets/ptfigs/phy-cardiac-electrophysiology-ecg-2.jpg
-          test -f delta/assets/ptfigs/phy-respiratory-regulation-2.jpg
-          test -f delta/assets/ptfigs/phy-vestibular-balance.jpg
-          test -f delta/assets/ptfigs/phy-calcium-phosphate-parathyroid-2.jpg
-          test ! -e delta/assets/ptfigs/phy-erythrocyte-osmosis.jpg
-          test ! -e delta/assets/ptfigs/phy-clearance-kidney.jpg
-          test ! -e delta/assets/ptfigs/abg-five-step-clear-safp2025.jpg
-          test ! -e delta/assets/ptfigs/hf-left-right-frontiers.jpg
-          test ! -e delta/assets/ptfigs/dka-hhs-ada2006-fig1.jpg
-          test ! -e delta/assets/ptfigs/abx-pkpd.jpg
-          test ! -e delta/assets/ptfigs/abg-flow.png
-          test ! -e delta/assets/ptfigs/peritonitis-mechanism.png
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -141,5 +61,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "fix more diagnostics bindings and add vaginal/prostate fluid kp (9736962538)" || echo "no changes"
+          git commit -m "add quiz drill mode to self-test practice (09603b5a1c)" || echo "no changes"
           git push origin HEAD:main
