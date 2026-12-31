@@ -1025,8 +1025,9 @@
    背景：第五章原只有 17 个知识点，缺少心音、额外心音、心脏杂音、血管/血压、胸壁乳房及
    常见疾病综合鉴别等独立知识点，题库按标题二字词重叠自动绑定导致第一心音减弱等题被
    错绑到「胸部体表标志与分区」等无关知识点。
-   本补丁：①新增 chest-18~23 六个知识点，并把第五章 217 题全部按主题重新绑定；
-   ②同时修正其他章节经逐题核对确认的明显错绑（共 84 题）。只改 kpIds 与新增知识点，不改题目内容/答案/解析。 */
+   本补丁：①新增 chest-18~23 六个胸部知识点，并把第五章 217 题全部按主题重新绑定；
+   ②新增 lab-fluid-16「阴道分泌物与前列腺液检查」，收拢 5 道阴道分泌物/前列腺液题；
+   ③同时修正其他章节经逐题核对确认的明显错绑（共 105 题）。只改 kpIds 与新增知识点，不改题目内容/答案/解析。 */
 (function(){
   if (typeof DATA === "undefined" || !DATA.kp || !DATA.quiz) return;
   if (window.__diagChestBindFixV1) return;
@@ -1206,6 +1207,33 @@
     ],
     "mnemonic": "实变语颤强，积液体征光；气胸鼓音纵健侧，肺不张凹向患旁；哮喘弥漫啸鸣响，心源哮喘啰音扬",
     "source": "诊断学（第10版）第三篇 体格检查 第五章 胸部检查",
+    "rawAnchor": "",
+    "figs": [],
+    "rewrittenAt": "2026-12-31"
+  },
+  {
+    "createdAt": "2026-12-31",
+    "id": "kp-diagnostics-lab-fluid-16",
+    "course": "diagnostics",
+    "chapter": "第四章 排泄物、分泌物及体液检测",
+    "section": "第四章 排泄物、分泌物及体液检测",
+    "title": "阴道分泌物与前列腺液检查",
+    "order": 16,
+    "examLevel": "core",
+    "oneLine": "细菌性阴道病看线索细胞、胺试验与 pH；滴虫呈泡沫样、假丝酵母呈豆腐渣样；前列腺炎时磷脂酰胆碱小体减少、白细胞增多。",
+    "content": "<p class=\"sub\">阴道分泌物检查</p><ul>\n<li><b>清洁度</b>：根据阴道杆菌、球菌、白细胞（脓细胞）、上皮细胞和杂菌的数量分为 I~IV 度；<b>I~II 度为正常</b>，III~IV 度提示阴道炎症。</li>\n<li><b>细菌性阴道病（BV）</b>：阴道内乳酸杆菌减少，加德纳菌及厌氧菌等增多。分泌物呈<b>均质、稀薄、灰白色</b>（时呈奶油样）。<b>Amsel 四项诊断标准</b>：① 均质稀薄灰白色分泌物；② 阴道 pH &gt;4.5；③ 胺臭味试验阳性（10% KOH 产生鱼腥臭）；④ 线索细胞 &gt;20%。具备 3 项即可诊断。<b>假丝酵母菌阳性不属于 BV 诊断标准</b>，镜检发现线索细胞是重要依据。</li>\n<li><b>滴虫阴道炎</b>：分泌物常为<b>稀薄脓性、黄绿色、泡沫状</b>；阴道 pH &gt;4.5，胺试验可阳性；生理盐水悬滴法镜检见<b>活动的毛滴虫</b>可确诊。</li>\n<li><b>外阴阴道假丝酵母菌病</b>：分泌物典型为<b>白色稠厚、豆腐渣样或凝乳块状</b>；阴道 pH 通常 &lt;4.5；10% KOH 悬滴法镜检见假丝酵母菌的芽生孢子及假菌丝。</li>\n</ul><p class=\"sub\">前列腺液检查</p><ul>\n<li><b>采集</b>：经直肠指检行前列腺按摩，收集前列腺液于载玻片或洁净容器送检。</li>\n<li><b>正常所见</b>：<b>磷脂酰胆碱小体（卵磷脂小体）满布视野</b>，白细胞散在、一般 &lt;10 个/HP，红细胞偶见。</li>\n<li><b>前列腺炎</b>：<b>磷脂酰胆碱小体明显减少</b>、白细胞 &gt;10 个/HP（或成堆），必要时行细菌培养及药敏；结合临床症状综合判断。</li>\n</ul>",
+    "tables": "<table class=\"tbl\"><thead><tr><th>疾病</th><th>分泌物特点</th><th>镜检要点</th></tr></thead><tbody><tr><td>细菌性阴道病</td><td>均质稀薄灰白、奶油样</td><td>线索细胞 &gt;20%，胺试验阳性，pH &gt;4.5</td></tr><tr><td>滴虫阴道炎</td><td>稀薄脓性、黄绿色、泡沫状</td><td>活动毛滴虫</td></tr><tr><td>假丝酵母菌病</td><td>白色稠厚、豆腐渣样</td><td>芽生孢子、假菌丝，pH &lt;4.5</td></tr><tr><td>前列腺炎</td><td>前列腺液浑浊</td><td>磷脂酰胆碱小体减少，白细胞增多</td></tr></tbody></table>",
+    "pitfalls": [
+      "⚠️ 把外阴阴道假丝酵母菌病当作细菌性阴道病：前者豆腐渣样、pH 正常，后者灰白均质、pH &gt;4.5 且线索细胞阳性",
+      "⚠️ 仅凭一份分泌物常规就确诊阴道炎，应结合湿片镜检、pH、胺试验及病原学结果",
+      "⚠️ 把前列腺炎的前列腺液白细胞阈值记错：白细胞 &gt;10 个/HP 并伴磷脂酰胆碱小体减少有提示意义"
+    ],
+    "clinical": [
+      "细菌性阴道病治疗以抗厌氧菌为主（甲硝唑、克林霉素）；滴虫阴道炎需治疗性伴侣；假丝酵母菌病用抗真菌药。",
+      "前列腺炎患者前列腺液磷脂酰胆碱小体减少，白细胞 &gt;10/HP；急性期禁忌前列腺按摩。"
+    ],
+    "mnemonic": "BV 灰白鱼腥线索多；滴虫黄绿泡沫游；念珠豆腐渣、pH 偏酸；前列腺炎卵磷脂少、白细胞多",
+    "source": "诊断学（第10版）第四篇 实验诊断 第四章 排泄物、分泌物及体液检测",
     "rawAnchor": "",
     "figs": [],
     "rewrittenAt": "2026-12-31"
@@ -1513,6 +1541,27 @@
   "q-diagnostics-jj-ch04-007": "kp-diagnostics-cough-05",
   "q-diagnostics-jj-ch04-008": "kp-diagnostics-cough-05",
   "q-diagnostics-jj-ch04-009": "kp-diagnostics-cough-06",
+  "q-diagnostics-jj-ch55-017": "kp-diagnostics-lab-bio-04",
+  "q-diagnostics-vertigo-13": "kp-diagnostics-vertigo-10",
+  "q-diagnostics-jj-ch57-024": "kp-diagnostics-lab-path-04",
+  "q-diagnostics-jj-ch57-025": "kp-diagnostics-lab-path-04",
+  "q-diagnostics-jj-ch57-026": "kp-diagnostics-lab-imm-13",
+  "q-diagnostics-jj-ch59-007": "kp-diagnostics-other-ecg-14",
+  "q-diagnostics-jj-ch59-008": "kp-diagnostics-other-ecg-14",
+  "q-diagnostics-jj-ch59-009": "kp-diagnostics-other-ecg-14",
+  "q-diagnostics-jj-ch56-005": "kp-diagnostics-lab-imm-04",
+  "q-diagnostics-abdominalpain-22": "kp-diagnostics-abdominalpain-05",
+  "q-diagnostics-hemoptysis-10": "kp-diagnostics-hemoptysis-01",
+  "q-diagnostics-jj-ch12-005": "kp-diagnostics-dysphagia-04",
+  "q-diagnostics-jj-ch58-069": "kp-diagnostics-ecg-11",
+  "q-diagnostics-jj-ch06-006": "kp-diagnostics-cyanosis-07",
+  "q-diagnostics-jj-ch06-007": "kp-diagnostics-cyanosis-01",
+  "q-diagnostics-jj-ch58-045": "kp-diagnostics-lab-bio-10",
+  "q-diagnostics-jj-ch52-021": "kp-diagnostics-lab-fluid-16",
+  "q-diagnostics-jj-ch52-022": "kp-diagnostics-lab-fluid-16",
+  "q-diagnostics-jj-ch52-025": "kp-diagnostics-lab-fluid-16",
+  "q-diagnostics-jj-ch52-026": "kp-diagnostics-lab-fluid-16",
+  "q-diagnostics-jj-ch52-027": "kp-diagnostics-lab-fluid-16",
   "q-diagnostics-jj-ch03-009": "kp-diagnostics-edema-12"
 };
   var hit = 0, miss = [];
