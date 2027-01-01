@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r47
+# delta publish (natsukimed-study) r48 - diagnostics fever deep explanations
 on:
   push:
     branches: [main]
@@ -19,46 +19,31 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/9JmfQ" -o /tmp/delta.zip "https://qu.ax/x/9JmfQ.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/Ntnxe" -o /tmp/delta.zip "https://qu.ax/x/Ntnxe.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-f190843806.html
+          test -f delta/app-1d086a8300.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.f190843806.js
-          test -f delta/prebuilt-data-3.f190843806.js
-          grep -q 'f190843806' delta/index.html
-          grep -q 'f190843806' delta/sw.js
-          grep -q 'app-f190843806.html' delta/index.html
-          grep -q 'showKpFigs' delta/app-f190843806.html
+          test -f delta/prebuilt-data-0.1d086a8300.js
+          test -f delta/prebuilt-data-3.1d086a8300.js
+          grep -q '1d086a8300' delta/index.html
+          grep -q '1d086a8300' delta/sw.js
+          grep -q 'app-1d086a8300.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-1d086a8300.html
+          grep -q 'quiz-deep-fever-v1.js' delta/app-1d086a8300.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
-          test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
-          grep -q 'figs-diagnostics-ch1.js' delta/__pub/c/*.js
-          grep -q 'kp-diagnostics-fever-05' delta/__pub/c/*.js
-          grep -q 'kp-diagnostics-jaundice-01' delta/__pub/c/*.js
-          grep -q 'captionEmbedded' delta/__pub/c/*.js
+          test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
           grep -q '__qzDrillLoaded' delta/__pub/c/*.js
           grep -q '__diagChestBindFixStat' delta/__pub/c/*.js
-          grep -q -F 'showFigs' delta/prebuilt-data-*.js
-          grep -q -F 'captionEmbedded' delta/prebuilt-data-*.js
-          grep -q -F 'kp-diagnostics-fever-05' delta/prebuilt-data-*.js
-          grep -q -F 'kp-diagnostics-jaundice-01' delta/prebuilt-data-*.js
-          grep -q -F 'kp-diagnostics-jaundice-04' delta/prebuilt-data-*.js
-          grep -q -F 'fig-07.jpg' delta/prebuilt-data-*.js
-          test -f 'delta/教材/图/diagnostics/ch01/fig-01.jpg'
-          test -f 'delta/教材/图/diagnostics/ch01/fig-06.jpg'
-          test -f 'delta/教材/图/diagnostics/ch01/fig-07.jpg'
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-01.jpg')" = 115149
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-02.jpg')" = 156278
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-03.jpg')" = 139045
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-04.jpg')" = 120347
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-05.jpg')" = 131251
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-06.jpg')" = 110960
-          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-07.jpg')" = 141228
+          grep -q -F '【组题语境】' delta/prebuilt-data-*.js
+          grep -q -F '发热的伴随症状与五个危险组合' delta/prebuilt-data-*.js
+          grep -q -F '先发热后昏迷' delta/prebuilt-data-*.js
+          grep -q -F 'quiz-deep-fever-v1' delta/app-1d086a8300.html
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -70,5 +55,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "add diagnostics jaundice kp figure (f190843806)" || echo "no changes"
+          git commit -m "deepen diagnostics fever quiz explanations and fix kp bindings (1d086a8300)" || echo "no changes"
           git push origin HEAD:main
