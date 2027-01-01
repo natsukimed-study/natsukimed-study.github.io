@@ -2377,13 +2377,16 @@
 })();
 
 ;
-// figs-diagnostics-ch1.js — 诊断学第一章 第一节 发热 知识点配图挂载
-// 仅挂与知识点完全重合的教材原图：六种典型热型曲线（图1-1～图1-6）。
+// figs-diagnostics-ch1.js — 诊断学第一篇 常见症状 知识点配图挂载
+// 仅挂与知识点完全重合的教材原图：
+// 第一节 发热：六种典型热型曲线（图1-1～图1-6）
+// 第十八节 黄疸：正常胆红素代谢过程图（图1-7）
 // 图题已完整裁入图片（captionEmbedded:true），页面不再重复渲染一行图题；
 // showFigs:true 只对已逐条核对通过的 kp 开启，旧配图数据保持隐藏。
 (function(){
   if (typeof window === 'undefined' || typeof DATA === 'undefined' || !DATA.kp) return;
-  var FIGS = [
+
+  var FIGS_FEVER = [
     {
       fig: 'fig-01',
       src: '教材/图/diagnostics/ch01/fig-01.jpg',
@@ -2427,11 +2430,30 @@
       captionEmbedded: true
     }
   ];
-  var k = DATA.kp['kp-diagnostics-fever-05'];
-  if (k) {
-    k.figs = FIGS;
-    k.showFigs = true;
+
+  var FIGS_BILIRUBIN = [
+    {
+      fig: 'fig-07',
+      src: '教材/图/diagnostics/ch01/fig-07.jpg',
+      caption: '图1-7 正常胆红素代谢过程图',
+      w: 1206, h: 1055,
+      captionEmbedded: true
+    }
+  ];
+
+  var fever = DATA.kp['kp-diagnostics-fever-05'];
+  if (fever) {
+    fever.figs = FIGS_FEVER;
+    fever.showFigs = true;
   }
+
+  ['kp-diagnostics-jaundice-01', 'kp-diagnostics-jaundice-04'].forEach(function(id){
+    var k = DATA.kp[id];
+    if (k) {
+      k.figs = FIGS_BILIRUBIN;
+      k.showFigs = true;
+    }
+  });
 })();
 
 ;
