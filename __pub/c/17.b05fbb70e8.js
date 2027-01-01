@@ -2377,3 +2377,61 @@
 })();
 
 ;
+// figs-diagnostics-ch1.js — 诊断学第一章 第一节 发热 知识点配图挂载
+// 仅挂与知识点完全重合的教材原图：六种典型热型曲线（图1-1～图1-6）。
+// 图题已完整裁入图片（captionEmbedded:true），页面不再重复渲染一行图题；
+// showFigs:true 只对已逐条核对通过的 kp 开启，旧配图数据保持隐藏。
+(function(){
+  if (typeof window === 'undefined' || typeof DATA === 'undefined' || !DATA.kp) return;
+  var FIGS = [
+    {
+      fig: 'fig-01',
+      src: '教材/图/diagnostics/ch01/fig-01.jpg',
+      caption: '图1-1 稽留热',
+      w: 1226, h: 720,
+      captionEmbedded: true
+    },
+    {
+      fig: 'fig-02',
+      src: '教材/图/diagnostics/ch01/fig-02.jpg',
+      caption: '图1-2 弛张热',
+      w: 1230, h: 783,
+      captionEmbedded: true
+    },
+    {
+      fig: 'fig-03',
+      src: '教材/图/diagnostics/ch01/fig-03.jpg',
+      caption: '图1-3 间歇热',
+      w: 1226, h: 726,
+      captionEmbedded: true
+    },
+    {
+      fig: 'fig-04',
+      src: '教材/图/diagnostics/ch01/fig-04.jpg',
+      caption: '图1-4 波状热',
+      w: 1255, h: 561,
+      captionEmbedded: true
+    },
+    {
+      fig: 'fig-05',
+      src: '教材/图/diagnostics/ch01/fig-05.jpg',
+      caption: '图1-5 回归热',
+      w: 1218, h: 916,
+      captionEmbedded: true
+    },
+    {
+      fig: 'fig-06',
+      src: '教材/图/diagnostics/ch01/fig-06.jpg',
+      caption: '图1-6 不规则热',
+      w: 1208, h: 699,
+      captionEmbedded: true
+    }
+  ];
+  var k = DATA.kp['kp-diagnostics-fever-05'];
+  if (k) {
+    k.figs = FIGS;
+    k.showFigs = true;
+  }
+})();
+
+;
