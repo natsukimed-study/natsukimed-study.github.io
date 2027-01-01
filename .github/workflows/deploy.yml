@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r45
+# delta publish (natsukimed-study) r46
 on:
   push:
     branches: [main]
@@ -19,47 +19,50 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/kXWLD" -o /tmp/delta.zip "https://qu.ax/x/kXWLD.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/UXJdA" -o /tmp/delta.zip "https://qu.ax/x/UXJdA.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-09603b5a1c.html
+          test -f delta/app-b05fbb70e8.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.09603b5a1c.js
-          test -f delta/prebuilt-data-3.09603b5a1c.js
-          grep -q '09603b5a1c' delta/index.html
-          grep -q '09603b5a1c' delta/sw.js
-          grep -q 'app-09603b5a1c.html' delta/index.html
+          test -f delta/prebuilt-data-0.b05fbb70e8.js
+          test -f delta/prebuilt-data-3.b05fbb70e8.js
+          grep -q 'b05fbb70e8' delta/index.html
+          grep -q 'b05fbb70e8' delta/sw.js
+          grep -q 'app-b05fbb70e8.html' delta/index.html
+          grep -q 'showKpFigs' delta/app-b05fbb70e8.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -ge 18
+          grep -q 'figs-diagnostics-ch1.js' delta/__pub/c/*.js
+          grep -q 'kp-diagnostics-fever-05' delta/__pub/c/*.js
+          grep -q 'captionEmbedded' delta/__pub/c/*.js
           grep -q '__qzDrillLoaded' delta/__pub/c/*.js
-          grep -q 'btnDrill' delta/__pub/c/*.js
-          grep -q 'qd-overlay' delta/__pub/c/*.js
-          grep -q '开始刷题' delta/__pub/c/*.js
-          grep -q 'qz-drill-ui' delta/__pub/c/*.js || true
-          grep -q '只重做本轮错题' delta/__pub/c/*.js
           grep -q '__diagChestBindFixStat' delta/__pub/c/*.js
-          grep -q -F 'kp-diagnostics-chest-18' delta/prebuilt-data-*.js
-          grep -q -F 'kp-diagnostics-lab-fluid-16' delta/prebuilt-data-*.js
-          grep -q 'q-internal-jj-sec106-049' delta/prebuilt-data-*.js
-          test -d delta/assets/ptfigs
-          echo "ptfigs assets: $(ls delta/assets/ptfigs | wc -l)"
-          test "$(ls delta/assets/ptfigs | wc -l)" -ge 110
+          grep -q -F 'showFigs' delta/prebuilt-data-*.js
+          grep -q -F 'captionEmbedded' delta/prebuilt-data-*.js
+          grep -q -F 'kp-diagnostics-fever-05' delta/prebuilt-data-*.js
+          test -f 'delta/教材/图/diagnostics/ch01/fig-01.jpg'
+          test -f 'delta/教材/图/diagnostics/ch01/fig-06.jpg'
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-01.jpg')" = 115149
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-02.jpg')" = 156278
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-03.jpg')" = 139045
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-04.jpg')" = 120347
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-05.jpg')" = 131251
+          test "$(stat -c%s 'delta/教材/图/diagnostics/ch01/fig-06.jpg')" = 110960
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
           find . -maxdepth 1 -name 'prebuilt-data-*.js' ! -name 'prebuilt-data.js' -delete
           find __pub/c -maxdepth 1 -name '*.js' -delete
-          rm -rf assets/ptfigs
           cp -a delta/. .
           rm -rf delta /tmp/delta.zip
           touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "add quiz drill mode to self-test practice (09603b5a1c)" || echo "no changes"
+          git commit -m "add diagnostics fever kp figures (b05fbb70e8)" || echo "no changes"
           git push origin HEAD:main
