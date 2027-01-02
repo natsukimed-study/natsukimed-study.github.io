@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r53 - diagnostics hemoptysis deep explanations
+# delta publish (natsukimed-study) r54 - diagnostics cyanosis deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/9Tqnl" -o /tmp/delta.zip "https://qu.ax/x/9Tqnl.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/nKI3u" -o /tmp/delta.zip "https://qu.ax/x/nKI3u.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-782e0269e0.html
+          test -f delta/app-8b8e323896.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.782e0269e0.js
-          test -f delta/prebuilt-data-3.782e0269e0.js
-          grep -q '782e0269e0' delta/index.html
-          grep -q '782e0269e0' delta/sw.js
-          grep -q 'app-782e0269e0.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-782e0269e0.html
-          grep -q 'quiz-deep-hemoptysis-v1.js' delta/app-782e0269e0.html
+          test -f delta/prebuilt-data-0.8b8e323896.js
+          test -f delta/prebuilt-data-3.8b8e323896.js
+          grep -q '8b8e323896' delta/index.html
+          grep -q '8b8e323896' delta/sw.js
+          grep -q 'app-8b8e323896.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-8b8e323896.html
+          grep -q 'quiz-deep-cyanosis-v1.js' delta/app-8b8e323896.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -57,6 +57,11 @@ jobs:
           grep -q -F '【结论】选 A：肺血栓栓塞症。' delta/prebuilt-data-*.js
           grep -q -F '【选项校正】本题原选项误用了本组' delta/prebuilt-data-*.js
           grep -q -F '华法林 + INR 超标' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 B：高铁血红蛋白血症。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 C：舌与口腔黏膜也发绀，皮温正常偏暖。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A、B、E：肺淤血、肺水肿、Fallot 四联症。' delta/prebuilt-data-*.js
+          grep -q -F '雷诺现象是遇冷或情绪激动时指端小动脉痉挛' delta/prebuilt-data-*.js
+          grep -q -F '低流量持续吸氧（1～2L/min）' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -68,5 +73,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics hemoptysis quiz explanations and fix kp/options (782e0269e0)" || echo "no changes"
+          git commit -m "deepen diagnostics cyanosis quiz explanations and fix kp bindings (8b8e323896)" || echo "no changes"
           git push origin HEAD:main
