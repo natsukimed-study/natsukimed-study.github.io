@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r51 - diagnostics edema deep explanations
+# delta publish (natsukimed-study) r52 - diagnostics cough deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/7YHiz" -o /tmp/delta.zip "https://qu.ax/x/7YHiz.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/ORCWC" -o /tmp/delta.zip "https://qu.ax/x/ORCWC.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-d81868478f.html
+          test -f delta/app-b992a0a1bb.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.d81868478f.js
-          test -f delta/prebuilt-data-3.d81868478f.js
-          grep -q 'd81868478f' delta/index.html
-          grep -q 'd81868478f' delta/sw.js
-          grep -q 'app-d81868478f.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-d81868478f.html
-          grep -q 'quiz-deep-edema-v1.js' delta/app-d81868478f.html
+          test -f delta/prebuilt-data-0.b992a0a1bb.js
+          test -f delta/prebuilt-data-3.b992a0a1bb.js
+          grep -q 'b992a0a1bb' delta/index.html
+          grep -q 'b992a0a1bb' delta/sw.js
+          grep -q 'app-b992a0a1bb.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-b992a0a1bb.html
+          grep -q 'quiz-deep-cough-v1.js' delta/app-b992a0a1bb.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -50,6 +50,10 @@ jobs:
           grep -q -F '后面几题的 E 补全为' delta/prebuilt-data-*.js
           grep -q -F '黏液性水肿是“压不出坑' delta/prebuilt-data-*.js
           grep -q -F '腹水利尿口诀' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A：肺炎克雷伯菌。' delta/prebuilt-data-*.js
+          grep -q -F '砖红色胶冻样痰是肺炎克雷伯菌肺炎的特征性表现' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 D：上气道咳嗽综合征（UACS）。' delta/prebuilt-data-*.js
+          grep -q -F '慢性干咳第一件事翻药盒' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -61,5 +65,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics edema quiz explanations and fix kp/answer key (d81868478f)" || echo "no changes"
+          git commit -m "deepen diagnostics cough quiz explanations and fix kp bindings (b992a0a1bb)" || echo "no changes"
           git push origin HEAD:main
