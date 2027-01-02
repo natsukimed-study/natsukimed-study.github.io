@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r55 - diagnostics dyspnea deep explanations
+# delta publish (natsukimed-study) r56 - diagnostics chestpain deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/FyiTa" -o /tmp/delta.zip "https://qu.ax/x/FyiTa.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/QARbL" -o /tmp/delta.zip "https://qu.ax/x/QARbL.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-1952bf5b97.html
+          test -f delta/app-7b7816ccbc.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.1952bf5b97.js
-          test -f delta/prebuilt-data-3.1952bf5b97.js
-          grep -q '1952bf5b97' delta/index.html
-          grep -q '1952bf5b97' delta/sw.js
-          grep -q 'app-1952bf5b97.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-1952bf5b97.html
-          grep -q 'quiz-deep-dyspnea-v1.js' delta/app-1952bf5b97.html
+          test -f delta/prebuilt-data-0.7b7816ccbc.js
+          test -f delta/prebuilt-data-3.7b7816ccbc.js
+          grep -q '7b7816ccbc' delta/index.html
+          grep -q '7b7816ccbc' delta/sw.js
+          grep -q 'app-7b7816ccbc.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-7b7816ccbc.html
+          grep -q 'quiz-deep-chestpain-v1.js' delta/app-7b7816ccbc.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -67,6 +67,10 @@ jobs:
           grep -q -F '【结论】选 A、B、C：Kussmaul 呼吸、Biot 呼吸、Cheyne-Stokes 呼吸。' delta/prebuilt-data-*.js
           grep -q -F '【结论】选 A：心肺运动试验（CPET）。' delta/prebuilt-data-*.js
           grep -q -F '张力性气胸=临床诊断' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A：镇痛、控制血压与心率，尽快行主动脉 CTA，确诊前禁用抗凝。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A：按 STEMI 处理，尽快启动再灌注（急诊 PCI 或溶栓）。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 B：变异型心绞痛（冠状动脉痉挛）。' delta/prebuilt-data-*.js
+          grep -q -F '出疹前期' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -78,5 +82,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics dyspnea quiz explanations and fix kp bindings (1952bf5b97)" || echo "no changes"
+          git commit -m "deepen diagnostics chestpain quiz explanations and fix kp bindings (7b7816ccbc)" || echo "no changes"
           git push origin HEAD:main
