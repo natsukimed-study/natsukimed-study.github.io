@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r57 - diagnostics palpitation deep explanations
+# delta publish (natsukimed-study) r58 - diagnostics nausea deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/IuHS1" -o /tmp/delta.zip "https://qu.ax/x/IuHS1.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/bQZkY" -o /tmp/delta.zip "https://qu.ax/x/bQZkY.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-719dce0abc.html
+          test -f delta/app-b02ec0c24c.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.719dce0abc.js
-          test -f delta/prebuilt-data-3.719dce0abc.js
-          grep -q '719dce0abc' delta/index.html
-          grep -q '719dce0abc' delta/sw.js
-          grep -q 'app-719dce0abc.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-719dce0abc.html
-          grep -q 'quiz-deep-palpitation-v1.js' delta/app-719dce0abc.html
+          test -f delta/prebuilt-data-0.b02ec0c24c.js
+          test -f delta/prebuilt-data-3.b02ec0c24c.js
+          grep -q 'b02ec0c24c' delta/index.html
+          grep -q 'b02ec0c24c' delta/sw.js
+          grep -q 'app-b02ec0c24c.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-b02ec0c24c.html
+          grep -q 'quiz-deep-nausea-v1.js' delta/app-b02ec0c24c.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -75,6 +75,10 @@ jobs:
           grep -q -F '心悸伴呼吸困难提示心输出量下降或肺淤血' delta/prebuilt-data-*.js
           grep -q -F '三度房室阻滞=房室分离、心房率>心室率' delta/prebuilt-data-*.js
           grep -q -F '立即同步电复律，不等药物' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A：幽门梗阻并低钾低氯性碱中毒。' delta/prebuilt-data-*.js
+          grep -q -F '呕吐+眼震+共济失调+意识障碍=Wernicke' delta/prebuilt-data-*.js
+          grep -q -F '喷射性呕吐无恶心+头痛=颅内压增高' delta/prebuilt-data-*.js
+          grep -q -F '呕吐物呈咖啡渣样棕褐色' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -86,5 +90,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics palpitation quiz explanations and fix kp bindings (719dce0abc)" || echo "no changes"
+          git commit -m "deepen diagnostics nausea quiz explanations and fix kp bindings (b02ec0c24c)" || echo "no changes"
           git push origin HEAD:main
