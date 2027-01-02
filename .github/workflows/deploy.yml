@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r54 - diagnostics cyanosis deep explanations
+# delta publish (natsukimed-study) r55 - diagnostics dyspnea deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/nKI3u" -o /tmp/delta.zip "https://qu.ax/x/nKI3u.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/FyiTa" -o /tmp/delta.zip "https://qu.ax/x/FyiTa.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-8b8e323896.html
+          test -f delta/app-1952bf5b97.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.8b8e323896.js
-          test -f delta/prebuilt-data-3.8b8e323896.js
-          grep -q '8b8e323896' delta/index.html
-          grep -q '8b8e323896' delta/sw.js
-          grep -q 'app-8b8e323896.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-8b8e323896.html
-          grep -q 'quiz-deep-cyanosis-v1.js' delta/app-8b8e323896.html
+          test -f delta/prebuilt-data-0.1952bf5b97.js
+          test -f delta/prebuilt-data-3.1952bf5b97.js
+          grep -q '1952bf5b97' delta/index.html
+          grep -q '1952bf5b97' delta/sw.js
+          grep -q 'app-1952bf5b97.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-1952bf5b97.html
+          grep -q 'quiz-deep-dyspnea-v1.js' delta/app-1952bf5b97.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -62,6 +62,11 @@ jobs:
           grep -q -F '【结论】选 A、B、E：肺淤血、肺水肿、Fallot 四联症。' delta/prebuilt-data-*.js
           grep -q -F '雷诺现象是遇冷或情绪激动时指端小动脉痉挛' delta/prebuilt-data-*.js
           grep -q -F '低流量持续吸氧（1～2L/min）' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 B：吸气性呼吸困难（喉或大气道梗阻）。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 B：右侧大量气胸（张力性气胸）。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A、B、C：Kussmaul 呼吸、Biot 呼吸、Cheyne-Stokes 呼吸。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 A：心肺运动试验（CPET）。' delta/prebuilt-data-*.js
+          grep -q -F '张力性气胸=临床诊断' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -73,5 +78,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics cyanosis quiz explanations and fix kp bindings (8b8e323896)" || echo "no changes"
+          git commit -m "deepen diagnostics dyspnea quiz explanations and fix kp bindings (1952bf5b97)" || echo "no changes"
           git push origin HEAD:main
