@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r58 - diagnostics nausea deep explanations
+# delta publish (natsukimed-study) r59 - diagnostics heartburn/regurgitation deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/bQZkY" -o /tmp/delta.zip "https://qu.ax/x/bQZkY.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/NH8Wz" -o /tmp/delta.zip "https://qu.ax/x/NH8Wz.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-b02ec0c24c.html
+          test -f delta/app-c2cbdfa69d.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.b02ec0c24c.js
-          test -f delta/prebuilt-data-3.b02ec0c24c.js
-          grep -q 'b02ec0c24c' delta/index.html
-          grep -q 'b02ec0c24c' delta/sw.js
-          grep -q 'app-b02ec0c24c.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-b02ec0c24c.html
-          grep -q 'quiz-deep-nausea-v1.js' delta/app-b02ec0c24c.html
+          test -f delta/prebuilt-data-0.c2cbdfa69d.js
+          test -f delta/prebuilt-data-3.c2cbdfa69d.js
+          grep -q 'c2cbdfa69d' delta/index.html
+          grep -q 'c2cbdfa69d' delta/sw.js
+          grep -q 'app-c2cbdfa69d.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-c2cbdfa69d.html
+          grep -q 'quiz-deep-heartburn-v1.js' delta/app-c2cbdfa69d.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -79,6 +79,11 @@ jobs:
           grep -q -F '呕吐+眼震+共济失调+意识障碍=Wernicke' delta/prebuilt-data-*.js
           grep -q -F '喷射性呕吐无恶心+头痛=颅内压增高' delta/prebuilt-data-*.js
           grep -q -F '呕吐物呈咖啡渣样棕褐色' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 B：胃镜。' delta/prebuilt-data-*.js
+          grep -q -F '【答案校正】原答案键给 A（8 周）' delta/prebuilt-data-*.js
+          grep -q -F 'Barrett=鳞→柱状化生' delta/prebuilt-data-*.js
+          grep -q -F 'PPI 试验 1~2 周（餐前 30~60 分钟）；食管炎治疗 8 周' delta/prebuilt-data-*.js
+          grep -q -F '功能性烧心（罗马 IV）的定义' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -90,5 +95,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics nausea quiz explanations and fix kp bindings (b02ec0c24c)" || echo "no changes"
+          git commit -m "deepen diagnostics heartburn quiz explanations and fix kp bindings (c2cbdfa69d)" || echo "no changes"
           git push origin HEAD:main
