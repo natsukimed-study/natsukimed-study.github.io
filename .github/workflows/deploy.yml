@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r60 - diagnostics dysphagia deep explanations
+# delta publish (natsukimed-study) r61 - diagnostics hematemesis deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/KpuuZ" -o /tmp/delta.zip "https://qu.ax/x/KpuuZ.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/ReN6h" -o /tmp/delta.zip "https://qu.ax/x/ReN6h.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-9a1eee9e4e.html
+          test -f delta/app-d5e95f47d9.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.9a1eee9e4e.js
-          test -f delta/prebuilt-data-3.9a1eee9e4e.js
-          grep -q '9a1eee9e4e' delta/index.html
-          grep -q '9a1eee9e4e' delta/sw.js
-          grep -q 'app-9a1eee9e4e.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-9a1eee9e4e.html
-          grep -q 'quiz-deep-dysphagia-v1.js' delta/app-9a1eee9e4e.html
+          test -f delta/prebuilt-data-0.d5e95f47d9.js
+          test -f delta/prebuilt-data-3.d5e95f47d9.js
+          grep -q 'd5e95f47d9' delta/index.html
+          grep -q 'd5e95f47d9' delta/sw.js
+          grep -q 'app-d5e95f47d9.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-d5e95f47d9.html
+          grep -q 'quiz-deep-hematemesis-v1.js' delta/app-d5e95f47d9.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -87,9 +87,9 @@ jobs:
           grep -q -F '【结论】选 B：食管钡餐造影。' delta/prebuilt-data-*.js
           grep -q -F '【审题】题干限定' delta/prebuilt-data-*.js
           grep -q -F '饮水呛咳+鼻反流+构音障碍=口咽性（神经肌肉）' delta/prebuilt-data-*.js
-          grep -q -F '吞咽困难+胸骨后痛=食管或纵隔病变' delta/prebuilt-data-*.js
-          grep -q -F '老年+未消化食物反流+口臭+颈部包块或咕噜声=Zenker 憩室' delta/prebuilt-data-*.js
-          grep -q -F '食管癌重度吞咽困难：肠内优先' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 C：Forrest Ⅰa（喷射状活动性出血）。' delta/prebuilt-data-*.js
+          grep -q -F '【结论】选 C：鼻咽部出血吞入胃内后呕出（假性呕血）。' delta/prebuilt-data-*.js
+          grep -q -F '酸化正铁血红蛋白（hematin）' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -101,5 +101,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics dysphagia quiz explanations and fix kp bindings (9a1eee9e4e)" || echo "no changes"
+          git commit -m "deepen diagnostics hematemesis quiz explanations and fix kp bindings (d5e95f47d9)" || echo "no changes"
           git push origin HEAD:main
