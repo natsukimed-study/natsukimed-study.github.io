@@ -1,5 +1,5 @@
 name: Deploy Clinical Study Platform
-# delta publish (natsukimed-study) r48 - diagnostics fever deep explanations
+# delta publish (natsukimed-study) r49 - diagnostics purpura deep explanations
 on:
   push:
     branches: [main]
@@ -19,22 +19,22 @@ jobs:
       - name: Download build delta
         run: |
           set -e
-          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/Ntnxe" -o /tmp/delta.zip "https://qu.ax/x/Ntnxe.zip"
+          curl -L --fail --retry 5 --retry-delay 5 -A "Mozilla/5.0" -e "https://qu.ax/l5vTQ" -o /tmp/delta.zip "https://qu.ax/x/l5vTQ.zip"
           unzip -q /tmp/delta.zip -d delta
           ls -lh delta
           test -f delta/index.html
           test -f delta/sw.js
           test -f delta/_headers
           test -f delta/manifest.json
-          test -f delta/app-1d086a8300.html
+          test -f delta/app-01189cb7eb.html
           test -f delta/prebuilt-data.js
-          test -f delta/prebuilt-data-0.1d086a8300.js
-          test -f delta/prebuilt-data-3.1d086a8300.js
-          grep -q '1d086a8300' delta/index.html
-          grep -q '1d086a8300' delta/sw.js
-          grep -q 'app-1d086a8300.html' delta/index.html
-          grep -q 'white-space:pre-line' delta/app-1d086a8300.html
-          grep -q 'quiz-deep-fever-v1.js' delta/app-1d086a8300.html
+          test -f delta/prebuilt-data-0.01189cb7eb.js
+          test -f delta/prebuilt-data-3.01189cb7eb.js
+          grep -q '01189cb7eb' delta/index.html
+          grep -q '01189cb7eb' delta/sw.js
+          grep -q 'app-01189cb7eb.html' delta/index.html
+          grep -q 'white-space:pre-line' delta/app-01189cb7eb.html
+          grep -q 'quiz-deep-purpura-v1.js' delta/app-01189cb7eb.html
           test -d delta/__pub/c
           echo "chunks: $(ls delta/__pub/c/*.js | wc -l)"
           test "$(ls delta/__pub/c/*.js | wc -l)" -eq 18
@@ -43,7 +43,8 @@ jobs:
           grep -q -F '【组题语境】' delta/prebuilt-data-*.js
           grep -q -F '发热的伴随症状与五个危险组合' delta/prebuilt-data-*.js
           grep -q -F '先发热后昏迷' delta/prebuilt-data-*.js
-          grep -q -F 'quiz-deep-fever-v1' delta/app-1d086a8300.html
+          grep -q -F '【结论】选 D：过敏性紫癜' delta/prebuilt-data-*.js
+          grep -q -F '血管壁异常性出血：过敏性紫癜与遗传性毛细血管扩张' delta/prebuilt-data-*.js
       - name: Apply delta and publish
         run: |
           find . -maxdepth 1 -name 'app-*.html' -delete
@@ -55,5 +56,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "deepen diagnostics fever quiz explanations and fix kp bindings (1d086a8300)" || echo "no changes"
+          git commit -m "deepen diagnostics purpura quiz explanations and fix kp bindings (01189cb7eb)" || echo "no changes"
           git push origin HEAD:main
